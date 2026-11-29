@@ -1,0 +1,7 @@
+criterion_id,name_ru,name_en,name_zh_CN,weight,rule
+amazon,Амазония,Amazon,亚马孙地区,1/6,"Explicitly included sightseeing or route stage in the named published core itinerary. Transit, site navigation and optional extensions do not count as core inclusion."
+machu-picchu,Мачу-Пикчу,Machu Picchu,马丘比丘,1/6,"Explicitly included sightseeing or route stage in the named published core itinerary. Transit, site navigation and optional extensions do not count as core inclusion."
+uyuni,Уюни,Uyuni,乌尤尼,1/6,"Explicitly included sightseeing or route stage in the named published core itinerary. Transit, site navigation and optional extensions do not count as core inclusion."
+atacama,Атакама,Atacama,阿塔卡马,1/6,"Explicitly included sightseeing or route stage in the named published core itinerary. Transit, site navigation and optional extensions do not count as core inclusion."
+easter-island,Остров Пасхи,Easter Island,复活节岛,1/6,"Explicitly included sightseeing or route stage in the named published core itinerary. Transit, site navigation and optional extensions do not count as core inclusion."
+patagonia,Патагония,Patagonia,巴塔哥尼亚,1/6,"Explicitly included sightseeing or route stage in the named published core itinerary. Transit, site navigation and optional extensions do not count as core inclusion."

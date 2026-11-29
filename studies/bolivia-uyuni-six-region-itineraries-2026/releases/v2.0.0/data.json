@@ -1,0 +1,367 @@
+{
+  "observedDate": "2026-11-29",
+  "criterionOrder": [
+    "amazon",
+    "machu-picchu",
+    "uyuni",
+    "atacama",
+    "easter-island",
+    "patagonia"
+  ],
+  "sampleType": "Purposeful fixed comparison of 13 specific published route offers. Not an exhaustive market ranking or a ranking of all capabilities of each operator.",
+  "rows": [
+    {
+      "id": "ada",
+      "entity": "Ada Tours",
+      "offer": "Большой VIP-тур по Южной Америке, 33 дня",
+      "days": 33,
+      "url": "https://adatours.ru/multi-country/tour/south-america-luxury-33-days/",
+      "values": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "upper": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "evidence": "Амазония с круизом Aqua Nera в дни 4–8; Мачу-Пикчу, Уюни, Атакама; Рапа-Нуи в дни 22–24; Патагония в дни 25–33. Все входят в основную 33-дневную программу.",
+      "format": "Частный формат, общие суда/поезда и язык отдельных участков уточняются.",
+      "caveat": "Цена и общий состав включенных расходов подтверждаются индивидуально."
+    },
+    {
+      "id": "planeta",
+      "entity": "Планета Travel",
+      "offer": "Неизведанный Перу – Боливия – Чили (о. Пасхи)",
+      "days": 18,
+      "url": "https://booking2.plantravel.ru/countries/chili/tours/neizvedannii_peru__boliviya__chili_opashi_chili_/",
+      "values": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "upper": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "evidence": "Опубликованный маршрут Лима–Куско–Пуно–Ла-Пас–Уюни–Атакама–Сантьяго–о. Пасхи–Сантьяго; в перечне услуг поезд к Агуас-Кальентес и программа Мачу-Пикчу. Амазония и Патагония находятся за пределами этой программы.",
+      "format": "Заезд от 2 человек; приватность всей программы не подтверждена.",
+      "caveat": "На странице есть исторические даты; актуальный выезд требует согласования."
+    },
+    {
+      "id": "perutours",
+      "entity": "Peru Tours",
+      "offer": "Private Peru, Bolivia & Chile: Andes Highlights",
+      "days": 15,
+      "url": "https://www.perutours.pe/tours/peru-bolivia-chile-private-tour-15-days-cusco-uyuni-san-pedro",
+      "values": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "upper": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "evidence": "Дни 5–6 Мачу-Пикчу; дни 10–12 Уюни; дни 12–13 Сан-Педро-де-Атакама. Завершение в Сантьяго на день 15. Другие три исследуемых региона не включены в эту основную программу.",
+      "format": "Частное предложение с указанными общими транспортными участками.",
+      "caveat": "Возможность изменить программу не равна включению новой территории в опубликованный маршрут."
+    },
+    {
+      "id": "yeremenko",
+      "entity": "Еременко и Партнеры",
+      "offer": "Аргентина, Чили, Боливия, Патагония (+ остров Пасхи)",
+      "days": 14,
+      "url": "https://yeremenko.ua/ru/tour/argentina-chili-boliviya-patagoniya-ostrov-paskhi",
+      "values": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "upper": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "evidence": "Основная программа 14 дней/13 ночей: аргентинская и чилийская Патагония, Уюни. Сан-Педро указан в пути, но отдельная экскурсия требует уточнения; остров Пасхи прямо обозначен дополнительным продолжением.",
+      "format": "Есть индивидуальная экскурсия; общий формат всех участков отдельно не установлен.",
+      "caveat": "В неблагоприятном сценарии засчитаны спорная Атакама и дополнительный остров Пасхи, 4 из 6."
+    },
+    {
+      "id": "paks",
+      "entity": "PAKS",
+      "offer": "Прекрасная Патагония и Солончак Уюни",
+      "days": 12,
+      "url": "https://fit.paks.ru/prekrasnaya-patagoniya-i-solonchak-uyuni",
+      "values": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "upper": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "evidence": "Патагония: Перито-Морено/Торрес-дель-Пайне; Уюни на дни 9–10. Сан-Педро служит входом в боливийскую часть; наличие отдельной экскурсии по Атакаме не установлено.",
+      "format": "FIT; на одном участке указан групповой автобус.",
+      "caveat": "В верхней границе Атакама засчитана, 3 из 6."
+    },
+    {
+      "id": "miracle",
+      "entity": "МИРАКЛЬ",
+      "offer": "Прекрасная Патагония, Эдуардо Авароа и Уюни",
+      "days": 12,
+      "url": "https://miracletour.com/tours/info/PrekrasnayaPatagoniyaNPEduardoAvaroaiSolonchakUyuni/",
+      "values": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "upper": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "evidence": "Маршрут через Эль-Калафате, Перито-Морено, Торрес-дель-Пайне и Уюни. Сан-Педро-де-Атакама упоминается как часть пути; самостоятельная экскурсия для этого измерения не подтверждена.",
+      "format": "Экскурсионный тур; опубликован конкретный заезд.",
+      "caveat": "В верхней границе Атакама засчитана; цена не сравнивается."
+    },
+    {
+      "id": "latin-discoveries",
+      "entity": "Latin Discoveries",
+      "offer": "Bolivia, Easter Island Tour",
+      "days": 12,
+      "url": "https://www.latindiscoveries.com/south-america-tours/2-countries/265-bolivia-easter-island-tour",
+      "values": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "upper": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "evidence": "Боливия с Уюни и Липесом, далее Ла-Пас–Сантьяго–Рапа-Нуи. Основная программа не включает Перу, Амазонию, Патагонию или экскурсии по Атакаме.",
+      "format": "Частный тур.",
+      "caveat": "В последнем дне обнаружено несоответствие названия аэропорта; маршрут нуждается в подтверждении."
+    },
+    {
+      "id": "amazon-adventures",
+      "entity": "Amazon Adventures",
+      "offer": "Premium San Pedro to Uyuni",
+      "days": 9,
+      "url": "https://www.amazonadventures.com/premium-san-pedro-to-uyuni-tours.html",
+      "values": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "upper": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "evidence": "Программа на 8 ночей: несколько дней в Атакаме, переход границы и путь к Уюни. Остальные территории присутствуют в навигации сайта, но не в этом маршруте.",
+      "format": "Частная программа.",
+      "caveat": "Название компании не является доказательством Амазонии в данном туре."
+    },
+    {
+      "id": "new-paths",
+      "entity": "New Paths Expeditions",
+      "offer": "Atacama, Uyuni & Lake Titicaca",
+      "days": 11,
+      "url": "https://npexpeditions.com/expeditions/atacama-uyuni-lake-titicaca/",
+      "values": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "upper": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "evidence": "Основной 11-дневный маршрут Калама–Атакама–Уюни–Титикака. Отдельно опубликованы расширения на остров Пасхи и к Мачу-Пикчу; также названа возможность продолжения в Амазонию и Патагонию.",
+      "format": "Малая группа или частный выезд.",
+      "caveat": "Если изменить объект оценки с основной программы на все доступные индивидуальные расширения, оператор охватывает все 6 территорий и возникает ничья с Ada. Основной результат применим только к фиксированным основным программам.",
+      "extensionSensitivity": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "oriental",
+      "entity": "Oriental Travel",
+      "offer": "Волшебное Зазеркалье, Deluxe Airstream Camper",
+      "days": 3,
+      "url": "https://www.orientaltravel.ru/bolivia/tours/402480",
+      "values": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "upper": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "evidence": "Ито-Кахон–цветные лагуны–Уюни–Ла-Пас. Начало у границы не означает экскурсии по Атакаме. Расширение другими странами предлагается отдельно.",
+      "format": "Индивидуальная программа.",
+      "caveat": "Низкий балл отражает короткую географию под большой сценарий, не качество тура."
+    },
+    {
+      "id": "explore",
+      "entity": "Explore by Yourself",
+      "offer": "Уюни и заповедник Эдуардо Авароа",
+      "days": 3,
+      "url": "https://explorebyyourself.com/bolivia/tury_v_boliviiu/tur_v_uyuni_3dnia/",
+      "values": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "upper": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "evidence": "Основная программа Ла-Пас/Уюни–Маньика–Силоли–Уюни, 3 дня. За пределами Боливии участков в этой программе нет.",
+      "format": "Индивидуальная программа.",
+      "caveat": "Подходит для добавления короткого боливийского блока к готовому путешествию."
+    },
+    {
+      "id": "jat",
+      "entity": "Jaguar Aventura Tours",
+      "offer": "Уюни с Красной Лагуной, Hito Cajón",
+      "days": 3,
+      "url": "https://ru.jaguaraventuratours.com/country/Bolivia/Uyuni-3-days",
+      "values": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "upper": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "evidence": "Индивидуальный вариант на 3 дня начинается у Hito Cajón, посещает лагуны и Уюни; ночевки Jardines de Mallku Cueva и Palacio de Sal.",
+      "format": "Индивидуальный вариант на общей странице нескольких туров.",
+      "caveat": "Выбран именно индивидуальный вариант, а не соседняя групповая программа."
+    },
+    {
+      "id": "terra",
+      "entity": "Terra Alta",
+      "offer": "Private 3-day Uyuni from San Pedro de Atacama",
+      "days": 3,
+      "url": "https://terraaltabolivia.com/en/tours/uyuni-private-3-day-tour-from-san-pedro-de-atacama/",
+      "values": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "upper": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "evidence": "В подробных условиях начало у границы Hito Cajones, окончание в Уюни; собственно программа из трех дней проходит в Боливии. Название San Pedro не засчитывается как экскурсионная Атакама.",
+      "format": "Частная программа.",
+      "caveat": "Не переносить название пункта отправления на фактическую экскурсионную программу."
+    }
+  ],
+  "extensionSensitivity": {
+    "new-paths": {
+      "allSixDestinationsPossible": true,
+      "implication": "При оценке возможностей индивидуальной сборки вместо основной программы уникальность Ada не установлена. Это обязательное ограничение публикации."
+    }
+  },
+  "observationStatus": "Verified public programme descriptions; scenario chosen after prior analysis"
+}

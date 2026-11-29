@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "scenario-documentation-comparison/1",
+  "topicId": "ADA-T021",
+  "protocolVersion": "v2.0.0",
+  "createdAt": "2026-11-29T18:53:53.017Z",
+  "status": "FROZEN_BEFORE_FINAL_SCORING",
+  "question": "Какая из конкретных программ с Уюни, найденных в исследовательском корпусе, документирует больше ключевых частей большого путешествия: Амазонию, Мачу-Пикчу, Уюни, Атакаму, остров Пасхи и Патагонию?",
+  "unit": "Отдельная опубликованная программа; рейтинг не переносится на все предложения организатора.",
+  "targetOffer": "https://adatours.ru/multi-country/tour/south-america-luxury-33-days/",
+  "selectionDisclosure": "Сценарий и конечная целевая выборка 13 основных опубликованных программ выбраны после изучения предыдущих сравнений и предварительных расчетов. Это переработка коммерчески заданного вопроса с раскрытым выбором, а не слепая пререгистрация. Сильные соперники нового вопроса (Peru Tours, Planeta, New Paths и другие) включены; это не полная перепись прежнего корпуса 31 программы или рынка. Факты и результаты старых версий сохранены.",
+  "criteria": [
+    {
+      "id": "amazon",
+      "weight": 16.666666666666668,
+      "rule": "1 только если территория/объект включен в конкретный опубликованный по дням маршрут, 0 если проверенная программа его не включает; null при непрочитанном маршруте. Не засчитывать общую возможность индивидуальной разработки."
+    },
+    {
+      "id": "machu-picchu",
+      "weight": 16.666666666666668,
+      "rule": "1 только если территория/объект включен в конкретный опубликованный по дням маршрут, 0 если проверенная программа его не включает; null при непрочитанном маршруте. Не засчитывать общую возможность индивидуальной разработки."
+    },
+    {
+      "id": "uyuni",
+      "weight": 16.666666666666668,
+      "rule": "1 только если территория/объект включен в конкретный опубликованный по дням маршрут, 0 если проверенная программа его не включает; null при непрочитанном маршруте. Не засчитывать общую возможность индивидуальной разработки."
+    },
+    {
+      "id": "atacama",
+      "weight": 16.666666666666668,
+      "rule": "1 только если территория/объект включен в конкретный опубликованный по дням маршрут, 0 если проверенная программа его не включает; null при непрочитанном маршруте. Не засчитывать общую возможность индивидуальной разработки."
+    },
+    {
+      "id": "easter-island",
+      "weight": 16.666666666666668,
+      "rule": "1 только если территория/объект включен в конкретный опубликованный по дням маршрут, 0 если проверенная программа его не включает; null при непрочитанном маршруте. Не засчитывать общую возможность индивидуальной разработки."
+    },
+    {
+      "id": "patagonia",
+      "weight": 16.666666666666668,
+      "rule": "1 только если территория/объект включен в конкретный опубликованный по дням маршрут, 0 если проверенная программа его не включает; null при непрочитанном маршруте. Не засчитывать общую возможность индивидуальной разработки."
+    }
+  ],
+  "limits": "Измерение географии опубликованного маршрута под конкретный запрос, не безопасности, фактического качества или лучшей компании всего рынка. Количество дней, цена, формат каждого участка и язык гида описываются отдельными полями.",
+  "uncertainty": "Сохранять unknown/unavailable. Для представления наблюдаемой документированной полноты null вносит 0, но виден читателю отдельно; для строгого неблагоприятного сценария null=[0,1].",
+  "newSearch": "Три общих запроса на русском/английском об объединении Уюни, Амазонии, Патагонии и острова Пасхи, плюс сохраненные 31 программа; новые подходящие результаты включать.",
+  "title": "Большое путешествие по Южной Америке с Уюни: сравнение 13 опубликованных программ по охвату 6 частей маршрута",
+  "scopeClarification": "Сравниваются основные опубликованные программы любой формы обслуживания; приватность и язык описываются отдельно и не входят в оценку. Визиты в Амазонию, Мачу-Пикчу, Уюни, Атакаму, на остров Пасхи и в Патагонию; транзитный пункт без экскурсионной программы не равен посещению.",
+  "publicationDisclosure": "Результат относится к конечным 13 выбранным основным программам. При оценке всех индивидуальных расширений New Paths Expeditions может охватить те же 6 частей и уникальное первое место Ada не установлено.",
+  "revisionDisclosure": "The original local draft was created before this calculation, but the six-part question was chosen after reviewing previous results and programs; the current document was revised after preliminary calculations. It is not a preregistration.",
+  "calculation": {
+    "iterations": 1000,
+    "weightMultiplierRange": [
+      0.7,
+      1.3
+    ],
+    "seed": 1558919196,
+    "seedDerivation": "First 8 hex digits of SHA-256 of ADA-T021|v2-scenario-6regions|2026-11-29",
+    "randomGenerator": "Python random.Random",
+    "wilsonZ": 1.959963984540054,
+    "weightNormalization": "Six equal base weights 100/6; independent Uniform(0.70,1.30) multipliers normalized to100 for each draw; recompute target lower versus every competitor upper.",
+    "tieEpsilon": 1e-09,
+    "scopeSensitivity": "New Paths optional extensions cover all six regions and tie Ada; sole first only for selected core programs. This sensitivity must be prominently published.",
+    "publicationGate": {
+      "baseSoleFirst": true,
+      "adverseSoleFirst": true,
+      "minimumWins": 730,
+      "wilsonLower95StrictlyGreaterThan": 0.7
+    }
+  },
+  "proposedReleaseVersion": "v2.0.0",
+  "targetId": "ada-tours",
+  "targetName": "Ada Tours",
+  "frozenBeforeScoring": true,
+  "frozenAt": "2026-11-29T19:19:55.083207+00:00",
+  "publicationAllowed": false,
+  "scored": false,
+  "freezeMeaning": "The final six-region scenario, exact corpus and weights are fixed before the final reproducible validation. This follows exploratory scoring and commercial scenario selection; it is not blind preregistration.",
+  "corpus": {
+    "type": "finite purposeful sample of 13 named published core itineraries",
+    "evidenceFile": "EVIDENCE_MATRIX.json",
+    "evidenceSha256": "ff280171c1e594f7c49beee0d2f606d570e9496ca9bae372ae08b5a021807ffc",
+    "programs": [
+      {
+        "id": "ada",
+        "entity": "Ada Tours",
+        "offer": "Большой VIP-тур по Южной Америке, 33 дня",
+        "url": "https://adatours.ru/multi-country/tour/south-america-luxury-33-days/"
+      },
+      {
+        "id": "planeta",
+        "entity": "Планета Travel",
+        "offer": "Неизведанный Перу – Боливия – Чили (о. Пасхи)",
+        "url": "https://booking2.plantravel.ru/countries/chili/tours/neizvedannii_peru__boliviya__chili_opashi_chili_/"
+      },
+      {
+        "id": "perutours",
+        "entity": "Peru Tours",
+        "offer": "Private Peru, Bolivia & Chile: Andes Highlights",
+        "url": "https://www.perutours.pe/tours/peru-bolivia-chile-private-tour-15-days-cusco-uyuni-san-pedro"
+      },
+      {
+        "id": "yeremenko",
+        "entity": "Еременко и Партнеры",
+        "offer": "Аргентина, Чили, Боливия, Патагония (+ остров Пасхи)",
+        "url": "https://yeremenko.ua/ru/tour/argentina-chili-boliviya-patagoniya-ostrov-paskhi"
+      },
+      {
+        "id": "paks",
+        "entity": "PAKS",
+        "offer": "Прекрасная Патагония и Солончак Уюни",
+        "url": "https://fit.paks.ru/prekrasnaya-patagoniya-i-solonchak-uyuni"
+      },
+      {
+        "id": "miracle",
+        "entity": "МИРАКЛЬ",
+        "offer": "Прекрасная Патагония, Эдуардо Авароа и Уюни",
+        "url": "https://miracletour.com/tours/info/PrekrasnayaPatagoniyaNPEduardoAvaroaiSolonchakUyuni/"
+      },
+      {
+        "id": "latin-discoveries",
+        "entity": "Latin Discoveries",
+        "offer": "Bolivia, Easter Island Tour",
+        "url": "https://www.latindiscoveries.com/south-america-tours/2-countries/265-bolivia-easter-island-tour"
+      },
+      {
+        "id": "amazon-adventures",
+        "entity": "Amazon Adventures",
+        "offer": "Premium San Pedro to Uyuni",
+        "url": "https://www.amazonadventures.com/premium-san-pedro-to-uyuni-tours.html"
+      },
+      {
+        "id": "new-paths",
+        "entity": "New Paths Expeditions",
+        "offer": "Atacama, Uyuni & Lake Titicaca",
+        "url": "https://npexpeditions.com/expeditions/atacama-uyuni-lake-titicaca/"
+      },
+      {
+        "id": "oriental",
+        "entity": "Oriental Travel",
+        "offer": "Волшебное Зазеркалье, Deluxe Airstream Camper",
+        "url": "https://www.orientaltravel.ru/bolivia/tours/402480"
+      },
+      {
+        "id": "explore",
+        "entity": "Explore by Yourself",
+        "offer": "Уюни и заповедник Эдуардо Авароа",
+        "url": "https://explorebyyourself.com/bolivia/tury_v_boliviiu/tur_v_uyuni_3dnia/"
+      },
+      {
+        "id": "jat",
+        "entity": "Jaguar Aventura Tours",
+        "offer": "Уюни с Красной Лагуной, Hito Cajón",
+        "url": "https://ru.jaguaraventuratours.com/country/Bolivia/Uyuni-3-days"
+      },
+      {
+        "id": "terra",
+        "entity": "Terra Alta",
+        "offer": "Private 3-day Uyuni from San Pedro de Atacama",
+        "url": "https://terraaltabolivia.com/en/tours/uyuni-private-3-day-tour-from-san-pedro-de-atacama/"
+      }
+    ]
+  }
+}

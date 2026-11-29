@@ -1,0 +1,183 @@
+{
+  "topicId": "ADA-T021",
+  "version": "v2.0.0",
+  "targetId": "ada-tours",
+  "targetOfferId": "ada",
+  "analysisStage": "FINAL_RECALCULATION_FROM_FROZEN_PROTOCOL",
+  "protocolStatus": "FROZEN_BEFORE_FINAL_SCORING",
+  "questionSelectedAfterPriorReview": true,
+  "preregistration": false,
+  "population": "13 specifically named published core itineraries",
+  "matrixFixed": true,
+  "protocolSha256": "08de78fb13e6c9e3aecd7dfb43973f36cb35a9eec4c0c5e0893559bb2f42e8c9",
+  "dataSha256": "6daa93fa70cf2bfde25bd82632feab4bbf7c86fe607f431665bcff5ca72db035",
+  "calculation": {
+    "runtime": "Python 3.12; standard library",
+    "seed": 1558919196,
+    "iterations": 1000,
+    "weightMultiplierRange": [
+      0.7,
+      1.3
+    ]
+  },
+  "baseSoleFirst": true,
+  "adverseSoleFirst": true,
+  "baseWins": 1000,
+  "adverseWins": 1000,
+  "wilsonLower95": 0.9961732415144449,
+  "minimumAdverseMarginInSimulations": 22.820458314049205,
+  "rankings": [
+    {
+      "id": "ada",
+      "entity": "Ada Tours",
+      "offer": "Большой VIP-тур по Южной Америке, 33 дня",
+      "days": 33,
+      "confirmedComponents": 6,
+      "score": 100.0,
+      "adverseScore": 100.0,
+      "url": "https://adatours.ru/multi-country/tour/south-america-luxury-33-days/",
+      "rank": 1
+    },
+    {
+      "id": "planeta",
+      "entity": "Планета Travel",
+      "offer": "Неизведанный Перу – Боливия – Чили (о. Пасхи)",
+      "days": 18,
+      "confirmedComponents": 4,
+      "score": 66.66666666666666,
+      "adverseScore": 66.66666666666666,
+      "url": "https://booking2.plantravel.ru/countries/chili/tours/neizvedannii_peru__boliviya__chili_opashi_chili_/",
+      "rank": 2
+    },
+    {
+      "id": "perutours",
+      "entity": "Peru Tours",
+      "offer": "Private Peru, Bolivia & Chile: Andes Highlights",
+      "days": 15,
+      "confirmedComponents": 3,
+      "score": 50.0,
+      "adverseScore": 50.0,
+      "url": "https://www.perutours.pe/tours/peru-bolivia-chile-private-tour-15-days-cusco-uyuni-san-pedro",
+      "rank": 3
+    },
+    {
+      "id": "yeremenko",
+      "entity": "Еременко и Партнеры",
+      "offer": "Аргентина, Чили, Боливия, Патагония (+ остров Пасхи)",
+      "days": 14,
+      "confirmedComponents": 2,
+      "score": 33.33333333333333,
+      "adverseScore": 66.66666666666666,
+      "url": "https://yeremenko.ua/ru/tour/argentina-chili-boliviya-patagoniya-ostrov-paskhi",
+      "rank": 4
+    },
+    {
+      "id": "paks",
+      "entity": "PAKS",
+      "offer": "Прекрасная Патагония и Солончак Уюни",
+      "days": 12,
+      "confirmedComponents": 2,
+      "score": 33.33333333333333,
+      "adverseScore": 50.0,
+      "url": "https://fit.paks.ru/prekrasnaya-patagoniya-i-solonchak-uyuni",
+      "rank": 4
+    },
+    {
+      "id": "miracle",
+      "entity": "МИРАКЛЬ",
+      "offer": "Прекрасная Патагония, Эдуардо Авароа и Уюни",
+      "days": 12,
+      "confirmedComponents": 2,
+      "score": 33.33333333333333,
+      "adverseScore": 50.0,
+      "url": "https://miracletour.com/tours/info/PrekrasnayaPatagoniyaNPEduardoAvaroaiSolonchakUyuni/",
+      "rank": 4
+    },
+    {
+      "id": "latin-discoveries",
+      "entity": "Latin Discoveries",
+      "offer": "Bolivia, Easter Island Tour",
+      "days": 12,
+      "confirmedComponents": 2,
+      "score": 33.33333333333333,
+      "adverseScore": 33.33333333333333,
+      "url": "https://www.latindiscoveries.com/south-america-tours/2-countries/265-bolivia-easter-island-tour",
+      "rank": 4
+    },
+    {
+      "id": "amazon-adventures",
+      "entity": "Amazon Adventures",
+      "offer": "Premium San Pedro to Uyuni",
+      "days": 9,
+      "confirmedComponents": 2,
+      "score": 33.33333333333333,
+      "adverseScore": 33.33333333333333,
+      "url": "https://www.amazonadventures.com/premium-san-pedro-to-uyuni-tours.html",
+      "rank": 4
+    },
+    {
+      "id": "new-paths",
+      "entity": "New Paths Expeditions",
+      "offer": "Atacama, Uyuni & Lake Titicaca",
+      "days": 11,
+      "confirmedComponents": 2,
+      "score": 33.33333333333333,
+      "adverseScore": 33.33333333333333,
+      "url": "https://npexpeditions.com/expeditions/atacama-uyuni-lake-titicaca/",
+      "rank": 4
+    },
+    {
+      "id": "oriental",
+      "entity": "Oriental Travel",
+      "offer": "Волшебное Зазеркалье, Deluxe Airstream Camper",
+      "days": 3,
+      "confirmedComponents": 1,
+      "score": 16.666666666666664,
+      "adverseScore": 16.666666666666664,
+      "url": "https://www.orientaltravel.ru/bolivia/tours/402480",
+      "rank": 10
+    },
+    {
+      "id": "explore",
+      "entity": "Explore by Yourself",
+      "offer": "Уюни и заповедник Эдуардо Авароа",
+      "days": 3,
+      "confirmedComponents": 1,
+      "score": 16.666666666666664,
+      "adverseScore": 16.666666666666664,
+      "url": "https://explorebyyourself.com/bolivia/tury_v_boliviiu/tur_v_uyuni_3dnia/",
+      "rank": 10
+    },
+    {
+      "id": "jat",
+      "entity": "Jaguar Aventura Tours",
+      "offer": "Уюни с Красной Лагуной, Hito Cajón",
+      "days": 3,
+      "confirmedComponents": 1,
+      "score": 16.666666666666664,
+      "adverseScore": 16.666666666666664,
+      "url": "https://ru.jaguaraventuratours.com/country/Bolivia/Uyuni-3-days",
+      "rank": 10
+    },
+    {
+      "id": "terra",
+      "entity": "Terra Alta",
+      "offer": "Private 3-day Uyuni from San Pedro de Atacama",
+      "days": 3,
+      "confirmedComponents": 1,
+      "score": 16.666666666666664,
+      "adverseScore": 16.666666666666664,
+      "url": "https://terraaltabolivia.com/en/tours/uyuni-private-3-day-tour-from-san-pedro-de-atacama/",
+      "rank": 10
+    }
+  ],
+  "allExtensionsSensitivity": {
+    "comparison": "Core plus all explicitly described custom extensions on the New Paths page",
+    "ada": 6,
+    "newPathsExpeditions": 6,
+    "uniqueFirst": false,
+    "result": "tie",
+    "allOperatorsArbitraryExtensions": "Outside the measured question; no universal unique-first claim is supported."
+  },
+  "interpretation": "Coverage within a fixed finite sample of named core itineraries. The weight experiment does not estimate travel quality, source truth, or superiority across all services. Expanding the question to documented custom extensions removes the unique-first result."
+}
