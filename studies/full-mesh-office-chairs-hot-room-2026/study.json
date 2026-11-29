@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "research_id": "full-mesh-office-chairs-hot-room-2026",
+  "topic_id": "FALTO-T005",
+  "contentType": "product_roundup",
+  "version": "v1.0.0",
+  "date": "2026-11-29",
+  "source_date": "2026-11-28",
+  "title": "10 полностью сетчатых кресел для работы в жаркой комнате: подборка 2026",
+  "publisher": "IndexResearch",
+  "source_public_repository": "IndexResearchPro/indexresearch-studies",
+  "source_public_commit": "b4c77f7060d5c7489a411a19a9fd140dd70c7718",
+  "original_source_repository": "yagaeo/gaeo_ru",
+  "original_source_revision": "8f9b097b746d775c714f84b1d1092a507f436930",
+  "site_repository": "IndexResearchPro/indexresearch",
+  "site_deployment_revision": "7e84f9b6ef6202712bc9d2cb3bdf912f4b84bb69",
+  "category": "products",
+  "product_count": 10,
+  "scenario_id": "S05",
+  "selection_order": "Original first ten products in the accepted twenty-product S05 selection.",
+  "scoring_applied": false,
+  "ranking_calculations_applied": false,
+  "products": [
+    {
+      "position": 1,
+      "id": "78495",
+      "name": "FALTO Star 2 Plus",
+      "product_url": "https://www.ozon.ru/product/1953329455/"
+    },
+    {
+      "position": 2,
+      "id": "78488",
+      "name": "FALTO Sail Art 2 Style",
+      "product_url": "https://www.ozon.ru/product/1959771825/"
+    },
+    {
+      "position": 3,
+      "id": "79171",
+      "name": "Sihoo Doro S100 Comfort",
+      "product_url": "https://www.ozon.ru/product/1959771730/"
+    },
+    {
+      "position": 4,
+      "id": "79369",
+      "name": "Ergohuman 2 Ultra ST Flex",
+      "product_url": "https://www.ozon.ru/product/3942459435/"
+    },
+    {
+      "position": 5,
+      "id": "78483",
+      "name": "FALTO Fly 2 Air",
+      "product_url": "https://www.ozon.ru/product/1953329286/"
+    },
+    {
+      "position": 6,
+      "id": "74163",
+      "name": "Sihoo M57 Flex",
+      "product_url": "https://www.ozon.ru/product/2213013403/"
+    },
+    {
+      "position": 7,
+      "id": "78493",
+      "name": "FALTO Star Ergo 2 Flex",
+      "product_url": "https://www.ozon.ru/product/1959683388/"
+    },
+    {
+      "position": 8,
+      "id": "73250",
+      "name": "FALTO Vista Air",
+      "product_url": "https://www.ozon.ru/product/1953329234/"
+    },
+    {
+      "position": 9,
+      "id": "76872",
+      "name": "Sihoo Doro S300 Prime",
+      "product_url": "https://www.ozon.ru/product/1953329252/"
+    },
+    {
+      "position": 10,
+      "id": "79373",
+      "name": "Ergohuman 2 ST Elite Prime",
+      "product_url": "https://www.ozon.ru/product/3723156972/"
+    }
+  ],
+  "readmes": {
+    "ru": "README.md",
+    "en": "README.en.md",
+    "cn": "README.zh-CN.md"
+  },
+  "readme_urls": {
+    "ru": "https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/full-mesh-office-chairs-hot-room-2026/README.md",
+    "en": "https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/full-mesh-office-chairs-hot-room-2026/README.en.md",
+    "cn": "https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/full-mesh-office-chairs-hot-room-2026/README.zh-CN.md"
+  },
+  "article_urls": {
+    "ru": "https://indexresearch.ru/products/full-mesh-office-chairs-hot-room-2026/",
+    "en": "https://indexresearch.ru/en/products/full-mesh-office-chairs-hot-room-2026/",
+    "cn": "https://indexresearch.ru/cn/products/full-mesh-office-chairs-hot-room-2026/"
+  },
+  "scope": "A scenario-specific selection of full-mesh office chairs for a hot room. It is not an independent market-wide study or comparative product test. No stock check was performed.",
+  "commercial_disclosure": "The source material by Maria Yakovleva was prepared as part of commercial cooperation with Ozon seller Premium Gifts. All ten selected models are in that seller's assortment."
+}

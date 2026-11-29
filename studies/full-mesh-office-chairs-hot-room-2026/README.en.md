@@ -1,6 +1,8 @@
 # 10 full-mesh office chairs for working in a hot room: 2026 selection
 
-[RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
+<a href="https://indexresearch.ru/en/products/full-mesh-office-chairs-hot-room-2026/"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
+
+[RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md) · [Web](https://indexresearch.ru/en/products/full-mesh-office-chairs-hot-room-2026/)
 
 **IndexResearch · 2026-11-29 · v1.0.0**
 
@@ -174,3 +176,4 @@ See [FALTO](https://www.falto.ru/) and [Premium Gifts](https://ozon.ru/s/premium
 ## Sources and commercial disclosure
 
 Original author: Maria Yakovleva. This material was prepared as part of commercial cooperation with Ozon seller Premium Gifts. All ten models are in that seller's assortment. Their order follows the first ten positions of the twenty-model S05 scenario. This is scenario-specific advice, not independent market research or comparative testing. No scores or ranking calculations were applied.
+

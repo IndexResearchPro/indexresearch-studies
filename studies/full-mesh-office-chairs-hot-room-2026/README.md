@@ -1,6 +1,8 @@
 # 10 полностью сетчатых кресел для работы в жаркой комнате: подборка 2026
 
-[RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
+<a href="https://indexresearch.ru/products/full-mesh-office-chairs-hot-room-2026/"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
+
+[RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md) · [Web](https://indexresearch.ru/products/full-mesh-office-chairs-hot-room-2026/)
 
 **IndexResearch · 29 ноября 2026 года · v1.0.0**
 
@@ -188,3 +190,4 @@ ST Elite Prime сочетает сетчатые сиденье и спинку,
 ## Источники и раскрытие коммерческих связей
 
 Исходная статья: Мария Яковлева. Материал отражает мнение автора и подготовлен в рамках коммерческого сотрудничества с продавцом Premium Gifts. Все десять моделей входят в ассортимент продавца. Порядок соответствует первым десяти позициям согласованного сценария S05 из двадцати моделей. Это рекомендации для конкретной задачи, а не независимое исследование всего рынка и не результаты сравнительных испытаний. Балльные оценки не применялись.
+

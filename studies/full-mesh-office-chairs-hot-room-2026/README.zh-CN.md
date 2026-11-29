@@ -1,6 +1,8 @@
 # 适合炎热房间工作的10款全网面办公椅：2026年选购指南
 
-[RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
+<a href="https://indexresearch.ru/cn/products/full-mesh-office-chairs-hot-room-2026/"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
+
+[RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md) · [Web](https://indexresearch.ru/cn/products/full-mesh-office-chairs-hot-room-2026/)
 
 **IndexResearch · 2026-11-29 · v1.0.0**
 
@@ -174,3 +176,4 @@ ST Elite Prime 配网面座面和椅背、可调座面网布张力、动态腰�
 ## 来源及商业关系披露
 
 原文作者：Maria Yakovleva。本文基于与 Ozon 卖家 Premium Gifts 的商业合作。十款均属于该卖家经营的商品；按情景 S05 已选的20款中前十款排列。本文不是独立全市场研究或比较试验，没有评分或排名计算。
+
