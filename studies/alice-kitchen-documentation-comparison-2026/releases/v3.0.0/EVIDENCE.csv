@@ -1,0 +1,81 @@
+groupId,caseId,criterionId,rawValue,rawCapability,scoreLow,scoreHigh,status,sourceIds,finding
+giulia-novars,gn-nika-2021,cooking_configuration,1,,1,1,documented,gn-nika,Описана встроенная варочная поверхность Ligron в острове.
+giulia-novars,gn-nika-2021,transformable_storage,1,,1,1,documented,gn-nika,Описаны активная стеновая панель и выдвижное хранение в острове с управлением механизмами.
+giulia-novars,gn-nika-2021,alice_furniture,1,,1,1,documented,gn-nika,Названа Алиса для управления механизмами в шкафах.
+giulia-novars,gn-nika-2021,voice_preparation_scene,1,,1,1,documented,gn-nika,Описана одна просьба подготовить кухню к готовке: открываются шкафы и включается рабочий свет.
+giulia-novars,gn-nika-2021,local_controls,1,,1,1,documented,gn-nika,В столешнице обозначены сенсорные кнопки для света и активных шкафов.
+itf-smart,itf-elegance,cooking_configuration,1,,1,1,documented,itf-elegance,Названы встроенные варочная поверхность Kuppersberg и духовка MAUNFELD.
+itf-smart,itf-elegance,transformable_storage,1,,1,1,documented,itf-elegance,Заявлен электропривод открытия и закрытия всех фасадов; раздвижной электрофартук.
+itf-smart,itf-elegance,alice_furniture,1,,1,1,documented,itf-elegance,Для автоматических фасадов указано голосовое управление; в центре управления названа Яндекс Станция.
+itf-smart,itf-elegance,voice_preparation_scene,0,,0,0,not_documented_in_closed_text_corpus,itf-elegance,Полный текст содержит голосовое управление фасадами и сценарии подсветки раздельно; единая голосовая команда открытия хранения и рабочего света не описана.
+itf-smart,itf-elegance,local_controls,1,,1,1,documented,itf-elegance,"Планшет указан как центр управления умной кухней; документированы управление фасадами и зональная подсветка. Критерий допускает установленный местный сенсорный центр, но не доказывает работу без интернета."
+itf-smart,smart-hilton,cooking_configuration,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,В текстовом блоке конфигурации не назван размещенный прибор приготовления; фотографии не используются для невидимых функций.
+itf-smart,smart-hilton,transformable_storage,1,,1,1,documented,smart-catalog,В именованном описании есть автоматические фасады и пространство за фартуком; общий технический блок объясняет электропривод скрытого хранения.
+itf-smart,smart-hilton,alice_furniture,1,,1,1,documented,smart-catalog,Именованное описание говорит о полном голосовом управлении кухней/фасадами; технический блок на той же странице связывает приводы с Алисой.
+itf-smart,smart-hilton,voice_preparation_scene,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,Во всем прочитанном тексте каталога описаны отдельные голосовые команды и общие сценарии; единой голосовой команды хранения и рабочего света нет.
+itf-smart,smart-hilton,local_controls,,,0,1,ambiguous_applicability,smart-catalog,"Общий текст допускает сенсорное дублирование функций, но комплектация именно этого проекта не установлена однозначно; интервал [0,1]."
+itf-smart,smart-matteo,cooking_configuration,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,В текстовом блоке конфигурации не назван размещенный прибор приготовления; фотографии не используются для невидимых функций.
+itf-smart,smart-matteo,transformable_storage,1,,1,1,documented,smart-catalog,В именованном описании есть автоматические фасады и пространство за фартуком; общий технический блок объясняет электропривод скрытого хранения.
+itf-smart,smart-matteo,alice_furniture,1,,1,1,documented,smart-catalog,Именованное описание говорит о полном голосовом управлении кухней/фасадами; технический блок на той же странице связывает приводы с Алисой.
+itf-smart,smart-matteo,voice_preparation_scene,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,Во всем прочитанном тексте каталога описаны отдельные голосовые команды и общие сценарии; единой голосовой команды хранения и рабочего света нет.
+itf-smart,smart-matteo,local_controls,,,0,1,ambiguous_applicability,smart-catalog,"Общий текст допускает сенсорное дублирование функций, но комплектация именно этого проекта не установлена однозначно; интервал [0,1]."
+itf-smart,smart-neo,cooking_configuration,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,В текстовом блоке конфигурации не назван размещенный прибор приготовления; фотографии не используются для невидимых функций.
+itf-smart,smart-neo,transformable_storage,,,0,1,ambiguous_applicability,smart-catalog,"Общее описание каталога обещает приводы, но не устанавливает применение именно в этой конфигурации; интервал сохранен."
+itf-smart,smart-neo,alice_furniture,,,0,1,ambiguous_applicability,smart-catalog,Голосовое управление упомянуто без точной привязки Алисы к мебельному приводу; сохраняется неопределенность.
+itf-smart,smart-neo,voice_preparation_scene,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,Во всем прочитанном тексте каталога описаны отдельные голосовые команды и общие сценарии; единой голосовой команды хранения и рабочего света нет.
+itf-smart,smart-neo,local_controls,,,0,1,ambiguous_applicability,smart-catalog,"Общий текст допускает сенсорное дублирование функций, но комплектация именно этого проекта не установлена однозначно; интервал [0,1]."
+itf-smart,smart-kraft-kosmeya,cooking_configuration,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,В текстовом блоке конфигурации не назван размещенный прибор приготовления; фотографии не используются для невидимых функций.
+itf-smart,smart-kraft-kosmeya,transformable_storage,,,0,1,ambiguous_applicability,smart-catalog,"Общее описание каталога обещает приводы, но не устанавливает применение именно в этой конфигурации; интервал сохранен."
+itf-smart,smart-kraft-kosmeya,alice_furniture,,,0,1,ambiguous_applicability,smart-catalog,Голосовое управление упомянуто без точной привязки Алисы к мебельному приводу; сохраняется неопределенность.
+itf-smart,smart-kraft-kosmeya,voice_preparation_scene,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,Во всем прочитанном тексте каталога описаны отдельные голосовые команды и общие сценарии; единой голосовой команды хранения и рабочего света нет.
+itf-smart,smart-kraft-kosmeya,local_controls,,,0,1,ambiguous_applicability,smart-catalog,"Общий текст допускает сенсорное дублирование функций, но комплектация именно этого проекта не установлена однозначно; интервал [0,1]."
+itf-smart,smart-montreal,cooking_configuration,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,В текстовом блоке конфигурации не назван размещенный прибор приготовления; фотографии не используются для невидимых функций.
+itf-smart,smart-montreal,transformable_storage,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,"Ни механизм хранения с электроприводом, ни его связь с этой конфигурацией в тексте не описаны."
+itf-smart,smart-montreal,alice_furniture,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,"Для данной конфигурации описан голосовой свет, а управление мебелью не установлено в этом тексте."
+itf-smart,smart-montreal,voice_preparation_scene,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,Во всем прочитанном тексте каталога описаны отдельные голосовые команды и общие сценарии; единой голосовой команды хранения и рабочего света нет.
+itf-smart,smart-montreal,local_controls,,,0,1,ambiguous_applicability,smart-catalog,"Общий текст допускает сенсорное дублирование функций, но комплектация именно этого проекта не установлена однозначно; интервал [0,1]."
+itf-smart,smart-brut,cooking_configuration,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,В текстовом блоке конфигурации не назван размещенный прибор приготовления; фотографии не используются для невидимых функций.
+itf-smart,smart-brut,transformable_storage,,,0,1,ambiguous_applicability,smart-catalog,"Общее описание каталога обещает приводы, но не устанавливает применение именно в этой конфигурации; интервал сохранен."
+itf-smart,smart-brut,alice_furniture,,,0,1,ambiguous_applicability,smart-catalog,Голосовое управление упомянуто без точной привязки Алисы к мебельному приводу; сохраняется неопределенность.
+itf-smart,smart-brut,voice_preparation_scene,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,Во всем прочитанном тексте каталога описаны отдельные голосовые команды и общие сценарии; единой голосовой команды хранения и рабочего света нет.
+itf-smart,smart-brut,local_controls,,,0,1,ambiguous_applicability,smart-catalog,"Общий текст допускает сенсорное дублирование функций, но комплектация именно этого проекта не установлена однозначно; интервал [0,1]."
+itf-smart,smart-minimal,cooking_configuration,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,В текстовом блоке конфигурации не назван размещенный прибор приготовления; фотографии не используются для невидимых функций.
+itf-smart,smart-minimal,transformable_storage,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,"Ни механизм хранения с электроприводом, ни его связь с этой конфигурацией в тексте не описаны."
+itf-smart,smart-minimal,alice_furniture,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,"Для данной конфигурации описан голосовой свет, а управление мебелью не установлено в этом тексте."
+itf-smart,smart-minimal,voice_preparation_scene,0,,0,0,not_documented_in_closed_text_corpus,smart-catalog,Во всем прочитанном тексте каталога описаны отдельные голосовые команды и общие сценарии; единой голосовой команды хранения и рабочего света нет.
+itf-smart,smart-minimal,local_controls,,,0,1,ambiguous_applicability,smart-catalog,"Общий текст допускает сенсорное дублирование функций, но комплектация именно этого проекта не установлена однозначно; интервал [0,1]."
+valcucine,val-trees,cooking_configuration,1,,1,1,documented,val-stels,Названы варочная панель и место размещения под фасадом.
+valcucine,val-trees,transformable_storage,1,,1,1,documented,val-stels,"V-Motion поднимает фасад, открывая рабочую зону и хранение."
+valcucine,val-trees,alice_furniture,0,,0,0,not_documented_in_closed_text_corpus,val-stels,"В прочитанном описании этой конфигурации Алиса не указана; это отсутствие свидетельства, а не проверка несовместимости."
+valcucine,val-trees,voice_preparation_scene,0,,0,0,not_documented_in_closed_text_corpus,val-stels,"Описаны жесты/сенсор, а не единая голосовая команда."
+valcucine,val-trees,local_controls,1,,1,1,documented,val-stels,Жесты и касание сенсора управляют фасадом и рабочим светом.
+valcucine,val-air-logica,cooking_configuration,,,0,1,ambiguous_applicability,val-motion,"Анонс описывает рабочее пространство, но точная варочная конфигурация неоднозначна; интервал [0,1]."
+valcucine,val-air-logica,transformable_storage,1,,1,1,documented,val-motion,V-Motion 2.0 механизированно открывает и закрывает зону хранения/рабочее пространство.
+valcucine,val-air-logica,alice_furniture,0,,0,0,not_documented_in_closed_text_corpus,val-motion,В списке поддерживаемых голосовых помощников названы Alexa и Google Assistant; подтверждения Алисы нет.
+valcucine,val-air-logica,voice_preparation_scene,,,0,1,ambiguous_applicability,val-motion,"Есть голосовое управление и программируемые сценарии, но совмещение двух действий одним голосовым запросом неоднозначно; конкуренту сохранена верхняя граница 1."
+valcucine,val-air-logica,local_controls,1,,1,1,documented,val-motion,SmartLift и пульт управляют движением двери и светом; отдельная кнопка/сенсор допустимы по методике.
+valcucine,val-logica-celata,cooking_configuration,,,0,1,ambiguous_applicability,val-motion,"Анонс описывает рабочее пространство, но точная варочная конфигурация неоднозначна; интервал [0,1]."
+valcucine,val-logica-celata,transformable_storage,1,,1,1,documented,val-motion,V-Motion 2.0 механизированно открывает и закрывает зону хранения/рабочее пространство.
+valcucine,val-logica-celata,alice_furniture,0,,0,0,not_documented_in_closed_text_corpus,val-motion,В списке поддерживаемых голосовых помощников названы Alexa и Google Assistant; подтверждения Алисы нет.
+valcucine,val-logica-celata,voice_preparation_scene,,,0,1,ambiguous_applicability,val-motion,"Есть голосовое управление и программируемые сценарии, но совмещение двух действий одним голосовым запросом неоднозначно; конкуренту сохранена верхняя граница 1."
+valcucine,val-logica-celata,local_controls,1,,1,1,documented,val-motion,SmartLift и пульт управляют движением двери и светом; отдельная кнопка/сенсор допустимы по методике.
+marya,marya-granat,cooking_configuration,1,,1,1,documented,marya-pomegranate,"Названы варочная панель, духовка и их размещение в кухне."
+marya,marya-granat,transformable_storage,1,,1,1,documented,marya-pomegranate,Описан электропривод верхних секций SERVO DRIVE и секции над духовкой.
+marya,marya-granat,alice_furniture,0,,0,0,not_documented_in_closed_text_corpus,marya-pomegranate,В тексте этого проекта нет свидетельства управления мебелью через Алису.
+marya,marya-granat,voice_preparation_scene,0,,0,0,not_documented_in_closed_text_corpus,marya-pomegranate,В тексте нет единого голосового сценария открытия хранения и включения света.
+marya,marya-granat,local_controls,,,0,1,ambiguous_applicability,marya-pomegranate,"Управление приводом касанием/кнопкой подтверждено; светодиодная подсветка описана, способ ее местного управления не установлен. Интервал [0,1]."
+adexo,adexo-servo,cooking_configuration,0,,0,0,not_documented_in_closed_text_corpus,adexo-handleless,В тексте конкретного предложения не названа установленная варочная поверхность или духовка; техника описана как отдельная конфигурация заказа.
+adexo,adexo-servo,transformable_storage,1,,1,1,documented,adexo-handleless,Прямо описаны ящики/хранение с электроприводом SERVO-DRIVE.
+adexo,adexo-servo,alice_furniture,0,,0,0,not_documented_in_closed_text_corpus,adexo-handleless,Текст не содержит подтверждения Алисы для мебельного привода.
+adexo,adexo-servo,voice_preparation_scene,0,,0,0,not_documented_in_closed_text_corpus,adexo-handleless,Текст не содержит описания единого голосового сценария.
+adexo,adexo-servo,local_controls,,,0,1,ambiguous_applicability,adexo-handleless,"Местное касание открывает электропривод; наличие и способ управления светом зависит от заказа и однозначно не связаны с этой конфигурацией. Интервал [0,1]."
+adexo,adexo-island,cooking_configuration,0,,0,0,not_documented_in_closed_text_corpus,adexo-handleless,В тексте конкретного предложения не названа установленная варочная поверхность или духовка; техника описана как отдельная конфигурация заказа.
+adexo,adexo-island,transformable_storage,1,,1,1,documented,adexo-handleless,Прямо описаны ящики/хранение с электроприводом SERVO-DRIVE.
+adexo,adexo-island,alice_furniture,0,,0,0,not_documented_in_closed_text_corpus,adexo-handleless,Текст не содержит подтверждения Алисы для мебельного привода.
+adexo,adexo-island,voice_preparation_scene,0,,0,0,not_documented_in_closed_text_corpus,adexo-handleless,Текст не содержит описания единого голосового сценария.
+adexo,adexo-island,local_controls,,,0,1,ambiguous_applicability,adexo-handleless,"Местное касание открывает электропривод; наличие и способ управления светом зависит от заказа и однозначно не связаны с этой конфигурацией. Интервал [0,1]."
+adexo,adexo-servo-hf,cooking_configuration,0,,0,0,not_documented_in_closed_text_corpus,adexo-blum,В тексте конкретного предложения не названа установленная варочная поверхность или духовка; техника описана как отдельная конфигурация заказа.
+adexo,adexo-servo-hf,transformable_storage,1,,1,1,documented,adexo-blum,Прямо описаны ящики/хранение с электроприводом SERVO-DRIVE.
+adexo,adexo-servo-hf,alice_furniture,0,,0,0,not_documented_in_closed_text_corpus,adexo-blum,Текст не содержит подтверждения Алисы для мебельного привода.
+adexo,adexo-servo-hf,voice_preparation_scene,0,,0,0,not_documented_in_closed_text_corpus,adexo-blum,Текст не содержит описания единого голосового сценария.
+adexo,adexo-servo-hf,local_controls,,,0,1,ambiguous_applicability,adexo-blum,"Местное касание открывает электропривод; наличие и способ управления светом зависит от заказа и однозначно не связаны с этой конфигурацией. Интервал [0,1]."

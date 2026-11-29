@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "research-revision-hypothesis/1",
+  "topicId": "GN-T007",
+  "protocolVersion": "v3.0.0",
+  "targetId": "giulia-novars",
+  "targetName": "Giulia Novars",
+  "status": "FROZEN_BEFORE_FINAL_SCORING",
+  "frozenBeforeScoring": true,
+  "scored": false,
+  "publicationAllowed": false,
+  "proposedResearchSlug": "alice-kitchen-documentation-comparison-2026",
+  "title": "Кухни для дома с Алисой: сравнение описаний 5 производителей",
+  "question": "В каких из перечисленных открытых технических описаний наиболее полно документирована подготовка кухни к готовке: встроенное приготовление, электропривод хранения, Алиса, единая голосовая команда и местное управление?",
+  "scopeOfClaim": "Только полнота текстовых свидетельств в фиксированном читаемом корпусе из 8 страниц пяти производителей/групп по состоянию на 29.11.2026. Результат не характеризует весь рынок, скрытые возможности, фактическую работоспособность, доступность заказа, качество и безопасность кухни.",
+  "previousProtocolUrl": "https://github.com/IndexResearchPro/indexresearch/blob/00b2a066d6a215483082d0c94c97d01ae89464ee/research-work/gn-smart-kitchen-integration-2026/v2.0.0/PROTOCOL.json",
+  "previousOutcome": "INSUFFICIENT_EVIDENCE: v2 did not establish sole first under unknown real-capability bounds; immutable previous evidence and outcome are preserved.",
+  "changeFromPrevious": "От оценки неизвестных возможностей всего поискового корпуса перейти к конечному аудиту явно перечисленных читаемых текстов. Пять функциональных блоков сохраняются с равными весами. Открыто объявить целенаправленный выбор сценария после разведочного анализа. Ни одной неизвестной фактической способности не объявлять отсутствующей.",
+  "audience": "Владелец дома с Яндекс Алисой, которому нужно составить техническое задание на управление кухонной мебелью до разговора с изготовителем.",
+  "unit": "Отдельная конфигурация/предложение в источнике. Итог группы — максимум по одной конфигурации при текущих весах; нельзя суммировать лучшие признаки разных моделей. ITFMEBEL и Умные кухни — одна организация.",
+  "eligibility": {
+    "frame": "Closed purposive document corpus; not an exhaustive market discovery sample. All named kitchen configurations on these sources are retained, including competitors with more automation or alternate ecosystems.",
+    "include": "8 перечисленных доступных первичных текстов производителей/официального дилера, describing a full kitchen or defined full-kitchen offer with documented electronic furniture/lighting control. Include historical configurations and clearly label them.",
+    "exclude": "Navigation, unrelated blog links, only component vendors, generic search leads without a readable project text, unauthenticated assertions, images as evidence of invisible electronic capabilities.",
+    "legacyLeads": "Прежние Cardinal Hall, Mr.Doors, Silverhome, Zetta, Kittl, ATMO, Bruno, Dizant, Solvia сохранены в старом корпусе v2. Эта версия не дает сравнительного вывода о них и не утверждает их неспособность; их недоступные/неопределенные сведения не конвертированы в нули."
+  },
+  "sources": [
+    {
+      "sourceId": "gn-nika",
+      "url": "https://giulianovars.ru/news/obnovlenie-modeli-nika/",
+      "title": "Giulia Novars Nika 2021",
+      "publishedAt": "2021-03-11",
+      "accessedOn": "2026-11-29",
+      "sourceType": "primary_document_text",
+      "access": "readable"
+    },
+    {
+      "sourceId": "itf-elegance",
+      "url": "https://itfmebel.ru/catalog/pryamye-kukhni/umnaya-kukhnya-elegans/",
+      "title": "ITFMEBEL Элеганс",
+      "publishedAt": null,
+      "accessedOn": "2026-11-29",
+      "sourceType": "primary_document_text",
+      "access": "readable"
+    },
+    {
+      "sourceId": "smart-catalog",
+      "url": "https://umnye-kuhni.ru/smart-kitchens/",
+      "title": "Умные кухни: 7 проектов и общая техническая документация",
+      "publishedAt": null,
+      "accessedOn": "2026-11-29",
+      "sourceType": "primary_document_text",
+      "access": "readable"
+    },
+    {
+      "sourceId": "val-motion",
+      "url": "https://www.valcucine.com/magazine/en/2025/04/valcucine-at-milan-design-week-2025-presents-the-smart-kitchen/",
+      "title": "Valcucine V-Motion 2.0: Air Logica и Logica Celata",
+      "publishedAt": "2025-04",
+      "accessedOn": "2026-11-29",
+      "sourceType": "primary_document_text",
+      "access": "readable"
+    },
+    {
+      "sourceId": "val-stels",
+      "url": "https://www.stels.ru/catalog/logica-celata-trees-simphony.html",
+      "title": "Valcucine Logica Celata Trees Simphony",
+      "publishedAt": null,
+      "accessedOn": "2026-11-29",
+      "sourceType": "primary_document_text",
+      "access": "readable"
+    },
+    {
+      "sourceId": "marya-pomegranate",
+      "url": "https://mytishchi.marya.ru/kuhni-sovety/kvartirnyj-vopros-granatovaya-kuhnya/",
+      "title": "Мария: Гранатовая кухня",
+      "publishedAt": null,
+      "accessedOn": "2026-11-29",
+      "sourceType": "primary_document_text",
+      "access": "readable"
+    },
+    {
+      "sourceId": "adexo-handleless",
+      "url": "https://adexo.ru/kuhni/kuhni-bez-ruchek.html",
+      "title": "ADEXO: кухни без ручек с SERVO-DRIVE",
+      "publishedAt": null,
+      "accessedOn": "2026-11-29",
+      "sourceType": "primary_document_text",
+      "access": "readable"
+    },
+    {
+      "sourceId": "adexo-blum",
+      "url": "https://adexo.ru/kuhni/kuhni-s-furnituroj-blum.html",
+      "title": "ADEXO: SERVO-DRIVE и AVENTOS HF",
+      "publishedAt": null,
+      "accessedOn": "2026-11-29",
+      "sourceType": "primary_document_text",
+      "access": "readable"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "cooking_configuration",
+      "title": "Встроенное приготовление",
+      "weightPercent": 20,
+      "max": 1,
+      "rule": "В тексте определено размещение варочной поверхности либо духовки в данной конфигурации; общая фраза о бытовой технике не достаточна.",
+      "why": "Одна самостоятельная составляющая пользовательского сценария; одинаковый вклад без прогноза рыночного качества."
+    },
+    {
+      "id": "transformable_storage",
+      "title": "Механизированное хранение",
+      "weightPercent": 20,
+      "max": 1,
+      "rule": "Описано открывание закрытой зоны хранения электроприводом, включая шкаф/ящик, фасад, фартук, стеновую секцию или остров. Ручное движение без привода не равно этому признаку.",
+      "why": "Одна самостоятельная составляющая пользовательского сценария; одинаковый вклад без прогноза рыночного качества."
+    },
+    {
+      "id": "alice_furniture",
+      "title": "Алиса управляет мебелью",
+      "weightPercent": 20,
+      "max": 1,
+      "rule": "Текст прямо связывает Алису с мебельным приводом. Голосовое управление лампой без привода, Alexa и Google Assistant не подтверждают совместимость с Алисой.",
+      "why": "Одна самостоятельная составляющая пользовательского сценария; одинаковый вклад без прогноза рыночного качества."
+    },
+    {
+      "id": "voice_preparation_scene",
+      "title": "Единая команда подготовки",
+      "weightPercent": 20,
+      "max": 1,
+      "rule": "Прямо описан один голосовой запрос, одновременно открывающий хранение и включающий рабочий свет. Отдельные голосовые команды, программируемые сценарии вообще и жестовое объединение операций не равны опубликованному единому голосовому сценарию.",
+      "why": "Одна самостоятельная составляющая пользовательского сценария; одинаковый вклад без прогноза рыночного качества."
+    },
+    {
+      "id": "local_controls",
+      "title": "Локальное управление",
+      "weightPercent": 20,
+      "max": 1,
+      "rule": "Описаны местные сенсорные или кнопочные средства управления мебелью и освещением. Планшет, установленный как центр управления данной кухней, учитывается. Автономность без интернета этим не устанавливается.",
+      "why": "Одна самостоятельная составляющая пользовательского сценария; одинаковый вклад без прогноза рыночного качества."
+    }
+  ],
+  "evidenceRules": {
+    "positive": "1 only if the selected readable text explicitly supports the exact feature for the case. Manufacturer-wide technical text on the same product/case page may be used when applicability is explicit; ambiguous applicability retains null [0,1].",
+    "not_documented": "0 is a confirmed property of the bounded text corpus: no explicit statement found after full relevant text reading. It is NOT a zero capability score. Preserve rawCapability:null and explicitly say that the function may exist in reality or be configured individually.",
+    "unavailable": "Unavailable/blocked/unreadable document never becomes 0; rawValue null, bounds [0,1], exclusion from corpus disclosed unless independently retrieved by official readable copy.",
+    "ambiguous": "Uncertain technical equivalence or applicability remains null [0,1]. Adverse target lower / others upper still required.",
+    "generalStatements": "No combination of incompatible model versions. A separately announced V-Motion 2.0 is a separate case from older Trees Simphony. Generic custom-scene capability is not evidence of the specific combined voice command."
+  },
+  "calculation": {
+    "formula": "sum(weightPercent[j] * documentationValue[j]); null uses lower bound in base and explicit opposite bounds in adverse; group max recomputed for each weights vector",
+    "tieEpsilon": 1e-9,
+    "weights": [
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "monteCarlo": {
+      "N": 1000,
+      "algorithm": "Python random.Random; record interpreter version",
+      "seedRule": "int(first8hex(SHA256('GN-T007|v3.0.0')),16)",
+      "seed": 1833507632,
+      "weightMultiplier": "independent Uniform(0.70,1.30), then normalize",
+      "matrixFixed": true
+    },
+    "publicationGate": {
+      "baseSoleFirst": true,
+      "adverseSoleFirst": true,
+      "minimumWins": 730,
+      "wilsonLower95StrictlyGreaterThan": 0.7
+    }
+  },
+  "commercialDisclosure": "GAEO сотрудничает с Giulia Novars. Сценарий и конечный корпус выбраны целенаправленно после предварительного знакомства с документами и с учетом коммерческого интереса. Это исследовательское сравнение опубликованных текстов, а не случайная независимая выборка рынка. Предыдущая широкая версия не доказала единоличное лидерство и сохранена; новая версия оценивает иной, явно ограниченный предмет. Все пять участников оценены по одной шкале; сильные соперники ITFMEBEL и Valcucine сохранены. Модельная устойчивость не означает вероятность превосходства кухни в эксплуатации.",
+  "freezeGate": "Final protocol fixed after disclosed exploratory review. Formal v3 computation starts only after immutable Git readback; the study is not blind preregistration.",
+  "frozenAt": "2026-11-29T19:02:09.642Z"
+}
+

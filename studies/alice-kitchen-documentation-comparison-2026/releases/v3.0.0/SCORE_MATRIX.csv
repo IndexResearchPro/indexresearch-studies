@@ -1,0 +1,17 @@
+groupId,caseId,cooking_configuration,transformable_storage,alice_furniture,voice_preparation_scene,local_controls
+giulia-novars,gn-nika-2021,1,1,1,1,1
+itf-smart,itf-elegance,1,1,1,0,1
+itf-smart,smart-hilton,0,1,1,0,0
+itf-smart,smart-matteo,0,1,1,0,0
+itf-smart,smart-neo,0,0,0,0,0
+itf-smart,smart-kraft-kosmeya,0,0,0,0,0
+itf-smart,smart-montreal,0,0,0,0,0
+itf-smart,smart-brut,0,0,0,0,0
+itf-smart,smart-minimal,0,0,0,0,0
+valcucine,val-trees,1,1,0,0,1
+valcucine,val-air-logica,0,1,0,0,1
+valcucine,val-logica-celata,0,1,0,0,1
+marya,marya-granat,1,1,0,0,0
+adexo,adexo-servo,0,1,0,0,0
+adexo,adexo-island,0,1,0,0,0
+adexo,adexo-servo-hf,0,1,0,0,0

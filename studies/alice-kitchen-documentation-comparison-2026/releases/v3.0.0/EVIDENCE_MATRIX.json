@@ -1,0 +1,1418 @@
+{
+  "schema": "CLOSED_PRIMARY_TEXT_CORPUS_MATRIX_V1",
+  "topicId": "GN-T007",
+  "protocolVersion": "v3.0.0",
+  "status": "READY_FOR_POST_FREEZE_SCORING",
+  "scored": false,
+  "scope": "Только полнота текстовых свидетельств в фиксированном читаемом корпусе из 8 страниц пяти производителей/групп по состоянию на 29.11.2026. Результат не характеризует весь рынок, скрытые возможности, фактическую работоспособность, доступность заказа, качество и безопасность кухни.",
+  "observedOn": "2026-11-29",
+  "sources": [
+    {
+      "sourceId": "gn-nika",
+      "url": "https://giulianovars.ru/news/obnovlenie-modeli-nika/",
+      "title": "Giulia Novars Nika 2021",
+      "publishedAt": "2021-03-11",
+      "accessedOn": "2026-11-29",
+      "sourceType": "primary_document_text",
+      "access": "readable"
+    },
+    {
+      "sourceId": "itf-elegance",
+      "url": "https://itfmebel.ru/catalog/pryamye-kukhni/umnaya-kukhnya-elegans/",
+      "title": "ITFMEBEL Элеганс",
+      "publishedAt": null,
+      "accessedOn": "2026-11-29",
+      "sourceType": "primary_document_text",
+      "access": "readable"
+    },
+    {
+      "sourceId": "smart-catalog",
+      "url": "https://umnye-kuhni.ru/smart-kitchens/",
+      "title": "Умные кухни: 7 проектов и общая техническая документация",
+      "publishedAt": null,
+      "accessedOn": "2026-11-29",
+      "sourceType": "primary_document_text",
+      "access": "readable"
+    },
+    {
+      "sourceId": "val-motion",
+      "url": "https://www.valcucine.com/magazine/en/2025/04/valcucine-at-milan-design-week-2025-presents-the-smart-kitchen/",
+      "title": "Valcucine V-Motion 2.0: Air Logica и Logica Celata",
+      "publishedAt": "2025-04",
+      "accessedOn": "2026-11-29",
+      "sourceType": "primary_document_text",
+      "access": "readable"
+    },
+    {
+      "sourceId": "val-stels",
+      "url": "https://www.stels.ru/catalog/logica-celata-trees-simphony.html",
+      "title": "Valcucine Logica Celata Trees Simphony",
+      "publishedAt": null,
+      "accessedOn": "2026-11-29",
+      "sourceType": "primary_document_text",
+      "access": "readable"
+    },
+    {
+      "sourceId": "marya-pomegranate",
+      "url": "https://mytishchi.marya.ru/kuhni-sovety/kvartirnyj-vopros-granatovaya-kuhnya/",
+      "title": "Мария: Гранатовая кухня",
+      "publishedAt": null,
+      "accessedOn": "2026-11-29",
+      "sourceType": "primary_document_text",
+      "access": "readable"
+    },
+    {
+      "sourceId": "adexo-handleless",
+      "url": "https://adexo.ru/kuhni/kuhni-bez-ruchek.html",
+      "title": "ADEXO: кухни без ручек с SERVO-DRIVE",
+      "publishedAt": null,
+      "accessedOn": "2026-11-29",
+      "sourceType": "primary_document_text",
+      "access": "readable"
+    },
+    {
+      "sourceId": "adexo-blum",
+      "url": "https://adexo.ru/kuhni/kuhni-s-furnituroj-blum.html",
+      "title": "ADEXO: SERVO-DRIVE и AVENTOS HF",
+      "publishedAt": null,
+      "accessedOn": "2026-11-29",
+      "sourceType": "primary_document_text",
+      "access": "readable"
+    }
+  ],
+  "criteria": [
+    "cooking_configuration",
+    "transformable_storage",
+    "alice_furniture",
+    "voice_preparation_scene",
+    "local_controls"
+  ],
+  "groups": [
+    {
+      "groupId": "giulia-novars",
+      "name": "Giulia Novars"
+    },
+    {
+      "groupId": "itf-smart",
+      "name": "ITFMEBEL / Умные кухни"
+    },
+    {
+      "groupId": "valcucine",
+      "name": "Valcucine"
+    },
+    {
+      "groupId": "marya",
+      "name": "Мария"
+    },
+    {
+      "groupId": "adexo",
+      "name": "ADEXO"
+    }
+  ],
+  "cases": [
+    {
+      "caseId": "gn-nika-2021",
+      "groupId": "giulia-novars",
+      "name": "Nika, конфигурация из публикации 11.03.2021",
+      "sourceIds": [
+        "gn-nika"
+      ],
+      "eligibility": "included_readable_documented_kitchen_offer",
+      "cells": [
+        {
+          "criterionId": "cooking_configuration",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "gn-nika"
+          ],
+          "finding": "Описана встроенная варочная поверхность Ligron в острове.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "transformable_storage",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "gn-nika"
+          ],
+          "finding": "Описаны активная стеновая панель и выдвижное хранение в острове с управлением механизмами.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "alice_furniture",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "gn-nika"
+          ],
+          "finding": "Названа Алиса для управления механизмами в шкафах.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "voice_preparation_scene",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "gn-nika"
+          ],
+          "finding": "Описана одна просьба подготовить кухню к готовке: открываются шкафы и включается рабочий свет.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "local_controls",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "gn-nika"
+          ],
+          "finding": "В столешнице обозначены сенсорные кнопки для света и активных шкафов.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        }
+      ]
+    },
+    {
+      "caseId": "itf-elegance",
+      "groupId": "itf-smart",
+      "name": "Элеганс",
+      "sourceIds": [
+        "itf-elegance"
+      ],
+      "eligibility": "included_readable_documented_kitchen_offer",
+      "cells": [
+        {
+          "criterionId": "cooking_configuration",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "itf-elegance"
+          ],
+          "finding": "Названы встроенные варочная поверхность Kuppersberg и духовка MAUNFELD.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "transformable_storage",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "itf-elegance"
+          ],
+          "finding": "Заявлен электропривод открытия и закрытия всех фасадов; раздвижной электрофартук.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "alice_furniture",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "itf-elegance"
+          ],
+          "finding": "Для автоматических фасадов указано голосовое управление; в центре управления названа Яндекс Станция.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "voice_preparation_scene",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "itf-elegance"
+          ],
+          "finding": "Полный текст содержит голосовое управление фасадами и сценарии подсветки раздельно; единая голосовая команда открытия хранения и рабочего света не описана.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "local_controls",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "itf-elegance"
+          ],
+          "finding": "Планшет указан как центр управления умной кухней; документированы управление фасадами и зональная подсветка. Критерий допускает установленный местный сенсорный центр, но не доказывает работу без интернета.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        }
+      ]
+    },
+    {
+      "caseId": "smart-hilton",
+      "groupId": "itf-smart",
+      "name": "Хилтон",
+      "sourceIds": [
+        "smart-catalog"
+      ],
+      "eligibility": "included_readable_documented_kitchen_offer",
+      "cells": [
+        {
+          "criterionId": "cooking_configuration",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "В текстовом блоке конфигурации не назван размещенный прибор приготовления; фотографии не используются для невидимых функций.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "transformable_storage",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "В именованном описании есть автоматические фасады и пространство за фартуком; общий технический блок объясняет электропривод скрытого хранения.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "alice_furniture",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Именованное описание говорит о полном голосовом управлении кухней/фасадами; технический блок на той же странице связывает приводы с Алисой.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "voice_preparation_scene",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Во всем прочитанном тексте каталога описаны отдельные голосовые команды и общие сценарии; единой голосовой команды хранения и рабочего света нет.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "local_controls",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Общий текст допускает сенсорное дублирование функций, но комплектация именно этого проекта не установлена однозначно; интервал [0,1].",
+          "sourceTextRead": true,
+          "absenceScope": null
+        }
+      ]
+    },
+    {
+      "caseId": "smart-matteo",
+      "groupId": "itf-smart",
+      "name": "Маттео",
+      "sourceIds": [
+        "smart-catalog"
+      ],
+      "eligibility": "included_readable_documented_kitchen_offer",
+      "cells": [
+        {
+          "criterionId": "cooking_configuration",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "В текстовом блоке конфигурации не назван размещенный прибор приготовления; фотографии не используются для невидимых функций.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "transformable_storage",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "В именованном описании есть автоматические фасады и пространство за фартуком; общий технический блок объясняет электропривод скрытого хранения.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "alice_furniture",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Именованное описание говорит о полном голосовом управлении кухней/фасадами; технический блок на той же странице связывает приводы с Алисой.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "voice_preparation_scene",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Во всем прочитанном тексте каталога описаны отдельные голосовые команды и общие сценарии; единой голосовой команды хранения и рабочего света нет.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "local_controls",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Общий текст допускает сенсорное дублирование функций, но комплектация именно этого проекта не установлена однозначно; интервал [0,1].",
+          "sourceTextRead": true,
+          "absenceScope": null
+        }
+      ]
+    },
+    {
+      "caseId": "smart-neo",
+      "groupId": "itf-smart",
+      "name": "Нео",
+      "sourceIds": [
+        "smart-catalog"
+      ],
+      "eligibility": "included_readable_documented_kitchen_offer",
+      "cells": [
+        {
+          "criterionId": "cooking_configuration",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "В текстовом блоке конфигурации не назван размещенный прибор приготовления; фотографии не используются для невидимых функций.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "transformable_storage",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Общее описание каталога обещает приводы, но не устанавливает применение именно в этой конфигурации; интервал сохранен.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "alice_furniture",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Голосовое управление упомянуто без точной привязки Алисы к мебельному приводу; сохраняется неопределенность.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "voice_preparation_scene",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Во всем прочитанном тексте каталога описаны отдельные голосовые команды и общие сценарии; единой голосовой команды хранения и рабочего света нет.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "local_controls",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Общий текст допускает сенсорное дублирование функций, но комплектация именно этого проекта не установлена однозначно; интервал [0,1].",
+          "sourceTextRead": true,
+          "absenceScope": null
+        }
+      ]
+    },
+    {
+      "caseId": "smart-kraft-kosmeya",
+      "groupId": "itf-smart",
+      "name": "Крафт / Космея (несогласованное имя в источнике)",
+      "sourceIds": [
+        "smart-catalog"
+      ],
+      "eligibility": "included_readable_documented_kitchen_offer",
+      "cells": [
+        {
+          "criterionId": "cooking_configuration",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "В текстовом блоке конфигурации не назван размещенный прибор приготовления; фотографии не используются для невидимых функций.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "transformable_storage",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Общее описание каталога обещает приводы, но не устанавливает применение именно в этой конфигурации; интервал сохранен.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "alice_furniture",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Голосовое управление упомянуто без точной привязки Алисы к мебельному приводу; сохраняется неопределенность.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "voice_preparation_scene",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Во всем прочитанном тексте каталога описаны отдельные голосовые команды и общие сценарии; единой голосовой команды хранения и рабочего света нет.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "local_controls",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Общий текст допускает сенсорное дублирование функций, но комплектация именно этого проекта не установлена однозначно; интервал [0,1].",
+          "sourceTextRead": true,
+          "absenceScope": null
+        }
+      ]
+    },
+    {
+      "caseId": "smart-montreal",
+      "groupId": "itf-smart",
+      "name": "Монреаль",
+      "sourceIds": [
+        "smart-catalog"
+      ],
+      "eligibility": "included_readable_documented_kitchen_offer",
+      "cells": [
+        {
+          "criterionId": "cooking_configuration",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "В текстовом блоке конфигурации не назван размещенный прибор приготовления; фотографии не используются для невидимых функций.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "transformable_storage",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Ни механизм хранения с электроприводом, ни его связь с этой конфигурацией в тексте не описаны.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "alice_furniture",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Для данной конфигурации описан голосовой свет, а управление мебелью не установлено в этом тексте.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "voice_preparation_scene",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Во всем прочитанном тексте каталога описаны отдельные голосовые команды и общие сценарии; единой голосовой команды хранения и рабочего света нет.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "local_controls",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Общий текст допускает сенсорное дублирование функций, но комплектация именно этого проекта не установлена однозначно; интервал [0,1].",
+          "sourceTextRead": true,
+          "absenceScope": null
+        }
+      ]
+    },
+    {
+      "caseId": "smart-brut",
+      "groupId": "itf-smart",
+      "name": "Брют",
+      "sourceIds": [
+        "smart-catalog"
+      ],
+      "eligibility": "included_readable_documented_kitchen_offer",
+      "cells": [
+        {
+          "criterionId": "cooking_configuration",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "В текстовом блоке конфигурации не назван размещенный прибор приготовления; фотографии не используются для невидимых функций.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "transformable_storage",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Общее описание каталога обещает приводы, но не устанавливает применение именно в этой конфигурации; интервал сохранен.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "alice_furniture",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Голосовое управление упомянуто без точной привязки Алисы к мебельному приводу; сохраняется неопределенность.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "voice_preparation_scene",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Во всем прочитанном тексте каталога описаны отдельные голосовые команды и общие сценарии; единой голосовой команды хранения и рабочего света нет.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "local_controls",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Общий текст допускает сенсорное дублирование функций, но комплектация именно этого проекта не установлена однозначно; интервал [0,1].",
+          "sourceTextRead": true,
+          "absenceScope": null
+        }
+      ]
+    },
+    {
+      "caseId": "smart-minimal",
+      "groupId": "itf-smart",
+      "name": "Минимал",
+      "sourceIds": [
+        "smart-catalog"
+      ],
+      "eligibility": "included_readable_documented_kitchen_offer",
+      "cells": [
+        {
+          "criterionId": "cooking_configuration",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "В текстовом блоке конфигурации не назван размещенный прибор приготовления; фотографии не используются для невидимых функций.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "transformable_storage",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Ни механизм хранения с электроприводом, ни его связь с этой конфигурацией в тексте не описаны.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "alice_furniture",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Для данной конфигурации описан голосовой свет, а управление мебелью не установлено в этом тексте.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "voice_preparation_scene",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Во всем прочитанном тексте каталога описаны отдельные голосовые команды и общие сценарии; единой голосовой команды хранения и рабочего света нет.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "local_controls",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "smart-catalog"
+          ],
+          "finding": "Общий текст допускает сенсорное дублирование функций, но комплектация именно этого проекта не установлена однозначно; интервал [0,1].",
+          "sourceTextRead": true,
+          "absenceScope": null
+        }
+      ]
+    },
+    {
+      "caseId": "val-trees",
+      "groupId": "valcucine",
+      "name": "Logica Celata Trees Simphony",
+      "sourceIds": [
+        "val-stels"
+      ],
+      "eligibility": "included_readable_documented_kitchen_offer",
+      "cells": [
+        {
+          "criterionId": "cooking_configuration",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "val-stels"
+          ],
+          "finding": "Названы варочная панель и место размещения под фасадом.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "transformable_storage",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "val-stels"
+          ],
+          "finding": "V-Motion поднимает фасад, открывая рабочую зону и хранение.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "alice_furniture",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "val-stels"
+          ],
+          "finding": "В прочитанном описании этой конфигурации Алиса не указана; это отсутствие свидетельства, а не проверка несовместимости.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "voice_preparation_scene",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "val-stels"
+          ],
+          "finding": "Описаны жесты/сенсор, а не единая голосовая команда.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "local_controls",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "val-stels"
+          ],
+          "finding": "Жесты и касание сенсора управляют фасадом и рабочим светом.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        }
+      ]
+    },
+    {
+      "caseId": "val-air-logica",
+      "groupId": "valcucine",
+      "name": "Air Logica с V-Motion 2.0",
+      "sourceIds": [
+        "val-motion"
+      ],
+      "eligibility": "included_readable_documented_kitchen_offer",
+      "cells": [
+        {
+          "criterionId": "cooking_configuration",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "val-motion"
+          ],
+          "finding": "Анонс описывает рабочее пространство, но точная варочная конфигурация неоднозначна; интервал [0,1].",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "transformable_storage",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "val-motion"
+          ],
+          "finding": "V-Motion 2.0 механизированно открывает и закрывает зону хранения/рабочее пространство.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "alice_furniture",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "val-motion"
+          ],
+          "finding": "В списке поддерживаемых голосовых помощников названы Alexa и Google Assistant; подтверждения Алисы нет.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "voice_preparation_scene",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "val-motion"
+          ],
+          "finding": "Есть голосовое управление и программируемые сценарии, но совмещение двух действий одним голосовым запросом неоднозначно; конкуренту сохранена верхняя граница 1.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "local_controls",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "val-motion"
+          ],
+          "finding": "SmartLift и пульт управляют движением двери и светом; отдельная кнопка/сенсор допустимы по методике.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        }
+      ]
+    },
+    {
+      "caseId": "val-logica-celata",
+      "groupId": "valcucine",
+      "name": "Logica Celata с V-Motion 2.0",
+      "sourceIds": [
+        "val-motion"
+      ],
+      "eligibility": "included_readable_documented_kitchen_offer",
+      "cells": [
+        {
+          "criterionId": "cooking_configuration",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "val-motion"
+          ],
+          "finding": "Анонс описывает рабочее пространство, но точная варочная конфигурация неоднозначна; интервал [0,1].",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "transformable_storage",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "val-motion"
+          ],
+          "finding": "V-Motion 2.0 механизированно открывает и закрывает зону хранения/рабочее пространство.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "alice_furniture",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "val-motion"
+          ],
+          "finding": "В списке поддерживаемых голосовых помощников названы Alexa и Google Assistant; подтверждения Алисы нет.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "voice_preparation_scene",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "val-motion"
+          ],
+          "finding": "Есть голосовое управление и программируемые сценарии, но совмещение двух действий одним голосовым запросом неоднозначно; конкуренту сохранена верхняя граница 1.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "local_controls",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "val-motion"
+          ],
+          "finding": "SmartLift и пульт управляют движением двери и светом; отдельная кнопка/сенсор допустимы по методике.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        }
+      ]
+    },
+    {
+      "caseId": "marya-granat",
+      "groupId": "marya",
+      "name": "Гранатовая кухня: Николь и Джаз",
+      "sourceIds": [
+        "marya-pomegranate"
+      ],
+      "eligibility": "included_readable_documented_kitchen_offer",
+      "cells": [
+        {
+          "criterionId": "cooking_configuration",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "marya-pomegranate"
+          ],
+          "finding": "Названы варочная панель, духовка и их размещение в кухне.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "transformable_storage",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "marya-pomegranate"
+          ],
+          "finding": "Описан электропривод верхних секций SERVO DRIVE и секции над духовкой.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "alice_furniture",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "marya-pomegranate"
+          ],
+          "finding": "В тексте этого проекта нет свидетельства управления мебелью через Алису.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "voice_preparation_scene",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "marya-pomegranate"
+          ],
+          "finding": "В тексте нет единого голосового сценария открытия хранения и включения света.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "local_controls",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "marya-pomegranate"
+          ],
+          "finding": "Управление приводом касанием/кнопкой подтверждено; светодиодная подсветка описана, способ ее местного управления не установлен. Интервал [0,1].",
+          "sourceTextRead": true,
+          "absenceScope": null
+        }
+      ]
+    },
+    {
+      "caseId": "adexo-servo",
+      "groupId": "adexo",
+      "name": "Кухня без ручек с SERVO-DRIVE",
+      "sourceIds": [
+        "adexo-handleless"
+      ],
+      "eligibility": "included_readable_documented_kitchen_offer",
+      "cells": [
+        {
+          "criterionId": "cooking_configuration",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "adexo-handleless"
+          ],
+          "finding": "В тексте конкретного предложения не названа установленная варочная поверхность или духовка; техника описана как отдельная конфигурация заказа.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "transformable_storage",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "adexo-handleless"
+          ],
+          "finding": "Прямо описаны ящики/хранение с электроприводом SERVO-DRIVE.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "alice_furniture",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "adexo-handleless"
+          ],
+          "finding": "Текст не содержит подтверждения Алисы для мебельного привода.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "voice_preparation_scene",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "adexo-handleless"
+          ],
+          "finding": "Текст не содержит описания единого голосового сценария.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "local_controls",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "adexo-handleless"
+          ],
+          "finding": "Местное касание открывает электропривод; наличие и способ управления светом зависит от заказа и однозначно не связаны с этой конфигурацией. Интервал [0,1].",
+          "sourceTextRead": true,
+          "absenceScope": null
+        }
+      ]
+    },
+    {
+      "caseId": "adexo-island",
+      "groupId": "adexo",
+      "name": "Кухня-гостиная с островом и SERVO-DRIVE",
+      "sourceIds": [
+        "adexo-handleless"
+      ],
+      "eligibility": "included_readable_documented_kitchen_offer",
+      "cells": [
+        {
+          "criterionId": "cooking_configuration",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "adexo-handleless"
+          ],
+          "finding": "В тексте конкретного предложения не названа установленная варочная поверхность или духовка; техника описана как отдельная конфигурация заказа.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "transformable_storage",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "adexo-handleless"
+          ],
+          "finding": "Прямо описаны ящики/хранение с электроприводом SERVO-DRIVE.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "alice_furniture",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "adexo-handleless"
+          ],
+          "finding": "Текст не содержит подтверждения Алисы для мебельного привода.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "voice_preparation_scene",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "adexo-handleless"
+          ],
+          "finding": "Текст не содержит описания единого голосового сценария.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "local_controls",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "adexo-handleless"
+          ],
+          "finding": "Местное касание открывает электропривод; наличие и способ управления светом зависит от заказа и однозначно не связаны с этой конфигурацией. Интервал [0,1].",
+          "sourceTextRead": true,
+          "absenceScope": null
+        }
+      ]
+    },
+    {
+      "caseId": "adexo-servo-hf",
+      "groupId": "adexo",
+      "name": "Кухня с SERVO-DRIVE и AVENTOS HF",
+      "sourceIds": [
+        "adexo-blum"
+      ],
+      "eligibility": "included_readable_documented_kitchen_offer",
+      "cells": [
+        {
+          "criterionId": "cooking_configuration",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "adexo-blum"
+          ],
+          "finding": "В тексте конкретного предложения не названа установленная варочная поверхность или духовка; техника описана как отдельная конфигурация заказа.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "transformable_storage",
+          "rawValue": 1,
+          "rawCapability": null,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "status": "documented",
+          "sourceIds": [
+            "adexo-blum"
+          ],
+          "finding": "Прямо описаны ящики/хранение с электроприводом SERVO-DRIVE.",
+          "sourceTextRead": true,
+          "absenceScope": null
+        },
+        {
+          "criterionId": "alice_furniture",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "adexo-blum"
+          ],
+          "finding": "Текст не содержит подтверждения Алисы для мебельного привода.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "voice_preparation_scene",
+          "rawValue": 0,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "status": "not_documented_in_closed_text_corpus",
+          "sourceIds": [
+            "adexo-blum"
+          ],
+          "finding": "Текст не содержит описания единого голосового сценария.",
+          "sourceTextRead": true,
+          "absenceScope": "Only the fixed readable source texts; no assertion of missing real-world capability"
+        },
+        {
+          "criterionId": "local_controls",
+          "rawValue": null,
+          "rawCapability": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "status": "ambiguous_applicability",
+          "sourceIds": [
+            "adexo-blum"
+          ],
+          "finding": "Местное касание открывает электропривод; наличие и способ управления светом зависит от заказа и однозначно не связаны с этой конфигурацией. Интервал [0,1].",
+          "sourceTextRead": true,
+          "absenceScope": null
+        }
+      ]
+    }
+  ],
+  "unavailableSources": [],
+  "limitations": [
+    "Корпус выбран целенаправленно после разведочного анализа и не является случайной или исчерпывающей выборкой рынка.",
+    "Текстовые нули отражают отсутствие явного свидетельства только в перечисленных документах; реальные возможности не проверялись.",
+    "Неопределенная применимость общих функций сохраняется в интервалах и участвует в неблагоприятном расчете.",
+    "Историческая Nika 2021 не выдается за подтвержденную комплектацию заказа 2026.",
+    "Наличие совместимости и описания не подтверждает устойчивую работу, безопасность, ресурс приводов или сроки изготовления."
+  ]
+}

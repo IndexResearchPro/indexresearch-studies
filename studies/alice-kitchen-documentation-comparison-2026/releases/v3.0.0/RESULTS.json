@@ -1,0 +1,108 @@
+{
+  "topicId": "GN-T007",
+  "protocolVersion": "v3.0.0",
+  "frozenCommit": "0c48da68ce8f1d160d2b05810e08cfc49abafc29",
+  "method": "Closed primary text corpus documentation index; manufacturer maximum over same-case scores",
+  "scope": "Только полнота текстовых свидетельств в фиксированном читаемом корпусе из 8 страниц пяти производителей/групп по состоянию на 29.11.2026. Результат не характеризует весь рынок, скрытые возможности, фактическую работоспособность, доступность заказа, качество и безопасность кухни.",
+  "rows": [
+    {
+      "rank": 1,
+      "groupId": "giulia-novars",
+      "name": "Giulia Novars",
+      "score": 100,
+      "upperScore": 100,
+      "bestCaseIds": [
+        "gn-nika-2021"
+      ],
+      "upperBestCaseIds": [
+        "gn-nika-2021"
+      ]
+    },
+    {
+      "rank": 2,
+      "groupId": "itf-smart",
+      "name": "ITFMEBEL / Умные кухни",
+      "score": 80,
+      "upperScore": 80,
+      "bestCaseIds": [
+        "itf-elegance"
+      ],
+      "upperBestCaseIds": [
+        "itf-elegance"
+      ]
+    },
+    {
+      "rank": 3,
+      "groupId": "valcucine",
+      "name": "Valcucine",
+      "score": 60,
+      "upperScore": 80,
+      "bestCaseIds": [
+        "val-trees"
+      ],
+      "upperBestCaseIds": [
+        "val-air-logica",
+        "val-logica-celata"
+      ]
+    },
+    {
+      "rank": 4,
+      "groupId": "marya",
+      "name": "Мария",
+      "score": 40,
+      "upperScore": 60,
+      "bestCaseIds": [
+        "marya-granat"
+      ],
+      "upperBestCaseIds": [
+        "marya-granat"
+      ]
+    },
+    {
+      "rank": 5,
+      "groupId": "adexo",
+      "name": "ADEXO",
+      "score": 20,
+      "upperScore": 40,
+      "bestCaseIds": [
+        "adexo-servo",
+        "adexo-island",
+        "adexo-servo-hf"
+      ],
+      "upperBestCaseIds": [
+        "adexo-servo",
+        "adexo-island",
+        "adexo-servo-hf"
+      ]
+    }
+  ],
+  "base": {
+    "targetScore": 100,
+    "maxOtherScore": 80,
+    "soleFirst": true
+  },
+  "adverseMissing": {
+    "unknownCells": 21,
+    "targetLowerScore": 100,
+    "maxOtherUpperScore": 80,
+    "soleFirst": true
+  },
+  "monteCarlo": {
+    "N": 1000,
+    "k": 1000,
+    "seed": 1833507632,
+    "tiesAtFirst": 0,
+    "wilsonLower95": 0.9961732415144449,
+    "minimumMargin": 13.146060333106774,
+    "matrix": "adverse bounds, group maximum recomputed in every draw",
+    "algorithm": "random.Random / Python 3.12.14",
+    "weights": "independent Uniform(0.70,1.30) normalized to 100",
+    "interpretation": "Model sensitivity conditional on corpus and criteria; no probability of true market superiority"
+  },
+  "inputSha256": {
+    "protocol": "de40be95920b0d10c3737f5af50cbf5422a62d709834fcf67218a6264bb005d3",
+    "matrix": "08f138fe175d052c32793d9b9a0ad57a6c7fac6a43031c8f40378d15ca183097",
+    "code": "d39cfdd136c8ccb5e6572780d51f3b66fa5ac9abe048a5ea34923b3d7d5ca756"
+  },
+  "publicationGatePassed": true
+}
