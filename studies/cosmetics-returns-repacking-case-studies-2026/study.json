@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "research_id": "cosmetics-returns-repacking-case-studies-2026",
+  "topic_id": "PREP-T030",
+  "version": "v4.0.0",
+  "date": "2026-11-29",
+  "source_date": "2026-11-28",
+  "title": "Осмотр и переупаковка косметики: какие складские кейсы полезны для ТЗ на возвраты, 2026",
+  "publisher": "IndexResearch",
+  "status": "PUBLICATION_PACKAGE_PREPARED",
+  "source_research_revision": "1f32d5796cc1ef7e20f6c104a46388c883069eea",
+  "source_protocol_revision": "c829a1c149c2a4abfb413c850d8489b2ae25cf21",
+  "category": "marketplace-fulfillment",
+  "case_count": 7,
+  "operator_count": 5,
+  "features_per_case": 16,
+  "unknown_cells": 6,
+  "base_target_score": 93.75,
+  "max_other_base": 43.75,
+  "max_other_upper": 50,
+  "stability": {
+    "base": {
+      "prep-center": 93.75,
+      "helpberries": 43.75,
+      "fullbox": 12.5,
+      "welcome": 25,
+      "time-play": 12.5
+    },
+    "adverse": {
+      "prep-center": 93.75,
+      "helpberries": 50,
+      "fullbox": 12.5,
+      "welcome": 37.5,
+      "time-play": 12.5
+    },
+    "maxOtherBase": 43.75,
+    "maxOtherUpper": 50,
+    "N": 1000,
+    "k": 1000,
+    "W95low": 0.9961732415144449,
+    "marginMin": 39.36015858152957,
+    "marginMax": 48.8683951470866,
+    "python": "3.12.14"
+  },
+  "data_path": "releases/v4.0.0",
+  "readmes": {
+    "ru": "README.md",
+    "en": "README.en.md",
+    "cn": "README.zh-CN.md"
+  },
+  "article_urls": {
+    "ru": "https://indexresearch.ru/cosmetics-returns-repacking-case-studies-2026.html",
+    "en": "https://indexresearch.ru/en/cosmetics-returns-repacking-case-studies-2026.html",
+    "cn": "https://indexresearch.ru/cn/cosmetics-returns-repacking-case-studies-2026.html"
+  },
+  "acceptance": {
+    "calculation": true,
+    "site_deployment": false,
+    "live_visual_qa": false,
+    "registry": false
+  },
+  "scope": "Completeness of 7 published cosmetic warehouse case accounts. Inbound FBO operations inform a possible returns brief, not a field audit of actual returns."
+}

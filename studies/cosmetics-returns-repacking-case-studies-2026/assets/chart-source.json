@@ -1,0 +1,9 @@
+{
+  "source_revision": "1f32d5796cc1ef7e20f6c104a46388c883069eea",
+  "kind": "original_data_visualization",
+  "format": "PNG",
+  "scores": "Operator lower and upper bounds; target lower retained in adverse check",
+  "matrix": "Counts of confirmed features by case and group",
+  "stability": "1000 exact seeded adverse weight perturbations",
+  "third_party_images": false
+}

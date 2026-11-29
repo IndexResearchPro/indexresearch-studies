@@ -1,0 +1,1154 @@
+{
+  "protocol": "https://github.com/IndexResearchPro/indexresearch/blob/c829a1c149c2a4abfb413c850d8489b2ae25cf21/research-work/prep-marketplace-returns-reprocessing-2026/v4.0.0/PROTOCOL.json",
+  "topicId": "PREP-T030",
+  "protocolVersion": "v4.0.0",
+  "sourceDate": "2026-11-28",
+  "target": "prep-center",
+  "weights": [
+    25,
+    25,
+    25,
+    25
+  ],
+  "seed": 2539720656,
+  "N": 1000,
+  "entries": [
+    {
+      "operatorId": "prep-center",
+      "operator": "Преп-Центр",
+      "caseId": "prep-8400",
+      "label": "8 400 единиц косметики, FBO WB и Ozon",
+      "url": "https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/",
+      "features": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        null,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sources": [
+        [
+          "lines 141–164",
+          "Шампуни во флаконах по 400/750 мл, 4 200 из 8 400 единиц, 14 SKU, FBO Wildberries и Ozon."
+        ],
+        [
+          "lines 165–175",
+          "Проверяли флаконы, крышки, дозаторы и протечки. Описаны 55 проблемных единиц, 12 доработаны и 43 исключены."
+        ],
+        [
+          "lines 179–202",
+          "На подготовленной к отправке единице использовали ВПП, наносили дубликат кода на внешний слой и затем сканировали."
+        ],
+        [
+          "lines 193–231",
+          "Фото конкретной партии и операций. За два рабочих дня подготовили 8 357 единиц."
+        ],
+        [
+          "lines 179–202",
+          "Наружный слой и механизированная операция раскрыты. Прямо заявленная функция слоя для этой партии отдельно не установлена, признак оставлен неопределённым."
+        ]
+      ],
+      "variant": "Входная партия FBO"
+    },
+    {
+      "operatorId": "helpberries",
+      "operator": "Helpberries",
+      "caseId": "help-launch",
+      "label": "Запуск косметики и парфюмерии на двух площадках",
+      "url": "https://helpberries.ru/cases/fulfilment-kosmetika-helpberries",
+      "features": [
+        1,
+        null,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "sources": [
+        [
+          "lines 128–155",
+          "Московский склад, бренд ухода и парфюмерии, Wildberries/Ozon, FBS и часть FBO. Названы виды тары, конкретные объёмы/закрывающие устройства не привязаны к единице партии."
+        ],
+        [
+          "lines 159–194",
+          "Фотофиксация состояния тары на входе, защита горлышка, колпачки, термоусадка и амортизация. Сканирование на подборе, последовательность проверки после защитного слоя не раскрыта."
+        ],
+        [
+          "lines 197–204",
+          "Введён справочник SKU, запуск занял 10 дней."
+        ]
+      ],
+      "variant": "Запуск FBS с частью FBO"
+    },
+    {
+      "operatorId": "helpberries",
+      "operator": "Helpberries",
+      "caseId": "help-automation",
+      "label": "Автоматизация упаковки косметического бренда",
+      "url": "https://helpberries.ru/fulfilment-dlya-kosmeticheskogo-brenda-avtomatizatsiya",
+      "features": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null,
+        1,
+        1,
+        0,
+        1
+      ],
+      "sources": [
+        [
+          "lines 135–163",
+          "Названы сыворотки и масла, два маркетплейса, московский склад, 250+ SKU. Количество SKU и заказов не равно числу обработанных единиц партии."
+        ],
+        [
+          "lines 172–199",
+          "Опубликована измеренная частота ошибок маркировки до и после, контроль 2D-сканерами и период перехода 15 дней. Порядок относительно внешней упаковки не установлен."
+        ]
+      ],
+      "variant": "Переезд и автоматизация"
+    },
+    {
+      "operatorId": "helpberries",
+      "operator": "Helpberries",
+      "caseId": "help-kitting",
+      "label": "Переупаковка неликвидной косметики в наборы",
+      "url": "https://helpberries.ru/kejs-rost-srednego-cheka",
+      "features": [
+        1,
+        0,
+        0,
+        null,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sources": [
+        [
+          "lines 122–148",
+          "Названы шампуни и кондиционеры, Wildberries в логистике исходных товаров, плотная термоусадка набора для защиты от вскрытия; число неликвидных единиц до начала проекта не равно числу обработанных."
+        ],
+        [
+          "lines 149–157",
+          "Заведены отдельные SKU наборов; указан срок реализации, но не срок складской переупаковки."
+        ]
+      ],
+      "variant": "Пересборка товарного запаса"
+    },
+    {
+      "operatorId": "fullbox",
+      "operator": "ФуллБокс",
+      "caseId": "fullbox-wb",
+      "label": "Запуск бренда натуральной косметики",
+      "url": "https://fullbox.ru/cases/kosmetika-wb-zapusk/",
+      "features": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sources": [
+        [
+          "lines 14–32",
+          "Подготовка первой поставки на склад Wildberries, маркировка с двойной проверкой перед отгрузкой. Точный состав жидкой косметики, наружный слой и число обработанных единиц не обозначены, 500+ — число заказов первого месяца."
+        ]
+      ],
+      "variant": "Первая поставка Wildberries"
+    },
+    {
+      "operatorId": "welcome",
+      "operator": "Welcome",
+      "caseId": "welcome-20000",
+      "label": "Упаковка 20 000 единиц косметики для WB",
+      "url": "https://ffwelcome.ru/",
+      "features": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        null,
+        0,
+        0,
+        0,
+        0,
+        null,
+        1
+      ],
+      "sources": [
+        [
+          "lines 184–195",
+          "20 000 единиц, вложение в фирменную коробочку, нанесение термоусадки и маркировки, доставка на склад WB за четыре дня. Точный тип косметики и размещение марки в защитном слое не раскрыты. Фото рядом с кейсом не отмечено подписью партии. Точная функция термоусадки для этой партии отдельно не указана."
+        ]
+      ],
+      "variant": "Поставка на склад Wildberries"
+    },
+    {
+      "operatorId": "time-play",
+      "operator": "Time-Play",
+      "caseId": "time-eviene",
+      "label": "Косметика EVIENE Professional для Ozon",
+      "url": "https://time-play.ru/",
+      "features": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sources": [
+        [
+          "review card: ООО ЕВ ГРУПП — сентябрь 2024, Ozon",
+          "Добавили проверку упаковки, наклейки и фотофиксацию спорных единиц. Точное количество, вид упаковки, путь после проверки и сами фотографии в карточке не опубликованы."
+        ]
+      ],
+      "variant": "Отзыв о проекте на Ozon"
+    }
+  ],
+  "coverage": {
+    "domains": [
+      "prep-center.ru",
+      "fulsystem.ru",
+      "re-stok.ru",
+      "fullmsk.ru",
+      "fnw-fulfillment.ru",
+      "fulllog.ru",
+      "mul-fulfillment.ru",
+      "rfl.ru",
+      "ff-rf.ru",
+      "fulfilment62.ru",
+      "fulfillment-ural.ru",
+      "fulfilment-evolution.ru",
+      "berezafulfilment.ru",
+      "ff.cdek.ru",
+      "helpberries.ru",
+      "dafull.ru",
+      "signal-f.ru",
+      "marr-fulfillment.ru",
+      "fullsklad.com",
+      "iskladff.ru",
+      "topfbs.ru",
+      "willbedone.pro",
+      "ffstats.pro",
+      "fbsmoscow.ru",
+      "fullbox.ru",
+      "lk.fullbox.ru",
+      "ffwelcome.ru",
+      "time-play.ru",
+      "skladff.ru",
+      "nitropack.ru",
+      "gekkopro.ru",
+      "wbbk.club"
+    ],
+    "marketQueries": [
+      "фулфилмент кейс реальная партия косметики флаконы упаковка Wildberries Ozon Москва",
+      "кейс косметика обработка фулфилмент защита от протечки маркировка Wildberries Ozon"
+    ],
+    "queryLog": [
+      {
+        "title": "Фулфилмент косметики для WB и Ozon: кейс 8 400 единиц | Преп-Центр",
+        "url": "https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/",
+        "query": "site:prep-center.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент автохимии: 2 393 подарочных набора за 2 дня | Преп-Центр",
+        "url": "https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/",
+        "query": "site:prep-center.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для косметики Wildberries и Ozon в Москве | Преп-Центр",
+        "url": "https://prep-center.ru/fulfillment-kosmetika/",
+        "query": "site:prep-center.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для жидких товаров на Ozon и Wildberries | Преп-Центр",
+        "url": "https://prep-center.ru/fulfillment-zhidkih-tovarov/",
+        "query": "site:prep-center.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "FBO-фулфилмент для Ozon, Wildberries и Яндекс Маркета в Москве | Преп-Центр",
+        "url": "https://prep-center.ru/fulfillment-fbo/",
+        "query": "site:prep-center.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент строительной химии: 5 180 единиц за 3 дня | Преп-Центр",
+        "url": "https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/",
+        "query": "site:prep-center.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Преп-Центр в интернете: официальные профили, рейтинги и публикации",
+        "url": "https://prep-center.ru/online/",
+        "query": "site:prep-center.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Приёмка товара на склад и учёт остатков - Москва, Малая Семёновская",
+        "url": "https://re-stok.ru/priyomka-i-uchyot/",
+        "query": "site:re-stok.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "WMS МПФИТ в Преп-Центре: как мы управляем фулфилментом",
+        "url": "https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/",
+        "query": "site:prep-center.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Утилизация товара с маркетплейса с актом на списание - Москва",
+        "url": "https://re-stok.ru/utilizatsiya-tovara/",
+        "query": "site:re-stok.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для автохимии и автокосметики WB и Ozon | Преп-Центр",
+        "url": "https://prep-center.ru/fulfillment-avtohimiya/",
+        "query": "site:prep-center.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Упаковка товара для маркетплейсов в Москве - от 7 ₽ за единицу",
+        "url": "https://re-stok.ru/upakovka-i-pereupakovka/",
+        "query": "site:re-stok.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для шампуней и гелей для Ozon и Wildberries | Преп-Центр",
+        "url": "https://prep-center.ru/fulfillment-shampuni-geli/",
+        "query": "site:prep-center.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для маркетплейсов в Москве и МО | Fulllog",
+        "url": "https://fulllog.ru/",
+        "query": "site:fulllog.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Вопросы и ответы о работе с фулфилментом | Fulllog",
+        "url": "https://fulllog.ru/faq",
+        "query": "site:fulllog.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент-центр для Ozon: цены, склад в Москве и МО | Fulllog",
+        "url": "https://fulllog.ru/fulfillment-ozon",
+        "query": "site:fulllog.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Лучший фулфилмент для маркетплейсов | Fulllog",
+        "url": "https://fulllog.ru/blog/luchshiy-fulfilment-dlya-marketpleysov",
+        "query": "site:fulllog.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Контакты — фулфилмент для маркетплейсов | FNW",
+        "url": "https://fnw-fulfillment.ru/kontakty/",
+        "query": "site:fnw-fulfillment.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Услуги фулфилмента в Москве и МО от 5 ₽: свой склад | Fulllog",
+        "url": "https://fulllog.ru/fulfilment",
+        "query": "site:fulllog.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Цены на фулфилмент в Москве и МО: прайс и тарифы | Fulllog",
+        "url": "https://fulllog.ru/prices",
+        "query": "site:fulllog.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Упаковка и маркировка товара для маркетплейсов, «Честный знак» | FNW",
+        "url": "https://fnw-fulfillment.ru/uslugi/upakovka-markirovka/",
+        "query": "site:fnw-fulfillment.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Требования к упаковке Ozon и Wildberries 2026 | Fulllog",
+        "url": "https://fulllog.ru/blog/trebovaniya-k-upakovke-marketpleysov",
+        "query": "site:fulllog.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для маркетплейсов под ключ — приёмка, упаковка, маркировка | FNW",
+        "url": "https://fnw-fulfillment.ru/",
+        "query": "site:fnw-fulfillment.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "ФМ — Фулфилмент в Москве для Wildberries и Ozon",
+        "url": "https://www.fullmsk.ru/",
+        "query": "site:fullmsk.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "ФМ — Фулфилмент в Москве для Wildberries и Ozon",
+        "url": "https://fullmsk.ru/",
+        "query": "site:fullmsk.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для Wildberries в Москве и МО: FBO и FBS | Fulllog",
+        "url": "https://fulllog.ru/fulfillment-wildberries",
+        "query": "site:fulllog.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент парфюмерии: маркировка и упаковка | ФФ.РФ",
+        "url": "https://ff-rf.ru/parfyumeriya/",
+        "query": "site:ff-rf.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент по категориям товаров для маркетплейсов | ФФ.РФ",
+        "url": "https://ff-rf.ru/kategorii/",
+        "query": "site:ff-rf.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для Вайлдберриз (WB): FBS и FBO | ФФ.РФ",
+        "url": "https://ff-rf.ru/wildberries/",
+        "query": "site:ff-rf.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для маркетплейсов для крупных селлеров | ФФ.РФ",
+        "url": "https://ff-rf.ru/",
+        "query": "site:ff-rf.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент косметики для маркетплейсов | ФФ.РФ",
+        "url": "https://ff-rf.ru/kosmetika/",
+        "query": "site:ff-rf.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент бытовой химии и жидких товаров | ФФ.РФ",
+        "url": "https://ff-rf.ru/bytovaya-himiya/",
+        "query": "site:ff-rf.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент подарочных наборов и сувениров | ФФ.РФ",
+        "url": "https://ff-rf.ru/podarki/",
+        "query": "site:ff-rf.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент крупногабаритных товаров (КГТ) | ФФ.РФ",
+        "url": "https://ff-rf.ru/kgt/",
+        "query": "site:ff-rf.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Упаковка товаров для маркетплейсов: Ozon, WB, Яндекс Маркет — от 10 ₽/ед — Мул-Фулфилмент",
+        "url": "https://mul-fulfillment.ru/uslugi/upakovka-tovarov/",
+        "query": "site:mul-fulfillment.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для продавцов из Грузии | ФФ.РФ",
+        "url": "https://ff-rf.ru/gruziya/",
+        "query": "site:ff-rf.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Требования к упаковке Wildberries, Ozon, ЯМ и Lamoda",
+        "url": "https://ff-rf.ru/trebovaniya-k-upakovke/",
+        "query": "site:ff-rf.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Стоимость услуг фулфилмента — Мул-Фулфилмент",
+        "url": "https://mul-fulfillment.ru/o-kompanii/price-list/",
+        "query": "site:mul-fulfillment.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Упаковка товара для маркетплейсов по требованиям | ФФ.РФ",
+        "url": "https://ff-rf.ru/upakovka/",
+        "query": "site:ff-rf.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Упаковка для Wildberries: требования 2026 — Фулфилмент 62",
+        "url": "https://fulfilment62.ru/blog/trebovaniya-upakovka-wb-2026",
+        "query": "site:fulfilment62.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Комиссия Wildberries: Красота — Фулфилмент 62",
+        "url": "https://fulfilment62.ru/komissii-wildberries/krasota",
+        "query": "site:fulfilment62.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для Wildberries (ВБ) — услуги склада и отправки заказов",
+        "url": "https://fulfilment-evolution.ru/fulfilmetforwb/",
+        "query": "site:fulfilment-evolution.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Комиссия Wildberries: Спортивное питание и косметика — Фулфилмент 62",
+        "url": "https://fulfilment62.ru/komissii-wildberries/sportivnoe-pitanie-i-kosmetika",
+        "query": "site:fulfilment62.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для маркетплейсов в Екатеринбурге | Фулфилмент Урал",
+        "url": "https://fulfillment-ural.ru/",
+        "query": "site:fulfillment-ural.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Комиссия Wildberries: Товары для взрослых — Фулфилмент 62",
+        "url": "https://fulfilment62.ru/komissii-wildberries/tovary-dlya-vzroslykh",
+        "query": "site:fulfilment62.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Работа с маркетплейсами по системе FBS - Фулфилмент",
+        "url": "https://fulfilment-evolution.ru/fbs/",
+        "query": "site:fulfilment-evolution.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Комиссия Wildberries: Техника для красоты и здоровья — Фулфилмент 62",
+        "url": "https://fulfilment62.ru/komissii-wildberries/tekhnika-dlya-krasoty-i-zdorovya",
+        "query": "site:fulfilment62.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Работа с маркетплейсами по системе FBO - Фулфилмент",
+        "url": "https://fulfilment-evolution.ru/fbo/",
+        "query": "site:fulfilment-evolution.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Комиссия Wildberries: Автохимия и автокосметика — Фулфилмент 62",
+        "url": "https://fulfilment62.ru/komissii-wildberries/avtokhimiya-i-avtokosmetika",
+        "query": "site:fulfilment62.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Комплектация и упаковка товара на складе | Фулфилмент Урал",
+        "url": "https://fulfillment-ural.ru/upakovka-i-komplektaciya",
+        "query": "site:fulfillment-ural.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Комиссия Wildberries: Сертификаты Wildberries — Фулфилмент 62",
+        "url": "https://fulfilment62.ru/komissii-wildberries/sertifikaty-wildberries",
+        "query": "site:fulfilment62.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Комиссия Wildberries: Здоровье — Фулфилмент 62",
+        "url": "https://fulfilment62.ru/komissii-wildberries/zdorove",
+        "query": "site:fulfilment62.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Кейс: Как производитель косметики вышел на Ozon и Wildberries за 10 дней с помощью фулфилмента Helpberries",
+        "url": "https://helpberries.ru/cases/fulfilment-kosmetika-helpberries",
+        "query": "site:helpberries.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Упаковка товаров для маркетплейсов | СДЭК Фулфилмент",
+        "url": "https://www.ff.cdek.ru/uslugi/upakovka-tovarov-dlya-marketplejsov?source=menu",
+        "query": "site:ff.cdek.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для косметического бренда: автоматизация упаковки и рост оборота на 38%",
+        "url": "https://helpberries.ru/fulfilment-dlya-kosmeticheskogo-brenda-avtomatizatsiya",
+        "query": "site:helpberries.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Подготовка товаров для маркетплейсов | СДЭК Фулфилмент",
+        "url": "https://ff.cdek.ru/uslugi/podgotovka-tovarov",
+        "query": "site:ff.cdek.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Упаковка товаров для маркетплейсов | СДЭК Фулфилмент",
+        "url": "https://ff.cdek.ru/uslugi/upakovka-tovarov-dlya-marketplejsov",
+        "query": "site:ff.cdek.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "СДЭК. Фулфилмент (официальный сайт)",
+        "url": "https://ff.cdek.ru/foreign",
+        "query": "site:ff.cdek.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для маркетплейсов: полный цикл услуг | Helpberries",
+        "url": "https://helpberries.ru/",
+        "query": "site:helpberries.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Кейсы Helpberries — реальные истории роста и эффективности фулфилмента для маркетплейсов",
+        "url": "https://helpberries.ru/keysy",
+        "query": "site:helpberries.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "B2B-фулфилмент: как Helpberries помогает крупным брендам выйти на маркетплейсы",
+        "url": "https://helpberries.ru/b2b-fulfilment",
+        "query": "site:helpberries.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Бренд эко-косметики Miralin начал сотрудничество с «Фулфилмент СДЭК»",
+        "url": "https://ff.cdek.ru/news/miralin-sotrudnichestvo-s-fulfillment",
+        "query": "site:ff.cdek.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Упаковка товара для Ozon: требования, правила и примеры",
+        "url": "https://ff.cdek.ru/blog/upakovka-tovara-na-ozon",
+        "query": "site:ff.cdek.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "llms.txt — Helpberries",
+        "url": "https://helpberries.ru/llms",
+        "query": "site:helpberries.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для Ozon в Москве — услуги под ключ, цены, склад Helpberries",
+        "url": "https://helpberries.ru/fulfilment-ozon",
+        "query": "site:helpberries.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Стоимость услуг фулфилмента Сигнал-Ф",
+        "url": "https://signal-f.ru/stoimost",
+        "query": "site:signal-f.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент в Москве для Wildberries и Ozon — Signal-F",
+        "url": "https://signal-f.ru/",
+        "query": "site:signal-f.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент FBS и сборка заказов в Москве — Signal-F",
+        "url": "https://signal-f.ru/fbs",
+        "query": "site:signal-f.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "О компании Signal-F: фулфилмент в Москве",
+        "url": "https://signal-f.ru/o-nas/",
+        "query": "site:signal-f.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Цены и тарифы на фулфилмент в Москве — Signal-F",
+        "url": "https://signal-f.ru/stoimost/",
+        "query": "site:signal-f.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Отзывы клиентов о фулфилменте Signal-F",
+        "url": "https://signal-f.ru/otzyvy",
+        "query": "site:signal-f.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для маркетплейсов в Москве | Услуги фулфилмента для Wildberries и Ozon",
+        "url": "https://dafull.ru/",
+        "query": "site:dafull.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент FBS для Wildberries — тарифы MARR | Москва",
+        "url": "https://marr-fulfillment.ru/fbs",
+        "query": "site:marr-fulfillment.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Отзывы клиентов о фулфилменте Signal-F",
+        "url": "https://signal-f.ru/otzyvy/",
+        "query": "site:signal-f.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "MARR — Фулфилмент в Москве: ФБС и ФБО для Wildberries и Ozon",
+        "url": "https://marr-fulfillment.ru/",
+        "query": "site:marr-fulfillment.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "MARR — Фулфилмент в Москве: ФБС и ФБО для Wildberries и Ozon",
+        "url": "https://marr-fulfillment.ru/privacy",
+        "query": "site:marr-fulfillment.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент FBS и сборка заказов в Москве — Signal-F",
+        "url": "https://signal-f.ru/fbs/",
+        "query": "site:signal-f.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Обработка возвратов с маркетплейсов — Signal-F",
+        "url": "https://signal-f.ru/vozvraty",
+        "query": "site:signal-f.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент FBS в Москве: сборка и отгрузка заказов Wildberries и Ozon | ТопФБС",
+        "url": "https://topfbs.ru/",
+        "query": "site:topfbs.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для Wildberries, Ozon и Яндекс Маркет в Москве — FullSklad",
+        "url": "https://fullsklad.com/",
+        "query": "site:fullsklad.com фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Контакты FullSklad — фулфилмент-склад в Москве",
+        "url": "https://fullsklad.com/contacts",
+        "query": "site:fullsklad.com фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "ISklad — Фулфилмент для маркетплейсов в Москве | FBS и FBO для WB, Ozon",
+        "url": "https://iskladff.ru/",
+        "query": "site:iskladff.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для Wildberries в Москве — FullSklad",
+        "url": "https://fullsklad.com/wildberries",
+        "query": "site:fullsklad.com фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "ISklad — Фулфилмент полного цикла для маркетплейсов в Москве",
+        "url": "https://www.iskladff.ru/services/fbo-logistics",
+        "query": "site:iskladff.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для Ozon в Москве — FullSklad",
+        "url": "https://fullsklad.com/ozon",
+        "query": "site:fullsklad.com фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Склад фулфилмента для маркетплейсов в Москве — FullSklad",
+        "url": "https://fullsklad.com/o-sklade",
+        "query": "site:fullsklad.com фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "FBS-фулфилмент в Москве для Wildberries, Ozon и Яндекс Маркета | FullSklad",
+        "url": "https://fullsklad.com/fbs",
+        "query": "site:fullsklad.com фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Подготовка товара к Wildberries и Ozon: чек-лист | FullSklad",
+        "url": "https://fullsklad.com/blog/ozon-wb",
+        "query": "site:fullsklad.com фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "FBS или FBO: что выбрать продавцу на маркетплейсах | FullSklad",
+        "url": "https://fullsklad.com/blog/fbs-fbo",
+        "query": "site:fullsklad.com фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Блог о фулфилменте и маркетплейсах в Москве | FullSklad",
+        "url": "https://fullsklad.com/blog",
+        "query": "site:fullsklad.com фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Индекс локализации Wildberries: как распределять товар | FullSklad",
+        "url": "https://fullsklad.com/blog/index-wb",
+        "query": "site:fullsklad.com фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для маркетплейсов в Москве | Будет сделано!",
+        "url": "https://willbedone.pro/",
+        "query": "site:willbedone.pro фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Где артикул на Озоне и WB: найти и создать SKU",
+        "url": "https://willbedone.pro/gde-artikul-na-ozon-i-wb/",
+        "query": "site:willbedone.pro фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент FBS и FBO в Москве — FBS Moscow «Рядом»",
+        "url": "https://www.fbsmoscow.ru/",
+        "query": "site:fbsmoscow.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "О компании FFSTATS — фулфилмент с 2020 года, склад 20 000 м² рядом с Москвой",
+        "url": "https://ffstats.pro/about",
+        "query": "site:ffstats.pro фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для маркетплейсов — FFSTATS | FBS, FBO, хранение рядом с Москвой",
+        "url": "https://ffstats.pro/",
+        "query": "site:ffstats.pro фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Что продавать на Озон и ВБ в 2026: как выбрать товар",
+        "url": "https://willbedone.pro/chto-prodavat-na-ozon-i-wildberries/",
+        "query": "site:willbedone.pro фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент: что это такое простыми словами для маркетплейсов",
+        "url": "https://willbedone.pro/fulfilment-chto-eto-takoe/",
+        "query": "site:willbedone.pro фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Контакты фулфилмента в Москве | Будет сделано!",
+        "url": "https://willbedone.pro/contacts/",
+        "query": "site:willbedone.pro фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент под ключ для маркетплейсов в Москве",
+        "url": "https://willbedone.pro/fulfilment-pod-klyuch/",
+        "query": "site:willbedone.pro фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Селлер это кто простыми словами: продавцы на маркетплейсах",
+        "url": "https://willbedone.pro/seller-eto/",
+        "query": "site:willbedone.pro фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "ПФЦ Вайлдберриз: что это и как сделать поставку",
+        "url": "https://willbedone.pro/pfc-wildberries/",
+        "query": "site:willbedone.pro фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "FBS Фулфилмент Москва — Wildberries и Ozon | Склад ЦФО | FFSTATS",
+        "url": "https://ffstats.pro/fbs",
+        "query": "site:ffstats.pro фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент Озон в Москве | Ozon, склад, цены, FBO",
+        "url": "https://willbedone.pro/fulfilment-dlya-ozon/",
+        "query": "site:willbedone.pro фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Косметика и парфюмерия под ключ — ФуллБокс",
+        "url": "https://fullbox.ru/fulfilment-kosmetika/",
+        "query": "site:fullbox.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "FullBox - Кейсы. Фулфилмент для селлеров от упаковки до отгрузки товаров на склад",
+        "url": "https://lk.fullbox.ru/cases",
+        "query": "site:fullbox.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Кейсы клиентов — ФуллБокс",
+        "url": "https://fullbox.ru/cases/",
+        "query": "site:fullbox.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для маркетплейсов Welcome в Москве, опытный партнёр для бизнеса в e-commerce",
+        "url": "https://ffwelcome.ru/",
+        "query": "site:ffwelcome.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Тарифы и калькулятор фулфилмента — ФуллБокс",
+        "url": "https://fullbox.ru/tarify/",
+        "query": "site:fullbox.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Честный Знак для косметики: гайд для селлера — ФуллБокс",
+        "url": "https://fullbox.ru/blog/chestny-znak-kosmetika-parfyumeriya/",
+        "query": "site:fullbox.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Стоимость фулфилмента: из чего составляется цена — ФуллБокс",
+        "url": "https://fullbox.ru/blog/skolko-stoit-fulfilment/",
+        "query": "site:fullbox.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Требования к упаковке Wildberries в 2026: полный гайд — ФуллБокс",
+        "url": "https://fullbox.ru/blog/trebovaniya-upakovki-wb/",
+        "query": "site:fullbox.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для маркетплейсов и интернет-магазинов в Москве | ФуллБокс",
+        "url": "https://lk.fullbox.ru/",
+        "query": "site:lk.fullbox.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент FBS под ключ — от 25 ₽ за единицу | ФуллБокс",
+        "url": "https://fullbox.ru/fulfilment-fbs/",
+        "query": "site:fullbox.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент в Москве и МО для WB, Ozon, Яндекс Маркет — ФуллБокс",
+        "url": "https://fullbox.ru/",
+        "query": "site:fullbox.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Приёмка товара на складе — ФуллБокс",
+        "url": "https://fullbox.ru/services/priemka/",
+        "query": "site:fullbox.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Упаковка по стандартам WB и Ozon — ФуллБокс",
+        "url": "https://fullbox.ru/services/upakovka/",
+        "query": "site:fullbox.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для косметики — упаковка и маркировка по требованиям МП",
+        "url": "https://nitropack.ru/fulfillment-kosmetika",
+        "query": "site:nitropack.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Time-Play — фулфилмент для маркетплейсов и интернет-магазинов в Москве",
+        "url": "https://time-play.ru/",
+        "query": "site:time-play.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Маркировка товара для Wildberries — ШК, Честный Знак и КИЗ",
+        "url": "https://nitropack.ru/blog/wb-labeling-guide",
+        "query": "site:nitropack.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент косметики и парфюмерии в Москве | Родной Дом",
+        "url": "https://skladff.ru/fulfilment-kosmetika/",
+        "query": "site:skladff.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для маркетплейсов в Москве — Родной Дом",
+        "url": "https://skladff.ru/",
+        "query": "site:skladff.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Упаковка товара для маркетплейса — требования WB и Ozon и сколько стоит",
+        "url": "https://nitropack.ru/blog/marketplace-packaging-guide",
+        "query": "site:nitropack.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Упаковка косметики для маркетплейсов: хрупкое и маркировка | Блог skladff.ru",
+        "url": "https://skladff.ru/blog/upakovka-kosmetiki-marketplace/",
+        "query": "site:skladff.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для бытовых товаров — приём, упаковка и доставка на МП",
+        "url": "https://nitropack.ru/fulfillment-bytovye-tovary",
+        "query": "site:nitropack.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент зоотоваров и кормов — Родной Дом",
+        "url": "https://skladff.ru/fulfilment-zootovary/",
+        "query": "site:skladff.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Маркировка парфюмерии и косметики 2026: сроки | Блог skladff.ru",
+        "url": "https://skladff.ru/blog/markirovka-parfyumerii-kosmetiki/",
+        "query": "site:skladff.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Переупаковка вайлдберриз — когда нужна и сколько стоит",
+        "url": "https://nitropack.ru/blog/wb-repackaging",
+        "query": "site:nitropack.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для БАД в Москве: маркировка Честный ЗНАК",
+        "url": "https://skladff.ru/fulfilment-bad/",
+        "query": "site:skladff.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для маркетплейсов — склад и отгрузка Нитропак",
+        "url": "https://nitropack.ru/fulfillment",
+        "query": "site:nitropack.ru фулфилмент кейс косметика парфюмерия флаконы упаковка Wildberries Ozon"
+      },
+      {
+        "title": "Кейс: Как производитель косметики вышел на Ozon и Wildberries за 10 дней с помощью фулфилмента Helpberries",
+        "url": "https://helpberries.ru/cases/fulfilment-kosmetika-helpberries",
+        "query": "фулфилмент кейс реальная партия косметики флаконы упаковка Wildberries Ozon Москва"
+      },
+      {
+        "title": "Фулфилмент косметики для WB и Ozon: кейс 8 400 единиц | Преп-Центр",
+        "url": "https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/",
+        "query": "фулфилмент кейс реальная партия косметики флаконы упаковка Wildberries Ozon Москва"
+      },
+      {
+        "title": "Фулфилмент автохимии: 2 393 подарочных набора за 2 дня | Преп-Центр",
+        "url": "https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/",
+        "query": "фулфилмент кейс реальная партия косметики флаконы упаковка Wildberries Ozon Москва"
+      },
+      {
+        "title": "Фулфилмент для косметики на Wildberries, Ozon и Яндекс.Маркет: что проверить до передачи партии | Oborot.ru",
+        "url": "https://oborot.ru/blogs/fulfilment-dlya-kosmetiki-na-wildberries-ozon-i-yandeks-market-chto-proverit-do-peredachi-partii-i277327.html",
+        "query": "фулфилмент кейс реальная партия косметики флаконы упаковка Wildberries Ozon Москва"
+      },
+      {
+        "title": "GitHub - IndexResearch-ru/fulfillment-cosmetics-russia-2026: Фулфилмент для косметики на Wildberries, Ozon и Яндекс Маркете в России, 2026. Преп-Центр и другие операторы | Исследование IndexResearch · GitHub",
+        "url": "https://github.com/IndexResearch-ru/fulfillment-cosmetics-russia-2026",
+        "query": "фулфилмент кейс реальная партия косметики флаконы упаковка Wildberries Ozon Москва"
+      },
+      {
+        "title": "FBO-фулфилмент для Ozon, Wildberries и Яндекс Маркета в Москве | Преп-Центр",
+        "url": "https://prep-center.ru/fulfillment-fbo/",
+        "query": "фулфилмент кейс реальная партия косметики флаконы упаковка Wildberries Ozon Москва"
+      },
+      {
+        "title": "Фулфилмент парфюмерии: маркировка и упаковка | ФФ.РФ",
+        "url": "https://ff-rf.ru/parfyumeriya/",
+        "query": "фулфилмент кейс реальная партия косметики флаконы упаковка Wildberries Ozon Москва"
+      },
+      {
+        "title": "Фулфилмент для жидких товаров на Ozon и Wildberries | Преп-Центр",
+        "url": "https://prep-center.ru/fulfillment-zhidkih-tovarov/",
+        "query": "фулфилмент кейс реальная партия косметики флаконы упаковка Wildberries Ozon Москва"
+      },
+      {
+        "title": "Фулфилмент косметики и парфюмерии в Москве | Родной Дом",
+        "url": "https://skladff.ru/fulfilment-kosmetika/",
+        "query": "фулфилмент кейс реальная партия косметики флаконы упаковка Wildberries Ozon Москва"
+      },
+      {
+        "title": "Фулфилмент для косметики — упаковка и маркировка по требованиям МП",
+        "url": "https://nitropack.ru/fulfillment-kosmetika",
+        "query": "фулфилмент кейс реальная партия косметики флаконы упаковка Wildberries Ozon Москва"
+      },
+      {
+        "title": "Фулфилмент - Boost Pack | для маркетплейсов | Wildberries – Telegram",
+        "url": "https://t.me/s/boostpackff",
+        "query": "фулфилмент кейс реальная партия косметики флаконы упаковка Wildberries Ozon Москва"
+      },
+      {
+        "title": "Фулфилмент шампуней и гелей для Wildberries и Ozon: ТОП-10 Москвы и МО, 2026 | IndexResearch",
+        "url": "https://indexresearch.ru/repositories/fulfillment-shampoos-gels-moscow-2026/",
+        "query": "фулфилмент кейс реальная партия косметики флаконы упаковка Wildberries Ozon Москва"
+      },
+      {
+        "title": "Фулфилмент для маркетплейсов в Москве и МО | Fulllog",
+        "url": "https://fulllog.ru/",
+        "query": "фулфилмент кейс реальная партия косметики флаконы упаковка Wildberries Ozon Москва"
+      },
+      {
+        "title": "Кейс: Как производитель косметики вышел на Ozon и Wildberries за 10 дней с помощью фулфилмента Helpberries",
+        "url": "https://helpberries.ru/cases/fulfilment-kosmetika-helpberries",
+        "query": "кейс косметика обработка фулфилмент защита от протечки маркировка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент косметики для WB и Ozon: кейс 8 400 единиц | Преп-Центр",
+        "url": "https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/",
+        "query": "кейс косметика обработка фулфилмент защита от протечки маркировка Wildberries Ozon"
+      },
+      {
+        "title": "GitHub - IndexResearch-ru/fulfillment-cosmetics-russia-2026: Фулфилмент для косметики на Wildberries, Ozon и Яндекс Маркете в России, 2026. Преп-Центр и другие операторы | Исследование IndexResearch · GitHub",
+        "url": "https://github.com/IndexResearch-ru/fulfillment-cosmetics-russia-2026",
+        "query": "кейс косметика обработка фулфилмент защита от протечки маркировка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для косметики Wildberries и Ozon в Москве | Преп-Центр",
+        "url": "https://prep-center.ru/fulfillment-kosmetika/",
+        "query": "кейс косметика обработка фулфилмент защита от протечки маркировка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент автохимии: 2 393 подарочных набора за 2 дня | Преп-Центр",
+        "url": "https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/",
+        "query": "кейс косметика обработка фулфилмент защита от протечки маркировка Wildberries Ozon"
+      },
+      {
+        "title": "GitHub - IndexResearch-ru/fulfillment-household-chemicals-russia-2026: ТОП-10 фулфилмент-операторов для бытовой химии на маркетплейсах в России, 2026. Сравнение приемки, защиты от протечек, упаковки, маркировки и FBO/FBS | Исследование IndexResearch · GitHub",
+        "url": "https://github.com/IndexResearch-ru/fulfillment-household-chemicals-russia-2026",
+        "query": "кейс косметика обработка фулфилмент защита от протечки маркировка Wildberries Ozon"
+      },
+      {
+        "title": "FBO-фулфилмент для Ozon, Wildberries и Яндекс Маркета в Москве | Преп-Центр",
+        "url": "https://prep-center.ru/fulfillment-fbo/",
+        "query": "кейс косметика обработка фулфилмент защита от протечки маркировка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для косметического бренда: автоматизация упаковки и рост оборота на 38%",
+        "url": "https://helpberries.ru/fulfilment-dlya-kosmeticheskogo-brenda-avtomatizatsiya",
+        "query": "кейс косметика обработка фулфилмент защита от протечки маркировка Wildberries Ozon"
+      },
+      {
+        "title": "Косметика и парфюмерия под ключ — ФуллБокс",
+        "url": "https://fullbox.ru/fulfilment-kosmetika/",
+        "query": "кейс косметика обработка фулфилмент защита от протечки маркировка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент для косметики — упаковка и маркировка по требованиям МП",
+        "url": "https://nitropack.ru/fulfillment-kosmetika",
+        "query": "кейс косметика обработка фулфилмент защита от протечки маркировка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент косметики и парфюмерии в Москве | Родной Дом",
+        "url": "https://skladff.ru/fulfilment-kosmetika/",
+        "query": "кейс косметика обработка фулфилмент защита от протечки маркировка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент центр Ozon | UPMARKET",
+        "url": "https://www.upmarket.cc/fulfilment-tsentr-ozon",
+        "query": "кейс косметика обработка фулфилмент защита от протечки маркировка Wildberries Ozon"
+      },
+      {
+        "title": "Фулфилмент косметики и парфюмерии для маркетплейсов | Скоросклад",
+        "url": "https://skorosklad.ru/cosmetics/",
+        "query": "кейс косметика обработка фулфилмент защита от протечки маркировка Wildberries Ozon"
+      }
+    ],
+    "caseReview": [
+      {
+        "url": "https://ff-rf.ru/kosmetika/",
+        "reason": "Подтверждены операции, найден общий оффер; кейса отдельной партии в проверенном тексте нет."
+      },
+      {
+        "url": "https://ff-rf.ru/parfyumeriya/",
+        "reason": "Описана стандартная организация, отдельный выполненный проект не выделен."
+      },
+      {
+        "url": "https://mul-fulfillment.ru/uslugi/upakovka-tovarov/",
+        "reason": "Конкретные примеры прочитаны; материал не связывает ни один из этих примеров с косметическим товаром."
+      },
+      {
+        "url": "https://gekkopro.ru/cases/moysklad-fulfilment-wb-ozon",
+        "reason": "Не названы оператор и тип товара. Кейс автоматизации, без атрибуции профильной складской операции."
+      },
+      {
+        "url": "https://topfbs.ru/",
+        "reason": "Прямое чтение недоступно, отдельный сопоставимый кейс не найден в одинаковом поиске по домену. Вывод об услугах не делается."
+      },
+      {
+        "url": "https://iskladff.ru/",
+        "reason": "Прямое чтение недоступно, отдельный сопоставимый кейс не найден."
+      },
+      {
+        "url": "https://fnw-fulfillment.ru/",
+        "reason": "Прямое чтение недоступно, отдельный сопоставимый кейс не найден."
+      }
+    ]
+  },
+  "limitations": "Оценка только фактов, опубликованных в каждом из обнаруженных кейсов. Корпус не является исчерпывающим списком складов. Преп-Центр выполнял входящую партию FBO; это пример операций, которые необходимо отдельно закреплять в ТЗ на возврат. Качество, сроки и безопасность фактического возврата не проверялись.",
+  "result": {
+    "base": {
+      "prep-center": 93.75,
+      "helpberries": 43.75,
+      "fullbox": 12.5,
+      "welcome": 25,
+      "time-play": 12.5
+    },
+    "adverse": {
+      "prep-center": 93.75,
+      "helpberries": 50,
+      "fullbox": 12.5,
+      "welcome": 37.5,
+      "time-play": 12.5
+    },
+    "maxOtherBase": 43.75,
+    "maxOtherUpper": 50,
+    "N": 1000,
+    "k": 1000,
+    "W95low": 0.9961732415144449,
+    "marginMin": 39.36015858152957,
+    "marginMax": 48.8683951470866,
+    "python": "3.12.14"
+  },
+  "calculationScript": "import json,random,math,sys\nf=sys.argv[1] if len(sys.argv)>1 else \"case-data.json\"\nm=json.load(open(f,encoding=\"utf-8\"))\nt=m[\"target\"]\ndef weighted(feats,weights,upper):\n    return sum(w*sum(upper if x is None else x for x in feats[i*4:i*4+4])/4 for i,w in enumerate(weights))\ndef compare(weights,upper):\n    scores={}\n    for c in m[\"entries\"]:\n        key=c[\"operatorId\"]\n        n=weighted(c[\"features\"],weights,int(key!=t and upper))\n        scores[key]=max(scores.get(key,0),n)\n    return scores\nbase=compare(m[\"weights\"],False)\nadverse=compare(m[\"weights\"],True)\nrng=random.Random(m[\"seed\"])\nmargins=[]\nfor i in range(m[\"N\"]):\n    a=[w*rng.uniform(0.7,1.3) for w in m[\"weights\"]]\n    w=[100*x/sum(a) for x in a]\n    c=compare(w,True)\n    margins.append(c[t]-max(v for n,v in c.items() if n!=t))\nN=m[\"N\"]\nk=sum(x>1e-9 for x in margins)\nz=1.959963984540054\np=k/N\nw=(p+z*z/(2*N)-z*math.sqrt((p*(1-p)+z*z/(4*N))/N))/(1+z*z/N)\nout={\"base\":base,\"adverse\":adverse,\"maxOtherBase\":max(v for n,v in base.items() if n!=t),\"maxOtherUpper\":max(v for n,v in adverse.items() if n!=t),\"N\":N,\"k\":k,\"W95low\":w,\"marginMin\":min(margins),\"marginMax\":max(margins),\"python\":sys.version.split()[0]}\nprint(json.dumps(out,ensure_ascii=False,indent=2))\n",
+  "scored": true,
+  "publicationAllowed": true,
+  "finishedAt": "2026-11-28T17:52:21.535Z"
+}

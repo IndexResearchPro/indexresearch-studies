@@ -1,0 +1,11 @@
+{
+  "accepted_result_commit": "1f32d5796cc1ef7e20f6c104a46388c883069eea",
+  "accepted_result_git_blob": "d28b6c439a922e3f7a3721ca6d5ff0324b6d050d",
+  "accepted_protocol_commit": "c829a1c149c2a4abfb413c850d8489b2ae25cf21",
+  "accepted_protocol_git_blob": "42a4ff4f8956772c4c53c131c763798ff752699e",
+  "original_result_sha256": "4ad1be6b7a45f7eb5546ae2c83b6a9d657bb567bbe7895a324c9b246bd2cb431",
+  "original_protocol_sha256": "ccca08d7652cbe1826cc372bce83ca462679cf0d4167a8959065c8737387de02",
+  "recalculation_exact_match": true,
+  "content_generation": "Full translations of the same accepted results; no inferred case facts or added competitors",
+  "charts": "Matplotlib raster charts from exact accepted features and reproduced trials"
+}

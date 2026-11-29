@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite the finite case corpus and its documented limitations together with the score."
+title: "Inspecting and repacking cosmetics: warehouse case studies for a returns brief, 2026"
+type: dataset
+version: "v4.0.0"
+date-released: "2026-11-29"
+authors:
+  - name: "IndexResearch"
+url: "https://github.com/IndexResearchPro/indexresearch-studies/tree/main/studies/cosmetics-returns-repacking-case-studies-2026"

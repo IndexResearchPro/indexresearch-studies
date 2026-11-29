@@ -1,0 +1,17 @@
+id,group_id,weight_percent,feature_ru,feature_en,feature_zh_CN
+A1,A,6.25,Назван вид жидкой косметики или парфюмерии в кейсе,Identifies a liquid cosmetic or perfume type in the case,说明案例中液体化妆品或香水的种类
+A2,A,6.25,"Указан размер, объем или конструкция тары конкретной партии","States the size, capacity or construction of a particular container",给出具体批次容器的尺寸、容量或结构
+A3,A,6.25,Указано число обработанных единиц или единиц партии,States units processed or units in the shipment,给出已处理商品数或批次数量
+A4,A,6.25,Названы площадка и модель отгрузки либо конкретный маршрут,Identifies the marketplace and shipping model or physical route,注明平台及发货模式或具体交接路线
+B1,B,6.25,Описан физический осмотр тары или внешней упаковки,Describes a physical inspection of the container or outer packaging,描述对容器或外包装的实物检查
+B2,B,6.25,"Отдельно проверены крышка, пломба, помпа или дозатор","Separately checks the cap, seal, pump or dispenser",单独检查瓶盖、封条、泵头或分配器
+B3,B,6.25,Проверены протечки или нарушение герметичности,Checks leaks or compromised sealing,检查渗漏或密封受损情况
+B4,B,6.25,Описано решение по сомнительным или поврежденным изделиям,Explains the treatment of questionable or damaged units,说明疑似问题或受损商品的处理决定
+C1,C,6.25,Назван примененный материал или тип защиты,Names the protective material or packaging actually used,注明实际使用的防护材料或包装类型
+C2,C,6.25,Описаны способ применения и защитная функция,Explains how protection was applied and its function,描述防护的使用方式及其功能
+C3,C,6.25,Указано положение читаемого кода относительно защитного слоя,Locates the readable code relative to the protective layer,说明可读码相对于防护层的位置
+C4,C,6.25,После упаковки проверен код либо его соответствие товару,Checks the code or product match after packaging,包装完成后检查代码或商品对应关系
+D1,D,6.25,"Описан раздельный учет SKU, артикула, варианта или партии","Separately tracks SKU, variant, article or shipment",分别记录SKU、变体、货号或批次
+D2,D,6.25,Приведен конкретный дефект или результат проверки партии,Reports a specific defect or shipment inspection result,给出该批次的具体缺陷或检查结果
+D3,D,6.25,"Есть подписанное фото партии, акт либо таблица дефектов","Shows an attributed shipment image, report or defect table",提供明确归属的批次照片、记录或缺陷表
+D4,D,6.25,Указаны срок выполнения либо подтвержденный объем передачи,States completion time or verified handover quantity,给出完成时间或确认的交接数量

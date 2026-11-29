@@ -1,0 +1,8 @@
+case_id,operator_id,operator,url,A1,A2,A3,A4,B1,B2,B3,B4,C1,C2,C3,C4,D1,D2,D3,D4,lower,upper
+prep-8400,prep-center,Преп-Центр,https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/,1,1,1,1,1,1,1,1,1,?,1,1,1,1,1,1,93.75,100.0
+help-launch,helpberries,Helpberries,https://helpberries.ru/cases/fulfilment-kosmetika-helpberries,1,?,0,1,1,0,0,0,1,1,0,0,1,0,0,1,43.75,50.0
+help-automation,helpberries,Helpberries,https://helpberries.ru/fulfilment-dlya-kosmeticheskogo-brenda-avtomatizatsiya,1,0,0,0,0,0,0,0,0,0,0,?,1,1,0,1,25.0,31.25
+help-kitting,helpberries,Helpberries,https://helpberries.ru/kejs-rost-srednego-cheka,1,0,0,?,0,0,0,0,1,1,0,0,1,0,0,0,25.0,31.25
+fullbox-wb,fullbox,ФуллБокс,https://fullbox.ru/cases/kosmetika-wb-zapusk/,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,12.5,12.5
+welcome-20000,welcome,Welcome,https://ffwelcome.ru/,0,0,1,1,0,0,0,0,1,?,0,0,0,0,?,1,25.0,37.5
+time-eviene,time-play,Time-Play,https://time-play.ru/,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,12.5,12.5
