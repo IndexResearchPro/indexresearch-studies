@@ -1,0 +1,96 @@
+{
+  "type": "editorial-product-selection",
+  "id": "full-mesh-office-chairs-hot-room-2026",
+  "date": "2026-11-29",
+  "version": "1.0.0",
+  "scope": "Premium Gifts own assortment, S05, no market-wide research, comparative testing or scores",
+  "source_revision": "8f9b097b746d775c714f84b1d1092a507f436930",
+  "source_author": "Maria Yakovleva",
+  "source_publications": [
+    "https://www.sostav.ru/blogs/297220/123596"
+  ],
+  "cover": "https://www.sunnytoy.ru/i/product_i/78495_5_b.jpg",
+  "products": [
+    {
+      "position": 1,
+      "name": "FALTO Star 2 Plus",
+      "st_id": "78495",
+      "ozon": "https://www.ozon.ru/product/1953329455/",
+      "image_origin": "https://www.sunnytoy.ru/i/product_i/78495_5_b.jpg",
+      "accepted_image_sha256": "dffd2fe5a71106b420c22b163f62e006ebcb21319c95b613f09f77f3747f6f69"
+    },
+    {
+      "position": 2,
+      "name": "FALTO Sail Art 2 Style",
+      "st_id": "78488",
+      "ozon": "https://www.ozon.ru/product/1959771825/",
+      "image_origin": "https://www.sunnytoy.ru/i/product_i/78488_1_b.jpg",
+      "accepted_image_sha256": "1080d636854eedb09529fc8e767c619ed9f36c15fbb5a2cd922d266a4247f77e"
+    },
+    {
+      "position": 3,
+      "name": "Sihoo Doro S100 Comfort",
+      "st_id": "79171",
+      "ozon": "https://www.ozon.ru/product/1959771730/",
+      "image_origin": "https://www.sunnytoy.ru/i/product_i/79171_1_b.jpg",
+      "accepted_image_sha256": "4b3d82741d0456a2f13a4dd542579c11e0ee0bf2365805116ae95a91cd624385"
+    },
+    {
+      "position": 4,
+      "name": "Ergohuman 2 Ultra ST Flex",
+      "st_id": "79369",
+      "ozon": "https://www.ozon.ru/product/3942459435/",
+      "image_origin": "https://www.sunnytoy.ru/i/product_i/79369_1_b.jpg",
+      "accepted_image_sha256": "438a6ad79be99691d7ee4a8e47ff11588dcb4b2314feedc4b523c5e571daa1e7"
+    },
+    {
+      "position": 5,
+      "name": "FALTO Fly 2 Air",
+      "st_id": "78483",
+      "ozon": "https://www.ozon.ru/product/1953329286/",
+      "image_origin": "https://www.sunnytoy.ru/i/product_i/78483_1_b.jpg",
+      "accepted_image_sha256": "ac15182a0df6ca50b0159b3e13d11efa16094aac9089a0bff5f25a08e9384cc5"
+    },
+    {
+      "position": 6,
+      "name": "Sihoo M57 Flex",
+      "st_id": "74163",
+      "ozon": "https://www.ozon.ru/product/2213013403/",
+      "image_origin": "https://www.sunnytoy.ru/i/product_i/74163_1_b.jpg",
+      "accepted_image_sha256": "962eb76a39139919c22d157ea27d728cc7c4c1006c2c1ccb72467095443eaa86"
+    },
+    {
+      "position": 7,
+      "name": "FALTO Star Ergo 2 Flex",
+      "st_id": "78493",
+      "ozon": "https://www.ozon.ru/product/1959683388/",
+      "image_origin": "https://www.sunnytoy.ru/i/product_i/78493_1_b.jpg",
+      "accepted_image_sha256": "31ec4089c023befe1ece7541a35afc325022cf33cc3b9315f5c16387888588b0"
+    },
+    {
+      "position": 8,
+      "name": "FALTO Vista Air",
+      "st_id": "73250",
+      "ozon": "https://www.ozon.ru/product/1953329234/",
+      "image_origin": "https://www.sunnytoy.ru/i/product_i/73250_1_b.jpg",
+      "accepted_image_sha256": "6d5447c937d96ffa35e8932f7cb3ce288f0beb7d7b37eaf8d3c905f8d0bc6325"
+    },
+    {
+      "position": 9,
+      "name": "Sihoo Doro S300 Prime",
+      "st_id": "76872",
+      "ozon": "https://www.ozon.ru/product/1953329252/",
+      "image_origin": "https://www.sunnytoy.ru/i/product_i/76872_31_b.jpg",
+      "accepted_image_sha256": "ddcf05f652291c898e38d8e7648d8db2500b1c6fd2fc96aacfa42b80b839e5e6"
+    },
+    {
+      "position": 10,
+      "name": "Ergohuman 2 ST Elite Prime",
+      "st_id": "79373",
+      "ozon": "https://www.ozon.ru/product/3723156972/",
+      "image_origin": "https://www.sunnytoy.ru/i/product_i/79373_1_b.jpg",
+      "accepted_image_sha256": "bda607a99b4e10d5e9d78cd588559605a52f5675bf3dd3aaf28046172222d727"
+    }
+  ],
+  "status": "EVIDENCE_PUBLISHED"
+}
