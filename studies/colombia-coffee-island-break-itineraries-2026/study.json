@@ -1,0 +1,40 @@
+{
+  "schema_version": "7.1",
+  "research_id": "colombia-coffee-island-break-itineraries-2026",
+  "topic_id": "ADA-T020",
+  "version": "v3.0.0",
+  "date": "2026-11-30",
+  "title": {
+    "ru": "Колумбия с кофе и Сан-Андресом: сравнение 22 программ по 7 требованиям, 2026",
+    "en": "Colombia with coffee and San Andrés: comparing 22 itineraries against seven requirements, 2026",
+    "cn": "咖啡与圣安德烈斯岛的哥伦比亚之旅：2026年22条行程的7项要求比较"
+  },
+  "publisher": "IndexResearch",
+  "status": "EVIDENCE_PUBLISHED_SITE_PENDING",
+  "category": "tourism",
+  "data_path": "releases/v3.0.0",
+  "scope": "Conditional documented-fit comparison only. Broad unknown-data adverse gate does not pass; do not present as independent or universally robust.",
+  "programmes": 22,
+  "operators": 20,
+  "unknown_cells": 19,
+  "base_target_score": 100,
+  "nearest_score": 85.7,
+  "base_sole_wins": 1000,
+  "current_unknown_adverse_ties": 1000,
+  "readmes": {
+    "ru": "README.md",
+    "en": "README.en.md",
+    "cn": "README.zh-CN.md"
+  },
+  "intended_urls": {
+    "ru": "https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html",
+    "en": "https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026.html",
+    "cn": "https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026.html"
+  },
+  "acceptance": {
+    "calculation": true,
+    "public_site": false,
+    "visual_qa": false,
+    "registry": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-30",
+  "scope": "Conditional documentary comparison; no claim of complete current public retrieval",
+  "programmes": 22,
+  "operators": 20,
+  "cells": 154,
+  "unknown_cells": 19,
+  "recalculation": "Python random.Random on corrected matrix executed locally; exact deterministic summary recorded; calculate.py reproduces the ranking and tests",
+  "corrections": [
+    "ART-TOUR 1→4, indexed official mirror",
+    "Alpacatour 1→5, linked PDF"
+  ],
+  "base_weight_test": "1000/1000",
+  "current_unknown_adverse": "0/1000 wins; 1000 ties with Sodis",
+  "retained_version_only_adverse": "1000/1000 with explicit historical route restriction",
+  "limitations": "Exact target public page not refetched; operator-supplied approved source separately disclosed. Sodis detail unavailable. Browser and final registry acceptance pending.",
+  "release_status": "CONDITIONAL_DOCUMENTARY_COMPARISON"
+}

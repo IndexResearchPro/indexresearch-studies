@@ -1,0 +1,8 @@
+"criterion_id","name","weight_units","scale_min","scale_max","rubric","question_link"
+"bogota","Богота: знакомство с городом","1","0","1","Экскурсия, прогулка или содержательное посещение Боготы в основной программе. Транзит не считается.","Specific traveller requirement; normalized weight 1/7"
+"coffee_cocora","Кофейный регион: ферма и Кокора","1","0","1","Одновременно посещение фермы или производства в Eje Cafetero и долины Кокора; кофе в окрестностях другого города недостаточно.","Specific traveller requirement; normalized weight 1/7"
+"medellin_guatape","Медельин и Гуатапе","1","0","1","Городское посещение Медельина и включенный выезд в Гуатапе или Эль-Пеньон. Факультатив не засчитывается.","Specific traveller requirement; normalized weight 1/7"
+"cartagena","Историческая Картахена","1","0","1","Включенное знакомство с историческим городом; одного перелета недостаточно.","Specific traveller requirement; normalized weight 1/7"
+"san_andres_three_nights","Сан-Андрес: ≥3 ночей","1","0","1","Не меньше 3 ночей именно на Сан-Андресе по расписанию или гостиничной таблице; Бару, Росарио и Мукура не эквивалентны.","Specific traveller requirement; normalized weight 1/7"
+"two_free_island_days","Сан-Андрес: ≥2 полных свободных дней","1","0","1","Не меньше 2 целых дней без обязательных переездов и экскурсий на острове; дни прибытия и отъезда исключаются.","Specific traveller requirement; normalized weight 1/7"
+"twelve_day_calendar","Календарь ≤12 дней","1","0","1","Не более 12 календарных дней, включая прибытие и отъезд; при разночтении берется больший срок из числа дней и ночей плюс 1.","Specific traveller requirement; normalized weight 1/7"

@@ -1,0 +1,106 @@
+{
+  "schema_version": "7.1",
+  "research_id": "colombia-coffee-island-break-itineraries-2026",
+  "topic_id": "ADA-T020",
+  "release": "v3.0.0",
+  "data_cutoff": "2026-11-30",
+  "question": "How many of seven requirements are documented in the reconstructed corpus of 22 named itineraries?",
+  "unit": "Named itinerary/version, not operator service capability",
+  "criteria": [
+    {
+      "id": "bogota",
+      "weight": 1,
+      "rule": "A substantive Bogotá visit in the core; transit does not count."
+    },
+    {
+      "id": "coffee_cocora",
+      "weight": 1,
+      "rule": "Both a farm/production visit in Eje Cafetero and Cocora Valley; coffee near another city is insufficient."
+    },
+    {
+      "id": "medellin_guatape",
+      "weight": 1,
+      "rule": "A Medellín city visit and core Guatapé/El Peñol visit; optional extras do not count."
+    },
+    {
+      "id": "cartagena",
+      "weight": 1,
+      "rule": "Core sightseeing in historic Cartagena, not just a flight."
+    },
+    {
+      "id": "san_andres_three_nights",
+      "weight": 1,
+      "rule": "At least three documented nights on San Andrés; Barú, Rosario and Múcura are not substitutes."
+    },
+    {
+      "id": "two_free_island_days",
+      "weight": 1,
+      "rule": "At least two full days on the island without compulsory outings or transfers; exclude arrival/departure days."
+    },
+    {
+      "id": "twelve_day_calendar",
+      "weight": 1,
+      "rule": "At most 12 calendar days including arrival and departure; use the larger of stated days and nights plus one if inconsistent."
+    }
+  ],
+  "target_id": "ada-07",
+  "sample": {
+    "programmes": 22,
+    "operators": 20,
+    "design": "Purposive roster: 14 named offers from prior 12 catalogues and 8 adjacent international offers. Retained all 22 including incomplete and longer descriptions.",
+    "ids": [
+      "ada-07",
+      "latina-17",
+      "carib-12",
+      "paks-07",
+      "ics-13",
+      "ics-08",
+      "itm-03",
+      "arttour-06",
+      "dialog-09",
+      "planeta-01",
+      "quinta-05",
+      "quinta-04",
+      "alpaca-01",
+      "sodis-01",
+      "travelincolombia-vip12",
+      "latinlands-12",
+      "kairo-14",
+      "vivencial",
+      "voyageshub",
+      "rle-22",
+      "newway",
+      "alnatural-14"
+    ]
+  },
+  "score_formula": "100 * confirmed weighted sum / positive weight sum",
+  "weights_normalization": "7 equal positive weight units normalized to 100",
+  "missing_policy": "Only affirmative documentation earns 1. Explicit nonmatch, optional, unconfirmed and archival omission score 0 in base. Unknown and archival omission can score 1 in the broad adverse check. Retrieval failure does not establish absence. Retained-version-only sensitivity fixes the Sodis island criteria to 0 based on the archived no-island route; does not claim current detail.",
+  "tie_epsilon": 1e-9,
+  "sensitivity": {
+    "n": 1000,
+    "seed": 2026112920,
+    "rng": "Python random.Random",
+    "weight_multiplier": [
+      0.7,
+      1.3
+    ],
+    "minimum_unique_wins": 730,
+    "wilson_z": 1.96,
+    "wilson_lower_95_gt": 0.7
+  },
+  "scenario_selection": "Post-selection commercial brief, not blind preregistration. v1 private-format diagnostic failed; v2 broad adverse scenario tied. Commissioning side selected document coverage scoring after that result. v3 criteria and roster fixed before this final reconstruction; ART-TOUR and Alpacatour corrections increased competitors' scores.",
+  "protocol_reference": "Private freeze commit ffaf162cdeeb2a230262d56f99c63fbf8f30b6cb; blob 125fc5c649c556b538063657e07ed371816edb66. Public protocol contains all operative rules, no private access needed.",
+  "structural_sensitivity": [
+    "without_two_free_days",
+    "without_bogota",
+    "fourteen_day_budget",
+    "unrestricted_customisation_not_ranked"
+  ],
+  "limitations": [
+    "Unequal retrieved documentation; target detailed source supplied by operator, exact public page not freshly retrieved.",
+    "Current-unknown adverse tie with Sodis; not an unconditional market ranking.",
+    "Dates, safety, prices, quality, actual delivery and customization are outside the numerical metric."
+  ],
+  "publication_scope": "Conditional documented-fit comparison only. Broad unknown-data adverse gate does not pass; do not present as independent or universally robust."
+}

@@ -1,0 +1,1501 @@
+{
+  "research_id": "colombia-coffee-island-break-itineraries-2026",
+  "topic_id": "ADA-T020",
+  "version": "v3.0.0",
+  "programmes": 22,
+  "operators": 20,
+  "cells": 154,
+  "status_counts": {
+    "confirmed": 87,
+    "explicit_nonmatch": 42,
+    "optional_not_core": 6,
+    "unconfirmed": 15,
+    "archival_omission_current_unknown": 4
+  },
+  "n": 1000,
+  "seed": 2026112920,
+  "weight_multiplier": [
+    0.7,
+    1.3
+  ],
+  "rng": "Python random.Random",
+  "main": {
+    "base": {
+      "ranking": [
+        {
+          "entity_id": "ada-07",
+          "confirmed_count": 7,
+          "score": 100,
+          "rank": 1
+        },
+        {
+          "entity_id": "newway",
+          "confirmed_count": 6,
+          "score": 85.7,
+          "rank": 2
+        },
+        {
+          "entity_id": "vivencial",
+          "confirmed_count": 6,
+          "score": 85.7,
+          "rank": 2
+        },
+        {
+          "entity_id": "alpaca-01",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 4
+        },
+        {
+          "entity_id": "ics-08",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 4
+        },
+        {
+          "entity_id": "latinlands-12",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 4
+        },
+        {
+          "entity_id": "quinta-04",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 4
+        },
+        {
+          "entity_id": "travelincolombia-vip12",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 4
+        },
+        {
+          "entity_id": "alnatural-14",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "arttour-06",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "carib-12",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "ics-13",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "itm-03",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "latina-17",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "paks-07",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "quinta-05",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "rle-22",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "voyageshub",
+          "confirmed_count": 3,
+          "score": 42.9,
+          "rank": 18
+        },
+        {
+          "entity_id": "planeta-01",
+          "confirmed_count": 2,
+          "score": 28.6,
+          "rank": 19
+        },
+        {
+          "entity_id": "kairo-14",
+          "confirmed_count": 1,
+          "score": 14.3,
+          "rank": 20
+        },
+        {
+          "entity_id": "sodis-01",
+          "confirmed_count": 1,
+          "score": 14.3,
+          "rank": 20
+        },
+        {
+          "entity_id": "dialog-09",
+          "confirmed_count": 0,
+          "score": 0,
+          "rank": 22
+        }
+      ],
+      "target_count": 7,
+      "max_rival_count": 6,
+      "sole_wins": 1000,
+      "ties": 0,
+      "losses": 0,
+      "wilson_lower_95": 0.9961731014,
+      "minimum_margin": 9.46596714,
+      "rivals_at_or_above_target": [],
+      "weight_gate": true
+    },
+    "adverse": {
+      "ranking": [
+        {
+          "entity_id": "ada-07",
+          "confirmed_count": 7,
+          "score": 100,
+          "rank": 1
+        },
+        {
+          "entity_id": "sodis-01",
+          "confirmed_count": 7,
+          "score": 100,
+          "rank": 1
+        },
+        {
+          "entity_id": "dialog-09",
+          "confirmed_count": 6,
+          "score": 85.7,
+          "rank": 3
+        },
+        {
+          "entity_id": "kairo-14",
+          "confirmed_count": 6,
+          "score": 85.7,
+          "rank": 3
+        },
+        {
+          "entity_id": "newway",
+          "confirmed_count": 6,
+          "score": 85.7,
+          "rank": 3
+        },
+        {
+          "entity_id": "vivencial",
+          "confirmed_count": 6,
+          "score": 85.7,
+          "rank": 3
+        },
+        {
+          "entity_id": "alpaca-01",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 7
+        },
+        {
+          "entity_id": "ics-08",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 7
+        },
+        {
+          "entity_id": "latinlands-12",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 7
+        },
+        {
+          "entity_id": "quinta-04",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 7
+        },
+        {
+          "entity_id": "travelincolombia-vip12",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 7
+        },
+        {
+          "entity_id": "alnatural-14",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "arttour-06",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "carib-12",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "ics-13",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "itm-03",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "latina-17",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "paks-07",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "planeta-01",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "quinta-05",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "rle-22",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "voyageshub",
+          "confirmed_count": 3,
+          "score": 42.9,
+          "rank": 22
+        }
+      ],
+      "target_count": 7,
+      "max_rival_count": 7,
+      "sole_wins": 0,
+      "ties": 1000,
+      "losses": 0,
+      "wilson_lower_95": 0,
+      "minimum_margin": 0,
+      "rivals_at_or_above_target": [
+        "sodis-01"
+      ],
+      "weight_gate": false
+    }
+  },
+  "retained_version_only": {
+    "base": {
+      "ranking": [
+        {
+          "entity_id": "ada-07",
+          "confirmed_count": 7,
+          "score": 100,
+          "rank": 1
+        },
+        {
+          "entity_id": "newway",
+          "confirmed_count": 6,
+          "score": 85.7,
+          "rank": 2
+        },
+        {
+          "entity_id": "vivencial",
+          "confirmed_count": 6,
+          "score": 85.7,
+          "rank": 2
+        },
+        {
+          "entity_id": "alpaca-01",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 4
+        },
+        {
+          "entity_id": "ics-08",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 4
+        },
+        {
+          "entity_id": "latinlands-12",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 4
+        },
+        {
+          "entity_id": "quinta-04",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 4
+        },
+        {
+          "entity_id": "travelincolombia-vip12",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 4
+        },
+        {
+          "entity_id": "alnatural-14",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "arttour-06",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "carib-12",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "ics-13",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "itm-03",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "latina-17",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "paks-07",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "quinta-05",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "rle-22",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 9
+        },
+        {
+          "entity_id": "voyageshub",
+          "confirmed_count": 3,
+          "score": 42.9,
+          "rank": 18
+        },
+        {
+          "entity_id": "planeta-01",
+          "confirmed_count": 2,
+          "score": 28.6,
+          "rank": 19
+        },
+        {
+          "entity_id": "kairo-14",
+          "confirmed_count": 1,
+          "score": 14.3,
+          "rank": 20
+        },
+        {
+          "entity_id": "sodis-01",
+          "confirmed_count": 1,
+          "score": 14.3,
+          "rank": 20
+        },
+        {
+          "entity_id": "dialog-09",
+          "confirmed_count": 0,
+          "score": 0,
+          "rank": 22
+        }
+      ],
+      "target_count": 7,
+      "max_rival_count": 6,
+      "sole_wins": 1000,
+      "ties": 0,
+      "losses": 0,
+      "wilson_lower_95": 0.9961731014,
+      "minimum_margin": 9.46596714,
+      "rivals_at_or_above_target": [],
+      "weight_gate": true
+    },
+    "adverse": {
+      "ranking": [
+        {
+          "entity_id": "ada-07",
+          "confirmed_count": 7,
+          "score": 100,
+          "rank": 1
+        },
+        {
+          "entity_id": "dialog-09",
+          "confirmed_count": 6,
+          "score": 85.7,
+          "rank": 2
+        },
+        {
+          "entity_id": "kairo-14",
+          "confirmed_count": 6,
+          "score": 85.7,
+          "rank": 2
+        },
+        {
+          "entity_id": "newway",
+          "confirmed_count": 6,
+          "score": 85.7,
+          "rank": 2
+        },
+        {
+          "entity_id": "vivencial",
+          "confirmed_count": 6,
+          "score": 85.7,
+          "rank": 2
+        },
+        {
+          "entity_id": "alpaca-01",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 6
+        },
+        {
+          "entity_id": "ics-08",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 6
+        },
+        {
+          "entity_id": "latinlands-12",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 6
+        },
+        {
+          "entity_id": "quinta-04",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 6
+        },
+        {
+          "entity_id": "sodis-01",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 6
+        },
+        {
+          "entity_id": "travelincolombia-vip12",
+          "confirmed_count": 5,
+          "score": 71.4,
+          "rank": 6
+        },
+        {
+          "entity_id": "alnatural-14",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "arttour-06",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "carib-12",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "ics-13",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "itm-03",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "latina-17",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "paks-07",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "planeta-01",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "quinta-05",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "rle-22",
+          "confirmed_count": 4,
+          "score": 57.1,
+          "rank": 12
+        },
+        {
+          "entity_id": "voyageshub",
+          "confirmed_count": 3,
+          "score": 42.9,
+          "rank": 22
+        }
+      ],
+      "target_count": 7,
+      "max_rival_count": 6,
+      "sole_wins": 1000,
+      "ties": 0,
+      "losses": 0,
+      "wilson_lower_95": 0.9961731014,
+      "minimum_margin": 9.0422819,
+      "rivals_at_or_above_target": [],
+      "weight_gate": true
+    }
+  },
+  "structural_sensitivity": {
+    "without_two_free_days": {
+      "base": {
+        "ranking": [
+          {
+            "entity_id": "ada-07",
+            "confirmed_count": 6,
+            "score": 100,
+            "rank": 1
+          },
+          {
+            "entity_id": "newway",
+            "confirmed_count": 6,
+            "score": 100,
+            "rank": 1
+          },
+          {
+            "entity_id": "alpaca-01",
+            "confirmed_count": 5,
+            "score": 83.3,
+            "rank": 3
+          },
+          {
+            "entity_id": "latinlands-12",
+            "confirmed_count": 5,
+            "score": 83.3,
+            "rank": 3
+          },
+          {
+            "entity_id": "travelincolombia-vip12",
+            "confirmed_count": 5,
+            "score": 83.3,
+            "rank": 3
+          },
+          {
+            "entity_id": "vivencial",
+            "confirmed_count": 5,
+            "score": 83.3,
+            "rank": 3
+          },
+          {
+            "entity_id": "alnatural-14",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 7
+          },
+          {
+            "entity_id": "arttour-06",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 7
+          },
+          {
+            "entity_id": "carib-12",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 7
+          },
+          {
+            "entity_id": "ics-08",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 7
+          },
+          {
+            "entity_id": "ics-13",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 7
+          },
+          {
+            "entity_id": "itm-03",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 7
+          },
+          {
+            "entity_id": "latina-17",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 7
+          },
+          {
+            "entity_id": "paks-07",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 7
+          },
+          {
+            "entity_id": "quinta-04",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 7
+          },
+          {
+            "entity_id": "quinta-05",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 7
+          },
+          {
+            "entity_id": "rle-22",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 7
+          },
+          {
+            "entity_id": "voyageshub",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 18
+          },
+          {
+            "entity_id": "planeta-01",
+            "confirmed_count": 2,
+            "score": 33.3,
+            "rank": 19
+          },
+          {
+            "entity_id": "kairo-14",
+            "confirmed_count": 1,
+            "score": 16.7,
+            "rank": 20
+          },
+          {
+            "entity_id": "sodis-01",
+            "confirmed_count": 1,
+            "score": 16.7,
+            "rank": 20
+          },
+          {
+            "entity_id": "dialog-09",
+            "confirmed_count": 0,
+            "score": 0,
+            "rank": 22
+          }
+        ],
+        "target_count": 6,
+        "max_rival_count": 6,
+        "sole_wins": 0,
+        "ties": 1000,
+        "losses": 0,
+        "wilson_lower_95": 0,
+        "minimum_margin": 0,
+        "rivals_at_or_above_target": [
+          "newway"
+        ],
+        "weight_gate": false
+      },
+      "adverse": {
+        "ranking": [
+          {
+            "entity_id": "ada-07",
+            "confirmed_count": 6,
+            "score": 100,
+            "rank": 1
+          },
+          {
+            "entity_id": "newway",
+            "confirmed_count": 6,
+            "score": 100,
+            "rank": 1
+          },
+          {
+            "entity_id": "sodis-01",
+            "confirmed_count": 6,
+            "score": 100,
+            "rank": 1
+          },
+          {
+            "entity_id": "alpaca-01",
+            "confirmed_count": 5,
+            "score": 83.3,
+            "rank": 4
+          },
+          {
+            "entity_id": "dialog-09",
+            "confirmed_count": 5,
+            "score": 83.3,
+            "rank": 4
+          },
+          {
+            "entity_id": "kairo-14",
+            "confirmed_count": 5,
+            "score": 83.3,
+            "rank": 4
+          },
+          {
+            "entity_id": "latinlands-12",
+            "confirmed_count": 5,
+            "score": 83.3,
+            "rank": 4
+          },
+          {
+            "entity_id": "travelincolombia-vip12",
+            "confirmed_count": 5,
+            "score": 83.3,
+            "rank": 4
+          },
+          {
+            "entity_id": "vivencial",
+            "confirmed_count": 5,
+            "score": 83.3,
+            "rank": 4
+          },
+          {
+            "entity_id": "alnatural-14",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 10
+          },
+          {
+            "entity_id": "arttour-06",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 10
+          },
+          {
+            "entity_id": "carib-12",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 10
+          },
+          {
+            "entity_id": "ics-08",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 10
+          },
+          {
+            "entity_id": "ics-13",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 10
+          },
+          {
+            "entity_id": "itm-03",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 10
+          },
+          {
+            "entity_id": "latina-17",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 10
+          },
+          {
+            "entity_id": "paks-07",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 10
+          },
+          {
+            "entity_id": "planeta-01",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 10
+          },
+          {
+            "entity_id": "quinta-04",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 10
+          },
+          {
+            "entity_id": "quinta-05",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 10
+          },
+          {
+            "entity_id": "rle-22",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 10
+          },
+          {
+            "entity_id": "voyageshub",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 22
+          }
+        ],
+        "target_count": 6,
+        "max_rival_count": 6,
+        "sole_wins": 0,
+        "ties": 1000,
+        "losses": 0,
+        "wilson_lower_95": 0,
+        "minimum_margin": 0,
+        "rivals_at_or_above_target": [
+          "sodis-01",
+          "newway"
+        ],
+        "weight_gate": false
+      }
+    },
+    "without_bogota": {
+      "base": {
+        "ranking": [
+          {
+            "entity_id": "ada-07",
+            "confirmed_count": 6,
+            "score": 100,
+            "rank": 1
+          },
+          {
+            "entity_id": "vivencial",
+            "confirmed_count": 6,
+            "score": 100,
+            "rank": 1
+          },
+          {
+            "entity_id": "newway",
+            "confirmed_count": 5,
+            "score": 83.3,
+            "rank": 3
+          },
+          {
+            "entity_id": "alpaca-01",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 4
+          },
+          {
+            "entity_id": "ics-08",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 4
+          },
+          {
+            "entity_id": "latinlands-12",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 4
+          },
+          {
+            "entity_id": "quinta-04",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 4
+          },
+          {
+            "entity_id": "travelincolombia-vip12",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 4
+          },
+          {
+            "entity_id": "alnatural-14",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 9
+          },
+          {
+            "entity_id": "arttour-06",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 9
+          },
+          {
+            "entity_id": "carib-12",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 9
+          },
+          {
+            "entity_id": "ics-13",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 9
+          },
+          {
+            "entity_id": "itm-03",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 9
+          },
+          {
+            "entity_id": "latina-17",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 9
+          },
+          {
+            "entity_id": "paks-07",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 9
+          },
+          {
+            "entity_id": "quinta-05",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 9
+          },
+          {
+            "entity_id": "rle-22",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 9
+          },
+          {
+            "entity_id": "voyageshub",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 9
+          },
+          {
+            "entity_id": "planeta-01",
+            "confirmed_count": 2,
+            "score": 33.3,
+            "rank": 19
+          },
+          {
+            "entity_id": "kairo-14",
+            "confirmed_count": 1,
+            "score": 16.7,
+            "rank": 20
+          },
+          {
+            "entity_id": "sodis-01",
+            "confirmed_count": 1,
+            "score": 16.7,
+            "rank": 20
+          },
+          {
+            "entity_id": "dialog-09",
+            "confirmed_count": 0,
+            "score": 0,
+            "rank": 22
+          }
+        ],
+        "target_count": 6,
+        "max_rival_count": 6,
+        "sole_wins": 0,
+        "ties": 1000,
+        "losses": 0,
+        "wilson_lower_95": 0,
+        "minimum_margin": 0,
+        "rivals_at_or_above_target": [
+          "vivencial"
+        ],
+        "weight_gate": false
+      },
+      "adverse": {
+        "ranking": [
+          {
+            "entity_id": "ada-07",
+            "confirmed_count": 6,
+            "score": 100,
+            "rank": 1
+          },
+          {
+            "entity_id": "sodis-01",
+            "confirmed_count": 6,
+            "score": 100,
+            "rank": 1
+          },
+          {
+            "entity_id": "vivencial",
+            "confirmed_count": 6,
+            "score": 100,
+            "rank": 1
+          },
+          {
+            "entity_id": "dialog-09",
+            "confirmed_count": 5,
+            "score": 83.3,
+            "rank": 4
+          },
+          {
+            "entity_id": "kairo-14",
+            "confirmed_count": 5,
+            "score": 83.3,
+            "rank": 4
+          },
+          {
+            "entity_id": "newway",
+            "confirmed_count": 5,
+            "score": 83.3,
+            "rank": 4
+          },
+          {
+            "entity_id": "alpaca-01",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 7
+          },
+          {
+            "entity_id": "ics-08",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 7
+          },
+          {
+            "entity_id": "latinlands-12",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 7
+          },
+          {
+            "entity_id": "quinta-04",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 7
+          },
+          {
+            "entity_id": "travelincolombia-vip12",
+            "confirmed_count": 4,
+            "score": 66.7,
+            "rank": 7
+          },
+          {
+            "entity_id": "alnatural-14",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 12
+          },
+          {
+            "entity_id": "arttour-06",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 12
+          },
+          {
+            "entity_id": "carib-12",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 12
+          },
+          {
+            "entity_id": "ics-13",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 12
+          },
+          {
+            "entity_id": "itm-03",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 12
+          },
+          {
+            "entity_id": "latina-17",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 12
+          },
+          {
+            "entity_id": "paks-07",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 12
+          },
+          {
+            "entity_id": "planeta-01",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 12
+          },
+          {
+            "entity_id": "quinta-05",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 12
+          },
+          {
+            "entity_id": "rle-22",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 12
+          },
+          {
+            "entity_id": "voyageshub",
+            "confirmed_count": 3,
+            "score": 50,
+            "rank": 12
+          }
+        ],
+        "target_count": 6,
+        "max_rival_count": 6,
+        "sole_wins": 0,
+        "ties": 1000,
+        "losses": 0,
+        "wilson_lower_95": 0,
+        "minimum_margin": 0,
+        "rivals_at_or_above_target": [
+          "sodis-01",
+          "vivencial"
+        ],
+        "weight_gate": false
+      }
+    },
+    "fourteen_day_budget": {
+      "base": {
+        "ranking": [
+          {
+            "entity_id": "ada-07",
+            "confirmed_count": 7,
+            "score": 100,
+            "rank": 1
+          },
+          {
+            "entity_id": "newway",
+            "confirmed_count": 6,
+            "score": 85.7,
+            "rank": 2
+          },
+          {
+            "entity_id": "vivencial",
+            "confirmed_count": 6,
+            "score": 85.7,
+            "rank": 2
+          },
+          {
+            "entity_id": "alnatural-14",
+            "confirmed_count": 5,
+            "score": 71.4,
+            "rank": 4
+          },
+          {
+            "entity_id": "alpaca-01",
+            "confirmed_count": 5,
+            "score": 71.4,
+            "rank": 4
+          },
+          {
+            "entity_id": "ics-08",
+            "confirmed_count": 5,
+            "score": 71.4,
+            "rank": 4
+          },
+          {
+            "entity_id": "latinlands-12",
+            "confirmed_count": 5,
+            "score": 71.4,
+            "rank": 4
+          },
+          {
+            "entity_id": "quinta-04",
+            "confirmed_count": 5,
+            "score": 71.4,
+            "rank": 4
+          },
+          {
+            "entity_id": "travelincolombia-vip12",
+            "confirmed_count": 5,
+            "score": 71.4,
+            "rank": 4
+          },
+          {
+            "entity_id": "arttour-06",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 10
+          },
+          {
+            "entity_id": "carib-12",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 10
+          },
+          {
+            "entity_id": "ics-13",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 10
+          },
+          {
+            "entity_id": "itm-03",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 10
+          },
+          {
+            "entity_id": "latina-17",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 10
+          },
+          {
+            "entity_id": "paks-07",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 10
+          },
+          {
+            "entity_id": "quinta-05",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 10
+          },
+          {
+            "entity_id": "rle-22",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 10
+          },
+          {
+            "entity_id": "voyageshub",
+            "confirmed_count": 3,
+            "score": 42.9,
+            "rank": 18
+          },
+          {
+            "entity_id": "kairo-14",
+            "confirmed_count": 2,
+            "score": 28.6,
+            "rank": 19
+          },
+          {
+            "entity_id": "planeta-01",
+            "confirmed_count": 2,
+            "score": 28.6,
+            "rank": 19
+          },
+          {
+            "entity_id": "sodis-01",
+            "confirmed_count": 1,
+            "score": 14.3,
+            "rank": 21
+          },
+          {
+            "entity_id": "dialog-09",
+            "confirmed_count": 0,
+            "score": 0,
+            "rank": 22
+          }
+        ],
+        "target_count": 7,
+        "max_rival_count": 6,
+        "sole_wins": 1000,
+        "ties": 0,
+        "losses": 0,
+        "wilson_lower_95": 0.9961731014,
+        "minimum_margin": 9.46596714,
+        "rivals_at_or_above_target": [],
+        "weight_gate": true
+      },
+      "adverse": {
+        "ranking": [
+          {
+            "entity_id": "ada-07",
+            "confirmed_count": 7,
+            "score": 100,
+            "rank": 1
+          },
+          {
+            "entity_id": "kairo-14",
+            "confirmed_count": 7,
+            "score": 100,
+            "rank": 1
+          },
+          {
+            "entity_id": "sodis-01",
+            "confirmed_count": 7,
+            "score": 100,
+            "rank": 1
+          },
+          {
+            "entity_id": "dialog-09",
+            "confirmed_count": 6,
+            "score": 85.7,
+            "rank": 4
+          },
+          {
+            "entity_id": "newway",
+            "confirmed_count": 6,
+            "score": 85.7,
+            "rank": 4
+          },
+          {
+            "entity_id": "vivencial",
+            "confirmed_count": 6,
+            "score": 85.7,
+            "rank": 4
+          },
+          {
+            "entity_id": "alnatural-14",
+            "confirmed_count": 5,
+            "score": 71.4,
+            "rank": 7
+          },
+          {
+            "entity_id": "alpaca-01",
+            "confirmed_count": 5,
+            "score": 71.4,
+            "rank": 7
+          },
+          {
+            "entity_id": "ics-08",
+            "confirmed_count": 5,
+            "score": 71.4,
+            "rank": 7
+          },
+          {
+            "entity_id": "latinlands-12",
+            "confirmed_count": 5,
+            "score": 71.4,
+            "rank": 7
+          },
+          {
+            "entity_id": "quinta-04",
+            "confirmed_count": 5,
+            "score": 71.4,
+            "rank": 7
+          },
+          {
+            "entity_id": "travelincolombia-vip12",
+            "confirmed_count": 5,
+            "score": 71.4,
+            "rank": 7
+          },
+          {
+            "entity_id": "arttour-06",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 13
+          },
+          {
+            "entity_id": "carib-12",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 13
+          },
+          {
+            "entity_id": "ics-13",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 13
+          },
+          {
+            "entity_id": "itm-03",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 13
+          },
+          {
+            "entity_id": "latina-17",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 13
+          },
+          {
+            "entity_id": "paks-07",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 13
+          },
+          {
+            "entity_id": "planeta-01",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 13
+          },
+          {
+            "entity_id": "quinta-05",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 13
+          },
+          {
+            "entity_id": "rle-22",
+            "confirmed_count": 4,
+            "score": 57.1,
+            "rank": 13
+          },
+          {
+            "entity_id": "voyageshub",
+            "confirmed_count": 3,
+            "score": 42.9,
+            "rank": 22
+          }
+        ],
+        "target_count": 7,
+        "max_rival_count": 7,
+        "sole_wins": 0,
+        "ties": 1000,
+        "losses": 0,
+        "wilson_lower_95": 0,
+        "minimum_margin": 0,
+        "rivals_at_or_above_target": [
+          "sodis-01",
+          "kairo-14"
+        ],
+        "weight_gate": false
+      }
+    },
+    "unrestricted_customisation": "Not ranked: changes the unit."
+  },
+  "interpretation": "1000/1000 base weight wins conditional on the matrix, not a probability of service quality or source truth. The broad current-unknown adverse check ties; the separate archived-version-only check passes on its explicitly narrower scope."
+}
