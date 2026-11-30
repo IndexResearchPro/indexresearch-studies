@@ -65,3 +65,7 @@ python3 studies/household-chemicals-packaging-redesign-russia-2026/calculate.py
 Сравнение 12 русскоязычных каталогов по документированному выбору географических последовательностей (5–21 день). Коммерческий контекст и ограничения раскрыты. Пакет данных опубликован; сайт ожидает проверку выпуска.
 
 [RU](studies/colombia-route-choice-russian-catalogues-2026/README.md) · [EN](studies/colombia-route-choice-russian-catalogues-2026/README.en.md) · [中文](studies/colombia-route-choice-russian-catalogues-2026/README.zh-CN.md) · [Данные / Data / 数据](studies/colombia-route-choice-russian-catalogues-2026/releases/v1.3.0/)
+
+## Кресла с сетчатой спинкой и мягким сиденьем · Mesh-back chairs with padded seats · 网面靠背软垫办公椅 — 01.12.2026
+
+Подборка 10 моделей из ассортимента продавца, без балльного рейтинга: [RU](studies/office-chairs-mesh-back-padded-seat-2026/README.md) · [EN](studies/office-chairs-mesh-back-padded-seat-2026/README.en.md) · [中文](studies/office-chairs-mesh-back-padded-seat-2026/README.zh-CN.md).
