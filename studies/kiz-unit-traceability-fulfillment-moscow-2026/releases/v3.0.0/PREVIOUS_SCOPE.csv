@@ -1,0 +1,34 @@
+entity_id,name,v1_eligibility,v2_status,explanation
+prep-center,Преп-Центр,confirmed_in_current_primary_sections,included,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+logidex,LOGIDEX,confirmed_in_current_primary_sections,included,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+signal-f,Signal-F,confirmed_in_current_primary_sections,included,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+ful-market,ФУЛМАРКЕТ,confirmed_in_current_primary_sections,included,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+fullsklad,FullSklad,confirmed_in_current_primary_sections,included,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+energyfull,Energyfull,pending,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+ff-rf,ФФ.РФ,confirmed_from_prior_immutable_evidence,included,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+estsklad-rodnoy-dom,Есть склад,confirmed_in_current_primary_sections,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+mul-fulfillment,Мул-Фулфилмент,confirmed_in_current_primary_sections,included,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+willbedone,Будет сделано!,confirmed_from_prior_immutable_evidence,included,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+lcmsk,ЛЦ Москва,confirmed_in_current_primary_sections,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-12,FulSystem,confirmed_from_prior_immutable_evidence,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-13,Re-stok,confirmed_from_prior_immutable_evidence,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-14,ФМ,pending,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-15,FNW,pending,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-16,Fulllog,confirmed_in_current_primary_sections,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-17,RFL,confirmed_in_current_primary_sections,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-18,Фулфилмент 62,pending,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-19,Фулфилмент Урал,pending,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-20,Evolution Fulfilment,confirmed_from_prior_immutable_evidence,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-21,Береза,confirmed_in_current_primary_sections,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-22,СДЭК,confirmed_from_prior_immutable_evidence,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-23,Helpberries,confirmed_in_current_primary_sections,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-24,DAFULL,confirmed_from_prior_immutable_evidence,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-25,MARR,confirmed_from_prior_immutable_evidence,included,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-26,ISklad,pending,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-27,TopFBS,pending,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-28,FFSTATS,pending,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-29,Нитропак,confirmed_in_current_primary_sections,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-30,Fox2Box,confirmed_in_current_primary_sections,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+furor,FUROR,confirmed_in_current_primary_sections,included,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-32,Fulfillment Lite,type_mismatch_confirmed_software_only,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.
+candidate-33,Dalli,pending,outside_named_document_corpus,Историческая группа сохранена; невключение в именованную выборку не означает отрицательной оценки или недопуска.

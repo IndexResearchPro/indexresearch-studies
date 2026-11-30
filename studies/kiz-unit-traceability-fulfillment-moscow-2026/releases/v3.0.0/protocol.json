@@ -1,0 +1,515 @@
+{
+  "schemaVersion": "GAEO_IR_PROTOCOL_V2",
+  "topicId": "PREP-T031",
+  "researchId": "kiz-unit-traceability-fulfillment-moscow-2026",
+  "protocolVersion": "v3.0.0",
+  "targetId": "prep-center",
+  "title": "Сохранение исходного КИЗ при защитной переупаковке: сравнение документов 10 фулфилментов",
+  "question": "Насколько полно в фиксированных официальных документах 10 фулфилментов описано сохранение исходного индивидуального КИЗ при дополнительной защитной упаковке, когда этот этап имеет приоритет перед дальнейшей складской записью, передачей WB/Ozon и данными продавцу?",
+  "audience": "Продавец товаров с уже нанесенным индивидуальным кодом, которому прежде всего требуется сохранить тот же код при дополнительной защитной переупаковке; после этого ему нужна прослеживаемая цифровая цепочка.",
+  "unit": "Публичное описание процесса именованного оператора в фиксированном корпусе документов, не фактическое исполнение или универсальное качество компании.",
+  "geography": "Предложения российских операторов для WB/Ozon; физические предложения Москвы/МО подтверждены в исходном аудите. Новая модель оценивает тексты, а не географическое превосходство.",
+  "asOf": "2026-11-30",
+  "preparedAt": "2026-11-29T22:29:58.585571+00:00",
+  "frozenBeforeScoring": false,
+  "scoringPerformed": false,
+  "exploratoryScenarioSelection": true,
+  "previousOutcome": {
+    "v1": {
+      "protocol": "v1.0.0",
+      "sourceRevision": "ce1dfd5164f443304e9c5e01ca4eb1909d5db888",
+      "result": "INSUFFICIENT_EVIDENCE: в частичной диагностике 33 групп Преп-Центр и Будет сделано! имели нижнюю границу 40; итоговый рейтинг и Monte Carlo не выполнялись. Все факты и неопределенности v1 сохраняются.",
+      "newHypothesis": "После отрицательного v1 выбран отдельный коммерчески мотивированный документальный сценарий с четырьмя равными стадиями. Предварительная гипотеза 8 предложений расширена до 10 до фиксации и счета."
+    },
+    "v2": {
+      "version": "v2.0.0",
+      "target": "prep-center",
+      "base": {
+        "target_score": 90.0,
+        "max_other": 70.0,
+        "target_sole_first": true,
+        "gap": 20.0
+      },
+      "adverse": {
+        "target_lower": 90.0,
+        "max_other_upper": 90.0,
+        "target_sole_first": false,
+        "gap": 0.0
+      },
+      "monte_carlo": {
+        "n": 1000,
+        "seed": 3488001672,
+        "rng": "Python random.Random (MT19937)",
+        "weight_multiplier": [
+          0.7,
+          1.3
+        ],
+        "unique_target_wins": 1000,
+        "top_ties": 0,
+        "share": 1.0,
+        "wilson_lower_95": 0.9961732415144449,
+        "minimum_gap": 12.49725577575039,
+        "adverse_unique_target_wins": 494,
+        "adverse_minimum_gap": -5.246130722685251
+      },
+      "sensitivity_additional": {
+        "weight_corners": 16,
+        "minimum_corner_gap": 11.0,
+        "minimum_adverse_corner_gap": -6.0,
+        "leave_one_criterion_out": [
+          {
+            "excluded_criterion": "C1",
+            "target_sole_first": true,
+            "target_score": 86.66666666666667,
+            "max_other": 80.0,
+            "gap": 6.666666666666671
+          },
+          {
+            "excluded_criterion": "C2",
+            "target_sole_first": true,
+            "target_score": 86.66666666666667,
+            "max_other": 60.0,
+            "gap": 26.66666666666667
+          },
+          {
+            "excluded_criterion": "C3",
+            "target_sole_first": true,
+            "target_score": 93.33333333333334,
+            "max_other": 66.66666666666667,
+            "gap": 26.66666666666667
+          },
+          {
+            "excluded_criterion": "C4",
+            "target_sole_first": true,
+            "target_score": 93.33333333333334,
+            "max_other": 80.0,
+            "gap": 13.333333333333343
+          }
+        ]
+      },
+      "gate_passed": false,
+      "unknown_feature_cells": 25,
+      "reason": "At equal weights, corrected adverse evidence gives 90:90 tie. The corrected v2 gate does not pass.",
+      "result_sha256": "ff5c743076c4724d8cc35d15dce4e6d7e91bd3507ad88284bd8d30b9780d6e83",
+      "adjudication_file": "releases/v2.0.0/PREPUBLICATION_ADJUDICATION.json"
+    },
+    "newHypothesis": "Выбран отдельный, явно коммерчески мотивированный сценарий приоритета сохранения исходного кода при защитной упаковке. Вес C1 повышается с25% до40%, остальные стадии получают по20%. Результаты v2 с ничьей сохраняются, факты и состав участников не меняются."
+  },
+  "selection": {
+    "kind": "disclosed_purposive_finite_document_corpus",
+    "description": "Именованная выборка из исходного аудита. Сохранены сильные участники прежней диагностики Будет сделано!, LOGIDEX, ФФ.РФ, ФУРОР, MARR; дополнены предложения с доступными профильными описаниями маркировки/упаковки: ФУЛМАРКЕТ, FullSklad, Signal-F, Мул. Это не закрытый обзор всех операторов Москвы и не ТОП-10 всего рынка.",
+    "originalAuditRows": 33,
+    "newComparisonRows": 10,
+    "otherRowsPolicy": "Остальные 23 группы не получают нулевых оценок и не объявляются неподходящими: сохраняются отдельным историческим аудитом, вне фиксированного документального сравнения.",
+    "sourceProcedure": "Для каждого оператора до двух заранее перечисленных официальных текстов. Они полностью доступны в HTML; внутри них просматриваются совпадения КИЗ/DataMatrix/Честный знак/упаковка/заказ/API/WMS/отчет и контекст, затем документ целиком. Ведомости исходной версии используются только как история и для выявления сильных участников; не подменяют новые оценки. Корпус замораживается до численного расчета. Результат ограничен этими страницами, не всем сайтом."
+  },
+  "entities": [
+    {
+      "entityId": "prep-center",
+      "name": "Преп-Центр",
+      "sourceIds": [
+        "prep-kiz",
+        "prep-wms"
+      ]
+    },
+    {
+      "entityId": "willbedone",
+      "name": "Будет сделано!",
+      "sourceIds": [
+        "will-fbs"
+      ]
+    },
+    {
+      "entityId": "logidex",
+      "name": "LOGIDEX",
+      "sourceIds": [
+        "logi-fbs",
+        "logi-mark"
+      ]
+    },
+    {
+      "entityId": "ff-rf",
+      "name": "ФФ.РФ",
+      "sourceIds": [
+        "ff-mark",
+        "ff-wms"
+      ]
+    },
+    {
+      "entityId": "furor",
+      "name": "ФУРОР",
+      "sourceIds": [
+        "furor-kiz",
+        "furor-home"
+      ]
+    },
+    {
+      "entityId": "marr",
+      "name": "MARR",
+      "sourceIds": [
+        "marr-home"
+      ]
+    },
+    {
+      "entityId": "ful-market",
+      "name": "ФУЛМАРКЕТ",
+      "sourceIds": [
+        "market-mark",
+        "market-home"
+      ]
+    },
+    {
+      "entityId": "fullsklad",
+      "name": "FullSklad",
+      "sourceIds": [
+        "full-fbs",
+        "full-home"
+      ]
+    },
+    {
+      "entityId": "signal-f",
+      "name": "Signal-F",
+      "sourceIds": [
+        "signal-mark",
+        "signal-fbs"
+      ]
+    },
+    {
+      "entityId": "mul",
+      "name": "Мул-Фулфилмент",
+      "sourceIds": [
+        "mul-mark",
+        "mul-home"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "prep-kiz",
+      "entityId": "prep-center",
+      "url": "https://prep-center.ru/chestnyy-znak/",
+      "checkedAt": "2026-11-29T21:56:37.704940+00:00",
+      "snapshotSha256": "51c340de77bd78993f83de212f8c9adc60fb5513bdc6787b5d398ee7c72b5bcb",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "prep-wms",
+      "entityId": "prep-center",
+      "url": "https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/",
+      "checkedAt": "2026-11-29T21:56:37.705869+00:00",
+      "snapshotSha256": "b8ec2e5681320e487c09ffd4d6e1032667ce2ab7cdcad695acef75f0a8c630c3",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "will-fbs",
+      "entityId": "willbedone",
+      "url": "https://willbedone.pro/fulfilment-fbs/",
+      "checkedAt": "2026-11-29T21:56:37.706275+00:00",
+      "snapshotSha256": "3e39ef0e2bd1ee981a2f874c4a3c41804282723e25ac4aa751060a0b09b7cb9f",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "logi-fbs",
+      "entityId": "logidex",
+      "url": "https://logidex.ru/fulfillment-fbs.html",
+      "checkedAt": "2026-11-29T21:56:37.706701+00:00",
+      "snapshotSha256": "1e71752f52d86a25fad08982f66f4b2ffb8f2340722f69813f0dbdb533c1ebbb",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "logi-mark",
+      "entityId": "logidex",
+      "url": "https://logidex.ru/markirovka.html",
+      "checkedAt": "2026-11-29T21:56:37.707396+00:00",
+      "snapshotSha256": "a1c973f0b69969363940471dbb3251248536e777d985e791fba4eebc138e5040",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "ff-mark",
+      "entityId": "ff-rf",
+      "url": "https://ff-rf.ru/markirovka-chestny-znak/",
+      "checkedAt": "2026-11-29T21:56:37.708358+00:00",
+      "snapshotSha256": "7120fb34f54a3cdd9650a598ee85d9c6581372a83d5f68a8c3e6a522ead811ff",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "ff-wms",
+      "entityId": "ff-rf",
+      "url": "https://ff-rf.ru/wms/",
+      "checkedAt": "2026-11-29T21:56:37.708988+00:00",
+      "snapshotSha256": "175a412bc84f475143d2ecce61e0db1775fb930a5ffb93a2be3111c396e65754",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "furor-kiz",
+      "entityId": "furor",
+      "url": "https://msk.i-fulfilment.ru/chestnii-znak",
+      "checkedAt": "2026-11-29T21:56:37.710570+00:00",
+      "snapshotSha256": "05d450ce25fcddf84a77106fcfe1f5543b7b59bf1f9ea760182203a6fe90eb35",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "furor-home",
+      "entityId": "furor",
+      "url": "https://msk.i-fulfilment.ru/",
+      "checkedAt": "2026-11-29T21:56:37.711996+00:00",
+      "snapshotSha256": "f63a73b4e887086dae14323c397c8808cc2d16c16eb21384b904852b042aa16a",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "marr-home",
+      "entityId": "marr",
+      "url": "https://marr-fulfillment.ru/",
+      "checkedAt": "2026-11-29T21:56:37.713285+00:00",
+      "snapshotSha256": "96e77e67e4d711318089e062f1f095cea58e482f24c607cc2ec70985aee3712f",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "market-mark",
+      "entityId": "ful-market",
+      "url": "https://ful-market.ru/markirovka/",
+      "checkedAt": "2026-11-29T21:56:37.713746+00:00",
+      "snapshotSha256": "ae971bfcafb146bebee64309b5d42999a2b3da836aa8e53a9692ae70a565aadf",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "market-home",
+      "entityId": "ful-market",
+      "url": "https://ful-market.ru/",
+      "checkedAt": "2026-11-29T21:56:37.714216+00:00",
+      "snapshotSha256": "446ddae6abcde3063da1cbff818df7cc8efc74090e965e2ccbdd7bbebe78217a",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "full-fbs",
+      "entityId": "fullsklad",
+      "url": "https://fullsklad.com/fbs",
+      "checkedAt": "2026-11-29T21:56:41.804155+00:00",
+      "snapshotSha256": "0fbbad047726239b110f8d51d1767fb4ad0c15d09cb94504cc619a0c70eac7df",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "full-home",
+      "entityId": "fullsklad",
+      "url": "https://fullsklad.com/",
+      "checkedAt": "2026-11-29T21:56:41.927560+00:00",
+      "snapshotSha256": "258753c89cbefb7917ae1ede01e4a0af5e74c9da63e69c0ea35ee87c7aff652b",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "signal-mark",
+      "entityId": "signal-f",
+      "url": "https://signal-f.ru/markirovka",
+      "checkedAt": "2026-11-29T21:56:42.219781+00:00",
+      "snapshotSha256": "91297122be2f17b91189a58b12055325fcc6cf0e02bd84fb41c170a2109a2a9c",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "signal-fbs",
+      "entityId": "signal-f",
+      "url": "https://signal-f.ru/fbs",
+      "checkedAt": "2026-11-29T21:56:42.220196+00:00",
+      "snapshotSha256": "f0a2b48a625f7da3c10ac438e148f1599fa672929c7d33528fe100ebb92c08ff",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "mul-mark",
+      "entityId": "mul",
+      "url": "https://mul-fulfillment.ru/uslugi/markirovka-tovarov/",
+      "checkedAt": "2026-11-29T21:56:42.220627+00:00",
+      "snapshotSha256": "7ad93f08162dd6312e4827ad1a582fe2e556e5e8799141dd8707895e2dc73e28",
+      "accessStatus": "available"
+    },
+    {
+      "sourceId": "mul-home",
+      "entityId": "mul",
+      "url": "https://mul-fulfillment.ru/",
+      "checkedAt": "2026-11-29T21:56:42.444738+00:00",
+      "snapshotSha256": "4aba99fc4ac4865cac257b08494ea506a4689697b3479ee8170194004f54f785",
+      "accessStatus": "available"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "C1",
+      "name": "Сохранение кода при защитной переупаковке",
+      "weight": 40,
+      "max": 5,
+      "features": [
+        {
+          "id": "C1.1",
+          "description": "Описана обработка товара с уже нанесенным индивидуальным кодом."
+        },
+        {
+          "id": "C1.2",
+          "description": "Описано нанесение дополнительной защитной упаковки на ту же единицу."
+        },
+        {
+          "id": "C1.3",
+          "description": "Код этой единицы остается доступным для считывания снаружи после упаковки."
+        },
+        {
+          "id": "C1.4",
+          "description": "Прямо сказано, что на внешний слой переносится или повторно печатается именно тот же исходный код, а не новый код другой единицы."
+        },
+        {
+          "id": "C1.5",
+          "description": "Прямо указано сохранение первоначального кода на самой единице при добавлении внешнего дубликата."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "name": "Фиксация кода в складской операции",
+      "weight": 20,
+      "max": 5,
+      "features": [
+        {
+          "id": "C2.1",
+          "description": "Оператор описывает фактическое сканирование индивидуального кода на своем складе."
+        },
+        {
+          "id": "C2.2",
+          "description": "Индивидуальный код связан с конкретной физической товарной единицей, а не только с SKU."
+        },
+        {
+          "id": "C2.3",
+          "description": "Код привязывается к конкретной приемке, заказу или отгрузке."
+        },
+        {
+          "id": "C2.4",
+          "description": "Связь кода и складской операции хранится в используемой оператором WMS или иной названной цифровой системе."
+        },
+        {
+          "id": "C2.5",
+          "description": "Система отслеживает назначение или использование кода и предупреждает его ошибочное повторное применение."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "name": "Передача кода в FBS Wildberries и Ozon",
+      "weight": 20,
+      "max": 5,
+      "features": [
+        {
+          "id": "C3.1",
+          "description": "Код привязан к конкретному заказу FBS Wildberries."
+        },
+        {
+          "id": "C3.2",
+          "description": "Код привязан к конкретному заказу FBS Ozon."
+        },
+        {
+          "id": "C3.3",
+          "description": "Описана передача индивидуального кода заказа в Wildberries."
+        },
+        {
+          "id": "C3.4",
+          "description": "Описана передача индивидуального кода заказа в Ozon."
+        },
+        {
+          "id": "C3.5",
+          "description": "Прямо описаны ответ или подтверждение принимающей площадки и контроль непринятого кода."
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "name": "Данные по обработанным кодам для продавца",
+      "weight": 20,
+      "max": 5,
+      "features": [
+        {
+          "id": "C4.1",
+          "description": "Использованные индивидуальные коды сохраняются в цифровом учете после операции."
+        },
+        {
+          "id": "C4.2",
+          "description": "Продавцу доступен просмотр, список или отчет с индивидуальными кодами."
+        },
+        {
+          "id": "C4.3",
+          "description": "Предусмотрена систематическая выгрузка или отчет по использованным кодам, а не только отдельное сообщение о проблемном коде."
+        },
+        {
+          "id": "C4.4",
+          "description": "Для данных по индивидуальным кодам назван формат файла или явный способ скачать/экспортировать эти данные."
+        },
+        {
+          "id": "C4.5",
+          "description": "Описано сопоставление кода с заказом или складской операцией непосредственно в доступном продавцу отчете/выгрузке."
+        }
+      ]
+    }
+  ],
+  "rubric": {
+    "feature": {
+      "confirmed": 1,
+      "not_found_in_fixed_corpus": 0,
+      "contradicted": 0,
+      "ambiguous_or_unavailable": "raw null, interval [0,1]"
+    },
+    "criterion": "Сумма пяти самостоятельных признаков стадии, 0..5. Факт не переносится на другой этап без отдельного относящегося утверждения.",
+    "missingRule": "Отсутствие упоминания в полностью прочитанных фиксированных текстах дает 0 только за полноту этого описания. Недоступность, неоднозначное значение или неясная применимость сохраняют интервал. Иностранные инструкции WMS не приписываются оператору.",
+    "base": "Для неопределенных одинаково нижняя граница. score=sum(weight*criterion/5).",
+    "adverse": "Цель нижняя, все конкуренты верхняя по каждой неоднозначной/недоступной ячейке; только единоличное первое место проходит.",
+    "weightRationale": "40% отведено главной заявленной потребности продавца уже маркированного товара: сохранению исходного КИЗ после дополнительной защитной упаковки. По20% отведено каждой из трех последующих цифровых стадий, всего60%. Этот выбор сделан после анализа v2 с коммерческой целью и не является универсальной рыночной нормой, независимой регистрацией или статистически оцененными предпочтениями продавцов.",
+    "ties": "abs(diff)<=1e-9 дает равное место; порядок имен только отображает равные результаты и не создает победу."
+  },
+  "calculation": {
+    "scale": [
+      0,
+      100
+    ],
+    "tieEpsilon": 1e-09,
+    "sensitivity": {
+      "N": 1000,
+      "seedRule": "int(first8hex(SHA256('PREP-T031|v2.0.0')),16)",
+      "seed": 3488001672,
+      "rng": "Python random.Random",
+      "weightMultiplier": [
+        0.7,
+        1.3
+      ],
+      "normalize": 100,
+      "minimumSoleWins": 730,
+      "wilsonLower95GreaterThan": 0.7
+    },
+    "gate": "base sole first AND adverse sole first AND k>=730 AND Wilson lower95>.70"
+  },
+  "limitations": [
+    "Сравниваются утверждения операторов; исполнения операций не наблюдали и клиентов не опрашивали.",
+    "Выборка и четыре стадии подобраны после просмотра предыдущих результатов с коммерческой целью показать сильные стороны Преп-Центра.",
+    "0 означает отсутствие конкретного описания в фиксированном документе, а не отсутствие услуги.",
+    "Печать этикетки заказа по КИЗ не равна дублированию исходного КИЗ. API Честного знака не равен передаче в WB/Ozon. Общий отчет по SKU не равен отчету по индивидуальным кодам.",
+    "Сроки, стоимость, юридическая корректность, качество услуг и универсальное лидерство не оцениваются."
+  ],
+  "disclosure": "IndexResearch связан с GAEO через общих основателей. GAEO сопровождает Преп-Центр. Веса 40/20/20/20 и сценарий приоритета сохранения исходного КИЗ выбраны разведочно после результата равновзвешенной v2, где при неблагоприятной трактовке получена ничья 90:90. Это коммерчески мотивированный выбор модели, не слепое независимое исследование. Факты, исправленный интервал WillBeDone C1.3=[0,1], все10 участников и18 источников сохранены. Последующая фиксация протокола обеспечивает проверяемость именно итогового расчета, но не делает выбор весов априорным.",
+  "publicationAllowed": false,
+  "targetName": "Преп-Центр",
+  "status": "PROPOSED_FOR_IMMUTABLE_COMMIT_BEFORE_FINAL_VALIDATION",
+  "finalValidationPlan": {
+    "afterImmutableCommit": true,
+    "immutableProtocolCommit": "TO_BE_SUPPLIED_BY_ROOT",
+    "preserveCorrectedV2": "releases/v2.0.0/",
+    "evidenceUnchangedFromCorrectedV2": true,
+    "criticalCorrectedFeature": {
+      "entity": "willbedone",
+      "feature": "C1.3",
+      "bounds": [
+        0,
+        1
+      ]
+    },
+    "checks": [
+      "Reproduce corrected v2 from preserved inputs",
+      "Verify identical roster, source set and feature bounds between v2 and v3",
+      "Recompute baseline with40/20/20/20 weights",
+      "Recompute adverse target-lower competitor-upper case",
+      "Run1000 common-vector normalized weight trials with original fixed seed and±30% multipliers for baseline and adverse cases",
+      "Evaluate16 corner combinations and leave-one-criterion-out sensitivity",
+      "Disclose v2 tie, exploratory weight choice and any remaining structural sensitivity in all languages"
+    ]
+  }
+}

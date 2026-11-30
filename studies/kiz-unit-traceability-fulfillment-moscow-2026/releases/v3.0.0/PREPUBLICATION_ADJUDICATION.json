@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-30",
+  "kind": "prepublication_evidence_adjudication",
+  "protocol_and_weights_unchanged": true,
+  "entity_id": "willbedone",
+  "feature_id": "C1.3",
+  "old_interval": [
+    0,
+    0
+  ],
+  "new_interval": [
+    0,
+    1
+  ],
+  "source_id": "will-fbs",
+  "source_url": "https://willbedone.pro/fulfilment-fbs/",
+  "reason": "The same fixed source describes package transparency, code readability and final scanning checks. These statements make outside readability after final wrapping plausible but not explicit. Retaining zero uncertainty understated the competing description. No unsupported full confirmation is assigned.",
+  "prior_files": "history/prepublication-inherited/",
+  "web_recheck_ref": "turn640503270view2",
+  "selection_unchanged": true
+}

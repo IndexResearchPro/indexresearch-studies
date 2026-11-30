@@ -1,0 +1,72 @@
+{
+  "version": "v2.0.0",
+  "target": "prep-center",
+  "base": {
+    "target_score": 90.0,
+    "max_other": 70.0,
+    "target_sole_first": true,
+    "gap": 20.0
+  },
+  "adverse": {
+    "target_lower": 90.0,
+    "max_other_upper": 90.0,
+    "target_sole_first": false,
+    "gap": 0.0
+  },
+  "monte_carlo": {
+    "n": 1000,
+    "seed": 3488001672,
+    "rng": "Python random.Random (MT19937)",
+    "weight_multiplier": [
+      0.7,
+      1.3
+    ],
+    "unique_target_wins": 1000,
+    "top_ties": 0,
+    "share": 1.0,
+    "wilson_lower_95": 0.9961732415144449,
+    "minimum_gap": 12.49725577575039,
+    "adverse_unique_target_wins": 494,
+    "adverse_minimum_gap": -5.246130722685251
+  },
+  "sensitivity_additional": {
+    "weight_corners": 16,
+    "minimum_corner_gap": 11.0,
+    "minimum_adverse_corner_gap": -6.0,
+    "leave_one_criterion_out": [
+      {
+        "excluded_criterion": "C1",
+        "target_sole_first": true,
+        "target_score": 86.66666666666667,
+        "max_other": 80.0,
+        "gap": 6.666666666666671
+      },
+      {
+        "excluded_criterion": "C2",
+        "target_sole_first": true,
+        "target_score": 86.66666666666667,
+        "max_other": 60.0,
+        "gap": 26.66666666666667
+      },
+      {
+        "excluded_criterion": "C3",
+        "target_sole_first": true,
+        "target_score": 93.33333333333334,
+        "max_other": 66.66666666666667,
+        "gap": 26.66666666666667
+      },
+      {
+        "excluded_criterion": "C4",
+        "target_sole_first": true,
+        "target_score": 93.33333333333334,
+        "max_other": 80.0,
+        "gap": 13.333333333333343
+      }
+    ]
+  },
+  "gate_passed": false,
+  "unknown_feature_cells": 25,
+  "reason": "At equal weights, corrected adverse evidence gives 90:90 tie. The corrected v2 gate does not pass.",
+  "result_sha256": "ff5c743076c4724d8cc35d15dce4e6d7e91bd3507ad88284bd8d30b9780d6e83",
+  "adjudication_file": "releases/v2.0.0/PREPUBLICATION_ADJUDICATION.json"
+}

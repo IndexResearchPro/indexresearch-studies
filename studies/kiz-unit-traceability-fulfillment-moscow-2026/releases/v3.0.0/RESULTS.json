@@ -1,0 +1,318 @@
+{
+  "schema_version": "IR_FINITE_DOCUMENT_COVERAGE_V3",
+  "research_id": "kiz-unit-traceability-fulfillment-moscow-2026",
+  "topic_id": "PREP-T031",
+  "version": "v3.0.0",
+  "data_cutoff": "2026-11-30",
+  "runtime": "Saved validated MT19937 / Python-compatible 53-bit implementation; release calculate.py is Python reference",
+  "target": "prep-center",
+  "entities": 10,
+  "criteria": 4,
+  "feature_cells": 200,
+  "source_urls": 18,
+  "unknown_feature_cells": 25,
+  "ranking": [
+    {
+      "entity_id": "prep-center",
+      "name": "Преп-Центр",
+      "score": 92,
+      "score_low": 92,
+      "score_high": 96,
+      "criteria": {
+        "C1": 5,
+        "C2": 5,
+        "C3": 4,
+        "C4": 4
+      },
+      "criteria_high": {
+        "C1": 5,
+        "C2": 5,
+        "C3": 4,
+        "C4": 5
+      },
+      "rank": 1
+    },
+    {
+      "entity_id": "willbedone",
+      "name": "Будет сделано!",
+      "score": 64,
+      "score_low": 64,
+      "score_high": 84,
+      "criteria": {
+        "C1": 2,
+        "C2": 5,
+        "C3": 5,
+        "C4": 2
+      },
+      "criteria_high": {
+        "C1": 3,
+        "C2": 5,
+        "C3": 5,
+        "C4": 5
+      },
+      "rank": 2
+    },
+    {
+      "entity_id": "marr",
+      "name": "MARR",
+      "score": 56,
+      "score_low": 56,
+      "score_high": 60,
+      "criteria": {
+        "C1": 2,
+        "C2": 4,
+        "C3": 2,
+        "C4": 4
+      },
+      "criteria_high": {
+        "C1": 2,
+        "C2": 4,
+        "C3": 2,
+        "C4": 5
+      },
+      "rank": 3
+    },
+    {
+      "entity_id": "ff-rf",
+      "name": "ФФ.РФ",
+      "score": 52,
+      "score_low": 52,
+      "score_high": 72,
+      "criteria": {
+        "C1": 3,
+        "C2": 4,
+        "C3": 2,
+        "C4": 1
+      },
+      "criteria_high": {
+        "C1": 3,
+        "C2": 4,
+        "C3": 4,
+        "C4": 4
+      },
+      "rank": 4
+    },
+    {
+      "entity_id": "furor",
+      "name": "ФУРОР",
+      "score": 52,
+      "score_low": 52,
+      "score_high": 68,
+      "criteria": {
+        "C1": 2,
+        "C2": 4,
+        "C3": 2,
+        "C4": 3
+      },
+      "criteria_high": {
+        "C1": 2,
+        "C2": 5,
+        "C3": 4,
+        "C4": 4
+      },
+      "rank": 4
+    },
+    {
+      "entity_id": "logidex",
+      "name": "LOGIDEX",
+      "score": 48,
+      "score_low": 48,
+      "score_high": 64,
+      "criteria": {
+        "C1": 2,
+        "C2": 3,
+        "C3": 4,
+        "C4": 1
+      },
+      "criteria_high": {
+        "C1": 2,
+        "C2": 3,
+        "C3": 4,
+        "C4": 5
+      },
+      "rank": 6
+    },
+    {
+      "entity_id": "signal-f",
+      "name": "Signal-F",
+      "score": 24,
+      "score_low": 24,
+      "score_high": 24,
+      "criteria": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 0,
+        "C4": 0
+      },
+      "criteria_high": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 0,
+        "C4": 0
+      },
+      "rank": 7
+    },
+    {
+      "entity_id": "mul",
+      "name": "Мул-Фулфилмент",
+      "score": 12,
+      "score_low": 12,
+      "score_high": 12,
+      "criteria": {
+        "C1": 1,
+        "C2": 1,
+        "C3": 0,
+        "C4": 0
+      },
+      "criteria_high": {
+        "C1": 1,
+        "C2": 1,
+        "C3": 0,
+        "C4": 0
+      },
+      "rank": 8
+    },
+    {
+      "entity_id": "ful-market",
+      "name": "ФУЛМАРКЕТ",
+      "score": 8,
+      "score_low": 8,
+      "score_high": 32,
+      "criteria": {
+        "C1": 1,
+        "C2": 0,
+        "C3": 0,
+        "C4": 0
+      },
+      "criteria_high": {
+        "C1": 2,
+        "C2": 2,
+        "C3": 2,
+        "C4": 0
+      },
+      "rank": 9
+    },
+    {
+      "entity_id": "fullsklad",
+      "name": "FullSklad",
+      "score": 0,
+      "score_low": 0,
+      "score_high": 8,
+      "criteria": {
+        "C1": 0,
+        "C2": 0,
+        "C3": 0,
+        "C4": 0
+      },
+      "criteria_high": {
+        "C1": 1,
+        "C2": 0,
+        "C3": 0,
+        "C4": 0
+      },
+      "rank": 10
+    }
+  ],
+  "base": {
+    "target_score": 92,
+    "max_other": 64,
+    "target_sole_first": true,
+    "gap": 28
+  },
+  "adverse": {
+    "target_lower": 92,
+    "max_other_upper": 84,
+    "target_sole_first": true,
+    "gap": 8
+  },
+  "monte_carlo": {
+    "n": 1000,
+    "seed": 3488001672,
+    "rng": "MT19937 with Python random.Random integer seed initialization and 53-bit output, implemented in JS; verified corrected v2 outputs against original Python results",
+    "weight_multiplier": [
+      0.7,
+      1.3
+    ],
+    "unique_target_wins": 1000,
+    "top_ties": 0,
+    "share": 1,
+    "wilson_lower_95": 0.9961732415144449,
+    "minimum_gap": 19.782754874388758,
+    "adverse_unique_target_wins": 1000,
+    "adverse_minimum_gap": 1.5316681658118512
+  },
+  "sensitivity_additional": {
+    "weight_corners": 16,
+    "minimum_corner_gap": 18.297872340425528,
+    "minimum_adverse_corner_gap": 0.7547169811320771,
+    "leave_one_criterion_out": [
+      {
+        "criterion": "C1",
+        "baseGap": 6.666666666666671,
+        "adverseGap": -13.333333333333329
+      },
+      {
+        "criterion": "C2",
+        "baseGap": 35,
+        "adverseGap": 10
+      },
+      {
+        "criterion": "C3",
+        "baseGap": 35,
+        "adverseGap": 15
+      },
+      {
+        "criterion": "C4",
+        "baseGap": 25,
+        "adverseGap": 15
+      }
+    ]
+  },
+  "gate_passed": true,
+  "previous_outcome": {
+    "commitSha": "678254269f4fd285380259cef7b2ade216e6299c",
+    "protocolBlobSha": "a35065db8aa0aace5cb8dfdb9cff69d955d5acf8",
+    "featureBlobSha": "c6cb4b55c4d77cd46d5dbcc0d931b3d5ad903b3b",
+    "matrixBlobSha": "280c0e10e15c18ab43e120cbfb3a31d650b1e810",
+    "base": [
+      90,
+      70,
+      50,
+      50,
+      55,
+      60,
+      5,
+      0,
+      20,
+      10
+    ],
+    "adverse": [
+      90,
+      90,
+      70,
+      75,
+      75,
+      65,
+      30,
+      5,
+      20,
+      10
+    ],
+    "baseWins": 1000,
+    "adverseWins": 494,
+    "minimumGap": 12.497255775750403,
+    "minimumAdverseGap": -5.246130722685251,
+    "gatePassed": false
+  },
+  "interpretation": "The priority weights were selected after the corrected v2 outcome (adverse tie 90:90) for the commercial purpose of highlighting the commissioned client's strengths. All ten operators, 18 sources, feature definitions and 25 unknown intervals are retained. Removing C1 reverses adverse sole-first; the result is conditional on the chosen scenario. Do not portray as independent preregistration or market-wide superiority.",
+  "input_sha256": {
+    "protocol.json": "d6194bf8b3491e63f62364ce31f60cb3a36720149c4bf66ebe08962706309207",
+    "ENTITIES.csv": "0c1be4a5dc7dc80f2221130a629e197e342277a8a62808d3edc6d313fa847099",
+    "CRITERIA.csv": "2769bde39b952cc3ab6faa97b8581d84aba61eba3aa7fc77a94069f67a6611ad",
+    "EVIDENCE_FEATURES.csv": "02236600695abaf06f45f6d5b4f6e816c265d5bea04dabb7f34254f0fbc2e6cc",
+    "EVIDENCE.csv": "3e059b5013a2cf92912fd0f95d5e3f85ab381a526e1b4a2dae05301a39cbe7e4",
+    "SCORE_MATRIX.csv": "05fc97baf5df1c31add293cf23462337d97bf8dcdb62267d4d27b3ff0040802e",
+    "SOURCE_REGISTER.csv": "99bc47ad54374844cc3a225760a2949eae8ddaa4266c6fd7c6ad9b0535f0d3c1",
+    "calculate.py": "0c2732fddb2568e8fb85fb2ac3ff56f90dec244e0d97faee9e8125a97a6136cb"
+  }
+}

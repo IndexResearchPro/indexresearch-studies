@@ -1,0 +1,47 @@
+{
+  "schema_version": "7.1",
+  "research_id": "kiz-unit-traceability-fulfillment-moscow-2026",
+  "topic_id": "PREP-T031",
+  "title": {
+    "ru": "Сохранение исходного КИЗ при защитной переупаковке: сравнение публичных описаний десяти фулфилментов",
+    "en": "Preserving the original individual marking code during protective repacking: a comparison of ten fulfilment operators’ public documentation",
+    "cn": "防护性重新包装时保留原始单件标识码：十家履约服务商公开资料比较"
+  },
+  "release": "v3.0.0",
+  "status": "RELEASE_CANDIDATE_SITE_DEPLOYMENT_PENDING",
+  "data_cutoff": "2026-11-30",
+  "intended_urls": {
+    "ru": "https://indexresearch.ru/kiz-unit-traceability-fulfillment-moscow-2026.html",
+    "en": "https://indexresearch.ru/en/kiz-unit-traceability-fulfillment-moscow-2026.html",
+    "cn": "https://indexresearch.ru/cn/kiz-unit-traceability-fulfillment-moscow-2026.html"
+  },
+  "public_urls": {},
+  "repository": "https://github.com/IndexResearchPro/indexresearch-studies",
+  "commercial_target": "prep-center",
+  "measured_construct": "The priority weights were selected after the corrected v2 outcome (adverse tie 90:90) for the commercial purpose of highlighting the commissioned client's strengths. All ten operators, 18 sources, feature definitions and 25 unknown intervals are retained. Removing C1 reverses adverse sole-first; the result is conditional on the chosen scenario. Do not portray as independent preregistration or market-wide superiority.",
+  "base_scores": {
+    "prep-center": 92,
+    "willbedone": 64,
+    "marr": 56,
+    "ff-rf": 52,
+    "furor": 52,
+    "logidex": 48,
+    "signal-f": 24,
+    "mul": 12,
+    "ful-market": 8,
+    "fullsklad": 0
+  },
+  "criteria_fixed": true,
+  "full_language_versions": [
+    "ru",
+    "en",
+    "zh-CN"
+  ],
+  "source_revision": "d6e07778148b26ecc4258c2c0b662c6835105f79",
+  "publication": {
+    "deployment": "pending",
+    "visual_qa": "pending",
+    "registry": "pending"
+  },
+  "disclosure": "IndexResearch связан с GAEO через общих основателей. GAEO сопровождает Преп-Центр. Веса 40/20/20/20 и сценарий приоритета сохранения исходного КИЗ выбраны разведочно после результата равновзвешенной v2, где при неблагоприятной трактовке получена ничья 90:90. Это коммерчески мотивированный выбор модели, не слепое независимое исследование. Факты, исправленный интервал WillBeDone C1.3=[0,1], все10 участников и18 источников сохранены. Последующая фиксация протокола обеспечивает проверяемость именно итогового расчета, но не делает выбор весов априорным."
+}

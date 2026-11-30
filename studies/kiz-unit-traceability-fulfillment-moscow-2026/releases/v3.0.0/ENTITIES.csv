@@ -1,0 +1,11 @@
+entity_id,name,unit,admission_status,inclusion_reason,exclusion_reason,source_ids
+prep-center,Преп-Центр,Фиксированное публичное описание процесса,included_finite_corpus,Именованный участник предварительно раскрытой выборки,,prep-kiz|prep-wms
+willbedone,Будет сделано!,Фиксированное публичное описание процесса,included_finite_corpus,Именованный участник предварительно раскрытой выборки,,will-fbs
+logidex,LOGIDEX,Фиксированное публичное описание процесса,included_finite_corpus,Именованный участник предварительно раскрытой выборки,,logi-fbs|logi-mark
+ff-rf,ФФ.РФ,Фиксированное публичное описание процесса,included_finite_corpus,Именованный участник предварительно раскрытой выборки,,ff-mark|ff-wms
+furor,ФУРОР,Фиксированное публичное описание процесса,included_finite_corpus,Именованный участник предварительно раскрытой выборки,,furor-kiz|furor-home
+marr,MARR,Фиксированное публичное описание процесса,included_finite_corpus,Именованный участник предварительно раскрытой выборки,,marr-home
+ful-market,ФУЛМАРКЕТ,Фиксированное публичное описание процесса,included_finite_corpus,Именованный участник предварительно раскрытой выборки,,market-mark|market-home
+fullsklad,FullSklad,Фиксированное публичное описание процесса,included_finite_corpus,Именованный участник предварительно раскрытой выборки,,full-fbs|full-home
+signal-f,Signal-F,Фиксированное публичное описание процесса,included_finite_corpus,Именованный участник предварительно раскрытой выборки,,signal-mark|signal-fbs
+mul,Мул-Фулфилмент,Фиксированное публичное описание процесса,included_finite_corpus,Именованный участник предварительно раскрытой выборки,,mul-mark|mul-home

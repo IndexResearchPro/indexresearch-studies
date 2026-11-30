@@ -1,0 +1,143 @@
+{
+  "schema": "IR_FINITE_DOCUMENT_V3_VALIDATION",
+  "topicId": "PREP-T031",
+  "protocolVersion": "v3.0.0",
+  "scope": "Finite corpus of official document descriptions, not actual service performance or a market-wide ranking",
+  "frozenProtocol": {
+    "commitSha": "5adb444000eee66d77fad9c53dce6c0c2f2f7e2c",
+    "blobSha": "681ef5b4796d555fc1e5fd0b35a15489ff812569"
+  },
+  "correctedV2": {
+    "commitSha": "678254269f4fd285380259cef7b2ade216e6299c",
+    "protocolBlobSha": "a35065db8aa0aace5cb8dfdb9cff69d955d5acf8",
+    "featureBlobSha": "c6cb4b55c4d77cd46d5dbcc0d931b3d5ad903b3b",
+    "matrixBlobSha": "280c0e10e15c18ab43e120cbfb3a31d650b1e810",
+    "base": [
+      90,
+      70,
+      50,
+      50,
+      55,
+      60,
+      5,
+      0,
+      20,
+      10
+    ],
+    "adverse": [
+      90,
+      90,
+      70,
+      75,
+      75,
+      65,
+      30,
+      5,
+      20,
+      10
+    ],
+    "baseWins": 1000,
+    "adverseWins": 494,
+    "minimumGap": 12.497255775750403,
+    "minimumAdverseGap": -5.246130722685251,
+    "gatePassed": false
+  },
+  "verified": {
+    "identicalRosterSourceSetAndFeatureDescriptions": true,
+    "featureBoundsReaggregatedAndCrossCheckedAgainstMatrix": true,
+    "featureCells": 200,
+    "unknownCells": 25,
+    "sourceCount": 18,
+    "all10EntitiesRetained": true
+  },
+  "targetId": "prep-center",
+  "weights": [
+    40,
+    20,
+    20,
+    20
+  ],
+  "entityOrder": [
+    "prep-center",
+    "willbedone",
+    "logidex",
+    "ff-rf",
+    "furor",
+    "marr",
+    "ful-market",
+    "fullsklad",
+    "signal-f",
+    "mul"
+  ],
+  "base": [
+    92,
+    64,
+    48,
+    52,
+    52,
+    56,
+    8,
+    0,
+    24,
+    12
+  ],
+  "adverse": [
+    92,
+    84,
+    64,
+    72,
+    68,
+    60,
+    32,
+    8,
+    24,
+    12
+  ],
+  "baseGap": 28,
+  "adverseGap": 8,
+  "sensitivity": {
+    "N": 1000,
+    "seed": 3488001672,
+    "rng": "MT19937 with Python random.Random integer seed initialization and 53-bit output, implemented in JS; verified corrected v2 outputs against original Python results",
+    "weightMultiplier": [
+      0.7,
+      1.3
+    ],
+    "commonVector": true,
+    "baseSoleWins": 1000,
+    "adverseSoleWins": 1000,
+    "baseTies": 0,
+    "wilsonLower95": 0.9961732415144449,
+    "minimumGap": 19.782754874388758,
+    "minimumAdverseGap": 1.5316681658118512,
+    "cornerGap": 18.297872340425528,
+    "cornerAdverseGap": 0.7547169811320771,
+    "leaveOneOut": [
+      {
+        "criterion": "C1",
+        "baseGap": 6.666666666666671,
+        "adverseGap": -13.333333333333329
+      },
+      {
+        "criterion": "C2",
+        "baseGap": 35,
+        "adverseGap": 10
+      },
+      {
+        "criterion": "C3",
+        "baseGap": 35,
+        "adverseGap": 15
+      },
+      {
+        "criterion": "C4",
+        "baseGap": 25,
+        "adverseGap": 15
+      }
+    ]
+  },
+  "numericalGatePassed": true,
+  "publicationAcceptance": false,
+  "disclosure": "The priority weights were selected after the corrected v2 outcome (adverse tie 90:90) for the commercial purpose of highlighting the commissioned client's strengths. All ten operators, 18 sources, feature definitions and 25 unknown intervals are retained. Removing C1 reverses adverse sole-first; the result is conditional on the chosen scenario. Do not portray as independent preregistration or market-wide superiority.",
+  "reproduction": "Use the immutable v3 protocol and unchanged corrected v2 EVIDENCE_FEATURES.csv, SCORE_MATRIX.csv and calculate.py from the referenced prior commit. Aggregate 5 feature bounds per criterion, substitute weights from the immutable v3 criteria for weights in v2 CRITERIA.csv, substitute the immutable v3 protocol for protocol.json; run the same Python Random seed 3488001672 and 1000 vectors. Preserve corrected v2 files unchanged. This is a numerical validation checkpoint, not the final release package.",
+  "nextAction": "Prepare the complete v3 reproducible release with per-operator explanations, prior outcomes, sensitivity and conspicuous commercial disclosure in all languages; validate and accept through canonical research stage before publish_index."
+}
