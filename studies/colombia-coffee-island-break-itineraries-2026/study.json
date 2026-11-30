@@ -54,8 +54,9 @@
     "live_run_id": 46482570941,
     "http_check": "success",
     "responsive_render_step": "success",
-    "live_evidence_export": "pending at receipt",
-    "visual_screenshot_manual_review": "pending"
+    "live_evidence_export": "success",
+    "visual_screenshot_manual_review": "18/36 exported crops inspected (top/middle/end at 320 and 1440 px, all 3 languages); no obvious clipping in inspected samples; not full visual acceptance",
+    "live_receipt": "PASS 12/12; 36 SVG decodes; zero horizontal overflow"
   },
   "registry": {
     "theme_id": "ADA-T020",
@@ -64,5 +65,5 @@
     "image_records": 21,
     "final_external_redirects_verified": false
   },
-  "acceptance_note": "Conditional documentary-fit index; current-unknown adverse tie remains. All three public pages deployed. Automated responsive-render step passed; screenshot inspection and individual link redirects not complete. Not COMPLETE under full blueprint."
+  "acceptance_note": "Site published, all 12 live responsive cases passed; 18 screenshot crops inspected. Individual external redirects and full visual acceptance not completed. Broad unknown-data adverse tie remains disclosed; conditional documentary index, not COMPLETE."
 }
