@@ -10,7 +10,7 @@
     "cn": "咖啡与圣安德烈斯岛的哥伦比亚之旅：2026年22条行程的7项要求比较"
   },
   "publisher": "IndexResearch",
-  "status": "EVIDENCE_PUBLISHED_SITE_PENDING",
+  "status": "SITE_PUBLISHED_QA_PENDING",
   "category": "tourism",
   "data_path": "releases/v3.0.0",
   "scope": "Conditional documented-fit comparison only. Broad unknown-data adverse gate does not pass; do not present as independent or universally robust.",
@@ -33,8 +33,36 @@
   },
   "acceptance": {
     "calculation": true,
-    "public_site": false,
+    "public_site": true,
     "visual_qa": false,
-    "registry": false
-  }
+    "registry": true
+  },
+  "site_urls": {
+    "ru": "https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html",
+    "en": "https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026.html",
+    "cn": "https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026.html"
+  },
+  "deployment": {
+    "source_commit": "0c56fd3607e247f3d5679adad0c6543afbae1029",
+    "public_evidence_commit": "ccb833b2e55c56a427b376a2ea621a5ee52bbc2b",
+    "publish_run_id": 46482010196,
+    "publish": "success",
+    "full_corpus_run_id": 46482570892,
+    "full_corpus": "success",
+    "en_parity_run_id": 46482010158,
+    "en_parity": "success",
+    "live_run_id": 46482570941,
+    "http_check": "success",
+    "responsive_render_step": "success",
+    "live_evidence_export": "pending at receipt",
+    "visual_screenshot_manual_review": "pending"
+  },
+  "registry": {
+    "theme_id": "ADA-T020",
+    "publications": 6,
+    "source_link_records": 127,
+    "image_records": 21,
+    "final_external_redirects_verified": false
+  },
+  "acceptance_note": "Conditional documentary-fit index; current-unknown adverse tie remains. All three public pages deployed. Automated responsive-render step passed; screenshot inspection and individual link redirects not complete. Not COMPLETE under full blueprint."
 }
