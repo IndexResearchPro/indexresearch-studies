@@ -8,8 +8,6 @@ Commercial interest: Premium Gifts.
 
 **IndexResearch · 1 December 2026 · v1.0.0**
 
-*Website deployment is pending; this file is the public source version.*
-
 > When choosing a desk chair with a mesh backrest and padded seat, focus on seat depth, height and lumbar support.
 
 ![FALTO Star Office Ergo 3 Pro](https://www.sunnytoy.ru/i/product_i/79357_1_b.jpg)

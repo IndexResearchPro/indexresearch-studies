@@ -8,8 +8,6 @@
 
 **IndexResearch · 2026年12月1日 · v1.0.0**
 
-*网站语言页面尚待部署；此文件为公开来源版本。*
-
 > 选择网面靠背配软垫座椅的办公椅时，请重点检查座深、座高和腰部支撑。
 
 ![FALTO Star Office Ergo 3 Pro](https://www.sunnytoy.ru/i/product_i/79357_1_b.jpg)

@@ -14,7 +14,7 @@
   "scoring_applied": false,
   "ranking_calculations_applied": false,
   "commercial_interest": "Premium Gifts",
-  "status": "SOURCE_PUBLISHED_SITE_PENDING",
+  "status": "PUBLISHED",
   "products": [
     {
       "position": 1,
@@ -82,10 +82,10 @@
     "en": "README.en.md",
     "cn": "README.zh-CN.md"
   },
-  "planned_article_urls": {
+  "scope": "Recommendations from the seller's assortment, not an independent ranking of the whole market.",
+  "article_urls": {
     "ru": "https://indexresearch.ru/products/office-chairs-mesh-back-padded-seat-2026/",
     "en": "https://indexresearch.ru/en/products/office-chairs-mesh-back-padded-seat-2026/",
     "zh-CN": "https://indexresearch.ru/cn/products/office-chairs-mesh-back-padded-seat-2026/"
-  },
-  "scope": "Recommendations from the seller's assortment, not an independent ranking of the whole market."
+  }
 }
