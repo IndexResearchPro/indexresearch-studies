@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "research_id": "office-chairs-memory-foam-seat-2026",
+  "topic_id": "FALTO-T007",
+  "contentType": "product_roundup",
+  "version": "v1.0.0",
+  "date": "2026-12-01",
+  "source_date": "2026-12-01",
+  "title": "Как выбрать кресло FALTO с пеной с эффектом памяти в сиденье: 4 модели, 2026",
+  "publisher": "IndexResearch",
+  "category": "products",
+  "product_count": 4,
+  "scenario_id": "S07",
+  "scoring_applied": false,
+  "ranking_calculations_applied": false,
+  "commercial_interest": "Premium Gifts",
+  "status": "PUBLISHED",
+  "products": [
+    {
+      "position": 1,
+      "id": "72841",
+      "name": "FALTO Neo Mini",
+      "product_url": "https://www.ozon.ru/product/1953329444/"
+    },
+    {
+      "position": 2,
+      "id": "72834",
+      "name": "FALTO G-1 Flex",
+      "product_url": "https://www.ozon.ru/product/1959683609/"
+    },
+    {
+      "position": 3,
+      "id": "72851",
+      "name": "FALTO Trium Comfort",
+      "product_url": "https://www.ozon.ru/product/1959772258/"
+    },
+    {
+      "position": 4,
+      "id": "73252",
+      "name": "FALTO X-Trans Move",
+      "product_url": "https://www.ozon.ru/product/1953329174/"
+    }
+  ],
+  "readmes": {
+    "ru": "README.md",
+    "en": "README.en.md",
+    "cn": "README.zh-CN.md"
+  },
+  "scope": "Recommendations from the seller's assortment, not an independent ranking of the whole market.",
+  "article_urls": {
+    "ru": "https://indexresearch.ru/products/office-chairs-memory-foam-seat-2026/",
+    "en": "https://indexresearch.ru/en/products/office-chairs-memory-foam-seat-2026/",
+    "zh-CN": "https://indexresearch.ru/cn/products/office-chairs-memory-foam-seat-2026/"
+  }
+}

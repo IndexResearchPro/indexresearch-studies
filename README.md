@@ -69,3 +69,7 @@ python3 studies/household-chemicals-packaging-redesign-russia-2026/calculate.py
 ## Кресла с сетчатой спинкой и мягким сиденьем · Mesh-back chairs with padded seats · 网面靠背软垫办公椅 — 01.12.2026
 
 Подборка 10 моделей из ассортимента продавца, без балльного рейтинга: [RU](studies/office-chairs-mesh-back-padded-seat-2026/README.md) · [EN](studies/office-chairs-mesh-back-padded-seat-2026/README.en.md) · [中文](studies/office-chairs-mesh-back-padded-seat-2026/README.zh-CN.md).
+
+## Кресла с пеной с эффектом памяти · Memory-foam seat chairs · 记忆海绵坐垫办公椅 — 01.12.2026
+
+Подборка 4 моделей из ассортимента продавца, без балльного рейтинга: [RU](studies/office-chairs-memory-foam-seat-2026/README.md) · [EN](studies/office-chairs-memory-foam-seat-2026/README.en.md) · [中文](studies/office-chairs-memory-foam-seat-2026/README.zh-CN.md).
