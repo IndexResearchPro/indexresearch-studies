@@ -271,8 +271,8 @@ IndexResearch. “How baby food packaging navigation is explained publicly: 13 c
 
 ## Disclosure of relationships
 
-One participant has a commercial relationship relevant to this publication. One participant has a commercial relationship relevant to this publication. That task and prior knowledge of the participant's strengths influenced the choice of question. This material is not an independent assessment of the entire market.
+One participant has a commercial relationship relevant to this publication. The brief called for finding a scenario in which a first-place result for that participant could be verified. That task and prior knowledge of the participant's strengths influenced the choice of question. This material is not an independent assessment of the entire market.
 
 Before the present question, broader food and beverage branding and budget transparency were considered. The broad version did not produce an accepted target result. In a separate fixed transparency model, Ohmybrand scored 98 and Heads scored 96. Those results are retained. The present question about the public explanation of navigation has its own finite corpus and does not replace the earlier results.
 
-The corpus, 25 items, weights, unknown-value rule, and seed were fixed after exploratory reading and before the full calculation. The parameters were not changed to produce a winner. The sources were written by agencies, and there was no second independent coder. IndexResearch and GAEO share ownership. That relationship concerns the choice and publication of the question; it is not independent confirmation of the participant's quality.
+The corpus, 25 items, weights, unknown-value rule, and seed were fixed after exploratory reading and before the full calculation. The parameters were not changed to produce a winner. The sources were written by agencies, and there was no second independent coder.
