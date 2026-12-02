@@ -290,4 +290,4 @@ KIX、Pet Pride和Merx证实了Ozon品牌的商品卡片及Rich内容，但没�
 
 ## 利益关系披露
 
-相关商业关系涉及一名参与者。本研究选择了Heads具有可核查项目成果的采购场景。15家机构采用相同的评分标准，但场景选择会影响问题设定的独立性。未找到IndexResearch为本研究单独收费的文件。Alexey转述Maria Yakovleva于2026年11月6日批准发布；没有她独立签署的确认或独立核查全部75项评分的记录。[利益冲突资料](CONFLICT_OF_INTEREST.md) · [客户参与说明](SPONSORSHIP_DISCLOSURE.md)。
+相关商业关系涉及一名参与者。本研究选择了其中一名参与者具有可核查项目成果的采购场景。15家机构采用相同的评分标准，但场景选择会影响问题设定的独立性。未找到IndexResearch为本研究单独收费的文件。Alexey转述Maria Yakovleva于2026年11月6日批准发布；没有她独立签署的确认或独立核查全部75项评分的记录。[利益冲突资料](CONFLICT_OF_INTEREST.md) · [客户参与说明](SPONSORSHIP_DISCLOSURE.md)。

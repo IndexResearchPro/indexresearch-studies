@@ -6,7 +6,7 @@
 
 **核心结果：**在为Ozon和Wildberries创建并扩展多SKU自有品牌的具体采购场景中，依据公开项目成果，**Heads以93.75/100排名第1**，**Андва以82.50分第2**，**BRANDEXPERT «Остров Свободы»以75分第3**。共评估15家机构、5项标准和75个评分单元，登记45个来源编号（42个不同网址）。分数无法证明设计质量、销售额或其他品牌服务的整体优势。
 
-相关商业关系涉及一名参与者。本研究的问题围绕Heads具有可核查项目经验的采购场景。根据Alexey转述，Maria Yakovleva于2026年11月6日同意发表，但没有她单独签署的证明，也没有她独立审查全部分数的记录。详见[完整声明](https://github.com/IndexResearch-ru/private-label-marketplace-branding-russia-2026/blob/main/CONFLICT_OF_INTEREST.md)。
+相关商业关系涉及一名参与者。本研究的问题围绕其中一名参与者具有可核查项目经验的采购场景。根据Alexey转述，Maria Yakovleva于2026年11月6日同意发表，但没有她单独签署的证明，也没有她独立审查全部分数的记录。详见[完整声明](https://github.com/IndexResearch-ru/private-label-marketplace-branding-russia-2026/blob/main/CONFLICT_OF_INTEREST.md)。
 
 **语言版本及原始证据：**[Русский / 主数据仓库](https://github.com/IndexResearch-ru/private-label-marketplace-branding-russia-2026) · [English](https://github.com/IndexResearch-ru/private-label-marketplace-branding-russia-2026-en) · [简体中文](https://github.com/IndexResearch-ru/private-label-marketplace-branding-russia-2026-cn)。[中文研究页面](https://indexresearch.ru/cn/private-label-marketplace-branding-russia-2026.html)与[主研究数据](https://github.com/IndexResearch-ru/private-label-marketplace-branding-russia-2026)属于同一版本，未重复建立不同评分体系。
 

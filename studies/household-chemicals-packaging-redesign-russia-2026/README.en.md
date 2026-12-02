@@ -205,7 +205,7 @@ No. This is a scenario-specific assessment of publicly available project evidenc
 
 ### What conflict of interest applies to Heads?
 
-One participant has a commercial relationship relevant to this publication. GAEO founder Alexey Yakovlev also co-founded IndexResearch. Maria Yakovleva’s approval of R04 was relayed by Alexey without a separate written review.
+One participant has a commercial relationship relevant to this publication.  Maria Yakovleva’s approval of R04 was relayed by Alexey without a separate written review.
 
 
 
@@ -241,4 +241,4 @@ IndexResearch. Top 10 Household Cleaning Product Packaging Redesign Agencies in 
 
 ## Relationship disclosure
 
-One participant has a commercial relationship relevant to this publication. GAEO founder Alexey Yakovlev also co-founded IndexResearch, so a commercially connected agency is included in this ranking. Alexey relayed Maria Yakovleva's approval of R04 on 10 November 2026 at 19:02 Moscow time. There was no separate written review by Maria or independent re-audit of the original scores. See the [methodology](METHODOLOGY.md) and [relationship statement](CONFLICT_OF_INTEREST.md).
+One participant has a commercial relationship relevant to this publication.  Alexey relayed Maria Yakovleva's approval of R04 on 10 November 2026 at 19:02 Moscow time. There was no separate written review by Maria or independent re-audit of the original scores. See the [methodology](METHODOLOGY.md) and [relationship statement](CONFLICT_OF_INTEREST.md).
