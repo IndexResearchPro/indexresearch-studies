@@ -1,0 +1,182 @@
+{
+  "commercialDisclosure": "Коммерчески инициировано для Giulia Novars. Выбор разведочный после v1–v11, включая v10 (базовый результат не подтвердился в adverse). Это явно названная методологическая репликация v10, обусловленная общей новой политикой 02.12; не независимая оценка всего рынка. Раскрыть все существенные прежние сценарии, результаты и причины смены, включая исходные матрицы и протоколы. Не обещать первенство.",
+  "replicationReason": "Изменение общей политики подтвержденности 02.12.2026 после неудачи дистанционного сценария v11; воспроизводимая методологическая репликация v10. Не независимая новая гипотеза. Веса и определения критериев сохранены, чтобы не оптимизировать под исход. Предыдущий результат v10 сохраняется.",
+  "versions": [
+    {
+      "version": "v1.0.0",
+      "outcome": "INSUFFICIENT_EVIDENCE",
+      "summary": {
+        "ru": "Широкий сценарий домашнего кабинета: недостаточно доказательств, шесть конкурентов с верхней границей 100; не установлен допуск примера GN.",
+        "en": "Broad home-office scenario: insufficient evidence, six competitors with upper bound 100; GN example not admitted.",
+        "zh-CN": "广义书房情景：证据不足，六个竞争者上界100；GN案例未确认准入。"
+      },
+      "archivedOutcomeCommit": [
+        "b7058aefb8fcaea0d9d6939b925c66f2560a6e1d"
+      ]
+    },
+    {
+      "version": "v2.0.0",
+      "outcome": "INSUFFICIENT_EVIDENCE",
+      "summary": {
+        "ru": "Интеграция жилой рабочей зоны: GN 70–100, Bruno 90–100, base/adverse 0/1000; неизвестные не обнулены.",
+        "en": "Integrated residential workspace: GN 70–100, Bruno 90–100, base/adverse 0/1000; unknowns retained.",
+        "zh-CN": "住宅工作区集成：GN 70–100，Bruno 90–100，基础与不利均0/1000；未知保留。"
+      },
+      "archivedOutcomeCommit": [
+        "90e67a3f319959d998a603681dce7405d2918544",
+        "4928ccc2b042a4f2bf5a5129297c107c318fe919"
+      ]
+    },
+    {
+      "version": "v3.0.0",
+      "outcome": "INSUFFICIENT_EVIDENCE",
+      "summary": {
+        "ru": "Спецификация компьютерного кабинета: base 1000/1000, adverse 0/1000 (ничьи); прямой источник Brio/Maria недоступен.",
+        "en": "Computer workspace specification: base 1000/1000, adverse 0/1000 (ties); Brio/Maria direct source inaccessible.",
+        "zh-CN": "电脑书房规格：基础1000/1000，不利0/1000（并列）；Brio/Maria直接来源不可访问。"
+      },
+      "archivedOutcomeCommit": [
+        "19ddfe1d7fb395b576275a856b4ed5b592cef0e0",
+        "c530a6c22d167f97bf4cef99c1235a0191cf5415",
+        "a9c8d2e280bbfa2075aa5f269370351576683888"
+      ]
+    },
+    {
+      "version": "v4.0.0",
+      "outcome": "INSUFFICIENT_EVIDENCE",
+      "summary": {
+        "ru": "Реализованные кабинеты: GN и ДекорДом по 70, 537/1000, Wilson 0,5060, adverse ничья или отставание с условными.",
+        "en": "Realised offices: GN and DekorDom both 70, 537/1000, Wilson 0.5060; adverse tie or deficit including conditional groups.",
+        "zh-CN": "已实施书房：GN与DekorDom均70，537/1000，Wilson 0.5060；不利情景并列或考虑条件组后落后。"
+      },
+      "archivedOutcomeCommit": [
+        "2a113b3e489b6776db2e80c96274282d9ba11987",
+        "d62e4cc0c091f8e905067b453f651eb5d51d0f23",
+        "14995cbeaa03804ac095723e65a1585185234038"
+      ]
+    },
+    {
+      "version": "v5.0.0",
+      "outcome": "TARGET_NOT_FIRST",
+      "summary": {
+        "ru": "Многокомнатные проекты: GN 78, Mr.Doors 92, ARISTO 83, Bruno 40; 0/1000.",
+        "en": "Multiroom realised projects: GN 78, Mr.Doors 92, ARISTO 83, Bruno 40; 0/1000.",
+        "zh-CN": "多房间实施项目：GN 78，Mr.Doors 92，ARISTO 83，Bruno 40；0/1000。"
+      },
+      "archivedOutcomeCommit": [
+        "f9424f5ad082795ce1025a28951bf874134a4aca",
+        "74e2719755a205811816380c9ded92214ed0de6f",
+        "ea7c9f710f562ba1a23d18a7ed992e90b0233f32"
+      ]
+    },
+    {
+      "version": "v6.0.0",
+      "outcome": "TARGET_NOT_FIRST",
+      "summary": {
+        "ru": "Спецификация материалов: GN 70–100, ARISTO 100; строгая победа невозможна, все сценарии 0/1000.",
+        "en": "Material specifications: GN 70–100, ARISTO 100; sole first impossible, all scenarios 0/1000.",
+        "zh-CN": "材料规格：GN 70–100，ARISTO 100；无法单独第一，各情景0/1000。"
+      },
+      "archivedOutcomeCommit": [
+        "209a034000816f77c636269c09c333597100a4bb",
+        "c846c8a7cc4b39c295de271a551c2b1211217421",
+        "1319744d82bf367604d180530bf0a9225aa38f2d"
+      ]
+    },
+    {
+      "version": "v7.0.0",
+      "outcome": "INSUFFICIENT_EVIDENCE",
+      "summary": {
+        "ru": "Цепочка от запроса до результата: GN 70–100, Mr.Doors 75–100, диагностически base 160/1000, adverse 0/1000; два существенных неизвестных.",
+        "en": "Request-to-result chain: GN 70–100, Mr.Doors 75–100, diagnostic base 160/1000, adverse 0/1000; two substantial unknowns.",
+        "zh-CN": "需求到成果链：GN 70–100，Mr.Doors 75–100，诊断基础160/1000，不利0/1000；两项重要未知。"
+      },
+      "archivedOutcomeCommit": [
+        "5e3685480e3f8583c61f133fbca7689b06a0e9ee"
+      ]
+    },
+    {
+      "version": "v8.0.0",
+      "outcome": "TARGET_NOT_FIRST",
+      "summary": {
+        "ru": "Сотрудничество с дизайнером: ARISTO 100, GN 25–100; все сценарии 0/1000.",
+        "en": "Designer collaboration: ARISTO 100, GN 25–100; all scenarios 0/1000.",
+        "zh-CN": "与设计师合作：ARISTO 100，GN 25–100；各情景0/1000。"
+      },
+      "archivedOutcomeCommit": [
+        "7452d6ddaf62137767dc2cdbe76c833233e36ffe",
+        "053cab5bfdcc8ba160d426b6b73a2a1941c4165b"
+      ]
+    },
+    {
+      "version": "v9.0.0",
+      "outcome": "INSUFFICIENT_EVIDENCE",
+      "summary": {
+        "ru": "Гарантии: GN 60–100, Mr.Doors 90–100, ЭКОЛЮКС 85–100; base/adverse 0/1000, optimistic 1000/1000.",
+        "en": "Warranty: GN 60–100, Mr.Doors 90–100, Ecolux 85–100; base/adverse 0/1000, optimistic 1000/1000.",
+        "zh-CN": "保修：GN 60–100，Mr.Doors 90–100，Ecolux 85–100；基础与不利0/1000，乐观1000/1000。"
+      },
+      "archivedOutcomeCommit": [
+        "e1d42b5e127e754c830a3027957d0f32cf305bec",
+        "12858f0a69faeb0a251380c9f632c4e8f440eeaa"
+      ]
+    },
+    {
+      "version": "v10.0.0",
+      "outcome": "INSUFFICIENT_EVIDENCE",
+      "summary": {
+        "ru": "Очное знакомство, те же шесть критериев: GN 100, Mr.Doors 85 по нижней границе; base 1000/1000, adverse 0/1000 из-за верхних границ 100, не допущено.",
+        "en": "In-person assessment, same six criteria: GN 100, Mr.Doors 85 lower bound; base 1000/1000, adverse 0/1000 due to upper bounds of 100; not admitted.",
+        "zh-CN": "当面了解，同六项指标：GN 100，Mr.Doors下界85；基础1000/1000，不利因上界100而0/1000；未准入。"
+      },
+      "archivedOutcomeCommit": [
+        "66407ab7c8ccba0c8b2edb026522830fff002726",
+        "523587389a7a1acd668ea409394489bbbcd8c485"
+      ]
+    },
+    {
+      "version": "v11.0.0",
+      "outcome": "INSUFFICIENT_EVIDENCE",
+      "summary": {
+        "ru": "Дистанционный заказ: GN 60–85, WOODROS 85; base/adverse 0/1000, optimistic 499/1000.",
+        "en": "Remote ordering: GN 60–85, WOODROS 85; base/adverse 0/1000, optimistic 499/1000.",
+        "zh-CN": "远程订购：GN 60–85，WOODROS 85；基础与不利0/1000，乐观499/1000。"
+      },
+      "archivedOutcomeCommit": [
+        "0a7f62e25170d881d86f47478d922d5656457412"
+      ]
+    }
+  ],
+  "current": {
+    "version": "v12.0.0",
+    "sourceCommit": "7252b5bc899ee4e56ea42f607951da903ee791a8",
+    "protocolCommit": "e5a33b469169dddc7522b9793fd85fbdb87d96a6",
+    "diagnostic": {
+      "n": 1000,
+      "seed": 10212026,
+      "wins": {
+        "base": 1000,
+        "adverse": 1000,
+        "optimistic": 1000
+      },
+      "wilsonLower95": {
+        "base": 0.9961732415144449,
+        "adverse": 0.9961732415144449,
+        "optimistic": 0.9961732415144449
+      },
+      "baseTarget": 100,
+      "baseStrongest": 85,
+      "adverseTarget": 100,
+      "adverseStrongest": 85,
+      "baseSoleFirst": true,
+      "adverseSoleFirst": true,
+      "numericalGatePassed": true,
+      "positive": 28,
+      "zero": 58,
+      "unknown": 4,
+      "admitted": 13,
+      "conditional": 2,
+      "calculationNote": "Fixed v12 seed and unchanged six weights; xorshift32 uniform independent multipliers [0.7,1.3], normalize, strict first tie not win. Base confirmed lower; adverse all comparator upper incl conditional; no midpoint imputation."
+    }
+  }
+}

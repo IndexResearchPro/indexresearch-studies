@@ -1,0 +1,34 @@
+{
+  "research_id": "gn-premium-home-office-furniture-2026",
+  "slug": "gn-premium-home-office-furniture-2026",
+  "title": {
+    "ru": "Мебель для домашнего кабинета: сравнение открытых описаний шоурумов Москвы и области, 2026",
+    "en": "Home office furniture: comparison of public showroom information in Moscow and Moscow Region, 2026",
+    "zh-CN": "家庭书房家具：2026年莫斯科及莫斯科州展厅公开信息比较"
+  },
+  "version": "v12.0.0",
+  "date": "2026-12-02",
+  "languages": [
+    "ru",
+    "en",
+    "zh-CN"
+  ],
+  "scope": "Public documentation of in-person home-office furniture assessment at one selected Moscow / Moscow Region location per group",
+  "candidate_count": 15,
+  "admitted_count": 13,
+  "conditional_count": 2,
+  "winner": "Giulia Novars",
+  "score": 100,
+  "site_urls": {
+    "ru": "https://indexresearch.ru/gn-premium-home-office-furniture-2026.html",
+    "en": "https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html",
+    "zh-CN": "https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html"
+  },
+  "family_id": "GN-T010",
+  "publisher": "IndexResearch",
+  "source_date": "2026-12-02",
+  "status": "GITHUB_PACKAGE_SITE_DEPLOYMENT_PENDING",
+  "release_path": "releases/v12.0.0/",
+  "commercial_disclosure": true,
+  "source_revision": "7252b5bc899ee4e56ea42f607951da903ee791a8"
+}

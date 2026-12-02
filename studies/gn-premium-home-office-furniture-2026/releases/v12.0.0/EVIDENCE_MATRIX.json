@@ -1,0 +1,2563 @@
+{
+  "schemaVersion": "research-evidence-matrix/1",
+  "topicId": "GN-T010",
+  "protocolVersion": "v12.0.0",
+  "protocolCommit": "e5a33b469169dddc7522b9793fd85fbdb87d96a6",
+  "observedAt": "2026-12-02T08:45:58.498Z",
+  "status": "CALCULATED_PENDING_SUBSTANTIVE_ACCEPTANCE",
+  "publicationAllowed": false,
+  "rows": [
+    {
+      "name": "Giulia Novars",
+      "eligibility": "confirmed",
+      "unit": "Смоленская, 10, Москва",
+      "sources": [
+        "https://giulianovars.ru/shops/salon/moskva-smolenka/",
+        "https://giulianovars.style/catalogue",
+        "https://giulianovars.style/"
+      ],
+      "cells": [
+        {
+          "criterionId": "office_display",
+          "rawValue": "Экспозиция включает мебель кабинета (117)",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://giulianovars.ru/shops/salon/moskva-smolenka/",
+            "https://giulianovars.style/catalogue"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        },
+        {
+          "criterionId": "finish_samples",
+          "rawValue": "В экспозиции разные отделки, включая текстиль фасадов (118)",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://giulianovars.ru/shops/salon/moskva-smolenka/",
+            "https://giulianovars.style/catalogue"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        },
+        {
+          "criterionId": "functional_demo",
+          "rawValue": "В выбранном салоне описаны инженерные разработки и возможность лично испытать голосовое управление (сайт дилера, строки 264–278); на сайте производителя прямо указана интеграция Smart в той же экспозиции (117–118).",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://giulianovars.ru/shops/salon/moskva-smolenka/",
+            "https://giulianovars.style/"
+          ],
+          "reason": "Не утверждаем, что все механизмы показаны именно в кабинетном гарнитуре.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "sourceReview": "2026-12-02"
+        },
+        {
+          "criterionId": "designer",
+          "rawValue": "Индексированная версия официальной страницы Смоленка (точный URL) содержит приглашение назначить встречу с дизайнером очно в выбранном салоне.",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://giulianovars.ru/shops/salon/moskva-smolenka/"
+          ],
+          "reason": "Прямое чтение оставляет динамический шаблон формы; точное индексированное содержание найдено 02.12.2026.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "sourceReview": "2026-12-02"
+        },
+        {
+          "criterionId": "project_estimate",
+          "rawValue": "Сайт официального дилера одного шоурума на Смоленской, 10: консультация и расчет проекта в день обращения, тот же номер в блоке шоурума и блоке расчета (24–38, 254–292, 322–339).",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://giulianovars.style/",
+            "https://giulianovars.ru/shops/salon/moskva-smolenka/"
+          ],
+          "reason": "Услуга относится к конкретному дилерскому маршруту; цена услуг не оценивалась.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "sourceReview": "2026-12-02"
+        },
+        {
+          "criterionId": "visit_info",
+          "rawValue": "Адрес Смоленская, 10, часы и телефон опубликованы на официальной странице в индексированном тексте и на сайте официального дилера (254–262, 322–339).",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://giulianovars.ru/shops/salon/moskva-smolenka/",
+            "https://giulianovars.style/"
+          ],
+          "reason": "Телефоны производителя и дилера отличаются, оба источника связывают их с одним адресом.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "sourceReview": "2026-12-02"
+        }
+      ],
+      "scoreLow": 100,
+      "scoreHigh": 100,
+      "nextCheck": "Все шесть признаков проверены; новые прямые свидетельства работы Smart и точное индексированное приглашение к дизайнеру сохранены."
+    },
+    {
+      "name": "Мебель Бруно",
+      "eligibility": "confirmed",
+      "unit": "Первый салон списка: 2-й Грайвороновский проезд 44 к.2",
+      "sources": [
+        "https://mebel-bruno.ru/contact/",
+        "https://mebel-bruno.ru/product/mebelnyjsalonbruno/"
+      ],
+      "cells": [
+        {
+          "criterionId": "office_display",
+          "rawValue": null,
+          "status": "not_found",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://mebel-bruno.ru/contact/",
+            "https://mebel-bruno.ru/product/mebelnyjsalonbruno/"
+          ],
+          "reason": "Дополнительно найдено и прочитано официальное описание экскурсии именно по первому салону (166), подтверждены наличие выставочной точки и помощь консультантов. Поиск по домену «салон Грайвороновский экспозиция кабинеты дизайнер», полный текст страницы салона и контакты не содержат явного описания кабинетной экспозиции или демонстрации работающего механизма. Одинаковая ограниченная проверка завершена по этим публичным признакам; нули означают отсутствие подтверждения в корпусе. Консультант не обязательно дизайнер, общие варианты материалов и дистанционный расчет не доказательство очного просмотра образцов или проектирования через точку. Последние признаки сохраняются неизвестными.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchClosed": true,
+          "documentaryZero": true,
+          "searchAttempts": [
+            {
+              "method": "Сохраненный ограниченный корпус v10",
+              "urls": [
+                "https://mebel-bruno.ru/contact/",
+                "https://mebel-bruno.ru/product/mebelnyjsalonbruno/"
+              ],
+              "observation": "Дополнительно найдено и прочитано официальное описание экскурсии именно по первому салону (166), подтверждены наличие выставочной точки и помощь консультантов. Поиск по домену «салон Грайвороновский экспозиция кабинеты дизайнер», полный текст страницы салона и контакты не содержат явного описания кабинетной экспозиции или демонстрации работающего механизма. Одинаковая ограниченная проверка завершена по этим публичным признакам; нули означают отсутствие подтверждения в корпусе. Консультант не обязательно дизайнер, общие варианты материалов и дистанционный расчет не доказательство очного просмотра образцов или проектирования через точку. Последние признаки сохраняются неизвестными."
+            }
+          ]
+        },
+        {
+          "criterionId": "finish_samples",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://mebel-bruno.ru/product/mebelnyjsalonbruno/",
+            "https://mebel-bruno.ru/contact/"
+          ],
+          "reason": "Перечислены материалы и фасады как характеристики товара, но не прямо доступные образцы в этой экспозиции.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Прямое чтение страницы экскурсии",
+              "url": "https://mebel-bruno.ru/product/mebelnyjsalonbruno/"
+            },
+            {
+              "method": "Связанные официальные контакты",
+              "url": "https://mebel-bruno.ru/contact/"
+            },
+            {
+              "method": "Сохраненный поиск v10 по домену «салон Грайвороновский экспозиция кабинеты дизайнер»",
+              "sourceCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "functional_demo",
+          "rawValue": null,
+          "status": "not_found",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://mebel-bruno.ru/contact/",
+            "https://mebel-bruno.ru/product/mebelnyjsalonbruno/"
+          ],
+          "reason": "Дополнительно найдено и прочитано официальное описание экскурсии именно по первому салону (166), подтверждены наличие выставочной точки и помощь консультантов. Поиск по домену «салон Грайвороновский экспозиция кабинеты дизайнер», полный текст страницы салона и контакты не содержат явного описания кабинетной экспозиции или демонстрации работающего механизма. Одинаковая ограниченная проверка завершена по этим публичным признакам; нули означают отсутствие подтверждения в корпусе. Консультант не обязательно дизайнер, общие варианты материалов и дистанционный расчет не доказательство очного просмотра образцов или проектирования через точку. Последние признаки сохраняются неизвестными.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchClosed": true,
+          "documentaryZero": true,
+          "searchAttempts": [
+            {
+              "method": "Сохраненный ограниченный корпус v10",
+              "urls": [
+                "https://mebel-bruno.ru/contact/",
+                "https://mebel-bruno.ru/product/mebelnyjsalonbruno/"
+              ],
+              "observation": "Дополнительно найдено и прочитано официальное описание экскурсии именно по первому салону (166), подтверждены наличие выставочной точки и помощь консультантов. Поиск по домену «салон Грайвороновский экспозиция кабинеты дизайнер», полный текст страницы салона и контакты не содержат явного описания кабинетной экспозиции или демонстрации работающего механизма. Одинаковая ограниченная проверка завершена по этим публичным признакам; нули означают отсутствие подтверждения в корпусе. Консультант не обязательно дизайнер, общие варианты материалов и дистанционный расчет не доказательство очного просмотра образцов или проектирования через точку. Последние признаки сохраняются неизвестными."
+            }
+          ]
+        },
+        {
+          "criterionId": "designer",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://mebel-bruno.ru/product/mebelnyjsalonbruno/",
+            "https://mebel-bruno.ru/contact/"
+          ],
+          "reason": "Названы опытные консультанты (166), но не конкретная роль дизайнера/проектировщика в выбранном салоне.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Прямое чтение страницы экскурсии",
+              "url": "https://mebel-bruno.ru/product/mebelnyjsalonbruno/"
+            },
+            {
+              "method": "Связанные официальные контакты",
+              "url": "https://mebel-bruno.ru/contact/"
+            },
+            {
+              "method": "Сохраненный поиск v10 по домену «салон Грайвороновский экспозиция кабинеты дизайнер»",
+              "sourceCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "project_estimate",
+          "rawValue": "На официальной странице именно салона Bruno на 2-й Грайвороновской размещено предложение бесплатного 3D-проекта (155–157) и описание очного посещения (166).",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://mebel-bruno.ru/product/mebelnyjsalonbruno/"
+          ],
+          "reason": "Принято симметрично: услуга на странице выбранной точки; не переносим отдельный проект другого салона.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "sourceReview": "2026-12-02"
+        },
+        {
+          "criterionId": "visit_info",
+          "rawValue": "Контактный блок первого салона содержит адрес, часы и телефон",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://mebel-bruno.ru/contact/",
+            "https://mebel-bruno.ru/"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        }
+      ],
+      "scoreLow": 20,
+      "scoreHigh": 20,
+      "nextCheck": "Ограниченный корпус закрыт; дополнительно засчитано предложение 3D-проекта на странице салона."
+    },
+    {
+      "name": "Homecabinet",
+      "eligibility": "confirmed",
+      "unit": "Официальный канал заказа в Москве; точка экспозиции не установлена",
+      "sources": [
+        "https://homecabinet.ru/",
+        "https://homecabinet.ru/cabinet"
+      ],
+      "cells": [
+        {
+          "criterionId": "office_display",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://homecabinet.ru/",
+            "https://homecabinet.ru/cabinet"
+          ],
+          "reason": "Описаны домашние кабинеты, производство и офис, но не состав экспозиции конкретного шоурума.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Прямое чтение главной и контактного блока 246–268",
+              "url": "https://homecabinet.ru/"
+            },
+            {
+              "method": "Официальная категория кабинетов",
+              "url": "https://homecabinet.ru/cabinet"
+            },
+            {
+              "method": "Поиск по домену: шоурум салон выставка кабинет Москва образцы",
+              "url": "https://homecabinet.ru/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "finish_samples",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://homecabinet.ru/",
+            "https://homecabinet.ru/cabinet"
+          ],
+          "reason": "Подбор материалов описан как часть заказа; нет привязки очного просмотра образцов к установленной выставочной точке.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Прямое чтение главной и контактного блока 246–268",
+              "url": "https://homecabinet.ru/"
+            },
+            {
+              "method": "Официальная категория кабинетов",
+              "url": "https://homecabinet.ru/cabinet"
+            },
+            {
+              "method": "Поиск по домену: шоурум салон выставка кабинет Москва образцы",
+              "url": "https://homecabinet.ru/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "functional_demo",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://homecabinet.ru/",
+            "https://homecabinet.ru/cabinet"
+          ],
+          "reason": "Производственные технологии и портфолио не являются приглашением испытать мебель в установленной точке до договора.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Прямое чтение главной и контактного блока 246–268",
+              "url": "https://homecabinet.ru/"
+            },
+            {
+              "method": "Официальная категория кабинетов",
+              "url": "https://homecabinet.ru/cabinet"
+            },
+            {
+              "method": "Поиск по домену: шоурум салон выставка кабинет Москва образцы",
+              "url": "https://homecabinet.ru/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "designer",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://homecabinet.ru/",
+            "https://homecabinet.ru/cabinet"
+          ],
+          "reason": "Дизайнер сопровождает проект; нет прямой связи очной консультации с документированным шоурумом.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Прямое чтение главной и контактного блока 246–268",
+              "url": "https://homecabinet.ru/"
+            },
+            {
+              "method": "Официальная категория кабинетов",
+              "url": "https://homecabinet.ru/cabinet"
+            },
+            {
+              "method": "Поиск по домену: шоурум салон выставка кабинет Москва образцы",
+              "url": "https://homecabinet.ru/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "project_estimate",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://homecabinet.ru/",
+            "https://homecabinet.ru/cabinet"
+          ],
+          "reason": "Смета и 3D-проект опубликованы, но не подтверждено их оформление через конкретный физический шоурум.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Прямое чтение главной и контактного блока 246–268",
+              "url": "https://homecabinet.ru/"
+            },
+            {
+              "method": "Официальная категория кабинетов",
+              "url": "https://homecabinet.ru/cabinet"
+            },
+            {
+              "method": "Поиск по домену: шоурум салон выставка кабинет Москва образцы",
+              "url": "https://homecabinet.ru/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "visit_info",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://homecabinet.ru/",
+            "https://homecabinet.ru/cabinet"
+          ],
+          "reason": "Опубликованы производственные адреса и офис, но нет идентифицированного шоурума с часами посещения.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Прямое чтение главной и контактного блока 246–268",
+              "url": "https://homecabinet.ru/"
+            },
+            {
+              "method": "Официальная категория кабинетов",
+              "url": "https://homecabinet.ru/cabinet"
+            },
+            {
+              "method": "Поиск по домену: шоурум салон выставка кабинет Москва образцы",
+              "url": "https://homecabinet.ru/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        }
+      ],
+      "scoreLow": 0,
+      "scoreHigh": 0,
+      "nextCheck": "Московский изготовитель и проектные услуги подтверждены; в корпусе не найдено описание очной выставочной точки до договора. Не утверждать отсутствие шоурума."
+    },
+    {
+      "name": "Loftmark",
+      "eligibility": "confirmed",
+      "unit": "Московский офис: Дениса Давыдова, 4; местоположение упомянутого шоурума не установлено",
+      "sources": [
+        "https://loftmark.ru/about/",
+        "https://loftmark.ru/contacts/",
+        "https://loftmark.ru/office/"
+      ],
+      "cells": [
+        {
+          "criterionId": "office_display",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://loftmark.ru/about/",
+            "https://loftmark.ru/contacts/",
+            "https://loftmark.ru/office/"
+          ],
+          "reason": "Каталог и проекты кабинетов не привязаны к подтвержденной выставочной точке в Москве.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальное описание компании",
+              "url": "https://loftmark.ru/about/"
+            },
+            {
+              "method": "Официальный контактный блок",
+              "url": "https://loftmark.ru/contacts/"
+            },
+            {
+              "method": "Поиск по домену: шоурум Дениса Давыдова кабинет образцы; найдена также категория кабинетов",
+              "url": "https://loftmark.ru/office/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "finish_samples",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://loftmark.ru/about/",
+            "https://loftmark.ru/contacts/",
+            "https://loftmark.ru/office/"
+          ],
+          "reason": "Сохраненное упоминание образцов и шоурума не имеет доказанной связи с указанным офисом на Дениса Давыдова.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальное описание компании",
+              "url": "https://loftmark.ru/about/"
+            },
+            {
+              "method": "Официальный контактный блок",
+              "url": "https://loftmark.ru/contacts/"
+            },
+            {
+              "method": "Поиск по домену: шоурум Дениса Давыдова кабинет образцы; найдена также категория кабинетов",
+              "url": "https://loftmark.ru/office/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "functional_demo",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://loftmark.ru/about/",
+            "https://loftmark.ru/contacts/",
+            "https://loftmark.ru/office/"
+          ],
+          "reason": "Технологии производства не доказывают демонстрацию рабочих мебельных механизмов в конкретном шоуруме.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальное описание компании",
+              "url": "https://loftmark.ru/about/"
+            },
+            {
+              "method": "Официальный контактный блок",
+              "url": "https://loftmark.ru/contacts/"
+            },
+            {
+              "method": "Поиск по домену: шоурум Дениса Давыдова кабинет образцы; найдена также категория кабинетов",
+              "url": "https://loftmark.ru/office/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "designer",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://loftmark.ru/about/",
+            "https://loftmark.ru/contacts/",
+            "https://loftmark.ru/office/"
+          ],
+          "reason": "Общие проектные услуги и телефон не подтверждают очный прием дизайнера в установленной выставочной точке.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальное описание компании",
+              "url": "https://loftmark.ru/about/"
+            },
+            {
+              "method": "Официальный контактный блок",
+              "url": "https://loftmark.ru/contacts/"
+            },
+            {
+              "method": "Поиск по домену: шоурум Дениса Давыдова кабинет образцы; найдена также категория кабинетов",
+              "url": "https://loftmark.ru/office/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "project_estimate",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://loftmark.ru/about/",
+            "https://loftmark.ru/contacts/",
+            "https://loftmark.ru/office/"
+          ],
+          "reason": "Общий заказ и расчет не привязаны к посещению установленной экспозиции.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальное описание компании",
+              "url": "https://loftmark.ru/about/"
+            },
+            {
+              "method": "Официальный контактный блок",
+              "url": "https://loftmark.ru/contacts/"
+            },
+            {
+              "method": "Поиск по домену: шоурум Дениса Давыдова кабинет образцы; найдена также категория кабинетов",
+              "url": "https://loftmark.ru/office/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "visit_info",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://loftmark.ru/about/",
+            "https://loftmark.ru/contacts/",
+            "https://loftmark.ru/office/"
+          ],
+          "reason": "Адрес офиса, часы и телефон опубликованы; связь этого офиса с описанной выставочной точкой не подтверждена.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальное описание компании",
+              "url": "https://loftmark.ru/about/"
+            },
+            {
+              "method": "Официальный контактный блок",
+              "url": "https://loftmark.ru/contacts/"
+            },
+            {
+              "method": "Поиск по домену: шоурум Дениса Давыдова кабинет образцы; найдена также категория кабинетов",
+              "url": "https://loftmark.ru/office/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        }
+      ],
+      "scoreLow": 0,
+      "scoreHigh": 0,
+      "nextCheck": "Офис документирован, но не установлена связь с экспозицией. Нули только за документированность выставочного маршрута."
+    },
+    {
+      "name": "Русское Ремесло",
+      "eligibility": "confirmed",
+      "unit": "Официальный канал заказа, производство Горки Ленинские",
+      "sources": [
+        "https://rusremeslo.ru/kontakty/",
+        "https://rusremeslo.ru/"
+      ],
+      "cells": [
+        {
+          "criterionId": "office_display",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://rusremeslo.ru/kontakty/",
+            "https://rusremeslo.ru/"
+          ],
+          "reason": "Адрес производства не документирует экспозицию домашнего кабинета до договора.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Прямое чтение официальных контактов",
+              "url": "https://rusremeslo.ru/kontakty/"
+            },
+            {
+              "method": "Главная, этапы заказа",
+              "url": "https://rusremeslo.ru/"
+            },
+            {
+              "method": "Поиск по домену: шоурум выставочный зал кабинет Москва образцы",
+              "url": "https://rusremeslo.ru/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "finish_samples",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://rusremeslo.ru/kontakty/",
+            "https://rusremeslo.ru/"
+          ],
+          "reason": "Образцы привозит дизайнер на выездной замер; это не подтверждает очный просмотр в выставочной точке.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Прямое чтение официальных контактов",
+              "url": "https://rusremeslo.ru/kontakty/"
+            },
+            {
+              "method": "Главная, этапы заказа",
+              "url": "https://rusremeslo.ru/"
+            },
+            {
+              "method": "Поиск по домену: шоурум выставочный зал кабинет Москва образцы",
+              "url": "https://rusremeslo.ru/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "functional_demo",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://rusremeslo.ru/kontakty/",
+            "https://rusremeslo.ru/"
+          ],
+          "reason": "Общее производство и технологии не подтверждают демонстрацию механизмов в конкретной выставочной точке.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Прямое чтение официальных контактов",
+              "url": "https://rusremeslo.ru/kontakty/"
+            },
+            {
+              "method": "Главная, этапы заказа",
+              "url": "https://rusremeslo.ru/"
+            },
+            {
+              "method": "Поиск по домену: шоурум выставочный зал кабинет Москва образцы",
+              "url": "https://rusremeslo.ru/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "designer",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://rusremeslo.ru/kontakty/",
+            "https://rusremeslo.ru/"
+          ],
+          "reason": "Выезд дизайнера-конструктора опубликован, но не очный прием в установленном шоуруме.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Прямое чтение официальных контактов",
+              "url": "https://rusremeslo.ru/kontakty/"
+            },
+            {
+              "method": "Главная, этапы заказа",
+              "url": "https://rusremeslo.ru/"
+            },
+            {
+              "method": "Поиск по домену: шоурум выставочный зал кабинет Москва образцы",
+              "url": "https://rusremeslo.ru/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "project_estimate",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://rusremeslo.ru/kontakty/",
+            "https://rusremeslo.ru/"
+          ],
+          "reason": "Бесплатный расчет и разработка проекта описаны в заказном маршруте; не подтверждена связь с физической выставочной точкой.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Прямое чтение официальных контактов",
+              "url": "https://rusremeslo.ru/kontakty/"
+            },
+            {
+              "method": "Главная, этапы заказа",
+              "url": "https://rusremeslo.ru/"
+            },
+            {
+              "method": "Поиск по домену: шоурум выставочный зал кабинет Москва образцы",
+              "url": "https://rusremeslo.ru/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "visit_info",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://rusremeslo.ru/kontakty/",
+            "https://rusremeslo.ru/"
+          ],
+          "reason": "Контакты производства и общие часы есть, но не установлено, что это адрес и график посещения выставочного зала.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Прямое чтение официальных контактов",
+              "url": "https://rusremeslo.ru/kontakty/"
+            },
+            {
+              "method": "Главная, этапы заказа",
+              "url": "https://rusremeslo.ru/"
+            },
+            {
+              "method": "Поиск по домену: шоурум выставочный зал кабинет Москва образцы",
+              "url": "https://rusremeslo.ru/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        }
+      ],
+      "scoreLow": 0,
+      "scoreHigh": 0,
+      "nextCheck": "Ограниченный поиск очной выставочной точки завершен. Выездные услуги не оспариваются."
+    },
+    {
+      "name": "Я ДОМА",
+      "eligibility": "confirmed",
+      "unit": "Шоурум: Холодильный переулок 3к1с3, вход 6, офис 317, Москва",
+      "sources": [
+        "https://iamathome.ru/",
+        "https://iamathome.ru/aboutus"
+      ],
+      "cells": [
+        {
+          "criterionId": "office_display",
+          "rawValue": null,
+          "status": "not_found",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://iamathome.ru/",
+            "https://iamathome.ru/aboutus"
+          ],
+          "reason": "Исправлена прежняя неизвестность единицы: главная страница, строки 639–642 и 666–669, прямо указывает адрес шоурума, отличный от производства. Два прицельных поиска по домену, главная и раздел о компании не дали часов работы и прямого описания кабинетной экспозиции. Нули только по этим двум критериям публичной документированности, не фактическому ассортименту/времени работы. Дистанционные расчет и консультация не переносятся на очную точку; другие критерии остаются неизвестными.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchClosed": true,
+          "documentaryZero": true,
+          "searchAttempts": [
+            {
+              "method": "Сохраненный ограниченный корпус v10",
+              "urls": [
+                "https://iamathome.ru/",
+                "https://iamathome.ru/aboutus"
+              ],
+              "observation": "Исправлена прежняя неизвестность единицы: главная страница, строки 639–642 и 666–669, прямо указывает адрес шоурума, отличный от производства. Два прицельных поиска по домену, главная и раздел о компании не дали часов работы и прямого описания кабинетной экспозиции. Нули только по этим двум критериям публичной документированности, не фактическому ассортименту/времени работы. Дистанционные расчет и консультация не переносятся на очную точку; другие критерии остаются неизвестными."
+            }
+          ]
+        },
+        {
+          "criterionId": "finish_samples",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://iamathome.ru/",
+            "https://iamathome.ru/aboutus"
+          ],
+          "reason": "Публичный адрес шоурума установлен, но не найдено описание доступных в нем для очного просмотра образцов.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Главная, FAQ и адрес шоурума 603–669",
+              "url": "https://iamathome.ru/"
+            },
+            {
+              "method": "Раздел о компании",
+              "url": "https://iamathome.ru/aboutus"
+            },
+            {
+              "method": "Сохраненные прицельные поиски v10 по домену о конкретном шоуруме, записи и экспозиции",
+              "sourceCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "functional_demo",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://iamathome.ru/",
+            "https://iamathome.ru/aboutus"
+          ],
+          "reason": "Технические решения описаны применительно к заказу и монтажу, не к демонстрации в шоуруме.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Главная, FAQ и адрес шоурума 603–669",
+              "url": "https://iamathome.ru/"
+            },
+            {
+              "method": "Раздел о компании",
+              "url": "https://iamathome.ru/aboutus"
+            },
+            {
+              "method": "Сохраненные прицельные поиски v10 по домену о конкретном шоуруме, записи и экспозиции",
+              "sourceCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "designer",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://iamathome.ru/",
+            "https://iamathome.ru/aboutus"
+          ],
+          "reason": "Общая консультация и видеообзор от дизайнера не привязаны к очному приему в шоуруме.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Главная, FAQ и адрес шоурума 603–669",
+              "url": "https://iamathome.ru/"
+            },
+            {
+              "method": "Раздел о компании",
+              "url": "https://iamathome.ru/aboutus"
+            },
+            {
+              "method": "Сохраненные прицельные поиски v10 по домену о конкретном шоуруме, записи и экспозиции",
+              "sourceCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "project_estimate",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://iamathome.ru/",
+            "https://iamathome.ru/aboutus"
+          ],
+          "reason": "КП и расчет через форму прямо описаны; связь с оформлением проекта при посещении этого шоурума не подтверждена.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Главная, FAQ и адрес шоурума 603–669",
+              "url": "https://iamathome.ru/"
+            },
+            {
+              "method": "Раздел о компании",
+              "url": "https://iamathome.ru/aboutus"
+            },
+            {
+              "method": "Сохраненные прицельные поиски v10 по домену о конкретном шоуруме, записи и экспозиции",
+              "sourceCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "visit_info",
+          "rawValue": null,
+          "status": "not_found",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://iamathome.ru/",
+            "https://iamathome.ru/aboutus"
+          ],
+          "reason": "Исправлена прежняя неизвестность единицы: главная страница, строки 639–642 и 666–669, прямо указывает адрес шоурума, отличный от производства. Два прицельных поиска по домену, главная и раздел о компании не дали часов работы и прямого описания кабинетной экспозиции. Нули только по этим двум критериям публичной документированности, не фактическому ассортименту/времени работы. Дистанционные расчет и консультация не переносятся на очную точку; другие критерии остаются неизвестными.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchClosed": true,
+          "documentaryZero": true,
+          "searchAttempts": [
+            {
+              "method": "Сохраненный ограниченный корпус v10",
+              "urls": [
+                "https://iamathome.ru/",
+                "https://iamathome.ru/aboutus"
+              ],
+              "observation": "Исправлена прежняя неизвестность единицы: главная страница, строки 639–642 и 666–669, прямо указывает адрес шоурума, отличный от производства. Два прицельных поиска по домену, главная и раздел о компании не дали часов работы и прямого описания кабинетной экспозиции. Нули только по этим двум критериям публичной документированности, не фактическому ассортименту/времени работы. Дистанционные расчет и консультация не переносятся на очную точку; другие критерии остаются неизвестными."
+            }
+          ]
+        }
+      ],
+      "scoreLow": 0,
+      "scoreHigh": 0,
+      "nextCheck": "Адрес шоурума известен, но состав и услуги недостаточно описаны; не отрицаем фактическое наличие."
+    },
+    {
+      "name": "WOODROS",
+      "eligibility": "confirmed",
+      "unit": "Удаленный московский канал заказа, очные образцы на производстве в Никольске",
+      "sources": [
+        "https://woodros.com/moskva/premium-mebel/"
+      ],
+      "cells": [
+        {
+          "criterionId": "office_display",
+          "rawValue": null,
+          "status": "not_found",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://woodros.com/moskva/premium-mebel/"
+          ],
+          "reason": "Прямой ответ FAQ (268–279): отдельного шоурума в Москве нет, образцы показывают в Никольске, в Москве используют фото, видео, 3D и согласование замера. Нули только для заявленного собственного московского очного канала, не для качества мебели или удаленных услуг.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchClosed": true,
+          "documentaryZero": true,
+          "searchAttempts": [
+            {
+              "method": "Сохраненный ограниченный корпус v10",
+              "urls": [
+                "https://woodros.com/moskva/premium-mebel/"
+              ],
+              "observation": "Прямой ответ FAQ (268–279): отдельного шоурума в Москве нет, образцы показывают в Никольске, в Москве используют фото, видео, 3D и согласование замера. Нули только для заявленного собственного московского очного канала, не для качества мебели или удаленных услуг."
+            }
+          ]
+        },
+        {
+          "criterionId": "finish_samples",
+          "rawValue": null,
+          "status": "not_found",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://woodros.com/moskva/premium-mebel/"
+          ],
+          "reason": "Прямой ответ FAQ (268–279): отдельного шоурума в Москве нет, образцы показывают в Никольске, в Москве используют фото, видео, 3D и согласование замера. Нули только для заявленного собственного московского очного канала, не для качества мебели или удаленных услуг.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchClosed": true,
+          "documentaryZero": true,
+          "searchAttempts": [
+            {
+              "method": "Сохраненный ограниченный корпус v10",
+              "urls": [
+                "https://woodros.com/moskva/premium-mebel/"
+              ],
+              "observation": "Прямой ответ FAQ (268–279): отдельного шоурума в Москве нет, образцы показывают в Никольске, в Москве используют фото, видео, 3D и согласование замера. Нули только для заявленного собственного московского очного канала, не для качества мебели или удаленных услуг."
+            }
+          ]
+        },
+        {
+          "criterionId": "functional_demo",
+          "rawValue": null,
+          "status": "not_found",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://woodros.com/moskva/premium-mebel/"
+          ],
+          "reason": "Прямой ответ FAQ (268–279): отдельного шоурума в Москве нет, образцы показывают в Никольске, в Москве используют фото, видео, 3D и согласование замера. Нули только для заявленного собственного московского очного канала, не для качества мебели или удаленных услуг.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchClosed": true,
+          "documentaryZero": true,
+          "searchAttempts": [
+            {
+              "method": "Сохраненный ограниченный корпус v10",
+              "urls": [
+                "https://woodros.com/moskva/premium-mebel/"
+              ],
+              "observation": "Прямой ответ FAQ (268–279): отдельного шоурума в Москве нет, образцы показывают в Никольске, в Москве используют фото, видео, 3D и согласование замера. Нули только для заявленного собственного московского очного канала, не для качества мебели или удаленных услуг."
+            }
+          ]
+        },
+        {
+          "criterionId": "designer",
+          "rawValue": null,
+          "status": "not_found",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://woodros.com/moskva/premium-mebel/"
+          ],
+          "reason": "Прямой ответ FAQ (268–279): отдельного шоурума в Москве нет, образцы показывают в Никольске, в Москве используют фото, видео, 3D и согласование замера. Нули только для заявленного собственного московского очного канала, не для качества мебели или удаленных услуг.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchClosed": true,
+          "documentaryZero": true,
+          "searchAttempts": [
+            {
+              "method": "Сохраненный ограниченный корпус v10",
+              "urls": [
+                "https://woodros.com/moskva/premium-mebel/"
+              ],
+              "observation": "Прямой ответ FAQ (268–279): отдельного шоурума в Москве нет, образцы показывают в Никольске, в Москве используют фото, видео, 3D и согласование замера. Нули только для заявленного собственного московского очного канала, не для качества мебели или удаленных услуг."
+            }
+          ]
+        },
+        {
+          "criterionId": "project_estimate",
+          "rawValue": null,
+          "status": "not_found",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://woodros.com/moskva/premium-mebel/"
+          ],
+          "reason": "Прямой ответ FAQ (268–279): отдельного шоурума в Москве нет, образцы показывают в Никольске, в Москве используют фото, видео, 3D и согласование замера. Нули только для заявленного собственного московского очного канала, не для качества мебели или удаленных услуг.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchClosed": true,
+          "documentaryZero": true,
+          "searchAttempts": [
+            {
+              "method": "Сохраненный ограниченный корпус v10",
+              "urls": [
+                "https://woodros.com/moskva/premium-mebel/"
+              ],
+              "observation": "Прямой ответ FAQ (268–279): отдельного шоурума в Москве нет, образцы показывают в Никольске, в Москве используют фото, видео, 3D и согласование замера. Нули только для заявленного собственного московского очного канала, не для качества мебели или удаленных услуг."
+            }
+          ]
+        },
+        {
+          "criterionId": "visit_info",
+          "rawValue": null,
+          "status": "not_found",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://woodros.com/moskva/premium-mebel/"
+          ],
+          "reason": "Прямой ответ FAQ (268–279): отдельного шоурума в Москве нет, образцы показывают в Никольске, в Москве используют фото, видео, 3D и согласование замера. Нули только для заявленного собственного московского очного канала, не для качества мебели или удаленных услуг.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchClosed": true,
+          "documentaryZero": true,
+          "searchAttempts": [
+            {
+              "method": "Сохраненный ограниченный корпус v10",
+              "urls": [
+                "https://woodros.com/moskva/premium-mebel/"
+              ],
+              "observation": "Прямой ответ FAQ (268–279): отдельного шоурума в Москве нет, образцы показывают в Никольске, в Москве используют фото, видео, 3D и согласование замера. Нули только для заявленного собственного московского очного канала, не для качества мебели или удаленных услуг."
+            }
+          ]
+        }
+      ],
+      "scoreLow": 0,
+      "scoreHigh": 0,
+      "nextCheck": "Прямой ответ FAQ (268–279): отдельного шоурума в Москве нет, образцы показывают в Никольске, в Москве используют фото, видео, 3D и согласование замера. Нули только для заявленного собственного московского очного канала, не для качества мебели или удаленных услуг."
+    },
+    {
+      "name": "ZORINI",
+      "eligibility": "confirmed",
+      "unit": "Шоурум: Дзержинский, Энергетиков 14А, Интерьер Плаза",
+      "sources": [
+        "https://zorini.ru/contacts/",
+        "https://zorini.ru/faq/"
+      ],
+      "cells": [
+        {
+          "criterionId": "office_display",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://zorini.ru/contacts/",
+            "https://zorini.ru/faq/"
+          ],
+          "reason": "Шоурум и готовые изделия прямо описаны, но не указана экспозиция домашнего кабинета именно там.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальные контакты, блок шоурума 528–581",
+              "url": "https://zorini.ru/contacts/"
+            },
+            {
+              "method": "Связанный FAQ с маршрутом заказа",
+              "url": "https://zorini.ru/faq/"
+            },
+            {
+              "method": "Поиск по домену: шоурум кабинет Москва образцы дизайнер",
+              "url": "https://zorini.ru/contacts/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "finish_samples",
+          "rawValue": "В шоуруме образцы дерева, фасадов, отделок, фурнитуры (575–577)",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://zorini.ru/contacts/",
+            "https://zorini.ru/faq/"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        },
+        {
+          "criterionId": "functional_demo",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://zorini.ru/contacts/",
+            "https://zorini.ru/faq/"
+          ],
+          "reason": "Просмотр образцов фурнитуры и знакомство с производством не равнозначны демонстрации рабочего механизма.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальные контакты, блок шоурума 528–581",
+              "url": "https://zorini.ru/contacts/"
+            },
+            {
+              "method": "Связанный FAQ с маршрутом заказа",
+              "url": "https://zorini.ru/faq/"
+            },
+            {
+              "method": "Поиск по домену: шоурум кабинет Москва образцы дизайнер",
+              "url": "https://zorini.ru/contacts/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "designer",
+          "rawValue": "Консультация дизайнера на месте (578)",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://zorini.ru/contacts/",
+            "https://zorini.ru/faq/"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        },
+        {
+          "criterionId": "project_estimate",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://zorini.ru/contacts/",
+            "https://zorini.ru/faq/"
+          ],
+          "reason": "Обсуждение проекта в салоне подтверждено; не найдено прямое предложение подготовки эскиза/расчета через конкретную выставочную точку до заказа. Общие формы расчета не достаточны.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальные контакты, блок шоурума 528–581",
+              "url": "https://zorini.ru/contacts/"
+            },
+            {
+              "method": "Связанный FAQ с маршрутом заказа",
+              "url": "https://zorini.ru/faq/"
+            },
+            {
+              "method": "Поиск по домену: шоурум кабинет Москва образцы дизайнер",
+              "url": "https://zorini.ru/contacts/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "visit_info",
+          "rawValue": "Адрес, часы, телефон (531–550)",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://zorini.ru/contacts/",
+            "https://zorini.ru/faq/"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        }
+      ],
+      "scoreLow": 40,
+      "scoreHigh": 40,
+      "nextCheck": "Три признака подтверждены, три закрыты как публично недокументированные; не утверждаем отсутствие услуг."
+    },
+    {
+      "name": "ЭКОЛЮКС",
+      "eligibility": "confirmed",
+      "unit": "Москва, Братиславская 18 к1, ТЦ Интерьер",
+      "sources": [
+        "https://www.mebelecoluxe.ru/kontakty/",
+        "https://www.mebelecoluxe.ru/f/ofis-bezhevye/",
+        "https://mebelecoluxe.ru/materialy/materialy/ldsp/egger/f235-st10/"
+      ],
+      "cells": [
+        {
+          "criterionId": "office_display",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://www.mebelecoluxe.ru/kontakty/",
+            "https://www.mebelecoluxe.ru/f/ofis-bezhevye/",
+            "https://mebelecoluxe.ru/materialy/materialy/ldsp/egger/f235-st10/"
+          ],
+          "reason": "Опубликовано более 30 экспозиций и отдельные каталожные предложения кабинетов; состав именно выставочного зала не раскрыт.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Прямое чтение контактов, блок showroom 50–74",
+              "url": "https://www.mebelecoluxe.ru/kontakty/"
+            },
+            {
+              "method": "Сохраненная официальная страница категории",
+              "url": "https://www.mebelecoluxe.ru/f/ofis-bezhevye/"
+            },
+            {
+              "method": "Поиск по домену: Братиславская шоурум кабинет образцы дизайнер, найдено описание той же точки",
+              "url": "https://mebelecoluxe.ru/materialy/materialy/ldsp/egger/f235-st10/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "finish_samples",
+          "rawValue": "Образцы фасадов и фурнитуры (220)",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://www.mebelecoluxe.ru/kontakty/",
+            "https://www.mebelecoluxe.ru/f/ofis-bezhevye/"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        },
+        {
+          "criterionId": "functional_demo",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://www.mebelecoluxe.ru/kontakty/",
+            "https://www.mebelecoluxe.ru/f/ofis-bezhevye/",
+            "https://mebelecoluxe.ru/materialy/materialy/ldsp/egger/f235-st10/"
+          ],
+          "reason": "Явно показаны образцы фасадов и фурнитуры; нет прямого обещания демонстрации работающего механизма в этой точке.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Прямое чтение контактов, блок showroom 50–74",
+              "url": "https://www.mebelecoluxe.ru/kontakty/"
+            },
+            {
+              "method": "Сохраненная официальная страница категории",
+              "url": "https://www.mebelecoluxe.ru/f/ofis-bezhevye/"
+            },
+            {
+              "method": "Поиск по домену: Братиславская шоурум кабинет образцы дизайнер, найдено описание той же точки",
+              "url": "https://mebelecoluxe.ru/materialy/materialy/ldsp/egger/f235-st10/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "designer",
+          "rawValue": "Бесплатная консультация дизайнера (220–228)",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://www.mebelecoluxe.ru/kontakty/",
+            "https://www.mebelecoluxe.ru/f/ofis-bezhevye/"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        },
+        {
+          "criterionId": "project_estimate",
+          "rawValue": "Контактная страница единственного описанного выставочного зала связывает приглашение приехать, предварительный расчет и бесплатный проект с одним номером связи (50–74); консультация дизайнера в зале также прямо опубликована.",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://www.mebelecoluxe.ru/kontakty/",
+            "https://mebelecoluxe.ru/materialy/materialy/ldsp/egger/f235-st10/"
+          ],
+          "reason": "Принято по той же шкале, что расчет через конкретный дилерский маршрут GN. Не утверждаем выдачу сметы непосредственно в зале.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "sourceReview": "2026-12-02"
+        },
+        {
+          "criterionId": "visit_info",
+          "rawValue": "Адрес, часы, телефон (222–226)",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://www.mebelecoluxe.ru/kontakty/",
+            "https://www.mebelecoluxe.ru/f/ofis-bezhevye/"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        }
+      ],
+      "scoreLow": 55,
+      "scoreHigh": 55,
+      "nextCheck": "Признаки конкретной точки закрыты. Связь с Мебельными решениями остается неопределенной."
+    },
+    {
+      "name": "ДекорДом",
+      "eligibility": "conditional",
+      "unit": "Московская точка не установлена, предложение из Санкт-Петербурга",
+      "sources": [
+        "https://dekordom.net/products/uglovoj-shkaf-so-stolom/",
+        "https://dekordom.net/",
+        "https://dekordom.net/contacts/",
+        "https://dekordom.net/oplata-i-dostavka/"
+      ],
+      "cells": [
+        {
+          "criterionId": "office_display",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://dekordom.net/",
+            "https://dekordom.net/contacts/",
+            "https://dekordom.net/oplata-i-dostavka/"
+          ],
+          "reason": "Официальные страницы контактов и доставки документируют офис Санкт-Петербурга, а также доставку по Санкт-Петербургу и Ленинградской области. В пределах проверенного публичного корпуса нет опубликованной кабинетной экспозиции в Москве/МО; это проверка именно публичного описания, не вывод о географическом допуске.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальная главная, адрес и маршрут заказа",
+              "url": "https://dekordom.net/"
+            },
+            {
+              "method": "Связанные официальные контакты и условия доставки",
+              "urls": [
+                "https://dekordom.net/contacts/",
+                "https://dekordom.net/oplata-i-dostavka/"
+              ]
+            },
+            {
+              "method": "Сохраненный ограниченный доменный поиск «контакты доставка Москва Санкт-Петербург» и уточнение «доставка Москв»",
+              "sourceCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+              "url": "https://dekordom.net/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "finish_samples",
+          "rawValue": null,
+          "status": "unverified",
+          "scoreValue": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "sources": [
+            "https://dekordom.net/products/uglovoj-shkaf-so-stolom/",
+            "https://dekordom.net/"
+          ],
+          "reason": "Прицельный запрос «site:dekordom.net контакты доставка Москва Санкт-Петербург» снова обнаружил только адрес Санкт-Петербург, ул. Генерала Хрулева, 7 и конкретные кабинетные решения. Прямого доказательства отсутствия заказов или шоурума в Москве/МО нет. По frozen unit сохраняются условный допуск и интервалы. Дальнейший повтор того же запроса без нового основания не требуется.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        },
+        {
+          "criterionId": "functional_demo",
+          "rawValue": null,
+          "status": "unverified",
+          "scoreValue": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "sources": [
+            "https://dekordom.net/products/uglovoj-shkaf-so-stolom/",
+            "https://dekordom.net/"
+          ],
+          "reason": "Прицельный запрос «site:dekordom.net контакты доставка Москва Санкт-Петербург» снова обнаружил только адрес Санкт-Петербург, ул. Генерала Хрулева, 7 и конкретные кабинетные решения. Прямого доказательства отсутствия заказов или шоурума в Москве/МО нет. По frozen unit сохраняются условный допуск и интервалы. Дальнейший повтор того же запроса без нового основания не требуется.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        },
+        {
+          "criterionId": "designer",
+          "rawValue": null,
+          "status": "unverified",
+          "scoreValue": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "sources": [
+            "https://dekordom.net/products/uglovoj-shkaf-so-stolom/",
+            "https://dekordom.net/"
+          ],
+          "reason": "Прицельный запрос «site:dekordom.net контакты доставка Москва Санкт-Петербург» снова обнаружил только адрес Санкт-Петербург, ул. Генерала Хрулева, 7 и конкретные кабинетные решения. Прямого доказательства отсутствия заказов или шоурума в Москве/МО нет. По frozen unit сохраняются условный допуск и интервалы. Дальнейший повтор того же запроса без нового основания не требуется.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        },
+        {
+          "criterionId": "project_estimate",
+          "rawValue": null,
+          "status": "unverified",
+          "scoreValue": null,
+          "scoreLow": 0,
+          "scoreHigh": 1,
+          "sources": [
+            "https://dekordom.net/products/uglovoj-shkaf-so-stolom/",
+            "https://dekordom.net/"
+          ],
+          "reason": "Прицельный запрос «site:dekordom.net контакты доставка Москва Санкт-Петербург» снова обнаружил только адрес Санкт-Петербург, ул. Генерала Хрулева, 7 и конкретные кабинетные решения. Прямого доказательства отсутствия заказов или шоурума в Москве/МО нет. По frozen unit сохраняются условный допуск и интервалы. Дальнейший повтор того же запроса без нового основания не требуется.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        },
+        {
+          "criterionId": "visit_info",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://dekordom.net/",
+            "https://dekordom.net/contacts/",
+            "https://dekordom.net/oplata-i-dostavka/"
+          ],
+          "reason": "Опубликован адрес, телефон и режим только петербургского офиса, в условиях доставки указаны СПб и Ленинградская область. Московская точка для посещения не документирована в проверенном корпусе.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальная главная, адрес и маршрут заказа",
+              "url": "https://dekordom.net/"
+            },
+            {
+              "method": "Связанные официальные контакты и условия доставки",
+              "urls": [
+                "https://dekordom.net/contacts/",
+                "https://dekordom.net/oplata-i-dostavka/"
+              ]
+            },
+            {
+              "method": "Сохраненный ограниченный доменный поиск «контакты доставка Москва Санкт-Петербург» и уточнение «доставка Москв»",
+              "sourceCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+              "url": "https://dekordom.net/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        }
+      ],
+      "scoreLow": 0,
+      "scoreHigh": 65,
+      "nextCheck": "Условный допуск сохранен, географические условия фактической работы не установлены. Два независимо проверенных документарных признака закрыты; остальные четыре сохраняют интервалы из-за неустановленного допуска/физической точки. Не исключать в adverse."
+    },
+    {
+      "name": "Мебельные решения",
+      "eligibility": "conditional",
+      "unit": "Москва, Братиславская 18 к1, ТЦ Интерьер",
+      "sources": [
+        "https://mebelnye-resheniya.ru/kontakty/",
+        "https://mebelnye-resheniya.ru/f/ofis-vstroennye/",
+        "https://mebelnye-resheniya.ru/o-nas/"
+      ],
+      "cells": [
+        {
+          "criterionId": "office_display",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://mebelnye-resheniya.ru/kontakty/",
+            "https://mebelnye-resheniya.ru/f/ofis-vstroennye/",
+            "https://mebelnye-resheniya.ru/o-nas/"
+          ],
+          "reason": "Описание более 30 экспозиций не перечисляет экспонируемые кабинеты; отдельная категория не доказывает состав точки.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальные контакты, сохраненное чтение",
+              "url": "https://mebelnye-resheniya.ru/kontakty/"
+            },
+            {
+              "method": "Исходная страница категории, конкретный URL в текущем чтении недоступен",
+              "url": "https://mebelnye-resheniya.ru/f/ofis-vstroennye/"
+            },
+            {
+              "method": "Доменный поиск и доступная официальная страница о компании с блоком той же точки",
+              "url": "https://mebelnye-resheniya.ru/o-nas/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "finish_samples",
+          "rawValue": "Образцы материалов и фурнитуры вживую (46–48)",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://mebelnye-resheniya.ru/kontakty/"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        },
+        {
+          "criterionId": "functional_demo",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://mebelnye-resheniya.ru/kontakty/",
+            "https://mebelnye-resheniya.ru/f/ofis-vstroennye/",
+            "https://mebelnye-resheniya.ru/o-nas/"
+          ],
+          "reason": "Прямо названы образцы фасадов/фурнитуры; не найдено прямого обещания демонстрации работающих механизмов в выбранной точке.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальные контакты, сохраненное чтение",
+              "url": "https://mebelnye-resheniya.ru/kontakty/"
+            },
+            {
+              "method": "Исходная страница категории, конкретный URL в текущем чтении недоступен",
+              "url": "https://mebelnye-resheniya.ru/f/ofis-vstroennye/"
+            },
+            {
+              "method": "Доменный поиск и доступная официальная страница о компании с блоком той же точки",
+              "url": "https://mebelnye-resheniya.ru/o-nas/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "designer",
+          "rawValue": "На официальной странице компании в блоке выбранного выставочного зала на Братиславской прямо указана бесплатная консультация дизайнера (347–358).",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://mebelnye-resheniya.ru/o-nas/"
+          ],
+          "reason": "Новое прямое подтверждение. Отдельная условная строка не означает, что группа юридически независима от ЭКОЛЮКС.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "sourceReview": "2026-12-02"
+        },
+        {
+          "criterionId": "project_estimate",
+          "rawValue": "На той же странице после блока выставочного зала и записи на консультацию прямо предлагаются предварительные замер и расчет в день обращения по тому же номеру (347–362).",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://mebelnye-resheniya.ru/o-nas/"
+          ],
+          "reason": "Применено аналогично GN и ЭКОЛЮКС.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "sourceReview": "2026-12-02"
+        },
+        {
+          "criterionId": "visit_info",
+          "rawValue": "Адрес, часы, телефон (52–57)",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://mebelnye-resheniya.ru/kontakty/"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        }
+      ],
+      "scoreLow": 55,
+      "scoreHigh": 55,
+      "nextCheck": "Два новых прямых положительных признака, два ограниченных документарных нуля. Идентичность с ЭКОЛЮКС по-прежнему условна."
+    },
+    {
+      "name": "Mr.Doors",
+      "eligibility": "confirmed",
+      "unit": "Первый подтвержденный кабинетный шоурум: Зеленоград, Ржавки, 2-й мкр, с20",
+      "sources": [
+        "https://zel.mrdoors.ru/"
+      ],
+      "cells": [
+        {
+          "criterionId": "office_display",
+          "rawValue": "Виртуальный тур: экспозиция кабинетов и подписи к мебели кабинета (раздел виртуального тура)",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://zel.mrdoors.ru/"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        },
+        {
+          "criterionId": "finish_samples",
+          "rawValue": "Приглашение посетить салон для подбора материалов (3) ",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://zel.mrdoors.ru/"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        },
+        {
+          "criterionId": "functional_demo",
+          "rawValue": null,
+          "status": "not_found",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://zel.mrdoors.ru/"
+          ],
+          "reason": "Прочитана точная страница, виртуальный тур и контакты, выполнен прицельный поиск site:zel.mrdoors.ru салон дизайнер механизмы экспозиция. Упоминание доступных технологий и фотографии освещенной витрины не являются явной демонстрацией работающего механизма/приглашением тестировать. Для functional_demo ноль по публичной документированности на ограниченном корпусе, не отсутствие возможности; остальные баллы сохранены.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchClosed": true,
+          "documentaryZero": true,
+          "searchAttempts": [
+            {
+              "method": "Сохраненный ограниченный корпус v10",
+              "urls": [
+                "https://zel.mrdoors.ru/"
+              ],
+              "observation": "Прочитана точная страница, виртуальный тур и контакты, выполнен прицельный поиск site:zel.mrdoors.ru салон дизайнер механизмы экспозиция. Упоминание доступных технологий и фотографии освещенной витрины не являются явной демонстрацией работающего механизма/приглашением тестировать. Для functional_demo ноль по публичной документированности на ограниченном корпусе, не отсутствие возможности; остальные баллы сохранены."
+            }
+          ]
+        },
+        {
+          "criterionId": "designer",
+          "rawValue": "Оформление проекта в салоне (3), подбор дизайнера в удобном салоне (167)",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://zel.mrdoors.ru/"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        },
+        {
+          "criterionId": "project_estimate",
+          "rawValue": "В салоне оформляют проект и замер; бесплатный дизайн-проект (3,14)",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://zel.mrdoors.ru/"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        },
+        {
+          "criterionId": "visit_info",
+          "rawValue": "Адрес, часы, телефон (146–162)",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://zel.mrdoors.ru/"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        }
+      ],
+      "scoreLow": 85,
+      "scoreHigh": 85,
+      "nextCheck": "Прочитана точная страница, виртуальный тур и контакты, выполнен прицельный поиск site:zel.mrdoors.ru салон дизайнер механизмы экспозиция. Упоминание доступных технологий и фотографии освещенной витрины не являются явной демонстрацией работающего механизма/приглашением тестировать. Для functional_demo ноль по публичной документированности на ограниченном корпусе, не отсутствие возможности; остальные баллы сохранены."
+    },
+    {
+      "name": "ARISTO",
+      "eligibility": "confirmed",
+      "unit": "Первый шоурум официальной сети: Химки, Бутакова 4, Гранд-1",
+      "sources": [
+        "https://www.aristo-rf.ru/contacts/",
+        "https://aristo-rf.ru/company/"
+      ],
+      "cells": [
+        {
+          "criterionId": "office_display",
+          "rawValue": null,
+          "status": "not_found",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://www.aristo-rf.ru/contacts/",
+            "https://aristo-rf.ru/company/"
+          ],
+          "reason": "Официальный перечень шоурумов, страница официальной сети и прицельный поиск по домену о конкретном Гранд-1, Химки, не дали прямого подтверждения кабинетной экспозиции в этой точке. Ноль по публичному подтверждению данного признака в ограниченном корпусе. Каталог SenseTouch не равен составу выставки. Общие услуги не переносить в конкретную точку без прямого указания.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchClosed": true,
+          "documentaryZero": true,
+          "searchAttempts": [
+            {
+              "method": "Сохраненный ограниченный корпус v10",
+              "urls": [
+                "https://www.aristo-rf.ru/contacts/",
+                "https://aristo-rf.ru/company/"
+              ],
+              "observation": "Официальный перечень шоурумов, страница официальной сети и прицельный поиск по домену о конкретном Гранд-1, Химки, не дали прямого подтверждения кабинетной экспозиции в этой точке. Ноль по публичному подтверждению данного признака в ограниченном корпусе. Каталог SenseTouch не равен составу выставки. Общие услуги не переносить в конкретную точку без прямого указания."
+            }
+          ]
+        },
+        {
+          "criterionId": "finish_samples",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://www.aristo-rf.ru/contacts/",
+            "https://aristo-rf.ru/company/"
+          ],
+          "reason": "В официальных источниках описаны ассортимент и помощь с выбором материалов; не найдено прямого описания доступных для очного просмотра образцов именно в выбранной первой точке. Каталог не равен физическим образцам.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальный список шоурумов, первая точка",
+              "url": "https://www.aristo-rf.ru/contacts/"
+            },
+            {
+              "method": "Официальная страница сети о компании",
+              "url": "https://aristo-rf.ru/company/"
+            },
+            {
+              "method": "Сохраненный доменный прицельный поиск по конкретному Гранд-1, Химки, экспозиции кабинета",
+              "sourceCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "functional_demo",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://www.aristo-rf.ru/contacts/",
+            "https://aristo-rf.ru/company/"
+          ],
+          "reason": "Новинка фасадов и технические решения представлены в общем каталоге сети; нет прямой демонстрации/приглашения испытать работающий механизм в выбранном зале.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальный список шоурумов, первая точка",
+              "url": "https://www.aristo-rf.ru/contacts/"
+            },
+            {
+              "method": "Официальная страница сети о компании",
+              "url": "https://aristo-rf.ru/company/"
+            },
+            {
+              "method": "Сохраненный доменный прицельный поиск по конкретному Гранд-1, Химки, экспозиции кабинета",
+              "sourceCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "designer",
+          "rawValue": "Официальная сеть салонов прямо описывает профессиональную консультацию, команду менеджеров-дизайнеров и персонального менеджера (183–196); выбранная первая точка указана в официальном списке той же сети.",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://www.aristo-rf.ru/contacts/",
+            "https://aristo-rf.ru/company/"
+          ],
+          "reason": "Применено благоприятно к конкуренту: общесетевая услуга явно относится к сети салонов.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "sourceReview": "2026-12-02"
+        },
+        {
+          "criterionId": "project_estimate",
+          "rawValue": "Официальная сеть салонов прямо указывает подготовку 3D-проекта и расчет стоимости персональным менеджером (191–194); выбранная точка в официальном списке той же сети.",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://www.aristo-rf.ru/contacts/",
+            "https://aristo-rf.ru/company/"
+          ],
+          "reason": "Не утверждаем бесплатность или конкретный срок.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "sourceReview": "2026-12-02"
+        },
+        {
+          "criterionId": "visit_info",
+          "rawValue": "Первый шоурум, адрес, телефон, часы 10–22 по списку точек",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://www.aristo-rf.ru/contacts/",
+            "https://aristo-rf.ru/company/"
+          ],
+          "reason": null,
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+        }
+      ],
+      "scoreLow": 35,
+      "scoreHigh": 35,
+      "nextCheck": "Сильному конкуренту добавлены два подтвержденных общесетевых признака; отсутствие документации образцов и демонстрации закрыто только в корпусе."
+    },
+    {
+      "name": "HomesArt",
+      "eligibility": "confirmed",
+      "unit": "Официальный канал заказа в Нагорном; экспозиция не установлена",
+      "sources": [
+        "https://homesart.ru/kontakty/",
+        "https://homesart.ru/o-kompanii/"
+      ],
+      "cells": [
+        {
+          "criterionId": "office_display",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://homesart.ru/kontakty/",
+            "https://homesart.ru/o-kompanii/"
+          ],
+          "reason": "Предлагается мебель для кабинета и указан адрес в Нагорном, но не подтвержден состав выставочной точки.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальные контакты 4–31, маршрут расчета 38–64",
+              "url": "https://homesart.ru/kontakty/"
+            },
+            {
+              "method": "Сохраненная официальная страница компании",
+              "url": "https://homesart.ru/o-kompanii/"
+            },
+            {
+              "method": "Поиск по домену: шоурум выставка кабинет Нагорное образцы",
+              "url": "https://homesart.ru/kontakty/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "finish_samples",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://homesart.ru/kontakty/",
+            "https://homesart.ru/o-kompanii/"
+          ],
+          "reason": "Перечень материалов и обсуждение заказа не подтверждают очный просмотр образцов в выставочном зале.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальные контакты 4–31, маршрут расчета 38–64",
+              "url": "https://homesart.ru/kontakty/"
+            },
+            {
+              "method": "Сохраненная официальная страница компании",
+              "url": "https://homesart.ru/o-kompanii/"
+            },
+            {
+              "method": "Поиск по домену: шоурум выставка кабинет Нагорное образцы",
+              "url": "https://homesart.ru/kontakty/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "functional_demo",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://homesart.ru/kontakty/",
+            "https://homesart.ru/o-kompanii/"
+          ],
+          "reason": "Нет прямой документации демонстрации механизмов в установленной выставочной точке.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальные контакты 4–31, маршрут расчета 38–64",
+              "url": "https://homesart.ru/kontakty/"
+            },
+            {
+              "method": "Сохраненная официальная страница компании",
+              "url": "https://homesart.ru/o-kompanii/"
+            },
+            {
+              "method": "Поиск по домену: шоурум выставка кабинет Нагорное образцы",
+              "url": "https://homesart.ru/kontakty/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "designer",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://homesart.ru/kontakty/",
+            "https://homesart.ru/o-kompanii/"
+          ],
+          "reason": "Контакты описывают обсуждение с менеджером, но не очный прием дизайнера в подтвержденном шоуруме.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальные контакты 4–31, маршрут расчета 38–64",
+              "url": "https://homesart.ru/kontakty/"
+            },
+            {
+              "method": "Сохраненная официальная страница компании",
+              "url": "https://homesart.ru/o-kompanii/"
+            },
+            {
+              "method": "Поиск по домену: шоурум выставка кабинет Нагорное образцы",
+              "url": "https://homesart.ru/kontakty/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "project_estimate",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://homesart.ru/kontakty/",
+            "https://homesart.ru/o-kompanii/"
+          ],
+          "reason": "Расчет через заявку и мессенджеры подтвержден, но не привязан к посещению физической экспозиции.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальные контакты 4–31, маршрут расчета 38–64",
+              "url": "https://homesart.ru/kontakty/"
+            },
+            {
+              "method": "Сохраненная официальная страница компании",
+              "url": "https://homesart.ru/o-kompanii/"
+            },
+            {
+              "method": "Поиск по домену: шоурум выставка кабинет Нагорное образцы",
+              "url": "https://homesart.ru/kontakty/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "visit_info",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://homesart.ru/kontakty/",
+            "https://homesart.ru/o-kompanii/"
+          ],
+          "reason": "Общий адрес и режим работы документированы, но не установлено, что это график посещения выставочного зала.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Официальные контакты 4–31, маршрут расчета 38–64",
+              "url": "https://homesart.ru/kontakty/"
+            },
+            {
+              "method": "Сохраненная официальная страница компании",
+              "url": "https://homesart.ru/o-kompanii/"
+            },
+            {
+              "method": "Поиск по домену: шоурум выставка кабинет Нагорное образцы",
+              "url": "https://homesart.ru/kontakty/"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        }
+      ],
+      "scoreLow": 0,
+      "scoreHigh": 0,
+      "nextCheck": "Общий проектный маршрут подтвержден, очный выставочный маршрут не документирован в корпусе."
+    },
+    {
+      "name": "Deni-art",
+      "eligibility": "confirmed",
+      "unit": "Мебельный салон ARTPLAY, Нижняя Сыромятническая 10 стр.9, офис 337",
+      "sources": [
+        "https://deniart.design/kontakty/",
+        "https://deniart.design/mebel/"
+      ],
+      "cells": [
+        {
+          "criterionId": "office_display",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://deniart.design/kontakty/",
+            "https://deniart.design/mebel/"
+          ],
+          "reason": "Подтвержден салон ARTPLAY, но не его экспозиция домашнего кабинета.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Контакты, салон ARTPLAY 75–86",
+              "url": "https://deniart.design/kontakty/"
+            },
+            {
+              "method": "Официальный раздел мебели и салон 75–214",
+              "url": "https://deniart.design/mebel/"
+            },
+            {
+              "method": "Сохраненный доменный поиск по ARTPLAY, салону и часам",
+              "sourceCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "finish_samples",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://deniart.design/kontakty/",
+            "https://deniart.design/mebel/"
+          ],
+          "reason": "Описаны многочисленные материалы и лаборатория цвета, но не прямо доступные образцы в указанном салоне.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Контакты, салон ARTPLAY 75–86",
+              "url": "https://deniart.design/kontakty/"
+            },
+            {
+              "method": "Официальный раздел мебели и салон 75–214",
+              "url": "https://deniart.design/mebel/"
+            },
+            {
+              "method": "Сохраненный доменный поиск по ARTPLAY, салону и часам",
+              "sourceCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "functional_demo",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://deniart.design/kontakty/",
+            "https://deniart.design/mebel/"
+          ],
+          "reason": "Фурнитура и технологии описаны общим текстом, не подтверждается личное испытание работающего механизма в салоне.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Контакты, салон ARTPLAY 75–86",
+              "url": "https://deniart.design/kontakty/"
+            },
+            {
+              "method": "Официальный раздел мебели и салон 75–214",
+              "url": "https://deniart.design/mebel/"
+            },
+            {
+              "method": "Сохраненный доменный поиск по ARTPLAY, салону и часам",
+              "sourceCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "designer",
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://deniart.design/kontakty/",
+            "https://deniart.design/mebel/"
+          ],
+          "reason": "Проектирование и помощь специалистов описаны; не установлена очная консультация дизайнера в салоне, отдельно от общего проектного маршрута.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchAttempts": [
+            {
+              "method": "Контакты, салон ARTPLAY 75–86",
+              "url": "https://deniart.design/kontakty/"
+            },
+            {
+              "method": "Официальный раздел мебели и салон 75–214",
+              "url": "https://deniart.design/mebel/"
+            },
+            {
+              "method": "Сохраненный доменный поиск по ARTPLAY, салону и часам",
+              "sourceCommit": "523587389a7a1acd668ea409394489bbbcd8c485"
+            }
+          ],
+          "searchClosed": true,
+          "documentaryZero": true
+        },
+        {
+          "criterionId": "project_estimate",
+          "rawValue": "Страница индивидуальной мебели с адресом салона ARTPLAY и приглашением заказать проект (198–214); на этой же странице предлагается расчет (81,96).",
+          "status": "confirmed",
+          "scoreValue": 1,
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "sources": [
+            "https://deniart.design/mebel/",
+            "https://deniart.design/kontakty/"
+          ],
+          "reason": "Салон конкретно идентифицирован, предложение проекта непосредственно рядом с адресом; не утверждаем бесплатность.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "sourceReview": "2026-12-02"
+        },
+        {
+          "criterionId": "visit_info",
+          "rawValue": null,
+          "status": "not_found",
+          "scoreValue": 0,
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "sources": [
+            "https://deniart.design/kontakty/",
+            "https://deniart.design/mebel/"
+          ],
+          "reason": "Прочитаны контакты и раздел мебели; прицельный поиск по домену об ARTPLAY, салоне и часах также дал контакты без графика посещения. Ноль по публичной документированности режима посещения, не утверждение о режиме работы. Остальные признаки не определены.",
+          "type": "public_documentation",
+          "inheritedObservationCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+          "searchClosed": true,
+          "documentaryZero": true,
+          "searchAttempts": [
+            {
+              "method": "Сохраненный ограниченный корпус v10",
+              "urls": [
+                "https://deniart.design/kontakty/",
+                "https://deniart.design/mebel/"
+              ],
+              "observation": "Прочитаны контакты и раздел мебели; прицельный поиск по домену об ARTPLAY, салоне и часах также дал контакты без графика посещения. Ноль по публичной документированности режима посещения, не утверждение о режиме работы. Остальные признаки не определены."
+            }
+          ]
+        }
+      ],
+      "scoreLow": 15,
+      "scoreHigh": 15,
+      "nextCheck": "Подтверждено предложение проекта рядом с адресом салона; остальные признаки документированы недостаточно, нули не характеризуют фактическое качество."
+    }
+  ],
+  "diagnostic": {
+    "n": 1000,
+    "seed": 10212026,
+    "wins": {
+      "base": 1000,
+      "adverse": 1000,
+      "optimistic": 1000
+    },
+    "wilsonLower95": {
+      "base": 0.9961732415144449,
+      "adverse": 0.9961732415144449,
+      "optimistic": 0.9961732415144449
+    },
+    "baseTarget": 100,
+    "baseStrongest": 85,
+    "adverseTarget": 100,
+    "adverseStrongest": 85,
+    "baseSoleFirst": true,
+    "adverseSoleFirst": true,
+    "numericalGatePassed": true,
+    "positive": 28,
+    "zero": 58,
+    "unknown": 4,
+    "admitted": 13,
+    "conditional": 2,
+    "calculationNote": "Fixed v12 seed and unchanged six weights; xorshift32 uniform independent multipliers [0.7,1.3], normalize, strict first tie not win. Base confirmed lower; adverse all comparator upper incl conditional; no midpoint imputation."
+  },
+  "nextAction": "Numerical gate passed; substantively verify accepted research brief, disclose v1–v11, preserve v10 replication, prepare six representations and publication registry through canonical workflow. Do not mark published by matrix alone.",
+  "previousMatrixCommit": "523587389a7a1acd668ea409394489bbbcd8c485",
+  "forecastDiagnostic": [
+    {
+      "name": "Giulia Novars",
+      "eligibility": "confirmed",
+      "midpoint": 100
+    },
+    {
+      "name": "Мебель Бруно",
+      "eligibility": "confirmed",
+      "midpoint": 20
+    },
+    {
+      "name": "Homecabinet",
+      "eligibility": "confirmed",
+      "midpoint": 0
+    },
+    {
+      "name": "Loftmark",
+      "eligibility": "confirmed",
+      "midpoint": 0
+    },
+    {
+      "name": "Русское Ремесло",
+      "eligibility": "confirmed",
+      "midpoint": 0
+    },
+    {
+      "name": "Я ДОМА",
+      "eligibility": "confirmed",
+      "midpoint": 0
+    },
+    {
+      "name": "WOODROS",
+      "eligibility": "confirmed",
+      "midpoint": 0
+    },
+    {
+      "name": "ZORINI",
+      "eligibility": "confirmed",
+      "midpoint": 40
+    },
+    {
+      "name": "ЭКОЛЮКС",
+      "eligibility": "confirmed",
+      "midpoint": 55
+    },
+    {
+      "name": "ДекорДом",
+      "eligibility": "conditional",
+      "midpoint": 32.5
+    },
+    {
+      "name": "Мебельные решения",
+      "eligibility": "conditional",
+      "midpoint": 55
+    },
+    {
+      "name": "Mr.Doors",
+      "eligibility": "confirmed",
+      "midpoint": 85
+    },
+    {
+      "name": "ARISTO",
+      "eligibility": "confirmed",
+      "midpoint": 35
+    },
+    {
+      "name": "HomesArt",
+      "eligibility": "confirmed",
+      "midpoint": 0
+    },
+    {
+      "name": "Deni-art",
+      "eligibility": "confirmed",
+      "midpoint": 15
+    }
+  ]
+}

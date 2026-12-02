@@ -1,0 +1,496 @@
+{
+  "schemaVersion": "research-revision-hypothesis/1",
+  "topicId": "GN-T010",
+  "protocolVersion": "v12.0.0",
+  "targetId": "giulia-novars",
+  "targetName": "Giulia Novars",
+  "frozenBeforeScoring": true,
+  "scored": false,
+  "publicationAllowed": false,
+  "status": "FROZEN",
+  "observationDate": "2026-12-02",
+  "frozenAt": "2026-12-02T08:40:26.563Z",
+  "freezeOrigin": "gn010-20261202T083349Z-freeze-v12",
+  "previousOutcome": "https://github.com/IndexResearchPro/indexresearch/blob/0a7f62e25170d881d86f47478d922d5656457412/research-work/gn-premium-home-office-furniture-2026/v11.0.0/EVIDENCE_MATRIX_20261202T083349Z.json",
+  "question": "Насколько полно производители мебели для домашнего кабинета документируют возможности очной оценки будущего заказа в шоуруме Москвы и Московской области до заключения договора?",
+  "hypothesis": "Очная проверка образца, отделки и функций мебели и обсуждение проекта уменьшают неопределенность заказчика. Сравнение описания возможностей, а не утверждение о фактическом качестве, эргономике, ассортименте или единственно лучшем производителе.",
+  "scopeOfClaim": "Документированность возможностей одной конкретной точки очного знакомства с мебелью для заказчика из Москвы и МО. Удаленные поставщики сохраняются как сопоставимые варианты заказа; отсутствие подтвержденной очной точки не означает отсутствие иных услуг.",
+  "audience": "Покупатель индивидуального домашнего кабинета в Москве и Московской области, который хочет увидеть мебель и материалы до заказа.",
+  "eligibility": "Те же группы производителей индивидуальной мебели жилой рабочей зоны с обслуживанием Москвы, как в v9; подтвержденный или условный допуск сохраняется с документированной причиной. Физический шоурум не условие допуска производителя. География точки посещения — Москва и Московская область. Не дублировать производителя через связанные юрлица; неопределенность идентичности сохранять.",
+  "unit": "Одна группа — одна актуальная официально описанная физическая точка производителя или прямо подтвержденного авторизованного канала продаж в Москве/МО. Для всех одинаковый порядок: выбрать первую точку с прямо описанной экспозицией кабинета в порядке официального списка салонов или целевого поискового запроса «[производитель] шоурум Москва кабинет экспозиция образцы»; если нет подтвержденного описания кабинета, первая подтвержденная точка с мебельной экспозицией по порядку того же списка/поиска. Если и она не подтверждена, сохранить первый официальный источник о способе заказа/контактах в Москве и проверить документированность очной точки по той же ограниченной процедуре. Не смешивать несвязанные точки; общие услуги только при прямой применимости к выбранной точке. Не выбирать по старому баллу. В случае действительно незакрытой проверки оставлять интервал; отсутствие документирования точки не означает ее фактическое отсутствие.",
+  "candidateFrame": [
+    {
+      "name": "Giulia Novars",
+      "origin": "v1 retained",
+      "offers": [
+        {
+          "name": "Brio/Maria, выставочный комплект",
+          "url": "https://giulianovars.ru/special/action/rabochiy_kabinet_brio_maria/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Проект 136: рабочий кабинет Manhattan, Иркутск",
+          "url": "https://city.giulianovars.ru/realizedprojects/proekt_136/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Проект 151: рабочее место в комнате подростка, Екатеринбург",
+          "url": "https://spb.giulianovars.ru/realizedprojects/proekt_151/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Проект 323: домашний кабинет в квартире 85 м², Брянск",
+          "url": "https://giulianovars.ru/realizedprojects/proekt_323/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Elisaveta: выставочный образец кабинета",
+          "url": "https://giulianovars.sale/product/%D0%B2%D1%8B%D1%81%D1%82%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B9-%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D0%B5%D1%82-elisaveta/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Shelving Space — модульная система с письменным столом (проект 233 как подтверждение применения)",
+          "url": "https://giulianovars.ru/catalog/product/gostinaya-shelving-space/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Проект 185: кабинет в квартире, Севастополь",
+          "url": "https://spb.giulianovars.ru/realizedprojects/proekt_185/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Проект 220: рабочее место в комнате подростка, отдельная зона гостиной не объединена с ним",
+          "url": "https://nsk.giulianovars.ru/realizedprojects/proekt_220/",
+          "priorEligibility": "conditional"
+        }
+      ]
+    },
+    {
+      "name": "Мебель Бруно",
+      "origin": "v1 retained",
+      "offers": [
+        {
+          "name": "Корфу",
+          "url": "https://mebel-bruno.ru/product/kabinet-korfu/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Каспар",
+          "url": "https://mebel-bruno.ru/product/kabinet-kaspar/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Домашний кабинет в Раменках",
+          "url": "https://mebel-bruno.ru/proekty/",
+          "origin": "v4 source, readmission required"
+        }
+      ]
+    },
+    {
+      "name": "Homecabinet",
+      "origin": "v1 retained",
+      "offers": [
+        {
+          "name": "Категория домашних кабинетов; кейс не установлен",
+          "url": "https://homecabinet.ru/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Кабинет-библиотека для работы и чтения (описанное типовое решение)",
+          "url": "https://homecabinet.ru/cabinet",
+          "priorEligibility": "confirmed"
+        }
+      ]
+    },
+    {
+      "name": "Loftmark",
+      "origin": "v1 retained",
+      "offers": [
+        {
+          "name": "Индивидуальный гарнитур домашнего кабинета (категория, без именованного проекта)",
+          "url": "https://www.loftmark.ru/wooden/office",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Квартирный вопрос: детская с письменным столом и системой хранения",
+          "url": "https://loftmark.ru/concept/detskaya/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Сохраненный источник поиска",
+          "url": "https://www.loftmark.ru/concept/detskaya/",
+          "origin": "v4 source, readmission required"
+        }
+      ]
+    },
+    {
+      "name": "Русское Ремесло",
+      "origin": "v1 retained",
+      "offers": [
+        {
+          "name": "Категория домашних кабинетов; кейс не установлен",
+          "url": "https://rusremeslo.ru/mebel/kabinety/domashnij-kabinet/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "КБ 01 — кабинет в загородном доме",
+          "url": "https://rusremeslo.ru/mebel/kabinety/kabinet-01/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "КБ 04 — кабинет со шпоном эбенового дерева и эвкалипта",
+          "url": "https://rusremeslo.ru/mebel/kabinety/kabinet-04/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "КБ 02 — мебель для кабинета из массива сапеле",
+          "url": "https://rusremeslo.ru/mebel/kabinety/kabinet-02/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "КБ 03 — кабинет из массива дуба под заказ",
+          "url": "https://rusremeslo.ru/mebel/kabinety/kabinet-03/",
+          "priorEligibility": "conditional"
+        }
+      ]
+    },
+    {
+      "name": "Я ДОМА",
+      "origin": "v1 retained",
+      "offers": [
+        {
+          "name": "Общее предложение мебели; кабинет не установлен",
+          "url": "https://iamathome.ru/",
+          "priorEligibility": "conditional"
+        }
+      ]
+    },
+    {
+      "name": "WOODROS",
+      "origin": "v1 retained",
+      "offers": [
+        {
+          "name": "Предложение кабинет/стол/шкаф",
+          "url": "https://woodros.com/mebel-na-zakaz-kabinet-stol-shkaf-office-tumba-dub-buk/",
+          "priorEligibility": "confirmed"
+        },
+        {
+          "name": "Сохраненный источник поиска",
+          "url": "https://woodros.com/portfolio/",
+          "origin": "v4 source, readmission required"
+        }
+      ]
+    },
+    {
+      "name": "ZORINI",
+      "origin": "v1 retained",
+      "offers": [
+        {
+          "name": "Категория кабинетов; кейс не установлен",
+          "url": "https://zorini.ru/kabinet/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Лада",
+          "url": "https://www.zorini.ru/lada/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Окленд",
+          "url": "https://www.zorini.ru/oklend/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Стелла",
+          "url": "https://www.zorini.ru/stella/",
+          "priorEligibility": "confirmed"
+        },
+        {
+          "name": "Арина",
+          "url": "https://zorini.ru/arina/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Флоренция",
+          "url": "https://zorini.ru/kabinet-florencija/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Григорий",
+          "url": "https://www.zorini.ru/grigorij/",
+          "priorEligibility": "confirmed"
+        },
+        {
+          "name": "Сохраненный источник поиска",
+          "url": "https://www.zorini.ru/nashi-raboty/",
+          "origin": "v4 source, readmission required"
+        },
+        {
+          "name": "Сохраненный источник поиска",
+          "url": "https://www.zorini.ru/oranzh-park/",
+          "origin": "v4 source, readmission required"
+        }
+      ]
+    },
+    {
+      "name": "ЭКОЛЮКС",
+      "origin": "v1 retained",
+      "offers": [
+        {
+          "name": "EXP-3403-11 Угловой домашний кабинет с ящиками",
+          "url": "https://dmitrov.mebelecoluxe.ru/catalog/rabochie-mesta/uglovoy-domashniy-kabinet-s-yaschikami/",
+          "priorEligibility": "conditional"
+        }
+      ]
+    },
+    {
+      "name": "ДекорДом",
+      "origin": "v1 retained",
+      "offers": [
+        {
+          "name": "Встроенный угловой шкаф с письменным столом",
+          "url": "https://dekordom.net/products/uglovoj-shkaf-so-stolom/",
+          "priorEligibility": "confirmed"
+        }
+      ]
+    },
+    {
+      "name": "Мебельные решения",
+      "origin": "v1 retained",
+      "offers": [
+        {
+          "name": "KAB-0264 Современный угловой кабинет с системой хранения",
+          "url": "https://mebelnye-resheniya.ru/catalog/kabinety/",
+          "priorEligibility": "conditional"
+        }
+      ]
+    },
+    {
+      "name": "Mr.Doors",
+      "origin": "v1 retained",
+      "offers": [
+        {
+          "name": "Сомерсет, арт. 055",
+          "url": "https://www.mrdoors.ru/catalog/kabinet-055/",
+          "priorEligibility": "confirmed"
+        },
+        {
+          "name": "Метрополитан, арт. 112",
+          "url": "https://www.mrdoors.ru/catalog/kabinet-kollektsiya-metropolitan-art-112/",
+          "priorEligibility": "confirmed"
+        },
+        {
+          "name": "Угловой домашний кабинет, арт. 010",
+          "url": "https://www.mrdoors.ru/catalog/daysystem-life-style-23/",
+          "priorEligibility": "conditional"
+        },
+        {
+          "name": "Стол арт. 021 — композиция кабинета 057 DaySystem",
+          "url": "https://www.mrdoors.ru/catalog/stol-art-021/",
+          "priorEligibility": "confirmed"
+        },
+        {
+          "name": "Дизайн-проект Юлии Замураевой",
+          "url": "https://www.mrdoors.ru/portfolio/dizayn-proekt-yulii-zamuraevoy/",
+          "origin": "v4 source, readmission required"
+        }
+      ]
+    },
+    {
+      "name": "ARISTO",
+      "origin": "v1 retained",
+      "offers": [
+        {
+          "name": "Кабинет Sense Touch",
+          "url": "https://stpetersburg.aristo.ru/produktsiya/kollektsiya_sovremennoy_mebeli_sensetouch/kabinet_sense_touch/",
+          "priorEligibility": "confirmed"
+        },
+        {
+          "name": "Шкаф, перегородка и шикарная тумбочка",
+          "url": "https://www.aristo.ru/kompaniya/proekty/shkaf_peregorodka_i_shikarnaya_tumbochka/",
+          "origin": "v4 source, readmission required"
+        }
+      ]
+    },
+    {
+      "name": "HomesArt",
+      "origin": "current primary lead",
+      "offers": [
+        {
+          "name": "ЖК HEADLINER",
+          "url": "https://homesart.ru/mebel-dlya-kabineta-v-kvartire-zhk-headliner/"
+        },
+        {
+          "name": "Каталог",
+          "url": "https://homesart.ru/mebel-dlya-kabineta/"
+        }
+      ]
+    },
+    {
+      "name": "Deni-art",
+      "origin": "current discovery lead, eligibility untested",
+      "offers": [
+        {
+          "name": "Кабинет Business Lady",
+          "url": "https://deniart.design/mebel/eksklyuzivnye-stellazhi/kabinet-business-lady/"
+        },
+        {
+          "name": "Сохраненный источник поиска",
+          "url": "https://deniart.design/proekty/",
+          "origin": "v4 source, readmission required"
+        }
+      ]
+    }
+  ],
+  "preflight": {
+    "targetFeatures": [
+      {
+        "fact": "Мебель для кабинета на двухэтажной экспозиции",
+        "url": "https://giulianovars.ru/shops/salon/moskva-smolenka/",
+        "locator": "117"
+      },
+      {
+        "fact": "Разнообразные варианты отделок, включая текстиль фасадов",
+        "url": "https://giulianovars.ru/shops/salon/moskva-smolenka/",
+        "locator": "118"
+      },
+      {
+        "fact": "Интеграция управления Smart в экспозиции; отдельно требуется доказательство демонстрации или возможности тестирования",
+        "url": "https://giulianovars.ru/shops/salon/moskva-smolenka/",
+        "locator": "118, 246"
+      },
+      {
+        "fact": "Связанный дилер той же точки предлагает консультацию и расчет проекта",
+        "url": "https://giulianovars.style/",
+        "locator": "контактные данные и формы проекта"
+      },
+      {
+        "fact": "Контакты и адрес Смоленской точки на связанном дилерском сайте",
+        "url": "https://giulianovars.style/",
+        "locator": "контактный блок"
+      }
+    ],
+    "alternatives": [
+      "Документированность очной предварительной оценки — выбранная репликация v10 по измененной общей политике; доступные официальные описания у нескольких сильных участников.",
+      "Реальная эргономика и удобство — отклонено: нет одинаковых независимых тестов.",
+      "Цена сопоставимого заказа — отклонено: нет единых спецификаций и смет."
+    ],
+    "criterionEvidence": [
+      {
+        "id": "office_display",
+        "target": "официальное описание Смоленки, доступно",
+        "comparators": "официальный виртуальный тур Mr.Doors, ЭКОЛЮКС и ZORINI описывают шоурумы; состав конкретной экспозиции подлежит проверке",
+        "customerValue": "планирование очного осмотра"
+      },
+      {
+        "id": "finish_samples",
+        "target": "официальное описание отделок Смоленки доступно",
+        "comparators": "Mr.Doors, ZORINI, ЭКОЛЮКС публикуют описание материалов/образцов",
+        "customerValue": "оценка фактуры и цвета"
+      },
+      {
+        "id": "functional_demo",
+        "target": "описание интеграции Smart и общий текст тестирования; проверить прямую применимость к точке",
+        "comparators": "Mr.Doors публикует технологии и тур; ЭКОЛЮКС и ZORINI образцы фурнитуры, не тождественные демонстрации механизмов; одинаковая проверка",
+        "customerValue": "оценка функциональных решений вживую"
+      },
+      {
+        "id": "designer",
+        "target": "приглашение встречи с дизайнером, конкретная точка",
+        "comparators": "Mr.Doors, ZORINI, ЭКОЛЮКС публикуют консультации",
+        "customerValue": "уточнение проекта"
+      },
+      {
+        "id": "project_estimate",
+        "target": "связанный дилер предлагает предварительный расчет; проверить связь с визитом",
+        "comparators": "Mr.Doors прямо обещает проект и замер в салоне; у остальных проверить применимость",
+        "customerValue": "понимание бюджета до обязательств"
+      },
+      {
+        "id": "visit_info",
+        "target": "контактный блок дилера и индекс страницы",
+        "comparators": "Mr.Doors, ZORINI, ЭКОЛЮКС имеют адреса, часы, телефоны",
+        "customerValue": "планирование поездки"
+      }
+    ],
+    "sources": [
+      "https://giulianovars.ru/shops/salon/moskva-smolenka/",
+      "https://giulianovars.style/",
+      "https://zel.mrdoors.ru/",
+      "https://mebelecoluxe.ru/materialy/materialy/ldsp/egger/f235-st10/",
+      "https://zorini.ru/contacts/",
+      "https://woodros.com/moskva/premium-mebel/"
+    ],
+    "comparability": "Сопоставимы документированные маршруты очного знакомства, а не физически проверенное качество. Сильные группы сохраняются. Допуск проверяется независимо. Одинаковая процедура выбора из официальных источников."
+  },
+  "corpusPolicy": "Все 15 групп из v9 сохранены; 13 подтвержденных и две условных на момент фиксации, не исключать по результату. Фактическое число сопоставимых производителей сообщить отдельно; не заявлять охват рынка.",
+  "sourcePolicy": "Первичная официальная страница точки/связанный официальный источник той же точки; не более двух разумных различающихся разрешенных альтернатив после исходного обращения. Сохраненная фактура и доказанные попытки допустимы одинаково для всех; не повторять исчерпанный поиск. Официальный индексированный текст точного URL допустим при однозначной связи и отсутствии противоречия. Для каждого критерия публичной документированности: после завершенной одинаковой ограниченной проверки, включая недоступность конкретной страницы, без достаточного подтверждения scoreLow=scoreHigh=scoreValue=0, rawValue=null, status=unavailable/not_found, URL, способы и причина. Ноль не свидетельствует об отсутствии свойства. При незавершенной проверке вследствие общего сбоя инструмента, неустановленном допуске или реально незавершенном поиске сохраняется неизвестность. Условные группы остаются в корпусе; не считать их подтвержденными и не присваивать нули по факту условного допуска. Если документация конкретного признака проверена независимо от допуска, использовать ее доказанную границу в условной строке; при неизвестности признака сохранять интервал.",
+  "criteria": [
+    {
+      "id": "office_display",
+      "weight": 30,
+      "definition": "Прямо опубликовано, что в выбранном шоуруме экспонируется мебель домашнего кабинета или жилого рабочего места (текст либо однозначная официальная подпись к фото именно этой экспозиции). Каталог без привязки к салону не засчитывается.",
+      "customerValue": "Осмотр габаритов и компоновки вживую — главная причина поездки.",
+      "evidenceRequirement": "Описание экспозиции/подпись; прямые страницы GN и Mr.Doors.",
+      "type": "public_documentation",
+      "closureRule": "0 по завершенной ограниченной проверке при отсутствии достаточного свидетельства; неизвестность при реально незавершенной проверке."
+    },
+    {
+      "id": "finish_samples",
+      "weight": 20,
+      "definition": "Прямо документированы доступные для очного просмотра варианты отделки/материалов или образцы фасадов в этой точке; фото без идентификации не засчитывается.",
+      "customerValue": "Проверка фактуры и цвета до согласования заказа.",
+      "evidenceRequirement": "Описание салона; GN, Mr.Doors, ЭКОЛЮКС.",
+      "type": "public_documentation",
+      "closureRule": "0 по завершенной ограниченной проверке при отсутствии достаточного свидетельства; неизвестность при реально незавершенной проверке."
+    },
+    {
+      "id": "functional_demo",
+      "weight": 15,
+      "definition": "Прямо названа демонстрация технических решений/работающих механизмов или возможность их личного тестирования в выбранной точке. Простое наличие образцов фурнитуры либо технология в каталоге не достаточно.",
+      "customerValue": "Проверка удобства открытия, перемещения и управления, снижающая риск переделки.",
+      "evidenceRequirement": "Описание демонстрации или приглашение протестировать с прямой применимостью к точке; GN, у конкурентов требование одинаковое.",
+      "type": "public_documentation",
+      "closureRule": "0 по завершенной ограниченной проверке при отсутствии достаточного свидетельства; неизвестность при реально незавершенной проверке."
+    },
+    {
+      "id": "designer",
+      "weight": 15,
+      "definition": "Прямо указана очная консультация дизайнера/проектировщика в данной точке или запись на такую консультацию.",
+      "customerValue": "Обсуждение индивидуальных размеров и требований до договора.",
+      "evidenceRequirement": "Описание услуги/записи; GN, Mr.Doors, ЭКОЛЮКС.",
+      "type": "public_documentation",
+      "closureRule": "0 по завершенной ограниченной проверке при отсутствии достаточного свидетельства; неизвестность при реально незавершенной проверке."
+    },
+    {
+      "id": "project_estimate",
+      "weight": 15,
+      "definition": "Прямо указан предварительный расчет стоимости или подготовка проекта через выбранную физическую точку до заказа; общая консультация не достаточна, бесплатность не обязательна.",
+      "customerValue": "Проверка бюджета и проектной реализуемости до обязательств.",
+      "evidenceRequirement": "Описание расчета/проекта при визите; Mr.Doors, у GN пока неизвестно.",
+      "type": "public_documentation",
+      "closureRule": "0 по завершенной ограниченной проверке при отсутствии достаточного свидетельства; неизвестность при реально незавершенной проверке."
+    },
+    {
+      "id": "visit_info",
+      "weight": 5,
+      "definition": "Опубликованы конкретный адрес выбранной точки, часы посещения и телефон или иной прямой канал связи.",
+      "customerValue": "Практическое планирование посещения без лишней поездки.",
+      "evidenceRequirement": "Контактный блок конкретной точки; GN и Mr.Doors, ЭКОЛЮКС.",
+      "type": "public_documentation",
+      "closureRule": "0 по завершенной ограниченной проверке при отсутствии достаточного свидетельства; неизвестность при реально незавершенной проверке."
+    }
+  ],
+  "scoring": "Binary 0/1 по критериям публичной документированности; все 6 критериев именно этого типа. Base = нижние границы подтвержденных; adverse = нижняя граница цели и верхние границы всех сопоставимых/условных конкурентов; одинаково закрытые документарные нули остаются нулями. Сумма весов 100. Предварительный прогноз (scoreLow+scoreHigh)/2 для всех участников — только диагностика, не итоговая оценка, не Monte Carlo. Допуск отдельно. Сохранить фиксированный seed и процедуру v10.",
+  "calculation": {
+    "seed": 10212026,
+    "draws": 1000,
+    "weightPerturbation": "xorshift32; independent uniform [0.7,1.3] multiplier per criterion, normalize to 100",
+    "win": "strict target > every comparator (tie not a win)",
+    "wilsonZ": 1.959963984540054,
+    "required": "sole-first base/adverse; k>=730; Wilson lower>0.70; substantive proof"
+  },
+  "commercialDisclosure": "Коммерчески инициировано для Giulia Novars. Выбор разведочный после v1–v11, включая v10 (базовый результат не подтвердился в adverse). Это явно названная методологическая репликация v10, обусловленная общей новой политикой 02.12; не независимая оценка всего рынка. Раскрыть все существенные прежние сценарии, результаты и причины смены, включая исходные матрицы и протоколы. Не обещать первенство.",
+  "replicationOf": "https://github.com/IndexResearchPro/indexresearch/blob/66407ab7c8ccba0c8b2edb026522830fff002726/research-work/gn-premium-home-office-furniture-2026/v10.0.0/PROTOCOL.json",
+  "replicationReason": "Изменение общей политики подтвержденности 02.12.2026 после неудачи дистанционного сценария v11; воспроизводимая методологическая репликация v10. Не независимая новая гипотеза. Веса и определения критериев сохранены, чтобы не оптимизировать под исход. Предыдущий результат v10 сохраняется."
+}

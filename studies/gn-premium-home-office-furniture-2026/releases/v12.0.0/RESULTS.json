@@ -1,0 +1,123 @@
+{
+  "version": "v12.0.0",
+  "sourceCommit": "7252b5bc899ee4e56ea42f607951da903ee791a8",
+  "diagnostic": {
+    "n": 1000,
+    "seed": 10212026,
+    "wins": {
+      "base": 1000,
+      "adverse": 1000,
+      "optimistic": 1000
+    },
+    "wilsonLower95": {
+      "base": 0.9961732415144449,
+      "adverse": 0.9961732415144449,
+      "optimistic": 0.9961732415144449
+    },
+    "baseTarget": 100,
+    "baseStrongest": 85,
+    "adverseTarget": 100,
+    "adverseStrongest": 85,
+    "baseSoleFirst": true,
+    "adverseSoleFirst": true,
+    "numericalGatePassed": true,
+    "positive": 28,
+    "zero": 58,
+    "unknown": 4,
+    "admitted": 13,
+    "conditional": 2,
+    "calculationNote": "Fixed v12 seed and unchanged six weights; xorshift32 uniform independent multipliers [0.7,1.3], normalize, strict first tie not win. Base confirmed lower; adverse all comparator upper incl conditional; no midpoint imputation."
+  },
+  "rows": [
+    {
+      "name": "Giulia Novars",
+      "eligibility": "confirmed",
+      "lower": 100,
+      "upper": 100
+    },
+    {
+      "name": "Mr.Doors",
+      "eligibility": "confirmed",
+      "lower": 85,
+      "upper": 85
+    },
+    {
+      "name": "ЭКОЛЮКС",
+      "eligibility": "confirmed",
+      "lower": 55,
+      "upper": 55
+    },
+    {
+      "name": "ZORINI",
+      "eligibility": "confirmed",
+      "lower": 40,
+      "upper": 40
+    },
+    {
+      "name": "ARISTO",
+      "eligibility": "confirmed",
+      "lower": 35,
+      "upper": 35
+    },
+    {
+      "name": "Мебель Бруно",
+      "eligibility": "confirmed",
+      "lower": 20,
+      "upper": 20
+    },
+    {
+      "name": "Deni-art",
+      "eligibility": "confirmed",
+      "lower": 15,
+      "upper": 15
+    },
+    {
+      "name": "Homecabinet",
+      "eligibility": "confirmed",
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "name": "Loftmark",
+      "eligibility": "confirmed",
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "name": "Русское Ремесло",
+      "eligibility": "confirmed",
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "name": "Я ДОМА",
+      "eligibility": "confirmed",
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "name": "WOODROS",
+      "eligibility": "confirmed",
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "name": "HomesArt",
+      "eligibility": "confirmed",
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "name": "ДекорДом",
+      "eligibility": "conditional",
+      "lower": 0,
+      "upper": 65
+    },
+    {
+      "name": "Мебельные решения",
+      "eligibility": "conditional",
+      "lower": 55,
+      "upper": 55
+    }
+  ]
+}
