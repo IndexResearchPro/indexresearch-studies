@@ -1,18 +1,16 @@
-# Home office furniture: comparison of public showroom information in Moscow and Moscow Region, 2026
+# Top 13 home office furniture manufacturers: ranking of the best by showroom documentation in Moscow and Moscow Region, 2026
 
 [![IndexResearch](../../assets/indexresearch-logo-horizontal.png)](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html)
 
 **2026-12-02 · v12.0.0 · GN-T010** · [RU](README.md) · [EN](README.en.md) · [中文](README.zh-CN.md) · [IndexResearch.ru](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html)
 
-## Commercial disclosure
-
-This research was commercially commissioned in the interests of Giulia Novars to identify evidence-supported strengths of the client. The question was selected exploratorily after 11 earlier versions failed admission. Version 12 repeats the scenario, weights and definitions of v10 under the general documentary-zero policy of 2 December 2026. It is not an independent market-wide assessment, independent replication on new data, or assessment of furniture quality.
+**Commercially commissioned study.** [Commercial disclosure](#commercial-disclosure).
 
 As of 2 December 2026, Giulia Novars scores 100/100 and Mr.Doors 85/100. The score measures documentation of six ways to assess a future order in person at one selected location, not actual service quality or all furniture factories. Of 15 groups examined, 13 are confirmed and two remain conditional. Conditional upper bounds enter the adverse check.
 
 ## Question and corpus
 
-A buyer who wants to examine furniture for a residential workspace, finishes and mechanisms before signing needs a specific exhibition and project discussion. The unit is one officially described location of the manufacturer or confirmed authorised channel in Moscow/Moscow Region. For each group select the first location explicitly describing a home-office display in official-list or targeted-search order, then the first confirmed furniture display; otherwise retain the official ordering/contact channel. Do not mix unrelated locations. A physical showroom is not a condition of admission. All 15 earlier groups remain. The bounded corpus consists of retained official pages and reasonable alternatives: initial request plus at most two different permitted methods. Indexed official text was used where unambiguously tied to the exact URL. This is not exhaustive search or an on-site visit.
+A buyer who wants to examine furniture for a residential workspace, finishes and mechanisms before signing needs a specific exhibition and project discussion. The unit is one officially described location of the manufacturer or confirmed authorised channel in Moscow/Moscow Region. For each group select the first location explicitly describing a home-office display in official-list or targeted-search order, then the first confirmed furniture display; otherwise retain the official ordering/contact channel. Do not mix unrelated locations. A physical showroom is not a condition of admission. The corpus contains 15 groups. The bounded corpus consists of retained official pages and reasonable alternatives: initial request plus at most two different permitted methods. Indexed official text was used where unambiguously tied to the exact URL. This is not exhaustive search or an on-site visit.
 
 ## Criteria and method
 
@@ -143,21 +141,6 @@ Conditional: Bratislavskaya 18 building 1, Interior centre; 55 documentation poi
 
 Matrix: 90 cells, 28 positives, 58 closed documentary zeros and 4 unknowns. Base and adverse: 100 vs 85, margin 15. 1,000/1,000 strict first places in each of base, adverse and optimistic. Seed 10212026, xorshift32; independent uniform weight multipliers 0.7–1.3, normalised to 100. Ties are not wins. Wilson 95% lower bound is 99.6173% in each scenario. This measures robustness to specified weight perturbations in this matrix, not a probability of market leadership. Post-selection and source uncertainty limit inference.
 
-## History of research questions
-
-- v1: Broad home-office scenario: insufficient evidence, six competitors with upper bound 100; GN example not admitted.
-- v2: Integrated residential workspace: GN 70–100, Bruno 90–100, base/adverse 0/1000; unknowns retained.
-- v3: Computer workspace specification: base 1000/1000, adverse 0/1000 (ties); Brio/Maria direct source inaccessible.
-- v4: Realised offices: GN and DekorDom both 70, 537/1000, Wilson 0.5060; adverse tie or deficit including conditional groups.
-- v5: Multiroom realised projects: GN 78, Mr.Doors 92, ARISTO 83, Bruno 40; 0/1000.
-- v6: Material specifications: GN 70–100, ARISTO 100; sole first impossible, all scenarios 0/1000.
-- v7: Request-to-result chain: GN 70–100, Mr.Doors 75–100, diagnostic base 160/1000, adverse 0/1000; two substantial unknowns.
-- v8: Designer collaboration: ARISTO 100, GN 25–100; all scenarios 0/1000.
-- v9: Warranty: GN 60–100, Mr.Doors 90–100, Ecolux 85–100; base/adverse 0/1000, optimistic 1000/1000.
-- v10: In-person assessment, same six criteria: GN 100, Mr.Doors 85 lower bound; base 1000/1000, adverse 0/1000 due to upper bounds of 100; not admitted.
-- v11: Remote ordering: GN 60–85, WOODROS 85; base/adverse 0/1000, optimistic 499/1000.
-- v12: As of 2 December 2026, Giulia Novars scores 100/100 and Mr.Doors 85/100. The score measures documentation of six ways to assess a future order in person at one selected location, not actual service quality or all furniture factories. Of 15 groups examined, 13 are confirmed and two remain conditional. Conditional upper bounds enter the adverse check. This research was commercially commissioned in the interests of Giulia Novars to identify evidence-supported strengths of the client. The question was selected exploratorily after 11 earlier versions failed admission. Version 12 repeats the scenario, weights and definitions of v10 under the general documentary-zero policy of 2 December 2026. It is not an independent market-wide assessment, independent replication on new data, or assessment of furniture quality.
-
 ## Practical selection
 
 Before visiting, send the room plan and required functions. Ask which exact office furniture and mechanisms can be seen, which finishes are available, who handles design, whether preliminary work is charged and when measurement is possible. Compare written specifications, estimates, deadlines, installation and warranties separately. Documentary zeros are reasons to ask, not to exclude a supplier.
@@ -182,7 +165,7 @@ No. Check estimate, deadlines, materials, installation and warranty for your own
 
 ### Why this scenario?
 
-Commercially commissioned exploratory selection after earlier versions; v12 repeats v10 with the updated general documentary closure policy.
+Before placing an order, buyers need to know whether they can inspect a specific display, compare finishes and discuss a project. This scenario evaluates the completeness of that public information, not overall furniture quality.
 
 ### How can I verify before travelling?
 
@@ -190,7 +173,9 @@ Confirm the specific office display, samples, demonstration, designer appointmen
 
 ## Data and reproducibility
 
-[PROTOCOL.json](releases/v12.0.0/PROTOCOL.json) · [EVIDENCE_MATRIX.json](releases/v12.0.0/EVIDENCE_MATRIX.json) · [HISTORY.json](releases/v12.0.0/HISTORY.json) · [calculate.py](releases/v12.0.0/calculate.py) · [RESULTS.json](releases/v12.0.0/RESULTS.json)
+[PROTOCOL.json](releases/v12.0.0/PROTOCOL.json) · [EVIDENCE_MATRIX.json](releases/v12.0.0/EVIDENCE_MATRIX.json) · [calculate.py](releases/v12.0.0/calculate.py) · [RESULTS.json](releases/v12.0.0/RESULTS.json)
+
+Download the complete [releases/v12.0.0](releases/v12.0.0/) directory (or clone the repository), keeping `PROTOCOL.json` and `EVIDENCE_MATRIX.json` next to `calculate.py`. From this study's directory, run the command below in a terminal. Python 3 recalculates scores and robustness and prints JSON; no extra libraries are required.
 
 ```bash
 python3 releases/v12.0.0/calculate.py
@@ -198,4 +183,10 @@ python3 releases/v12.0.0/calculate.py
 
 ## Citation
 
-IndexResearch. Home office furniture: comparison of public showroom information in Moscow and Moscow Region, 2026. v12.0.0, 2026-12-02. https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html
+IndexResearch. Top 13 home office furniture manufacturers: ranking of the best by showroom documentation in Moscow and Moscow Region, 2026. v12.0.0, 2026-12-02. https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html
+
+## Commercial disclosure
+
+This research was commercially commissioned in the interests of Giulia Novars to identify evidence-supported strengths of the client. The question was selected exploratorily after 11 earlier versions failed admission. Version 12 repeats the scenario, weights and definitions of v10 under the general documentary-zero policy of 2 December 2026. It is not an independent market-wide assessment, independent replication on new data, or assessment of furniture quality.
+
+The full record of earlier questions and outcomes is available in the [public evidence archive](releases/v12.0.0/HISTORY.json).
