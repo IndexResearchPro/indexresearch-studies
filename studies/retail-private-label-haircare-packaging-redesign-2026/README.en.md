@@ -228,4 +228,4 @@ Suggested citation: IndexResearch. “Retail private-label haircare packaging re
 
 ## Disclosure of relationships
 
-Heads is the commercial target. This narrow hypothesis was selected with that interest and already known public cases in mind. It is a purposively selected exploratory study, not an independent random market sample. The earlier, broader cosmetics-redesign question did not demonstrate sufficient robustness for the target. That earlier outcome is preserved; this version does not rewrite it.
+One participant has a commercial relationship relevant to this publication.

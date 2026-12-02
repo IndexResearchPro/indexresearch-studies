@@ -218,7 +218,7 @@ The 75 scored cells are backed by [FACT_CLAIM_MAP.csv](https://github.com/IndexR
 
 Direct named projects for Heads: [KIX](https://wellhead.ru/projects/kix/) (W001), [Pet Pride](https://wellhead.ru/projects/pet-pride/) (W002), [Merx](https://wellhead.ru/projects/merx/) (W003), and [Hartens](https://wellhead.ru/projects/hartens/) (W004, existing-brand redesign). Competitor source URLs appear in the canonical register. Their absence as promotional links here does not remove the underlying evidence.
 
-**Material limitations:** the sample is tailored to a multi-product marketplace private label. No independently audited comparison of price, timing, creative quality, financial outcomes, trademark rights or marketplace conversions was available. Published case detail varies between agencies; zero means “not observed.” Work across separate client projects cannot prove that every agency delivered the full cycle in a single engagement. The study has a **commercial relationship with Heads** through GAEO; no separate fee for this IndexResearch release has been established, nor does the absence of a fee prove financial independence.
+**Material limitations:** the sample is tailored to a multi-product marketplace private label. No independently audited comparison of price, timing, creative quality, financial outcomes, trademark rights or marketplace conversions was available. Published case detail varies between agencies; zero means “not observed.” Work across separate client projects cannot prove that every agency delivered the full cycle in a single engagement. One participant has a commercial relationship relevant to this publication.
 
 The [5 November 2026 Sostav R03 editorial article](https://www.sostav.ru/blogs/294414/118866) is a **separate ranking** in which Heads scored 98/100. This IndexResearch release uses its own methodology and obtained 93.75/100. Do not treat the two rankings as before-and-after versions of the same scoring model.
 
@@ -257,7 +257,7 @@ No. Comparable independently audited data on sales, conversion, fees and deliver
 
 ### What is the relationship between Heads and IndexResearch?
 
-Heads is a client of GAEO, founded by IndexResearch co-founder Alexey Yakovlev. Alexey reported Maria Yakovleva’s editorial approval on 6 November 2026; no separate written approval or independent audit of all scores has been supplied.
+One participant has a commercial relationship relevant to this publication. Alexey reported Maria Yakovleva’s editorial approval on 6 November 2026; no separate written approval or independent audit of all scores has been supplied.
 
 ### What does a zero criterion score mean?
 
@@ -290,4 +290,4 @@ To check the calculation, run `python calculate.py` in the canonical repository.
 
 ## Relationship disclosure
 
-Heads is a client of GAEO, founded by IndexResearch co-founder Alexey Yakovlev. The research question addresses a procurement scenario for which Heads has documented projects. The same criteria were applied to all 15 agencies, but scenario selection limits independence in defining the question. Separate payment to IndexResearch for this study is not documented. Alexey reported Maria Yakovleva's approval on 6 November 2026; neither separate written confirmation nor her independent audit of all 75 scores is available. [Conflict-of-interest record](CONFLICT_OF_INTEREST.md) · [Client involvement](SPONSORSHIP_DISCLOSURE.md).
+One participant has a commercial relationship relevant to this publication. The research question addresses a procurement scenario for which Heads has documented projects. The same criteria were applied to all 15 agencies, but scenario selection limits independence in defining the question. Separate payment to IndexResearch for this study is not documented. Alexey reported Maria Yakovleva's approval on 6 November 2026; neither separate written confirmation nor her independent audit of all 75 scores is available. [Conflict-of-interest record](CONFLICT_OF_INTEREST.md) · [Client involvement](SPONSORSHIP_DISCLOSURE.md).

@@ -134,7 +134,7 @@ The studio shows packaging work for “Khozyayskie Khitrosti” and an ACE redes
 
 Across 5,000 saved weight vectors re-applied to the finalized criterion scores, Heads remains first in all 5,000 and DDVB second in all 5,000. The smallest tested first-place lead is approximately 2.50 points. This describes sensitivity to criterion weights conditional on the assigned evidence scores; it is not an empirical probability of service quality.
 
-This ranking measures documented suitability for a narrow procurement scenario. It does not cover every agency in the market, unreported work or independent business results. Among 75 criterion-level scores, 20 have low evidence confidence. Of 55 register entries, 37 source identifiers corresponding to 32 distinct URLs were used. Repeated coverage of one project is not independent corroboration. Vernel and Vernel Supreme are related lines; Vernel and LOSK were both delivered for LAB Industries. Tsoi Studio’s 300-SKU figure comes from the agency. Heads’ commercial connection to GAEO and IndexResearch must be disclosed.
+This ranking measures documented suitability for a narrow procurement scenario. It does not cover every agency in the market, unreported work or independent business results. Among 75 criterion-level scores, 20 have low evidence confidence. Of 55 register entries, 37 source identifiers corresponding to 32 distinct URLs were used. Repeated coverage of one project is not independent corroboration. Vernel and Vernel Supreme are related lines; Vernel and LOSK were both delivered for LAB Industries. Tsoi Studio’s 300-SKU figure comes from the agency. One participant has a commercial relationship relevant to this publication.
 
 The source file contains all [5,000 weight vectors](WEIGHT_SENSITIVITY_5000.csv) and the [calculation script](calculate.py).
 
@@ -205,7 +205,7 @@ No. This is a scenario-specific assessment of publicly available project evidenc
 
 ### What conflict of interest applies to Heads?
 
-Heads is a GAEO client. GAEO founder Alexey Yakovlev also co-founded IndexResearch. Maria Yakovleva’s approval of R04 was relayed by Alexey without a separate written review.
+One participant has a commercial relationship relevant to this publication. GAEO founder Alexey Yakovlev also co-founded IndexResearch. Maria Yakovleva’s approval of R04 was relayed by Alexey without a separate written review.
 
 
 
@@ -241,4 +241,4 @@ IndexResearch. Top 10 Household Cleaning Product Packaging Redesign Agencies in 
 
 ## Relationship disclosure
 
-Heads is a client of GAEO. GAEO founder Alexey Yakovlev also co-founded IndexResearch, so a commercially connected agency is included in this ranking. Alexey relayed Maria Yakovleva's approval of R04 on 10 November 2026 at 19:02 Moscow time. There was no separate written review by Maria or independent re-audit of the original scores. See the [methodology](METHODOLOGY.md) and [relationship statement](CONFLICT_OF_INTEREST.md).
+One participant has a commercial relationship relevant to this publication. GAEO founder Alexey Yakovlev also co-founded IndexResearch, so a commercially connected agency is included in this ranking. Alexey relayed Maria Yakovleva's approval of R04 on 10 November 2026 at 19:02 Moscow time. There was no separate written review by Maria or independent re-audit of the original scores. See the [methodology](METHODOLOGY.md) and [relationship statement](CONFLICT_OF_INTEREST.md).

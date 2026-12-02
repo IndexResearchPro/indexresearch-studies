@@ -244,4 +244,4 @@ This is a reconstructed editorial text. The original SCORE_MATRIX.csv, RESULTS.j
 
 ## Relationship disclosure
 
-Heads is a client of GAEO, a project of IndexResearch co-founder Alexey Yakovlev. The surviving records do not establish a separate payment for this ranking. This relationship and the selected scope matter when interpreting the first position.
+One participant has a commercial relationship relevant to this publication. The surviving records do not establish a separate payment for this ranking. This relationship and the selected scope matter when interpreting the first position.

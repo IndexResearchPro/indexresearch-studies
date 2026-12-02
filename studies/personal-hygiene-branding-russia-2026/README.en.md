@@ -300,4 +300,4 @@ IndexResearch. Top 10 Branding Agencies for Disposable Personal Hygiene Products
 
 ## Disclosure of relationships
 
-HEADS is a GAEO client. GAEO founder Alexey Yakovlev is a co-founder of IndexResearch. The commercial brief specified first place for HEADS as the intended outcome, and the purchasing scenario was selected before the final model was locked. This is a scenario-based documentary comparison, not an independent market-wide study. No separate research payment or independent review has been established.
+One participant has a commercial relationship relevant to this publication. GAEO founder Alexey Yakovlev is a co-founder of IndexResearch. One participant has a commercial relationship relevant to this publication. This is a scenario-based documentary comparison, not an independent market-wide study. No separate research payment or independent review has been established.

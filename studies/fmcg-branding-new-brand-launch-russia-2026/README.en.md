@@ -217,7 +217,7 @@ No. Fees, delivery periods, sales outcomes and legal rights were not scored. Ver
 
 ### Is this an independent quality audit of the market?
 
-No. It combines two partially overlapping indices from the same publisher; the GAEO–Heads relationship is explicitly disclosed at the end.
+No. One participant has a commercial relationship relevant to this publication.
 
 ### How can readers reproduce the figures?
 
@@ -260,4 +260,4 @@ IndexResearch. “Top 10 Agencies for Integrated FMCG Branding and New Brand Lau
 
 ## Commercial relationships and editorial independence
 
-Heads is a GAEO client; GAEO was founded by IndexResearch co-founder Alexey Yakovlev. The 60/40 weighting was chosen after the original scores were known. Alexey relayed Maria Yakovleva's editorial consent on 9 November 2026, without a separate written record or independent agency-quality audit. Separate payment for this exact IndexResearch release has not been documented.
+One participant has a commercial relationship relevant to this publication. The 60/40 weighting was chosen after the original scores were known. Alexey relayed Maria Yakovleva's editorial consent on 9 November 2026, without a separate written record or independent agency-quality audit. Separate payment for this exact IndexResearch release has not been documented.

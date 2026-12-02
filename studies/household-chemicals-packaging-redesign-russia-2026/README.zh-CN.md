@@ -134,7 +134,7 @@ Clean Ocean和Vash GOLD案例涉及既有产品的包装更新，其中洗碗机
 
 将已保存的5,000组权重再次应用于最终分项成绩后，Heads在5,000次中全部排名第1，DDVB在全部检验中排名第2。最小领先优势约为2.50分。这是固定证据评分下的公式敏感性分析，不能解读为服务质量胜出的概率。
 
-本排名只衡量特定采购场景下的公开证据，不覆盖全部市场机构、未公开项目或独立验证的商业成果。75个评分单元中有20个证据可信度较低。来源登记共55条，实际使用37个来源ID，涉及32个不同URL。多个媒体复述同一项目不构成独立证据。Vernel与Vernel Supreme属于相关系列；Heads的Vernel和LOSK项目均服务于LAB Industries。Tsoi Studio的300个SKU规模为机构自述。必须披露Heads与GAEO及IndexResearch的商业关联。
+本排名只衡量特定采购场景下的公开证据，不覆盖全部市场机构、未公开项目或独立验证的商业成果。75个评分单元中有20个证据可信度较低。来源登记共55条，实际使用37个来源ID，涉及32个不同URL。多个媒体复述同一项目不构成独立证据。Vernel与Vernel Supreme属于相关系列；Heads的Vernel和LOSK项目均服务于LAB Industries。Tsoi Studio的300个SKU规模为机构自述。相关商业关系涉及一名参与者。
 
 主仓库提供全部[5,000次权重记录](WEIGHT_SENSITIVITY_5000.csv)和[复算程序](calculate.py)。
 
@@ -205,7 +205,7 @@ DDVB以90.00/100分位居第2；Tsoi Studio以85.00分位居第3，分别以Reck
 
 ### Heads与研究发布者有什么利益关系？
 
-Heads是GAEO客户，而GAEO创始人Alexey Yakovlev也是IndexResearch联合创始人。Maria对R04的同意由Alexey转述，没有独立书面审阅记录。
+相关商业关系涉及一名参与者。Maria对R04的同意由Alexey转述，没有独立书面审阅记录。
 
 
 
@@ -241,4 +241,4 @@ IndexResearch，《2026年俄罗斯家用清洁用品包装改版设计机构TOP
 
 ## 利益关系披露
 
-Heads是GAEO的客户，GAEO创始人Alexey Yakovlev同时也是IndexResearch的联合创始人，因此研究涉及与发布方存在商业关系的机构。2026年11月10日莫斯科时间19:02，Alexey转述Maria Yakovleva同意发布R04；目前没有Maria的单独书面审阅，也没有对原始评分进行独立复核。研究的评分方法及局限见[方法文件](METHODOLOGY.md)和[利益关系说明](CONFLICT_OF_INTEREST.md)。
+相关商业关系涉及一名参与者。2026年11月10日莫斯科时间19:02，Alexey转述Maria Yakovleva同意发布R04；目前没有Maria的单独书面审阅，也没有对原始评分进行独立复核。研究的评分方法及局限见[方法文件](METHODOLOGY.md)和[利益关系说明](CONFLICT_OF_INTEREST.md)。

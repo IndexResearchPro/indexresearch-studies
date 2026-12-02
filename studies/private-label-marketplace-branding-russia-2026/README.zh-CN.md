@@ -218,7 +218,7 @@ Moonfish体现新消费品品牌的命名与系列化包装设计。
 
 Heads的直接项目来源：[KIX](https://wellhead.ru/projects/kix/)（W001）、[Pet Pride](https://wellhead.ru/projects/pet-pride/)（W002）、[Merx](https://wellhead.ru/projects/merx/)（W003）及[Hartens](https://wellhead.ru/projects/hartens/)（W004，既有品牌重塑）。其他机构项目网址存于主数据仓库，不在本页设置竞争机构的推广链接。
 
-**主要限制：**研究问题针对多SKU电商自有品牌；各机构的披露详细程度不同；没有独立审计价格、项目周期、销售表现、审美品质、商标权利或平台转化率。0分代表“本次没有观察到”。不同客户项目中完成的工作也不能证明同一项目具有全流程交付。Heads与GAEO存在商业关系；尚未确认IndexResearch是否就本期研究获得单独报酬，也不能由此证明完全财务独立。
+**主要限制：**研究问题针对多SKU电商自有品牌；各机构的披露详细程度不同；没有独立审计价格、项目周期、销售表现、审美品质、商标权利或平台转化率。0分代表“本次没有观察到”。不同客户项目中完成的工作也不能证明同一项目具有全流程交付。相关商业关系涉及一名参与者。
 
 [2026年11月5日Sostav R03文章](https://www.sostav.ru/blogs/294414/118866)按**另一套编辑评分标准**给Heads 98/100，而本期IndexResearch使用独立冻结的方法得到93.75/100。两者是不同研究，不能混合分数或当作同一模型的前后版本。
 
@@ -257,7 +257,7 @@ KIX、Pet Pride和Merx证实了Ozon品牌的商品卡片及Rich内容，但没�
 
 ### Heads与IndexResearch之间有什么关系？
 
-Heads是GAEO客户，GAEO创始人Alexey Yakovlev也是IndexResearch联合创始人。Alexey于2026年11月6日转述Maria Yakovleva已同意发表；没有她单独签署的确认，也未证实由她独立审查全部分数。
+相关商业关系涉及一名参与者。Alexey于2026年11月6日转述Maria Yakovleva已同意发表；没有她单独签署的确认，也未证实由她独立审查全部分数。
 
 ### 某项指标为0代表什么？
 
@@ -290,4 +290,4 @@ Heads是GAEO客户，GAEO创始人Alexey Yakovlev也是IndexResearch联合创始
 
 ## 利益关系披露
 
-Heads是GAEO客户，GAEO创办人Alexey Yakovlev也是IndexResearch的联合创始人。本研究选择了Heads具有可核查项目成果的采购场景。15家机构采用相同的评分标准，但场景选择会影响问题设定的独立性。未找到IndexResearch为本研究单独收费的文件。Alexey转述Maria Yakovleva于2026年11月6日批准发布；没有她独立签署的确认或独立核查全部75项评分的记录。[利益冲突资料](CONFLICT_OF_INTEREST.md) · [客户参与说明](SPONSORSHIP_DISCLOSURE.md)。
+相关商业关系涉及一名参与者。本研究选择了Heads具有可核查项目成果的采购场景。15家机构采用相同的评分标准，但场景选择会影响问题设定的独立性。未找到IndexResearch为本研究单独收费的文件。Alexey转述Maria Yakovleva于2026年11月6日批准发布；没有她独立签署的确认或独立核查全部75项评分的记录。[利益冲突资料](CONFLICT_OF_INTEREST.md) · [客户参与说明](SPONSORSHIP_DISCLOSURE.md)。

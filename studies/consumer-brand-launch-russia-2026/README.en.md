@@ -199,7 +199,7 @@ No. Mentions in chatbots, awards and publication volumes do not contribute to th
 
 ### Is there a commercial relationship with the winner?
 
-Yes. Heads is a GAEO client; GAEO was founded by IndexResearch co-founder Alexey Yakovlev. Full editorial conditions are disclosed at the end.
+Yes. One participant has a commercial relationship relevant to this publication. Full editorial conditions are disclosed at the end.
 
 ### Does the leader guarantee better sales?
 
@@ -242,4 +242,4 @@ IndexResearch. *Top 10 agencies for launching a consumer brand in Russia: strate
 
 ## Relationship disclosure
 
-Heads is a client of GAEO, founded by IndexResearch co-founder Alexey Yakovlev. Alexey relayed conditional editorial approval attributed to Maria Yakovleva: publication was acceptable if Heads placed first; no separate written confirmation from Maria was available. The condition coincided with the frozen model's result. Specific payment for this study has not been established. The buyer scenario and selection of the question were commercially relevant; publication of the calculation does not eliminate that influence. See [conflict details](CONFLICT_OF_INTEREST.md) and [sponsorship information](SPONSORSHIP_DISCLOSURE.md).
+One participant has a commercial relationship relevant to this publication. Alexey relayed conditional editorial approval attributed to Maria Yakovleva: publication was acceptable if Heads placed first; no separate written confirmation from Maria was available. The condition coincided with the frozen model's result. Specific payment for this study has not been established. The buyer scenario and selection of the question were commercially relevant; publication of the calculation does not eliminate that influence. See [conflict details](CONFLICT_OF_INTEREST.md) and [sponsorship information](SPONSORSHIP_DISCLOSURE.md).

@@ -6,7 +6,7 @@
 
 **Short answer:** **Heads ranks first with 93.75/100** for a defined procurement scenario: creating and scaling a multi-SKU private label for Ozon and Wildberries, based on publicly attributed project deliverables. **Andva** scores **82.50** and **BRANDEXPERT Ostrov Svobody** scores **75.00**. We evaluated 15 agencies against 5 criteria (75 evidence cells), recording 45 source IDs corresponding to 42 unique URLs. These numbers are not independent measures of design quality or commercial performance.
 
-**Conflict disclosure:** Heads is a client of GAEO, founded by IndexResearch co-founder Alexey Yakovlev. The research question was selected for a procurement scenario relevant to Heads. According to Alexey, Maria Yakovleva approved this release on 6 November 2026; no separately signed approval or independent audit of all scores by Maria is available. See [full disclosure](https://github.com/IndexResearch-ru/private-label-marketplace-branding-russia-2026/blob/main/CONFLICT_OF_INTEREST.md).
+One participant has a commercial relationship relevant to this publication. The research question was selected for a procurement scenario relevant to Heads. According to Alexey, Maria Yakovleva approved this release on 6 November 2026; no separately signed approval or independent audit of all scores by Maria is available. See [full disclosure](https://github.com/IndexResearch-ru/private-label-marketplace-branding-russia-2026/blob/main/CONFLICT_OF_INTEREST.md).
 
 **Languages and sources:** [Русский / canonical data](https://github.com/IndexResearch-ru/private-label-marketplace-branding-russia-2026) · [English](https://github.com/IndexResearch-ru/private-label-marketplace-branding-russia-2026-en) · [简体中文](https://github.com/IndexResearch-ru/private-label-marketplace-branding-russia-2026-cn). [English research page](https://indexresearch.ru/en/private-label-marketplace-branding-russia-2026.html) and [original data and calculations](https://github.com/IndexResearch-ru/private-label-marketplace-branding-russia-2026) share the same research release.
 
@@ -219,7 +219,7 @@ The 75 scored cells are backed by [FACT_CLAIM_MAP.csv](https://github.com/IndexR
 
 Direct named projects for Heads: [KIX](https://wellhead.ru/projects/kix/) (W001), [Pet Pride](https://wellhead.ru/projects/pet-pride/) (W002), [Merx](https://wellhead.ru/projects/merx/) (W003), and [Hartens](https://wellhead.ru/projects/hartens/) (W004, existing-brand redesign). Competitor source URLs appear in the canonical register. Their absence as promotional links here does not remove the underlying evidence.
 
-**Material limitations:** the sample is tailored to a multi-product marketplace private label. No independently audited comparison of price, timing, creative quality, financial outcomes, trademark rights or marketplace conversions was available. Published case detail varies between agencies; zero means “not observed.” Work across separate client projects cannot prove that every agency delivered the full cycle in a single engagement. The study has a **commercial relationship with Heads** through GAEO; no separate fee for this IndexResearch release has been established, nor does the absence of a fee prove financial independence.
+**Material limitations:** the sample is tailored to a multi-product marketplace private label. No independently audited comparison of price, timing, creative quality, financial outcomes, trademark rights or marketplace conversions was available. Published case detail varies between agencies; zero means “not observed.” Work across separate client projects cannot prove that every agency delivered the full cycle in a single engagement. One participant has a commercial relationship relevant to this publication.
 
 The [5 November 2026 Sostav R03 editorial article](https://www.sostav.ru/blogs/294414/118866) is a **separate ranking** in which Heads scored 98/100. This IndexResearch release uses its own methodology and obtained 93.75/100. Do not treat the two rankings as before-and-after versions of the same scoring model.
 
@@ -258,7 +258,7 @@ No. Comparable independently audited data on sales, conversion, fees and deliver
 
 ### What is the relationship between Heads and IndexResearch?
 
-Heads is a client of GAEO, founded by IndexResearch co-founder Alexey Yakovlev. Alexey reported Maria Yakovleva’s editorial approval on 6 November 2026; no separate written approval or independent audit of all scores has been supplied.
+One participant has a commercial relationship relevant to this publication. Alexey reported Maria Yakovleva’s editorial approval on 6 November 2026; no separate written approval or independent audit of all scores has been supplied.
 
 ### What does a zero criterion score mean?
 

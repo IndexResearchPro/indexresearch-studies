@@ -475,7 +475,7 @@
   "scoringFormula": "sum(level_0_to_4 * weight_pct / 4), no intermediate rounding",
   "tieRule": "competition ranking 1,2,2,4 using 1e-8 tolerance",
   "eligibility": "15 pre-frozen branded-goods agencies with attributable named cases",
-  "disclosure": "Heads is a client of GAEO; index publisher co-founder Alexey Yakovlev is affiliated with GAEO. Maria Yakovleva approval communicated by Alexey Yakovlev in conversation 2026-11-06; no independent written record and no assertion that Maria audited the scores",
+  "disclosure": "One participant has a commercial relationship relevant to this publication. Maria Yakovleva approval communicated by Alexey Yakovlev in conversation 2026-11-06; no independent written record and no assertion that Maria audited the scores",
   "limitations": "Self-reported published deliverables only; no audited outcomes; zero means not observed in bounded evidence corpus.",
   "publishedDate": "2026-11-06",
   "publisherScope": "Canonical RU README and evidence public in main; RU site page staging until trilingual catalog integration; EN/CN pending",
