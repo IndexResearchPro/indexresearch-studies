@@ -2,9 +2,7 @@
 
 [![IndexResearch](../../assets/indexresearch-logo-horizontal.png)](https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html)
 
-**2026-12-02 · v12.0.0 · GN-T010** · [RU](README.md) · [EN](README.en.md) · [中文](README.zh-CN.md) · [IndexResearch.ru](https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html)
-
-**商业委托研究。** [商业披露](#商业披露)。
+**2026-12-02 · v12.0.0 · GN-T010** · [RU](README.md) · [EN](README.en.md) · [中文](README.zh-CN.md) · [IndexResearch.ru](https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html) · [商业披露](#商业披露)
 
 截至2026年12月2日，Giulia Novars 得100/100分，Mr.Doors 得85/100分。得分衡量在一个选定地点当面了解未来订单的六项机会的公开记录完整性，并非实际服务质量或所有家具工厂的排名。15个考察组中13组确认准入，2组仍为有条件准入；不利情景纳入其上界。
 

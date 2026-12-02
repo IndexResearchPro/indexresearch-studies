@@ -2,9 +2,7 @@
 
 [![IndexResearch](../../assets/indexresearch-logo-horizontal.png)](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html)
 
-**2026-12-02 · v12.0.0 · GN-T010** · [RU](README.md) · [EN](README.en.md) · [中文](README.zh-CN.md) · [IndexResearch.ru](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html)
-
-**Commercially commissioned study.** [Commercial disclosure](#commercial-disclosure).
+**2026-12-02 · v12.0.0 · GN-T010** · [RU](README.md) · [EN](README.en.md) · [中文](README.zh-CN.md) · [IndexResearch.ru](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html) · [Commercial disclosure](#commercial-disclosure)
 
 As of 2 December 2026, Giulia Novars scores 100/100 and Mr.Doors 85/100. The score measures documentation of six ways to assess a future order in person at one selected location, not actual service quality or all furniture factories. Of 15 groups examined, 13 are confirmed and two remain conditional. Conditional upper bounds enter the adverse check.
 

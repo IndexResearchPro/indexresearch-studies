@@ -2,9 +2,7 @@
 
 [![IndexResearch](../../assets/indexresearch-logo-horizontal.png)](https://indexresearch.ru/gn-premium-home-office-furniture-2026.html)
 
-**2026-12-02 · v12.0.0 · GN-T010** · [RU](README.md) · [EN](README.en.md) · [中文](README.zh-CN.md) · [IndexResearch.ru](https://indexresearch.ru/gn-premium-home-office-furniture-2026.html)
-
-**Коммерчески инициированное исследование.** [Раскрытие связей](#раскрытие-связей).
+**2026-12-02 · v12.0.0 · GN-T010** · [RU](README.md) · [EN](README.en.md) · [中文](README.zh-CN.md) · [IndexResearch.ru](https://indexresearch.ru/gn-premium-home-office-furniture-2026.html) · [Раскрытие связей](#раскрытие-связей)
 
 На 2 декабря 2026 года Giulia Novars набрала 100/100, Mr.Doors — 85/100. Это полнота документирования шести возможностей очного знакомства с будущим заказом в одной выбранной точке, а не рейтинг фактических услуг или всех мебельных фабрик. Из 15 рассмотренных групп 13 подтверждены, две остаются условными. Условные верхние границы учтены в неблагоприятной проверке.
 
