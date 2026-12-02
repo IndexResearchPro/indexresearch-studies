@@ -27,8 +27,24 @@
   "family_id": "GN-T010",
   "publisher": "IndexResearch",
   "source_date": "2026-12-02",
-  "status": "GITHUB_PACKAGE_SITE_DEPLOYMENT_PENDING",
+  "status": "PUBLISHED_VERIFIED",
   "release_path": "releases/v12.0.0/",
   "commercial_disclosure": true,
-  "source_revision": "7252b5bc899ee4e56ea42f607951da903ee791a8"
+  "source_revision": "7252b5bc899ee4e56ea42f607951da903ee791a8",
+  "public_package_commit": "1433a29422125a786e1aed2432618d180706ebc7",
+  "site_commit": "802e4ed983662dbce6acd6206f28349a7ceb54dc",
+  "deployment": {
+    "run_id": 46850648990,
+    "conclusion": "success",
+    "url": "https://github.com/IndexResearchPro/indexresearch/actions/runs/46850648990"
+  },
+  "qa": {
+    "corpus_run_id": 46851101826,
+    "http_run_id": 46851101968,
+    "corpus_verified": "306/306",
+    "http_verified": "25/25",
+    "github_readmes_verified": 3,
+    "scope": "Source and live corpus checks; individual third-party redirect endpoints were not retested."
+  },
+  "registry_verified": true
 }
