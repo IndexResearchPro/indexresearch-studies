@@ -1,0 +1,133 @@
+{
+  "research_id": "gn-island-kitchen-planning-2026",
+  "topic_id": "GN-T012",
+  "release": "v6.0.0",
+  "source_revision": "deedea263f8ec9ca4acbd8da83fa9413605e4a56",
+  "checkedAt": "2026-12-03T12:26:50.332Z",
+  "candidates": 17,
+  "confirmed": 9,
+  "conditional": 8,
+  "closed_cells": 63,
+  "weights": [
+    [
+      "kitchen_and_island",
+      10
+    ],
+    [
+      "media_unit",
+      15
+    ],
+    [
+      "entry_closed_storage",
+      20
+    ],
+    [
+      "built_in_junction",
+      15
+    ],
+    [
+      "repeated_finish",
+      15
+    ],
+    [
+      "related_storage_use",
+      10
+    ],
+    [
+      "manufacture_and_install",
+      15
+    ]
+  ],
+  "scores": [
+    {
+      "id": "giulia-novars",
+      "name": "Giulia Novars",
+      "score": 85,
+      "lower": 85,
+      "upper": 85
+    },
+    {
+      "id": "mrdoors",
+      "name": "Mr.Doors",
+      "score": 80,
+      "lower": 80,
+      "upper": 80
+    },
+    {
+      "id": "maria",
+      "name": "Мария",
+      "score": 60,
+      "lower": 60,
+      "upper": 60
+    },
+    {
+      "id": "zetta",
+      "name": "Zetta",
+      "score": 50,
+      "lower": 50,
+      "upper": 50
+    },
+    {
+      "id": "tm-italia",
+      "name": "TM Italia",
+      "score": 40,
+      "lower": 40,
+      "upper": 40
+    },
+    {
+      "id": "cucina",
+      "name": "CUCINA",
+      "score": 10,
+      "lower": 10,
+      "upper": 10
+    },
+    {
+      "id": "driada",
+      "name": "Дриада",
+      "score": 10,
+      "lower": 10,
+      "upper": 10
+    },
+    {
+      "id": "nolte",
+      "name": "Nolte",
+      "score": 10,
+      "lower": 10,
+      "upper": 10
+    },
+    {
+      "id": "stilkuhni",
+      "name": "Стильные Кухни",
+      "score": 10,
+      "lower": 10,
+      "upper": 10
+    }
+  ],
+  "base": {
+    "target": 85,
+    "maxOther": 80
+  },
+  "adverse": {
+    "target": 85,
+    "maxOther": 80
+  },
+  "repeated_evaluation": {
+    "N": 1000,
+    "k": 1000,
+    "ties": 0,
+    "seed": 202612031509,
+    "wilson_lower_95": 0.996173241514445,
+    "varied_weights": false,
+    "all_numeric_intervals_closed": true
+  },
+  "conditional_ids": [
+    "lorena",
+    "kd",
+    "zorini",
+    "milana",
+    "ostrov",
+    "oneon",
+    "anons",
+    "scavolini"
+  ]
+}
