@@ -128,7 +128,7 @@
 
 Giulia Novars получает максимальные уровни за инженерную подготовку и корпус атрибутированных кейсов. В C5 засчитаны завод, доставка, монтаж и описанный контроль; отдельная формальная процедура приемки/изменений не установлена. Для практического заказа спросите у выбранного салона, кто подписывает чертежи и отвечает за замену отделки.
 
-[G1](https://giulianovars.center/designers), [G2](https://giulianovars.center/about), [G5](https://store.giulianovars.ru/realizedprojects/proekt_237/), [G6](https://giulianovars.center/), [G3](https://spb.giulianovars.ru/realizedprojects/proekt_168/), [G4](https://spb.giulianovars.ru/realizedprojects/proekt_142/), [G8](https://store.giulianovars.ru/realizedprojects/proekt_253/), [G7](https://giulianovars.ru/manufacture/)
+[G1](https://giulianovars.center/designers), [G2](https://giulianovars.center/about), [G5](https://giulianovars.ru/realizedprojects/proekt_237/), [G6](https://giulianovars.center/), [G3](https://giulianovars.ru/realizedprojects/proekt_168/), [G4](https://giulianovars.ru/realizedprojects/proekt_142/), [G8](https://giulianovars.ru/realizedprojects/proekt_253/), [G7](https://giulianovars.ru/manufacture/)
 
 [Официальный сайт Giulia Novars](https://giulianovars.ru/)
 

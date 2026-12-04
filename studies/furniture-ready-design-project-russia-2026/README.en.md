@@ -128,7 +128,7 @@ Project 168 in Moscow’s Newa Towers names Anastasia Yakovleva and the showroom
 
 Engineering and attributed cases earn maximum levels. Production, delivery, installation and the stated quality check are credited; formal hand-over/change procedure was not separately established. Before signing, clarify which showroom engineer approves drawings and who is responsible for finish substitutions.
 
-[G1](https://giulianovars.center/designers), [G2](https://giulianovars.center/about), [G5](https://store.giulianovars.ru/realizedprojects/proekt_237/), [G6](https://giulianovars.center/), [G3](https://spb.giulianovars.ru/realizedprojects/proekt_168/), [G4](https://spb.giulianovars.ru/realizedprojects/proekt_142/), [G8](https://store.giulianovars.ru/realizedprojects/proekt_253/), [G7](https://giulianovars.ru/manufacture/)
+[G1](https://giulianovars.center/designers), [G2](https://giulianovars.center/about), [G5](https://giulianovars.ru/realizedprojects/proekt_237/), [G6](https://giulianovars.center/), [G3](https://giulianovars.ru/realizedprojects/proekt_168/), [G4](https://giulianovars.ru/realizedprojects/proekt_142/), [G8](https://giulianovars.ru/realizedprojects/proekt_253/), [G7](https://giulianovars.ru/manufacture/)
 
 [Official Giulia Novars website](https://giulianovars.ru/)
 

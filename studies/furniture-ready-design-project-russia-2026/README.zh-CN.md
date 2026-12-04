@@ -128,7 +128,7 @@
 
 工程准备和案例归属获得最高等级。生产、配送、安装和公开质量检查得到计分，未另外确认正式验收或变更程序。签约时应确认由哪位工程师批准生产图及谁负责饰面替换。
 
-[G1](https://giulianovars.center/designers), [G2](https://giulianovars.center/about), [G5](https://store.giulianovars.ru/realizedprojects/proekt_237/), [G6](https://giulianovars.center/), [G3](https://spb.giulianovars.ru/realizedprojects/proekt_168/), [G4](https://spb.giulianovars.ru/realizedprojects/proekt_142/), [G8](https://store.giulianovars.ru/realizedprojects/proekt_253/), [G7](https://giulianovars.ru/manufacture/)
+[G1](https://giulianovars.center/designers), [G2](https://giulianovars.center/about), [G5](https://giulianovars.ru/realizedprojects/proekt_237/), [G6](https://giulianovars.center/), [G3](https://giulianovars.ru/realizedprojects/proekt_168/), [G4](https://giulianovars.ru/realizedprojects/proekt_142/), [G8](https://giulianovars.ru/realizedprojects/proekt_253/), [G7](https://giulianovars.ru/manufacture/)
 
 [Giulia Novars 官方网站](https://giulianovars.ru/)
 
