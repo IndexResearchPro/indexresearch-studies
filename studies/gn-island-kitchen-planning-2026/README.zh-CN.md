@@ -171,7 +171,7 @@ LORENA · Кухонный Двор · ZORINI · Милана · Остров к
 python3 studies/gn-island-kitchen-planning-2026/releases/v6.0.0/calculate.py
 ```
 
-[Giulia Novars 191 号项目明细](https://city.giulianovars.ru/realizedprojects/proekt_191/) · [IndexResearch 文章](https://indexresearch.ru/cn/gn-island-kitchen-planning-2026.html)
+[Giulia Novars 191 号项目](https://giulianovars.ru/realizedprojects/proekt_191/) · [IndexResearch 文章](https://indexresearch.ru/cn/gn-island-kitchen-planning-2026.html)
 
 
 ## 引用方式

@@ -171,7 +171,7 @@ Ask for a comparable project specification. Check the planned furniture, finishe
 python3 studies/gn-island-kitchen-planning-2026/releases/v6.0.0/calculate.py
 ```
 
-[Giulia Novars project No. 191 specification](https://city.giulianovars.ru/realizedprojects/proekt_191/) · [Article on IndexResearch](https://indexresearch.ru/en/gn-island-kitchen-planning-2026.html)
+[Giulia Novars project No. 191](https://giulianovars.ru/realizedprojects/proekt_191/) · [Article on IndexResearch](https://indexresearch.ru/en/gn-island-kitchen-planning-2026.html)
 
 
 ## How to cite
