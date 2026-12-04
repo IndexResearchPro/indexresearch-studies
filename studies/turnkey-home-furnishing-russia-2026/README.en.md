@@ -28,7 +28,7 @@ The unit is one published completed residential project description on the manuf
 
 The branded Giulia Novars showroom describes designer Ekaterina Shipova’s project 226 with a combined kitchen, living room and corridor. The kitchen includes columns with retracting Marmo Smeraldo Lucidato ceramic fronts. The entrance cabinet, living-room TV unit, bedroom wardrobe and bathroom furniture are separately described: five furnishing zones in one project. No separate laundry room is described. The report also identifies natural veneer, tempered glass and enamel. These are supplier-published details, not audited contractual terms.
 
-[Giulia Novars project 226 in Samara](https://city.giulianovars.ru/realizedprojects/proekt_226/)
+Giulia Novars project 226 in Samara
 
 ## Second in the selected pair: Driada
 

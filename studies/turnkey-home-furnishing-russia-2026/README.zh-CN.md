@@ -28,7 +28,7 @@
 
 Giulia Novars品牌展厅发布的226号项目由设计师Ekaterina Shipova设计，将厨房、客厅和走廊结合。厨房立柜采用可收纳式Marmo Smeraldo Lucidato陶瓷柜门；另外记载了玄关柜、客厅电视柜、卧室衣柜和浴室家具，共5个区域。文字未记载独立洗衣房。项目还说明使用天然木皮、钢化玻璃和漆面。这些是供应商发布的家具组成信息，并非经审查的合同条件。
 
-[Giulia Novars萨马拉226号项目](https://city.giulianovars.ru/realizedprojects/proekt_226/)
+Giulia Novars萨马拉226号项目
 
 ## 所选两例中第二名：Driada
 
