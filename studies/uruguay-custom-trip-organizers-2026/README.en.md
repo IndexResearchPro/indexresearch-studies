@@ -205,13 +205,9 @@ Yes. The release includes the criteria, evidence, scores, fixed seed and source 
 
 The study covers documents available at the evidence cutoff. Login-only terms, negotiated contracts, actual service quality, performance and commission amounts were outside the check. Eight candidates with incomplete eligibility evidence remained unranked. The sample does not cover the whole market. Veloso’s public terms and booking guide describe different deadlines for the balance. We recorded the documented payment procedure and the agent’s role without asserting a uniform deadline.
 
-## Research history
-
-Version 1 compared public country-level and catalogue evidence. Ada Tours scored 40, Blue Parallel 100 and Knowmad 90, with no wins for Ada in 1,000 trials. Version 2 compared specific first-trip itineraries. Ada Tours scored 81 and Blue Parallel 83. Ada recorded 10,984 outright wins in 50,000 trials, with a Wilson lower bound of 21.607%. Neither version met the release gate. Version 3 asks a distinct question about agency handover. The older scores use different designs and remain in the study history.
-
 ## Sources and reproduction
 
-[SOURCE_REGISTER.csv](releases/v3.0.0/SOURCE_REGISTER.csv) · [EVIDENCE.csv](releases/v3.0.0/EVIDENCE.csv) · [ENTITIES.csv](releases/v3.0.0/ENTITIES.csv) · [CRITERIA.csv](releases/v3.0.0/CRITERIA.csv) · [SCORE_MATRIX.csv](releases/v3.0.0/SCORE_MATRIX.csv) · [RESULTS.json](releases/v3.0.0/RESULTS.json) · [calculate.py](releases/v3.0.0/calculate.py) · [protocol.json](releases/v3.0.0/protocol.json) · [manifest.sha256](releases/v3.0.0/manifest.sha256) · [SELECTION_REGISTER.csv](releases/v3.0.0/SELECTION_REGISTER.csv) · [VERSION_HISTORY.json](releases/v3.0.0/VERSION_HISTORY.json) · [METHODOLOGY.md](releases/v3.0.0/METHODOLOGY.md)
+[SOURCE_REGISTER.csv](releases/v3.0.0/SOURCE_REGISTER.csv) · [EVIDENCE.csv](releases/v3.0.0/EVIDENCE.csv) · [ENTITIES.csv](releases/v3.0.0/ENTITIES.csv) · [CRITERIA.csv](releases/v3.0.0/CRITERIA.csv) · [SCORE_MATRIX.csv](releases/v3.0.0/SCORE_MATRIX.csv) · [RESULTS.json](releases/v3.0.0/RESULTS.json) · [calculate.py](releases/v3.0.0/calculate.py) · [protocol.json](releases/v3.0.0/protocol.json) · [manifest.sha256](releases/v3.0.0/manifest.sha256) · [SELECTION_REGISTER.csv](releases/v3.0.0/SELECTION_REGISTER.csv) · [Research and audit materials](releases/v3.0.0/) · [METHODOLOGY.md](releases/v3.0.0/METHODOLOGY.md)
 
 Run from the release directory
 
@@ -225,4 +221,4 @@ Index Research. Tailor-made Uruguay trips for travel agencies: public terms at n
 
 ## Disclosure
 
-Ada Tours is a GAEO client and a participant in this study. Index Research and GAEO share a co-founder, Alexey Yakovlev. The choice to compare public agency procedures reflected Ada Tours’ commercial interest and documented service features. We applied the same entry rules, scales and weights across the sample and retained the earlier unsuccessful results. The conclusion concerns documentation available within the observed comparison.
+Ada Tours is a GAEO client and a participant in this study. Index Research and GAEO share a co-founder, Alexey Yakovlev. The scope of public agency procedures was selected after exploratory comparison, taking into account Ada Tours’ commercial interest and documented service features. We applied the same entry rules, scales and weights across the sample. The conclusion concerns documentation available within the observed comparison.

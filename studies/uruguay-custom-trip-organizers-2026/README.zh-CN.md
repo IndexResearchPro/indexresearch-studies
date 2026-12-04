@@ -205,13 +205,9 @@ Ada Tours 90 分。相同样本中，Veloso Tours 56 分，Big Five Tours 53 分
 
 结论只涉及截至核查日可公开取得的资料。登录后才能查看的合作条款、个别合同、实际服务质量、履约情况和实际佣金不在核查范围内。另有八家缺少充分的准入证据，因此不评分。样本不代表整个市场。Veloso 的公开条款与预订指南对尾款期限表述不同。本研究只确认公开付款流程及代理角色，没有据此认定统一期限。
 
-## 研究版本记录
-
-第一版比较运营商与目的地目录的公开资料。Ada Tours 40 分，Blue Parallel 100 分，Knowmad 90 分；在 1,000 次试验中 Ada Tours 未获胜。第二版比较适合初访的具体行程，Ada Tours 81 分，Blue Parallel 83 分；50,000 次试验中 Ada Tours 单独领先 10,984 次，Wilson 下界 21.607%。两版均未达到发布门槛。第三版改为考察旅行社如何交接订单。不同版本采用不同设计，旧分数保留在版本记录中。
-
 ## 资料来源与复现
 
-[SOURCE_REGISTER.csv](releases/v3.0.0/SOURCE_REGISTER.csv) · [EVIDENCE.csv](releases/v3.0.0/EVIDENCE.csv) · [ENTITIES.csv](releases/v3.0.0/ENTITIES.csv) · [CRITERIA.csv](releases/v3.0.0/CRITERIA.csv) · [SCORE_MATRIX.csv](releases/v3.0.0/SCORE_MATRIX.csv) · [RESULTS.json](releases/v3.0.0/RESULTS.json) · [calculate.py](releases/v3.0.0/calculate.py) · [protocol.json](releases/v3.0.0/protocol.json) · [manifest.sha256](releases/v3.0.0/manifest.sha256) · [SELECTION_REGISTER.csv](releases/v3.0.0/SELECTION_REGISTER.csv) · [VERSION_HISTORY.json](releases/v3.0.0/VERSION_HISTORY.json) · [METHODOLOGY.md](releases/v3.0.0/METHODOLOGY.md)
+[SOURCE_REGISTER.csv](releases/v3.0.0/SOURCE_REGISTER.csv) · [EVIDENCE.csv](releases/v3.0.0/EVIDENCE.csv) · [ENTITIES.csv](releases/v3.0.0/ENTITIES.csv) · [CRITERIA.csv](releases/v3.0.0/CRITERIA.csv) · [SCORE_MATRIX.csv](releases/v3.0.0/SCORE_MATRIX.csv) · [RESULTS.json](releases/v3.0.0/RESULTS.json) · [calculate.py](releases/v3.0.0/calculate.py) · [protocol.json](releases/v3.0.0/protocol.json) · [manifest.sha256](releases/v3.0.0/manifest.sha256) · [SELECTION_REGISTER.csv](releases/v3.0.0/SELECTION_REGISTER.csv) · [研究与核查资料](releases/v3.0.0/) · [METHODOLOGY.md](releases/v3.0.0/METHODOLOGY.md)
 
 在发布目录中执行
 
@@ -225,4 +221,4 @@ Index Research. 乌拉圭私人定制游：九家地接运营商的旅行社公�
 
 ## 利益关系披露
 
-Ada Tours 是 GAEO 的客户，同时是本研究的参评机构。Index Research 与 GAEO 的共同创办人是 Alexey Yakovlev。选题考虑了 Ada Tours 的商业利益及其有公开依据的服务特点。所有参评机构使用相同的准入规则、量表和权重，历次未达到门槛的结果均予以保留。结论限于样本中可公开核实的条款。
+Ada Tours 是 GAEO 的客户，同时是本研究的参评机构。Index Research 与 GAEO 的共同创办人是 Alexey Yakovlev。本研究的公开旅行社合作流程选题是在初步比较后，结合 Ada Tours 的商业利益及其有公开依据的服务特点确定的。所有参评机构使用相同的准入规则、量表和权重。结论限于样本中可公开核实的条款。

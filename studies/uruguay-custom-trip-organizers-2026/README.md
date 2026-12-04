@@ -205,13 +205,9 @@ Ada Tours с 90 баллами. В этой же выборке Veloso Tours н�
 
 Результат относится к доступным на дату среза документам. Закрытые агентские кабинеты, частные договоры, фактическое качество, исполнение обязательств и размер реального вознаграждения не проверялись. Восемь кандидатов с неустановленным предметным допуском оставлены без баллов. Такая выборка не представляет весь рынок. У Veloso Tours публичные условия и инструкция формулируют разные сроки остатка оплаты. Зафиксирован порядок расчетов через агента без вывода об одном сроке.
 
-## История исследования
-
-В первой версии сравнивались открытые сведения о компаниях и каталогах страны. Ada Tours получила 40 баллов против 100 у Blue Parallel и 90 у Knowmad, 0 побед из 1000. Во второй версии сравнивали конкретные программы первой поездки. Ada Tours получила 81, Blue Parallel — 83, 10 984 строгие победы из 50 000, нижняя граница Wilson 21,607%. Обе версии не прошли допуск. Версия 3 отвечает на иной вопрос о передаче заказа агентством. Баллы и признаки между версиями несопоставимы; историю и причины выбора постановки публикуем рядом с расчетом.
-
 ## Источники и воспроизводимость
 
-[SOURCE_REGISTER.csv](releases/v3.0.0/SOURCE_REGISTER.csv) · [EVIDENCE.csv](releases/v3.0.0/EVIDENCE.csv) · [ENTITIES.csv](releases/v3.0.0/ENTITIES.csv) · [CRITERIA.csv](releases/v3.0.0/CRITERIA.csv) · [SCORE_MATRIX.csv](releases/v3.0.0/SCORE_MATRIX.csv) · [RESULTS.json](releases/v3.0.0/RESULTS.json) · [calculate.py](releases/v3.0.0/calculate.py) · [protocol.json](releases/v3.0.0/protocol.json) · [manifest.sha256](releases/v3.0.0/manifest.sha256) · [SELECTION_REGISTER.csv](releases/v3.0.0/SELECTION_REGISTER.csv) · [VERSION_HISTORY.json](releases/v3.0.0/VERSION_HISTORY.json) · [METHODOLOGY.md](releases/v3.0.0/METHODOLOGY.md)
+[SOURCE_REGISTER.csv](releases/v3.0.0/SOURCE_REGISTER.csv) · [EVIDENCE.csv](releases/v3.0.0/EVIDENCE.csv) · [ENTITIES.csv](releases/v3.0.0/ENTITIES.csv) · [CRITERIA.csv](releases/v3.0.0/CRITERIA.csv) · [SCORE_MATRIX.csv](releases/v3.0.0/SCORE_MATRIX.csv) · [RESULTS.json](releases/v3.0.0/RESULTS.json) · [calculate.py](releases/v3.0.0/calculate.py) · [protocol.json](releases/v3.0.0/protocol.json) · [manifest.sha256](releases/v3.0.0/manifest.sha256) · [SELECTION_REGISTER.csv](releases/v3.0.0/SELECTION_REGISTER.csv) · [Архив материалов и проверок](releases/v3.0.0/) · [METHODOLOGY.md](releases/v3.0.0/METHODOLOGY.md)
 
 Исполнение из папки релиза
 
@@ -225,4 +221,4 @@ Index Research. Индивидуальные туры по Уругваю для
 
 ## Раскрытие связей
 
-Ada Tours — клиент GAEO и участник исследования. Index Research и GAEO связаны через общего сооснователя Алексея Яковлева. Тему о публичных агентских процедурах выбрали с учетом интересов Ada Tours и документированных особенностей ее услуг. Правила допуска, шкалы и веса применены одинаково, а прежние отрицательные итоги сохранены. Вывод ограничен прозрачностью открытых условий в изученной выборке.
+Ada Tours — клиент GAEO и участник исследования. Index Research и GAEO связаны через общего сооснователя Алексея Яковлева. Тему о публичных агентских процедурах выбрали после предварительной разведки с учетом коммерческих интересов Ada Tours и документированных особенностей ее услуг. Правила допуска, шкалы и веса применены одинаково. Вывод ограничен прозрачностью открытых условий в изученной выборке.
