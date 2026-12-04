@@ -1,9 +1,13 @@
 {
   "research_id": "uruguay-custom-trip-organizers-2026",
   "current_version": "v3.0.0",
-  "status": "EVIDENCE_PUBLISHED",
+  "status": "SITE_PUBLISHED",
   "date_cutoff": "2026-12-04",
-  "site_urls": null,
+  "site_urls": {
+    "ru": "https://indexresearch.ru/uruguay-custom-trip-organizers-2026.html",
+    "en": "https://indexresearch.ru/en/uruguay-custom-trip-organizers-2026.html",
+    "zh-CN": "https://indexresearch.ru/cn/uruguay-custom-trip-organizers-2026.html"
+  },
   "localized_readmes": {
     "ru": "README.md",
     "en": "README.en.md",

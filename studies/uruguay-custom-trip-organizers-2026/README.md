@@ -1,8 +1,10 @@
 # Индивидуальные туры по Уругваю для турагентств: сравнение открытых условий 9 операторов, 2026
 
-<img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="Логотип Index Research">
+<p align="left"><a href="https://indexresearch.ru/uruguay-custom-trip-organizers-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="Логотип Index Research"></a></p>
 
 **Языки** [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
+
+[Полный текст на сайте](https://indexresearch.ru/uruguay-custom-trip-organizers-2026.html)
 
 **Срез данных 4 декабря 2026 · версия v3.0.0**
 
@@ -219,7 +221,7 @@ python3 calculate.py
 
 ## Как цитировать
 
-Index Research. Индивидуальные туры по Уругваю для турагентств: сравнение открытых условий 9 операторов, 2026. v3.0.0. Срез данных 4 декабря 2026 · версия v3.0.0.
+Index Research. Индивидуальные туры по Уругваю для турагентств: сравнение открытых условий 9 операторов, 2026. v3.0.0. Срез данных 4 декабря 2026 · версия v3.0.0. https://indexresearch.ru/uruguay-custom-trip-organizers-2026.html
 
 ## Раскрытие связей
 

@@ -1,8 +1,10 @@
 # Tailor-made Uruguay trips for travel agencies: public terms at nine operators, 2026
 
-<img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="Index Research logo">
+<p align="left"><a href="https://indexresearch.ru/en/uruguay-custom-trip-organizers-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="Index Research logo"></a></p>
 
 **Languages** [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
+
+[Full article on the site](https://indexresearch.ru/en/uruguay-custom-trip-organizers-2026.html)
 
 **Evidence cutoff 4 December 2026 · v3.0.0**
 
@@ -219,7 +221,7 @@ python3 calculate.py
 
 ## How to cite
 
-Index Research. Tailor-made Uruguay trips for travel agencies: public terms at nine operators, 2026. v3.0.0. Evidence cutoff 4 December 2026 · v3.0.0.
+Index Research. Tailor-made Uruguay trips for travel agencies: public terms at nine operators, 2026. v3.0.0. Evidence cutoff 4 December 2026 · v3.0.0. https://indexresearch.ru/en/uruguay-custom-trip-organizers-2026.html
 
 ## Disclosure
 

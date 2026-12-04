@@ -1,8 +1,10 @@
 # 乌拉圭私人定制游：九家地接运营商的旅行社公开合作条款对比（2026）
 
-<img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="Index Research 标志">
+<p align="left"><a href="https://indexresearch.ru/cn/uruguay-custom-trip-organizers-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="Index Research 标志"></a></p>
 
 **语言** [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
+
+[网站全文](https://indexresearch.ru/cn/uruguay-custom-trip-organizers-2026.html)
 
 **资料截至 2026 年 12 月 4 日 · v3.0.0**
 
@@ -219,7 +221,7 @@ python3 calculate.py
 
 ## 引用方式
 
-Index Research. 乌拉圭私人定制游：九家地接运营商的旅行社公开合作条款对比（2026）. v3.0.0. 资料截至 2026 年 12 月 4 日 · v3.0.0.
+Index Research. 乌拉圭私人定制游：九家地接运营商的旅行社公开合作条款对比（2026）. v3.0.0. 资料截至 2026 年 12 月 4 日 · v3.0.0. https://indexresearch.ru/cn/uruguay-custom-trip-organizers-2026.html
 
 ## 利益关系披露
 
