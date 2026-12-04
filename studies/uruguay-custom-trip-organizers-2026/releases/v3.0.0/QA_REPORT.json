@@ -1,0 +1,51 @@
+{
+  "release": "v3.0.0",
+  "phase": "evidence-prepared",
+  "sourceBinding": {
+    "freezeUtc": "2026-12-04T06:51:07.638Z",
+    "acceptedHash": "824c850161fb8789b404928904d14342444eeff057f1dbd7e865734a5e86ed39"
+  },
+  "cutoff": "2026-12-04",
+  "siteLinksActive": false,
+  "checked": {
+    "languageParity": true,
+    "allNineOperators": true,
+    "fifteenCriteria": true,
+    "threeDataFiguresPerLanguage": true,
+    "noPrivateLinks": true
+  },
+  "calculation": {
+    "base": [
+      90,
+      15,
+      53,
+      31,
+      16,
+      35,
+      6,
+      14,
+      56
+    ],
+    "adverse": [
+      90,
+      15,
+      53,
+      31,
+      16,
+      35,
+      6,
+      14,
+      56
+    ],
+    "N": 50000,
+    "k": 50000,
+    "ties": 0,
+    "losses": 0,
+    "minGap": 24.16475363461629,
+    "maxGap": 43.81615349438282,
+    "finalPrngState": 2202747983,
+    "wilsonLower95": 0.9999231767258548,
+    "verified": true,
+    "comparison": "Exact accepted outcomes and PRNG state; numeric gaps verified to 1e-10."
+  }
+}

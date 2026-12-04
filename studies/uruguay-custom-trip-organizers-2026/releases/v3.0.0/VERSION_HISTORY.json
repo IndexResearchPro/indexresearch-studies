@@ -1,0 +1,33 @@
+[
+  {
+    "version": "v1.0.0",
+    "status": "not_released",
+    "outcome": "TARGET_NOT_FIRST",
+    "abstract": {
+      "question": "Published country/catalogue information",
+      "targetScore": 40,
+      "highestOtherScore": 100,
+      "trials": 1000,
+      "strictWins": 0
+    }
+  },
+  {
+    "version": "v2.0.0",
+    "status": "not_released",
+    "outcome": "TARGET_NOT_FIRST",
+    "abstract": {
+      "question": "Specific first-trip itineraries",
+      "targetScore": 81,
+      "highestOtherScore": 83,
+      "trials": 50000,
+      "strictWins": 10984,
+      "wilsonLower95Approx": 0.21607
+    }
+  },
+  {
+    "version": "v3.0.0",
+    "status": "accepted_for_publication",
+    "question": "Public documentation for travel agency handover of a customizable multi-night Uruguay trip",
+    "change": "New agency buyer and new unit, criteria and weights fixed before scoring."
+  }
+]
