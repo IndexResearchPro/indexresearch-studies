@@ -1,0 +1,17 @@
+{
+  "research_id": "panama-two-coasts-highlands-itineraries-2026",
+  "topic_id": "ADA-T024",
+  "current_version": "v2.0.0",
+  "status": "EVIDENCE_PUBLISHED",
+  "date_cutoff": "2026-12-06",
+  "site_urls": {
+    "ru": "https://indexresearch.ru/panama-two-coasts-highlands-itineraries-2026.html",
+    "en": "https://indexresearch.ru/en/panama-two-coasts-highlands-itineraries-2026.html",
+    "zh-CN": "https://indexresearch.ru/cn/panama-two-coasts-highlands-itineraries-2026.html"
+  },
+  "localized_readmes": {
+    "ru": "README.md",
+    "en": "README.en.md",
+    "cn": "README.zh-CN.md"
+  }
+}

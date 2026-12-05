@@ -1,0 +1,100 @@
+{
+  "version": "v2.0.0",
+  "cutoffDate": "2026-12-06",
+  "topicId": "ADA-T024",
+  "weights": [
+    25,
+    25,
+    25,
+    25
+  ],
+  "base": {
+    "byParticipant": {
+      "ada-tours": 100,
+      "audley": 75,
+      "viare": 37.5,
+      "original-travel": 75
+    },
+    "targetScore": 100,
+    "maxOtherScore": 75
+  },
+  "adverseMissing": {
+    "targetLowerScore": 100,
+    "maxOtherUpperScore": 75,
+    "unknownCells": 0,
+    "method": "All admitted matrix cells are fixed after closure. Unresolved subject eligibility is listed separately and never scored as zero."
+  },
+  "monteCarlo": {
+    "N": 50000,
+    "k": 50000,
+    "ties": 0,
+    "losses": 0,
+    "minGap": 15.62884406234673,
+    "maxGap": 28.026171566844596,
+    "wilsonLower95": 0.9999231767258548,
+    "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+    "varied": "weights",
+    "weightMultiplier": [
+      0.7,
+      1.3
+    ],
+    "normalizeTo": 100,
+    "sharedWeightsAcrossParticipants": true,
+    "fixedEvidence": true,
+    "seed": 18820261206,
+    "algorithm": "Mulberry32 PRNG; one common normalized weight vector per iteration; independent pseudorandom multipliers per criterion",
+    "numericEnvironment": "V8 JavaScript / IEEE 754 Float64",
+    "matrixInputSha256": "957efdf376f357d7d0442fcdc9883709344d823b9983eb9ac6361618269c552f"
+  },
+  "nearScopeSensitivity": {
+    "candidate": {
+      "name": "Damselfly Travel / Nomadays",
+      "offer": "Self-Drive Tour – Charms of Panama",
+      "sourceUrl": "https://www.panamabynomadays.com/circuits/self-drive-tour-charms-of-panama",
+      "days": 17,
+      "nights": 16,
+      "status": "outside_frozen_duration_sensitivity_only",
+      "evidenceByCriterion": [
+        {
+          "id": "panama-two-coasts-scheduled-free-days",
+          "value": 1,
+          "observation": "В Педаси предусмотрено 3 ночи, дневные активности перечислены как варианты без обязательного выезда. На Бокас также опубликованы варианты занятий на месте."
+        },
+        {
+          "id": "panama-interbase-travel-duration",
+          "value": 1,
+          "observation": "Опубликованы длительности Эль-Валье—Педаси 4 ч 30 мин, Педаси—Санта-Каталина около 4 ч, Санта-Каталина—Бокете около 4 ч."
+        },
+        {
+          "id": "panama-interbase-transport-coverage",
+          "value": 0.5,
+          "observation": "Включены аренда автомобиля, отдельные трансферы и обратный внутренний перелёт; между материком и Исла-Колон опубликован отдельно оплачиваемый водный участок."
+        },
+        {
+          "id": "panama-interbase-lodging-identification",
+          "value": 1,
+          "observation": "У каждой межбазовой остановки есть именованное размещение или оговорка о замене на аналог."
+        }
+      ],
+      "baseScore": 87.5
+    },
+    "baseScore": 87.5,
+    "targetScore": 100,
+    "weightSensitivity": {
+      "N": 50000,
+      "k": 50000,
+      "ties": 0,
+      "losses": 0,
+      "minGap": 7.86777402424012,
+      "maxGap": 18.609394237913648,
+      "wilsonLower95": 0.9999231767258548
+    },
+    "changesPrimaryResult": false
+  },
+  "limitations": [
+    "Оценка относится к публично описанным условиям, а не качеству путешествия, рыночной полноте, цене, наличию дат или языку гида.",
+    "Фиксированная выборка включает один опубликованный сопоставимый вариант на оператора. Поставщики с неподтверждёнными ночёвками перечислены отдельно. Возможности индивидуального расчёта не предполагаются за пределами опубликованного.",
+    "Условие продолжительности исключает более длинные варианты из основного расчёта. Отдельная проверка близкого маршрута не меняет ни основной состав, ни веса.",
+    "Ноль означает отсутствие достаточного публичного подтверждения в двух разрешённых обращениях. Это не утверждение о фактическом отсутствии времени переезда или конкретного отеля."
+  ]
+}

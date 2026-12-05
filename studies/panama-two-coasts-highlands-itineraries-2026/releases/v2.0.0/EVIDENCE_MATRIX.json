@@ -1,0 +1,356 @@
+{
+  "version": "v2.0.0",
+  "topicId": "ADA-T024",
+  "title": "Какие опубликованные многодневные маршруты по Панаме с ночёвками на двух побережьях и заездом в нагорье Чирики заранее показывают, где можно отдохнуть и как устроены переезды между базами?",
+  "criteria": [
+    {
+      "id": "panama-two-coasts-scheduled-free-days",
+      "scale": "Явно свободный полный день без обязательного переезда или выезда на обоих побережьях — 1, на одном — 0,5.",
+      "weight": 25,
+      "zero": "0 после двух адресных попыток, когда подтверждения нет, либо когда полное опубликованное расписание показывает отсутствие этого предлагаемого элемента. Это балл документированности; факт за пределами опубликованного расписания может быть неизвестен."
+    },
+    {
+      "id": "panama-interbase-travel-duration",
+      "scale": "Опубликовано числовое время переезда для двух или более участков между разными базами — 1, для одного — 0,5.",
+      "weight": 25,
+      "zero": "0 после двух адресных попыток, когда подтверждения нет, либо когда полное опубликованное расписание показывает отсутствие этого предлагаемого элемента. Это балл документированности; факт за пределами опубликованного расписания может быть неизвестен."
+    },
+    {
+      "id": "panama-interbase-transport-coverage",
+      "scale": "Явно описаны и включены обязательные перемещения между всеми базами — 1, только часть или включение по видам указано обобщённо — 0,5. Для маршрутов без авиаперелётов оцениваются их фактические виды транспорта.",
+      "weight": 25,
+      "zero": "0 после двух адресных попыток, когда подтверждения нет, либо когда полное опубликованное расписание показывает отсутствие этого предлагаемого элемента. Это балл документированности; факт за пределами опубликованного расписания может быть неизвестен."
+    },
+    {
+      "id": "panama-interbase-lodging-identification",
+      "scale": "Названы объекты или однозначные варианты проживания по всем базам — 1, по части баз — 0,5. Оговорка о замене обозначенного отеля на аналог не снимает балл.",
+      "weight": 25,
+      "zero": "0 после двух адресных попыток, когда подтверждения нет, либо когда полное опубликованное расписание показывает отсутствие этого предлагаемого элемента. Это балл документированности; факт за пределами опубликованного расписания может быть неизвестен."
+    }
+  ],
+  "criteriaOrder": [
+    "panama-two-coasts-scheduled-free-days",
+    "panama-interbase-travel-duration",
+    "panama-interbase-transport-coverage",
+    "panama-interbase-lodging-identification"
+  ],
+  "weights": [
+    25,
+    25,
+    25,
+    25
+  ],
+  "rows": [
+    {
+      "id": "ada-tours",
+      "name": "Ada Tours",
+      "offer": "Премиальная Панама за 12 дней",
+      "days": 12,
+      "admission": "confirmed",
+      "sourceUrl": "https://adatours.ru/panama/tour/luxury-panama-12-days/",
+      "cells": [
+        {
+          "criterionId": "panama-two-coasts-scheduled-free-days",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Опубликован единый маршрут на 12 дней и 11 ночей: тихоокеанская Бока-Чика с ночёвками на острове, горный Бокете и карибский Бастиментос. Свободны дни 5, 6 и 10. Указаны около 1,5 ч до Бокете и 4 ч до района Бокас с дальнейшей лодкой, названия отелей по этапам, два включённых внутренних авиаперелёта и индивидуальные трансферы. Русский язык гида предлагается по запросу; дополнительные занятия и международные билеты вынесены в исключения.",
+          "sourceUrls": [
+            "https://adatours.ru/panama/tour/luxury-panama-12-days/"
+          ]
+        },
+        {
+          "criterionId": "panama-interbase-travel-duration",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Опубликован единый маршрут на 12 дней и 11 ночей: тихоокеанская Бока-Чика с ночёвками на острове, горный Бокете и карибский Бастиментос. Свободны дни 5, 6 и 10. Указаны около 1,5 ч до Бокете и 4 ч до района Бокас с дальнейшей лодкой, названия отелей по этапам, два включённых внутренних авиаперелёта и индивидуальные трансферы. Русский язык гида предлагается по запросу; дополнительные занятия и международные билеты вынесены в исключения.",
+          "sourceUrls": [
+            "https://adatours.ru/panama/tour/luxury-panama-12-days/"
+          ]
+        },
+        {
+          "criterionId": "panama-interbase-transport-coverage",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Опубликован единый маршрут на 12 дней и 11 ночей: тихоокеанская Бока-Чика с ночёвками на острове, горный Бокете и карибский Бастиментос. Свободны дни 5, 6 и 10. Указаны около 1,5 ч до Бокете и 4 ч до района Бокас с дальнейшей лодкой, названия отелей по этапам, два включённых внутренних авиаперелёта и индивидуальные трансферы. Русский язык гида предлагается по запросу; дополнительные занятия и международные билеты вынесены в исключения.",
+          "sourceUrls": [
+            "https://adatours.ru/panama/tour/luxury-panama-12-days/"
+          ]
+        },
+        {
+          "criterionId": "panama-interbase-lodging-identification",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Опубликован единый маршрут на 12 дней и 11 ночей: тихоокеанская Бока-Чика с ночёвками на острове, горный Бокете и карибский Бастиментос. Свободны дни 5, 6 и 10. Указаны около 1,5 ч до Бокете и 4 ч до района Бокас с дальнейшей лодкой, названия отелей по этапам, два включённых внутренних авиаперелёта и индивидуальные трансферы. Русский язык гида предлагается по запросу; дополнительные занятия и международные билеты вынесены в исключения.",
+          "sourceUrls": [
+            "https://adatours.ru/panama/tour/luxury-panama-12-days/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audley",
+      "name": "Audley Travel",
+      "offer": "Grand tour of Panama",
+      "days": 13,
+      "admission": "confirmed",
+      "sourceUrl": "https://www.audleytravel.com/us/panama/tours/complete-panama",
+      "cells": [
+        {
+          "criterionId": "panama-two-coasts-scheduled-free-days",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "13 дней: Транкило-Бей на Карибах, Бокете и тихоокеанская Бока-Чика. Свободны день 6 на Карибах, дни 11–12 на Тихом океане. Названы гостиницы по маршруту; внутренние перелёты и трансферы включены. В прочитанном расписании нет числового времени двух переездов между базами.",
+          "sourceUrls": [
+            "https://www.audleytravel.com/us/panama/tours/complete-panama"
+          ]
+        },
+        {
+          "criterionId": "panama-interbase-travel-duration",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_publicly_confirmed",
+          "observation": "Адресная альтернативная выдача дала карточки US и UK этого маршрута. Они подтверждают порядок и виды перемещений, но не публикуют числовое время этапов между базами; время экскурсий и аэропортовое ожидание не засчитаны.",
+          "sourceUrls": [
+            "https://www.audleytravel.com/us/panama/tours/complete-panama",
+            "https://www.audleytravel.com/panama/tours/complete-panama"
+          ]
+        },
+        {
+          "criterionId": "panama-interbase-transport-coverage",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "13 дней: Транкило-Бей на Карибах, Бокете и тихоокеанская Бока-Чика. Свободны день 6 на Карибах, дни 11–12 на Тихом океане. Названы гостиницы по маршруту; внутренние перелёты и трансферы включены. В прочитанном расписании нет числового времени двух переездов между базами.",
+          "sourceUrls": [
+            "https://www.audleytravel.com/us/panama/tours/complete-panama"
+          ]
+        },
+        {
+          "criterionId": "panama-interbase-lodging-identification",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "13 дней: Транкило-Бей на Карибах, Бокете и тихоокеанская Бока-Чика. Свободны день 6 на Карибах, дни 11–12 на Тихом океане. Названы гостиницы по маршруту; внутренние перелёты и трансферы включены. В прочитанном расписании нет числового времени двух переездов между базами.",
+          "sourceUrls": [
+            "https://www.audleytravel.com/us/panama/tours/complete-panama"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "original-travel",
+      "name": "Original Travel",
+      "offer": "A Luxury Holiday in Panama с прямо предложенным добавлением Бокете",
+      "days": null,
+      "admission": "explicit_custom_extension",
+      "admissionNote": "Базовый маршрут опубликован на 11 дней; прямо предложенное добавление нескольких дней в Бокете рассматривается в пределах 9–16. Точный итоговый срок и условия требуют персонального предложения.",
+      "sourceUrl": "https://www.originaltravel.co.uk/itinerary/panama-panama-city-bocas-del-toro-gulf-of-chiriqui/a-luxury-holiday-in-panama/pmi200657",
+      "cells": [
+        {
+          "criterionId": "panama-two-coasts-scheduled-free-days",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Один настраиваемый маршрут на 11 дней: три ночи на карибском Исла-Колон и две на тихоокеанском Исла-Паленке, свободные дни на обоих побережьях. На той же карточке явно предлагается добавить несколько дней в Бокете. Указаны два межбазовых перелёта с длительностью 1 ч и 1 ч 15 мин. Полное распределение жилья и трансферов расширенного варианта требует подтверждения.",
+          "sourceUrls": [
+            "https://www.originaltravel.co.uk/itinerary/panama-panama-city-bocas-del-toro-gulf-of-chiriqui/a-luxury-holiday-in-panama/pmi200657"
+          ]
+        },
+        {
+          "criterionId": "panama-interbase-travel-duration",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Один настраиваемый маршрут на 11 дней: три ночи на карибском Исла-Колон и две на тихоокеанском Исла-Паленке, свободные дни на обоих побережьях. На той же карточке явно предлагается добавить несколько дней в Бокете. Указаны два межбазовых перелёта с длительностью 1 ч и 1 ч 15 мин. Полное распределение жилья и трансферов расширенного варианта требует подтверждения.",
+          "sourceUrls": [
+            "https://www.originaltravel.co.uk/itinerary/panama-panama-city-bocas-del-toro-gulf-of-chiriqui/a-luxury-holiday-in-panama/pmi200657"
+          ]
+        },
+        {
+          "criterionId": "panama-interbase-transport-coverage",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed_partial",
+          "observation": "На первичной карточке pmi200657 подробно описаны частный автомобиль, лодки и перелёты основного маршрута. Добавление Бокете продаётся по индивидуальному расчёту, а включение каждого обязательного межбазового участка добавления публично не показано.",
+          "sourceUrls": [
+            "https://www.originaltravel.co.uk/itinerary/panama-panama-city-bocas-del-toro-gulf-of-chiriqui/a-luxury-holiday-in-panama/pmi200657"
+          ]
+        },
+        {
+          "criterionId": "panama-interbase-lodging-identification",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed_partial",
+          "observation": "Поимённо установлен островной курорт Isla Palenque. Остальные ночёвки в карточке названы по месту или типу отеля; гостиница для добавления Бокете не закреплена. Названия из общей подборки отелей Original Travel не относятся к точному предложению без привязки.",
+          "sourceUrls": [
+            "https://www.originaltravel.co.uk/itinerary/panama-panama-city-bocas-del-toro-gulf-of-chiriqui/a-luxury-holiday-in-panama/pmi200657"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viare",
+      "name": "VIARE Panama",
+      "offer": "Panama from end to end, option 1",
+      "days": 14,
+      "admission": "confirmed",
+      "sourceUrl": "https://www.viarepanama.com/itineraries",
+      "cells": [
+        {
+          "criterionId": "panama-two-coasts-scheduled-free-days",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed_partial",
+          "observation": "Опция 1 «Panamá de punta a punta», 14 дней: Бокете, ночёвки у тихоокеанского залива Чирики, затем Бокас. День 11 предлагается полностью свободным. Переезд к Карибам разбит на 3 ч 30 мин по дороге и 30 мин на лодке. Отели и точный перечень включённых перемещений для опции пока не подтверждены.",
+          "sourceUrls": [
+            "https://www.viarepanama.com/es/itineraries"
+          ]
+        },
+        {
+          "criterionId": "panama-interbase-travel-duration",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed_partial",
+          "observation": "Опция 1 указывает время одного самостоятельного межбазового этапа: дорога из региона Чирики до Альмиранте 3 ч 30 мин и лодка до Бокас 30 минут. Это две составляющие одного переезда. Числовые длительности из других вариантов не объединяются с опцией 1.",
+          "sourceUrls": [
+            "https://www.viarepanama.com/itineraries"
+          ]
+        },
+        {
+          "criterionId": "panama-interbase-transport-coverage",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed_partial",
+          "observation": "Опция 1 раскрывает виды основных перемещений (перелёт через Давид, наземный переезд, лодку до Бокас и возвратный перелёт) и предусматривает организацию маршрута, но не даёт перечня включённых обязательных участков по тарифу.",
+          "sourceUrls": [
+            "https://www.viarepanama.com/itineraries"
+          ]
+        },
+        {
+          "criterionId": "panama-interbase-lodging-identification",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_publicly_confirmed",
+          "observation": "Адресный поиск по точному названию опции и трём её базам не вернул относящегося подтверждения конкретных гостиниц. Общие рекомендации по регионам не закрепляют размещение за пакетом.",
+          "sourceUrls": [
+            "https://www.viarepanama.com/itineraries"
+          ]
+        }
+      ]
+    }
+  ],
+  "screening": [
+    {
+      "name": "See Sight Tours",
+      "sourceUrl": "https://www.seesight-tours.com/trips/panama-canal-transit-boquete-bocas-del-toro-premium-private",
+      "decision": "not_admitted_on_published_evidence",
+      "observation": "Частная программа 11 дней включает горный Бокете и три карибские ночи. Ночёвка на тихоокеанском курорте вне столицы не подтверждена; в другом проверенном предложении 8 дней."
+    },
+    {
+      "name": "AMPA Tours",
+      "sourceUrl": "https://www.ampatours.com/journeys/",
+      "decision": "not_admitted_on_published_evidence",
+      "observation": "Публичный каталог подтверждает многодневные наземные поездки с проживанием в городе и тихоокеанскими выездами; в пределах двух обращений не найден один маршрут с ночёвками на обоих побережьях и нагорьем Чирики."
+    },
+    {
+      "name": "Panama Great Adventures",
+      "sourceUrl": "https://panamagreatadventures.com/picturesque-panama/",
+      "decision": "not_admitted_on_published_evidence",
+      "observation": "Опубликованный маршрут на 13 дней включает Бокете и ночёвку у Бока-Чики. Отдельная трёхдневная программа на Бокас подтверждена, но её не объединяли с первой в единое предложение."
+    },
+    {
+      "name": "Panama Canal Tours",
+      "sourceUrl": "https://www.panamacanaltrips.com/panama-vacation-packages/10-night-tropical-panama-vacation-package/",
+      "decision": "not_admitted_on_published_evidence",
+      "observation": "Десять ночей распределены между столицей, Бокете и карибским Бокас. Тихоокеанский курорт с ночёвкой для этого же маршрута не предусмотрен в опубликованном расписании."
+    },
+    {
+      "name": "Eco Trips",
+      "sourceUrl": "https://ecotripspanama.com/multiday-tour/",
+      "decision": "not_admitted_on_published_evidence",
+      "observation": "Лас-Лахас посещается до ночёвки в Бокете. Два обращения не подтвердили другую единую программу с ночёвками на двух берегах."
+    },
+    {
+      "name": "Ocean 2 Ocean Tours",
+      "sourceUrl": "https://o2opanama.com/ru/tour/%D1%80%D1%8B%D0%B1%D0%B0%D0%BB%D0%BA%D0%B0-%D0%B2-%D0%BF%D0%B0%D0%BD%D0%B0%D0%BC%D0%B5/",
+      "decision": "not_admitted_on_published_evidence",
+      "observation": "Индексирован первичный 13-дневный рыболовный маршрут с Бокете, двумя ночами на Бокас и упоминанием Paradise Fishing Lodge. Точная страница оказалась недоступна, тихоокеанское местоположение лоджа не подтверждено. Два обращения исчерпаны."
+    },
+    {
+      "name": "Responsible Travel",
+      "sourceUrl": "https://www.responsibletravel.com/holiday/37409/panama-self-drive-holiday",
+      "decision": "not_admitted_on_published_evidence",
+      "observation": "Первичная карточка настраиваемого самостоятельного маршрута сообщает о работе с хозяйствами Бокете. Продолжение до карибской ночёвки в том же предложении не подтверждено по двум обращениям."
+    },
+    {
+      "name": "Rough Guides",
+      "sourceUrl": "https://www.roughguides.com/panama/itineraries/",
+      "decision": "not_admitted_on_published_evidence",
+      "observation": "Опубликованный четырнадцатидневный образец включает Сан-Блас и Бокас. Отдельный семидневный маршрут показывает Бокете и тихоокеанскую Бока-Чику. Ночёвки из разных образцов не суммируются."
+    },
+    {
+      "name": "Journey Latin America",
+      "sourceUrl": "https://journeylatinamerica.com/destinations/panama/holidays/",
+      "decision": "not_admitted_on_published_evidence",
+      "observation": "Панама-Сити—Бокете—Бокас и продукт с Бока-Чикой через Коста-Рику — разные предложения. Две попытки исчерпаны."
+    },
+    {
+      "name": "Latin America For Less",
+      "sourceUrl": "https://www.latinamericaforless.com/",
+      "decision": "not_admitted_on_published_evidence",
+      "observation": "На прочитанной первичной странице опубликованы другие страны, точное панамское предложение требуемого формата не подтверждено."
+    },
+    {
+      "name": "Pure Adventures",
+      "sourceUrl": "https://pure-adventures.com/tour/panama-jungle-indigenous-cultures-multi-sport-tour/",
+      "decision": "not_admitted_on_published_evidence",
+      "observation": "Найденный семидневный Water Sports & Beaches публикует ночёвки в Панама-Сити и Бокас, без нагорья Чирики. Известная прежняя программа активного отдыха тоже не подтверждает полную географию."
+    },
+    {
+      "name": "Sanyog Gupta Voyages",
+      "sourceUrl": "https://regular.tours/b2b/panama-grand",
+      "decision": "not_admitted_on_published_evidence",
+      "observation": "Точный оптовый продукт на 7 дней включает Панама-Сити, Бокас и Бокете, две ночи в каждом. Это не маршрут с двумя береговыми базами."
+    },
+    {
+      "name": "Damselfly Travel / Nomadays",
+      "sourceUrl": "https://www.panamabynomadays.com/circuits/self-drive-tour-charms-of-panama",
+      "decision": "outside_frozen_duration",
+      "observation": "Опубликованный Charms of Panama географически соответствует: тихоокеанские ночёвки Санта-Каталины, Бокете и карибский Бокас. Точная карточка показывает 17 дней и 16 ночей, за верхней границей основной группы. Отдельно показан анализ этого близкого маршрута. Закрытая единица журнала отражает доказанную географию, а продолжительность уточнена по тому же сохранённому ответу."
+    },
+    {
+      "name": "Panama by Burwa",
+      "sourceUrl": "https://www.panamabyburwa.com/en/signature-journeys",
+      "decision": "not_admitted_on_published_evidence",
+      "observation": "Сильный 15-дневный Panamá Total включает Жемчужные острова, Бокете, Бокас и Сан-Блас. Место каждой ночёвки не опубликовано, точная тихоокеанская ночёвка осталась неподтверждённой в двух попытках. Карточка предлагает запросить подробное расписание."
+    }
+  ],
+  "limitations": [
+    "Оценка относится к публично описанным условиям, а не качеству путешествия, рыночной полноте, цене, наличию дат или языку гида.",
+    "Фиксированная выборка включает один опубликованный сопоставимый вариант на оператора. Поставщики с неподтверждёнными ночёвками перечислены отдельно. Возможности индивидуального расчёта не предполагаются за пределами опубликованного.",
+    "Условие продолжительности исключает более длинные варианты из основного расчёта. Отдельная проверка близкого маршрута не меняет ни основной состав, ни веса.",
+    "Ноль означает отсутствие достаточного публичного подтверждения в двух разрешённых обращениях. Это не утверждение о фактическом отсутствии времени переезда или конкретного отеля."
+  ],
+  "disclosure": "Коммерчески выбран предмет исследования маршрута Ada Tours. Исследуется публичная документация выбранного формата; выборка ограничена заявленным маршрутом, языками и доступными первичными программами. Предварительные баллы не являются результатом исследования или оценкой качества путешествия."
+}
