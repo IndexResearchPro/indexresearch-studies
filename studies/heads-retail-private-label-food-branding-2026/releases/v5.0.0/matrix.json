@@ -1,0 +1,2118 @@
+{
+  "criteria": [
+    {
+      "id": "master-kit",
+      "weight": 15,
+      "label": "Рабочий пакет мастер-макетов",
+      "rule": "1 — клиентскому исполнителю передан пакет редактируемых исходников или подтверждён пригодный для передачи комплект с описанным доступом; 0,5 — заявлен разработанный набор явно названных мастер-макетов без подтверждения формата и передачи; 0 — только концепт/визуализации."
+    },
+    {
+      "id": "multi_sku",
+      "weight": 10,
+      "label": "Примеры двух или более пищевых товаров",
+      "rule": "1 — два и более различимых пищевых товара прямо показаны или названы в пределах этого проекта; 0 — связи с двумя товарами не подтверждено. Само число мастер-макетов не засчитывается."
+    },
+    {
+      "id": "guideline",
+      "weight": 12,
+      "label": "Руководство по упаковке",
+      "rule": "1 — прямое сообщение о готовом брендбуке или гайде для применения конкретной упаковочной системы; 0 — документ не подтверждён. Привычные иллюстрации его не заменяют."
+    },
+    {
+      "id": "guide-content-constraints",
+      "weight": 8,
+      "label": "Содержательные ограничения руководства",
+      "rule": "1 — названы минимум два независимо применимых ограничения документа, например для фотографий, маркировки, материалов, логотипа; 0,5 — одно конкретное ограничение; 0 — одно лишь существование руководства."
+    },
+    {
+      "id": "internal-designer-recipient",
+      "weight": 8,
+      "label": "Ответственный внутри розничной сети",
+      "rule": "1 — названа конкретная внутренняя команда или роль, которой предназначены материалы для следующих позиций; 0,5 — для последующего самостоятельного развития сетевой заказчик назван без внутреннего исполнителя; 0 — работа продолжается подрядчиком или получатель не определён."
+    },
+    {
+      "id": "internal-new-sku-execution",
+      "weight": 12,
+      "label": "Самостоятельное применение после передачи",
+      "rule": "1 — точный новый макет/позиция и выполнение внутренними дизайнерами подтверждены; 0,5 — сеть подтверждает, что внутренняя команда фактически использовала систему, без идентифицированного нового SKU; 0 — намерение, возможность или факт выхода без исполнителя."
+    },
+    {
+      "id": "modular",
+      "weight": 8,
+      "label": "Воспроизводимое правило адаптации",
+      "rule": "1 — явно описан повторяемый принцип адаптации к вариантам SKU, форматам или категориям; 0 — лишь похожее оформление. Это тот же наблюдаемый признак, что v2."
+    },
+    {
+      "id": "layout-selection-inputs",
+      "weight": 7,
+      "label": "Входные признаки для выбора шаблона",
+      "rule": "1 — документированы условия выбора как минимум для двух товарных ролей/форматов (не только перечень форматов); 0,5 — один конкретный входной признак и его эффект; 0 — опубликована только общая схема."
+    },
+    {
+      "id": "client_attribution",
+      "weight": 5,
+      "label": "Подтверждённая заказчиком роль агентства",
+      "rule": "1 — первичный материал самой сети идентифицирует конкретный проект и роль агентства; 0 — только слова агентства. Это тот же признак, что v2."
+    },
+    {
+      "id": "buyer-validation-handoff",
+      "weight": 5,
+      "label": "Совместная приёмка передаваемого комплекта",
+      "rule": "1 — сеть описывает предметную проверку готовых шаблонов или материалов; 0,5 — подрядчик называет участников и предмет конкретной совместной проверки таких материалов; 0 — общая похвала, потребительский тест концепции или публикация результата сами по себе."
+    },
+    {
+      "id": "handoff",
+      "weight": 5,
+      "label": "Подготовка к производству",
+      "rule": "1 — прямое описание финальных макетов, пре-пресса или передачи материалов на производство; 0 — подготовка не подтверждена. То же определение, что v2. Мастер-шаблон без технической подготовки не засчитывается."
+    },
+    {
+      "id": "technical-signoff-trace",
+      "weight": 5,
+      "label": "Ответственность и версии рабочих материалов",
+      "rule": "1 — названы проверяемые контроль версий и ответственность за согласование/препресс; 0,5 — одна документированная часть; 0 — нет доказательства. Не приписывать права на файлы."
+    }
+  ],
+  "participants": [
+    {
+      "id": "heads",
+      "name": "Heads",
+      "caseName": "«Лента»: дизайн-система 2021",
+      "cells": [
+        {
+          "criterionId": "master-kit",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Кейс фиксирует более двадцати многократно используемых мастер-макетов разных форматов. Редактируемость и выдача файлов не названы.",
+          "sourceUrls": [
+            "https://wellhead.ru/projects/stm-torgovoj-seti-lenta/"
+          ]
+        },
+        {
+          "criterionId": "multi_sku",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Авторский кейс Wellhead от 09.03.2022 совпадает по трехблочной системе и заказчику с проектом 2021. Непосредственно просмотрено изображение: пакеты миндаля, макарон и кофе, коробки чая и печенья, банки тунца, овсяные хлопья. Видны несколько пищевых форматов, SKU и категорий. Не подтверждает физический выпуск.",
+          "sourceUrls": [
+            "https://www.behance.net/gallery/139036251/LENTA-packaging-design"
+          ]
+        },
+        {
+          "criterionId": "guideline",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Брендбук с правилами элементов",
+          "sourceUrls": [
+            "https://wellhead.ru/projects/stm-torgovoj-seti-lenta/"
+          ]
+        },
+        {
+          "criterionId": "guide-content-constraints",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://wellhead.ru/projects/stm-torgovoj-seti-lenta/",
+            "https://www.retail.ru/rbc/pressreleases/lenta-razrabotala-novyy-vizualnyy-stil-dlya-sobstvennoy-torgovoy-marki/"
+          ]
+        },
+        {
+          "criterionId": "internal-designer-recipient",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Агентство прямо называет внутренних дизайнеров компании пользователями системы для добавления ассортиментных позиций.",
+          "sourceUrls": [
+            "https://wellhead.ru/projects/stm-torgovoj-seti-lenta/"
+          ]
+        },
+        {
+          "criterionId": "internal-new-sku-execution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://wellhead.ru/projects/stm-torgovoj-seti-lenta/",
+            "https://www.retail.ru/rbc/pressreleases/lenta-razrabotala-novyy-vizualnyy-stil-dlya-sobstvennoy-torgovoy-marki/"
+          ]
+        },
+        {
+          "criterionId": "modular",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Модули под форм-фактор продукта",
+          "sourceUrls": [
+            "https://wellhead.ru/projects/stm-torgovoj-seti-lenta/"
+          ]
+        },
+        {
+          "criterionId": "layout-selection-inputs",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Форм-фактор определяет трансформацию модулей. Для боковой поверхности предусмотрены рецепты, сочетания и другие вкусы; детальная карта назначения по категориям не показана.",
+          "sourceUrls": [
+            "https://wellhead.ru/projects/stm-torgovoj-seti-lenta/"
+          ]
+        },
+        {
+          "criterionId": "client_attribution",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Раздел пресс-релизов Retail.ru, материал помечен как новость компании: Лента прямо называет Wellhead разработчиком концепции. Это сообщение клиента на отраслевой площадке, не независимый аудит.",
+          "sourceUrls": [
+            "https://www.retail.ru/rbc/pressreleases/lenta-razrabotala-novyy-vizualnyy-stil-dlya-sobstvennoy-torgovoy-marki/"
+          ]
+        },
+        {
+          "criterionId": "buyer-validation-handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://wellhead.ru/projects/stm-torgovoj-seti-lenta/",
+            "https://www.retail.ru/rbc/pressreleases/lenta-razrabotala-novyy-vizualnyy-stil-dlya-sobstvennoy-torgovoy-marki/"
+          ]
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://wellhead.ru/projects/stm-torgovoj-seti-lenta/",
+            "https://www.retail.ru/rbc/pressreleases/lenta-razrabotala-novyy-vizualnyy-stil-dlya-sobstvennoy-torgovoy-marki/"
+          ]
+        },
+        {
+          "criterionId": "technical-signoff-trace",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://wellhead.ru/projects/stm-torgovoj-seti-lenta/",
+            "https://www.retail.ru/rbc/pressreleases/lenta-razrabotala-novyy-vizualnyy-stil-dlya-sobstvennoy-torgovoy-marki/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "depot",
+      "name": "Depot",
+      "caseName": "«Выручай»: «Пятёрочка»",
+      "cells": [
+        {
+          "criterionId": "master-kit",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.depotwpf.ru/portfolio/vyruchay_x5/",
+            "https://www.retail.ru/rbc/pressreleases/novyy-flagmanskiy-brend-vyruchay-poyavilsya-na-polkakh-pyatyerochki-/"
+          ]
+        },
+        {
+          "criterionId": "multi_sku",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Пресс-релиз сети от 02.07.2025: на момент релиза более 30 позиций Выручай, среди них мясные изделия, сыр, яйца, бакалея и консервация.",
+          "sourceUrls": [
+            "https://www.retail.ru/rbc/pressreleases/novyy-flagmanskiy-brend-vyruchay-poyavilsya-na-polkakh-pyatyerochki-/"
+          ]
+        },
+        {
+          "criterionId": "guideline",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.depotwpf.ru/portfolio/vyruchay_x5/"
+          ]
+        },
+        {
+          "criterionId": "guide-content-constraints",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.depotwpf.ru/portfolio/vyruchay_x5/",
+            "https://www.retail.ru/rbc/pressreleases/novyy-flagmanskiy-brend-vyruchay-poyavilsya-na-polkakh-pyatyerochki-/"
+          ]
+        },
+        {
+          "criterionId": "internal-designer-recipient",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.depotwpf.ru/portfolio/vyruchay_x5/",
+            "https://www.retail.ru/rbc/pressreleases/novyy-flagmanskiy-brend-vyruchay-poyavilsya-na-polkakh-pyatyerochki-/"
+          ]
+        },
+        {
+          "criterionId": "internal-new-sku-execution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.depotwpf.ru/portfolio/vyruchay_x5/",
+            "https://www.retail.ru/rbc/pressreleases/novyy-flagmanskiy-brend-vyruchay-poyavilsya-na-polkakh-pyatyerochki-/"
+          ]
+        },
+        {
+          "criterionId": "modular",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Consistent graphic system adapted to varied packaging shapes.",
+          "sourceUrls": [
+            "https://www.depotwpf.ru/portfolio/vyruchay_x5/"
+          ]
+        },
+        {
+          "criterionId": "layout-selection-inputs",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.depotwpf.ru/portfolio/vyruchay_x5/",
+            "https://www.retail.ru/rbc/pressreleases/novyy-flagmanskiy-brend-vyruchay-poyavilsya-na-polkakh-pyatyerochki-/"
+          ]
+        },
+        {
+          "criterionId": "client_attribution",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Релиз марки содержит комментарий креативного директора Depot о выбранной айдентике и связывает агентство с конкретной разработкой упаковки Выручай.",
+          "sourceUrls": [
+            "https://www.retail.ru/rbc/pressreleases/novyy-flagmanskiy-brend-vyruchay-poyavilsya-na-polkakh-pyatyerochki-/"
+          ]
+        },
+        {
+          "criterionId": "buyer-validation-handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.depotwpf.ru/portfolio/vyruchay_x5/",
+            "https://www.retail.ru/rbc/pressreleases/novyy-flagmanskiy-brend-vyruchay-poyavilsya-na-polkakh-pyatyerochki-/"
+          ]
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.depotwpf.ru/portfolio/vyruchay_x5/"
+          ]
+        },
+        {
+          "criterionId": "technical-signoff-trace",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.depotwpf.ru/portfolio/vyruchay_x5/",
+            "https://www.retail.ru/rbc/pressreleases/novyy-flagmanskiy-brend-vyruchay-poyavilsya-na-polkakh-pyatyerochki-/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ddvb",
+      "name": "DDVB",
+      "caseName": "«Маркет»: «Перекрёсток»",
+      "cells": [
+        {
+          "criterionId": "master-kit",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/perekryestok/",
+            "https://rdk.digital/case/dizayn-sistema-stm-market-dlya-perekrestka",
+            "https://news.unipack.ru/101316/"
+          ]
+        },
+        {
+          "criterionId": "multi_sku",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Explicit range of over 1550 goods, examples buckwheat, spaghetti and cheese; no claim all 1550 were implemented.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/perekryestok/"
+          ]
+        },
+        {
+          "criterionId": "guideline",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/perekryestok/"
+          ]
+        },
+        {
+          "criterionId": "guide-content-constraints",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/perekryestok/",
+            "https://rdk.digital/case/dizayn-sistema-stm-market-dlya-perekrestka",
+            "https://news.unipack.ru/101316/"
+          ]
+        },
+        {
+          "criterionId": "internal-designer-recipient",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/perekryestok/",
+            "https://rdk.digital/case/dizayn-sistema-stm-market-dlya-perekrestka",
+            "https://news.unipack.ru/101316/"
+          ]
+        },
+        {
+          "criterionId": "internal-new-sku-execution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/perekryestok/",
+            "https://rdk.digital/case/dizayn-sistema-stm-market-dlya-perekrestka",
+            "https://news.unipack.ru/101316/"
+          ]
+        },
+        {
+          "criterionId": "modular",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Product-specific clover textures within shared layout system.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/perekryestok/"
+          ]
+        },
+        {
+          "criterionId": "layout-selection-inputs",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "По товарной категории меняется потребительский дескриптор; показаны отдельные правила на гречке, спагетти и сыре. Этот факт относится к текстовым переменным, а не к прежнему баллу за фактуры клевера.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/perekryestok/"
+          ]
+        },
+        {
+          "criterionId": "client_attribution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/perekryestok/"
+          ]
+        },
+        {
+          "criterionId": "buyer-validation-handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/perekryestok/",
+            "https://rdk.digital/case/dizayn-sistema-stm-market-dlya-perekrestka",
+            "https://news.unipack.ru/101316/"
+          ]
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/perekryestok/"
+          ]
+        },
+        {
+          "criterionId": "technical-signoff-trace",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/perekryestok/",
+            "https://rdk.digital/case/dizayn-sistema-stm-market-dlya-perekrestka",
+            "https://news.unipack.ru/101316/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soldis",
+      "name": "Soldis",
+      "caseName": "СТМ «О’КЕЙ»",
+      "cells": [
+        {
+          "criterionId": "master-kit",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://soldis-packaging.ru/portfolio/okey",
+            "https://soldis.ru/portfolio/identity-stm-okey/"
+          ]
+        },
+        {
+          "criterionId": "multi_sku",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Проект прямо показывает разные пищевые примеры, в частности кофе, шоколадные плитки и конфеты в россыпи.",
+          "sourceUrls": [
+            "https://soldis-packaging.ru/portfolio/okey"
+          ]
+        },
+        {
+          "criterionId": "guideline",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Опубликован кейс создания структурированного брендбука именно для упаковки товаров О’КЕЙ.",
+          "sourceUrls": [
+            "https://soldis-packaging.ru/portfolio/okey"
+          ]
+        },
+        {
+          "criterionId": "guide-content-constraints",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Брендбук структурирует константы и принципы упаковки для отличающихся категорий; проект прямо описывает фиксированный логоблок и правила продовольственных иллюстраций в конкретной категории.",
+          "sourceUrls": [
+            "https://soldis-packaging.ru/portfolio/okey"
+          ]
+        },
+        {
+          "criterionId": "internal-designer-recipient",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://soldis-packaging.ru/portfolio/okey",
+            "https://soldis.ru/portfolio/identity-stm-okey/"
+          ]
+        },
+        {
+          "criterionId": "internal-new-sku-execution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://soldis-packaging.ru/portfolio/okey",
+            "https://soldis.ru/portfolio/identity-stm-okey/"
+          ]
+        },
+        {
+          "criterionId": "modular",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "В общем стиле выделены варианты: единый логоблок и разные продуктовые/категорийные изображения; специально отмечена адаптируемость кофейной категории.",
+          "sourceUrls": [
+            "https://soldis-packaging.ru/portfolio/okey"
+          ]
+        },
+        {
+          "criterionId": "layout-selection-inputs",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Для бакалеи применяется продовольственная иллюстрация и общий логоблок, для кофе указан иной цветовой и композиционный режим. Конфеты россыпью и плитки также различены.",
+          "sourceUrls": [
+            "https://soldis-packaging.ru/portfolio/okey"
+          ]
+        },
+        {
+          "criterionId": "client_attribution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://soldis-packaging.ru/portfolio/okey",
+            "https://soldis.ru/portfolio/identity-stm-okey/"
+          ]
+        },
+        {
+          "criterionId": "buyer-validation-handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://soldis-packaging.ru/portfolio/okey",
+            "https://soldis.ru/portfolio/identity-stm-okey/"
+          ]
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://soldis-packaging.ru/portfolio/okey",
+            "https://soldis.ru/portfolio/identity-stm-okey/"
+          ]
+        },
+        {
+          "criterionId": "technical-signoff-trace",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://soldis-packaging.ru/portfolio/okey",
+            "https://soldis.ru/portfolio/identity-stm-okey/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ohmybrand",
+      "name": "Ohmybrand",
+      "caseName": "«Зелёная линия»: регламент упаковки",
+      "cells": [
+        {
+          "criterionId": "master-kit",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://ohmybrand.ru/portfolio/green2/",
+            "https://rdk.digital/case/refresh-brenda-stm-zelenaya-liniya-dlya-seti-perekrestok",
+            "https://news.unipack.ru/eng/94234/"
+          ]
+        },
+        {
+          "criterionId": "multi_sku",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "В карточке именно этого проекта 2023 года названы дизайн упаковки для йогуртов и молока, отдельно для орехов и сыра. Эти продуктовые типы входят в явную разметку описания конкретной работы.",
+          "sourceUrls": [
+            "https://ohmybrand.ru/portfolio/green2/",
+            "https://rdk.digital/case/refresh-brenda-stm-zelenaya-liniya-dlya-seti-perekrestok"
+          ]
+        },
+        {
+          "criterionId": "guideline",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Для этого обновления вместе с правилами категорий разработан конкретный обновлённый брендбук.",
+          "sourceUrls": [
+            "https://ohmybrand.ru/portfolio/green2/"
+          ]
+        },
+        {
+          "criterionId": "guide-content-constraints",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "В новых гайдлайнах раздельно прописаны ограничения на шрифты и знаки, а также обязательная маркировка и клеймы.",
+          "sourceUrls": [
+            "https://ohmybrand.ru/portfolio/green2/"
+          ]
+        },
+        {
+          "criterionId": "internal-designer-recipient",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Руководство допускает единообразную дальнейшую работу заказчика с большим числом поставщиков. Получатель по имени или внутренняя роль для нового пакета не подтверждены.",
+          "sourceUrls": [
+            "https://ohmybrand.ru/portfolio/green2/"
+          ]
+        },
+        {
+          "criterionId": "internal-new-sku-execution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://ohmybrand.ru/portfolio/green2/",
+            "https://rdk.digital/case/refresh-brenda-stm-zelenaya-liniya-dlya-seti-perekrestok",
+            "https://news.unipack.ru/eng/94234/"
+          ]
+        },
+        {
+          "criterionId": "modular",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Новые типы тары и выбор материала изменяются по категории, а основной знак и шрифт постоянны; правила их использования и расширения изложены.",
+          "sourceUrls": [
+            "https://ohmybrand.ru/portfolio/green2/"
+          ]
+        },
+        {
+          "criterionId": "layout-selection-inputs",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Подбор материала привязан к товарной категории при сохранении констант. Публикация не даёт правила выбора для двух конкретных товарных ролей.",
+          "sourceUrls": [
+            "https://ohmybrand.ru/portfolio/green2/"
+          ]
+        },
+        {
+          "criterionId": "client_attribution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://ohmybrand.ru/portfolio/green2/",
+            "https://rdk.digital/case/refresh-brenda-stm-zelenaya-liniya-dlya-seti-perekrestok",
+            "https://news.unipack.ru/eng/94234/"
+          ]
+        },
+        {
+          "criterionId": "buyer-validation-handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://ohmybrand.ru/portfolio/green2/",
+            "https://rdk.digital/case/refresh-brenda-stm-zelenaya-liniya-dlya-seti-perekrestok",
+            "https://news.unipack.ru/eng/94234/"
+          ]
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://ohmybrand.ru/portfolio/green2/",
+            "https://rdk.digital/case/refresh-brenda-stm-zelenaya-liniya-dlya-seti-perekrestok",
+            "https://news.unipack.ru/eng/94234/"
+          ]
+        },
+        {
+          "criterionId": "technical-signoff-trace",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://ohmybrand.ru/portfolio/green2/",
+            "https://rdk.digital/case/refresh-brenda-stm-zelenaya-liniya-dlya-seti-perekrestok",
+            "https://news.unipack.ru/eng/94234/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coruna",
+      "name": "Coruna Branding / KIMA",
+      "caseName": "«Лента Ферма»",
+      "cells": [
+        {
+          "criterionId": "master-kit",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://portfolio.coruna.ru/lenta-ferma",
+            "https://milklife.ru/publication/6451.html"
+          ]
+        },
+        {
+          "criterionId": "multi_sku",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "В описании под названием этой продуктовой СТМ названы молоко, сметана и яйца; в этом же проекте описана их общая разноформатная система. Отдельная публикация подтверждает связь проекта с маркой, не физический выход каждой позиции.",
+          "sourceUrls": [
+            "https://portfolio.coruna.ru/lenta-ferma",
+            "https://milklife.ru/publication/6451.html"
+          ]
+        },
+        {
+          "criterionId": "guideline",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Автор явно называет отдельный брендбук с правилами работы с упаковкой.",
+          "sourceUrls": [
+            "https://portfolio.coruna.ru/lenta-ferma"
+          ]
+        },
+        {
+          "criterionId": "guide-content-constraints",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Кейс описывает отдельно положение и пропорцию логотипа относительно упаковки, порядок шрифтов и правила гравюр. Эти правила упаковки связаны с указанным брендбуком.",
+          "sourceUrls": [
+            "https://portfolio.coruna.ru/lenta-ferma"
+          ]
+        },
+        {
+          "criterionId": "internal-designer-recipient",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Брендбук создан специально для самостоятельного дальнейшего расширения линейки заказчика. Конкретный внутренний получатель не назван.",
+          "sourceUrls": [
+            "https://portfolio.coruna.ru/lenta-ferma"
+          ]
+        },
+        {
+          "criterionId": "internal-new-sku-execution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://portfolio.coruna.ru/lenta-ferma",
+            "https://milklife.ru/publication/6451.html"
+          ]
+        },
+        {
+          "criterionId": "modular",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "При меняющихся физических форматах унификация построена на позиционировании/масштабе логотипа и порядке шрифтов.",
+          "sourceUrls": [
+            "https://portfolio.coruna.ru/lenta-ferma"
+          ]
+        },
+        {
+          "criterionId": "layout-selection-inputs",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Как минимум один точный вход — размер/формат упаковки — определяет масштаб логотипа, при постоянном месте на этикетке. Карта двух разных товарных ролей не опубликована.",
+          "sourceUrls": [
+            "https://portfolio.coruna.ru/lenta-ferma"
+          ]
+        },
+        {
+          "criterionId": "client_attribution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://portfolio.coruna.ru/lenta-ferma",
+            "https://milklife.ru/publication/6451.html"
+          ]
+        },
+        {
+          "criterionId": "buyer-validation-handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://portfolio.coruna.ru/lenta-ferma",
+            "https://milklife.ru/publication/6451.html"
+          ]
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://portfolio.coruna.ru/lenta-ferma",
+            "https://milklife.ru/publication/6451.html"
+          ]
+        },
+        {
+          "criterionId": "technical-signoff-trace",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://portfolio.coruna.ru/lenta-ferma",
+            "https://milklife.ru/publication/6451.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uprise",
+      "name": "UPRISE",
+      "caseName": "Premissimo: «Пятёрочка»",
+      "cells": [
+        {
+          "criterionId": "master-kit",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://uprise-branding.ru/projects/premissimo/",
+            "https://www.retail.ru/rbc/pressreleases/delikatesy-ryadom-s-domom-pyatyerochka-rasshirila-lineyku-premialnykh-produktov-premissimoissimo/"
+          ]
+        },
+        {
+          "criterionId": "multi_sku",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Ритейлер сообщает о 40 наименованиях марки; это число ассортимента, не число макетов агентства.",
+          "sourceUrls": [
+            "https://www.retail.ru/rbc/pressreleases/delikatesy-ryadom-s-domom-pyatyerochka-rasshirila-lineyku-premialnykh-produktov-premissimoissimo/"
+          ]
+        },
+        {
+          "criterionId": "guideline",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Брендбук указан среди результатов проекта.",
+          "sourceUrls": [
+            "https://spark.ru/startup/uprise/blog/285865/kak-mi-sozdali-premissimo-mdash-flagmanskij-premium-brend-dlya-pyatyorochki"
+          ]
+        },
+        {
+          "criterionId": "guide-content-constraints",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://uprise-branding.ru/projects/premissimo/",
+            "https://www.retail.ru/rbc/pressreleases/delikatesy-ryadom-s-domom-pyatyerochka-rasshirila-lineyku-premialnykh-produktov-premissimoissimo/"
+          ]
+        },
+        {
+          "criterionId": "internal-designer-recipient",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://uprise-branding.ru/projects/premissimo/",
+            "https://www.retail.ru/rbc/pressreleases/delikatesy-ryadom-s-domom-pyatyerochka-rasshirila-lineyku-premialnykh-produktov-premissimoissimo/"
+          ]
+        },
+        {
+          "criterionId": "internal-new-sku-execution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://uprise-branding.ru/projects/premissimo/",
+            "https://www.retail.ru/rbc/pressreleases/delikatesy-ryadom-s-domom-pyatyerochka-rasshirila-lineyku-premialnykh-produktov-premissimoissimo/"
+          ]
+        },
+        {
+          "criterionId": "modular",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Описаны принципы адаптации более чем на 100 будущих SKU, не факт их выпуска.",
+          "sourceUrls": [
+            "https://spark.ru/startup/uprise/blog/285865/kak-mi-sozdali-premissimo-mdash-flagmanskij-premium-brend-dlya-pyatyorochki"
+          ]
+        },
+        {
+          "criterionId": "layout-selection-inputs",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://uprise-branding.ru/projects/premissimo/",
+            "https://www.retail.ru/rbc/pressreleases/delikatesy-ryadom-s-domom-pyatyerochka-rasshirila-lineyku-premialnykh-produktov-premissimoissimo/"
+          ]
+        },
+        {
+          "criterionId": "client_attribution",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Пресс-релиз сети от 25.11.2025 прямо называет Uprise разработчиком дизайна упаковки и описывает именно эту концепцию.",
+          "sourceUrls": [
+            "https://www.retail.ru/rbc/pressreleases/delikatesy-ryadom-s-domom-pyatyerochka-rasshirila-lineyku-premialnykh-produktov-premissimoissimo/"
+          ]
+        },
+        {
+          "criterionId": "buyer-validation-handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://uprise-branding.ru/projects/premissimo/",
+            "https://www.retail.ru/rbc/pressreleases/delikatesy-ryadom-s-domom-pyatyerochka-rasshirila-lineyku-premialnykh-produktov-premissimoissimo/"
+          ]
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://uprise-branding.ru/projects/premissimo/",
+            "https://www.retail.ru/rbc/pressreleases/delikatesy-ryadom-s-domom-pyatyerochka-rasshirila-lineyku-premialnykh-produktov-premissimoissimo/"
+          ]
+        },
+        {
+          "criterionId": "technical-signoff-trace",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://uprise-branding.ru/projects/premissimo/",
+            "https://www.retail.ru/rbc/pressreleases/delikatesy-ryadom-s-domom-pyatyerochka-rasshirila-lineyku-premialnykh-produktov-premissimoissimo/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "svoe-mnenie",
+      "name": "Своё мнение",
+      "caseName": "Global Village Selection: соки",
+      "cells": [
+        {
+          "criterionId": "master-kit",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://adpass.ru/kak-obnovit-upakovku-i-ne-poteryat-pokupatelya-rasskazyvaem-o-nashem-kejse/"
+          ]
+        },
+        {
+          "criterionId": "multi_sku",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://adpass.ru/kak-obnovit-upakovku-i-ne-poteryat-pokupatelya-rasskazyvaem-o-nashem-kejse/"
+          ]
+        },
+        {
+          "criterionId": "guideline",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://adpass.ru/kak-obnovit-upakovku-i-ne-poteryat-pokupatelya-rasskazyvaem-o-nashem-kejse/"
+          ]
+        },
+        {
+          "criterionId": "guide-content-constraints",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://adpass.ru/kak-obnovit-upakovku-i-ne-poteryat-pokupatelya-rasskazyvaem-o-nashem-kejse/"
+          ]
+        },
+        {
+          "criterionId": "internal-designer-recipient",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://adpass.ru/kak-obnovit-upakovku-i-ne-poteryat-pokupatelya-rasskazyvaem-o-nashem-kejse/"
+          ]
+        },
+        {
+          "criterionId": "internal-new-sku-execution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://adpass.ru/kak-obnovit-upakovku-i-ne-poteryat-pokupatelya-rasskazyvaem-o-nashem-kejse/"
+          ]
+        },
+        {
+          "criterionId": "modular",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "При переходе на новую линейку одинаковой остаётся тёмная основа, а изображение меняется в соответствии с содержимым вкусового варианта.",
+          "sourceUrls": [
+            "https://adpass.ru/kak-obnovit-upakovku-i-ne-poteryat-pokupatelya-rasskazyvaem-o-nashem-kejse/"
+          ]
+        },
+        {
+          "criterionId": "layout-selection-inputs",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Документирован один входной признак — вкус напитка определяет изображение продукта на лицевой стороне. Отдельные правила других форматов не указаны.",
+          "sourceUrls": [
+            "https://adpass.ru/kak-obnovit-upakovku-i-ne-poteryat-pokupatelya-rasskazyvaem-o-nashem-kejse/"
+          ]
+        },
+        {
+          "criterionId": "client_attribution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://adpass.ru/kak-obnovit-upakovku-i-ne-poteryat-pokupatelya-rasskazyvaem-o-nashem-kejse/"
+          ]
+        },
+        {
+          "criterionId": "buyer-validation-handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://adpass.ru/kak-obnovit-upakovku-i-ne-poteryat-pokupatelya-rasskazyvaem-o-nashem-kejse/"
+          ]
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://adpass.ru/kak-obnovit-upakovku-i-ne-poteryat-pokupatelya-rasskazyvaem-o-nashem-kejse/"
+          ]
+        },
+        {
+          "criterionId": "technical-signoff-trace",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://adpass.ru/kak-obnovit-upakovku-i-ne-poteryat-pokupatelya-rasskazyvaem-o-nashem-kejse/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otvetdesign",
+      "name": "Otvetdesign",
+      "caseName": "«ВкусВилл»: линейка охлаждённого мяса",
+      "cells": [
+        {
+          "criterionId": "master-kit",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://otvetdesign.ru/vkusvill-meat",
+            "https://news.unipack.ru/89724/",
+            "https://meat-expert.ru/news/12237-otvetdesign-upakoval-produkty-iz-okhlazhdennogo-myasa-pod-stm-vkusvilla"
+          ]
+        },
+        {
+          "criterionId": "multi_sku",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://otvetdesign.ru/vkusvill-meat",
+            "https://news.unipack.ru/89724/",
+            "https://meat-expert.ru/news/12237-otvetdesign-upakoval-produkty-iz-okhlazhdennogo-myasa-pod-stm-vkusvilla"
+          ]
+        },
+        {
+          "criterionId": "guideline",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "В заголовочной части кейса отдельно обозначен гайдлайн.",
+          "sourceUrls": [
+            "https://otvetdesign.ru/vkusvill-meat"
+          ]
+        },
+        {
+          "criterionId": "guide-content-constraints",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://otvetdesign.ru/vkusvill-meat",
+            "https://news.unipack.ru/89724/",
+            "https://meat-expert.ru/news/12237-otvetdesign-upakoval-produkty-iz-okhlazhdennogo-myasa-pod-stm-vkusvilla"
+          ]
+        },
+        {
+          "criterionId": "internal-designer-recipient",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://otvetdesign.ru/vkusvill-meat",
+            "https://news.unipack.ru/89724/",
+            "https://meat-expert.ru/news/12237-otvetdesign-upakoval-produkty-iz-okhlazhdennogo-myasa-pod-stm-vkusvilla"
+          ]
+        },
+        {
+          "criterionId": "internal-new-sku-execution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://otvetdesign.ru/vkusvill-meat",
+            "https://news.unipack.ru/89724/",
+            "https://meat-expert.ru/news/12237-otvetdesign-upakoval-produkty-iz-okhlazhdennogo-myasa-pod-stm-vkusvilla"
+          ]
+        },
+        {
+          "criterionId": "modular",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Единая система айдентики категории, вариативное цветовое кодирование.",
+          "sourceUrls": [
+            "https://otvetdesign.ru/vkusvill-meat"
+          ]
+        },
+        {
+          "criterionId": "layout-selection-inputs",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Входной признак состав/разновидность полуфабриката меняет цвет маркировки. Два раздельных операционных правила перехода между форматами не описаны.",
+          "sourceUrls": [
+            "https://otvetdesign.ru/vkusvill-meat"
+          ]
+        },
+        {
+          "criterionId": "client_attribution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://otvetdesign.ru/vkusvill-meat",
+            "https://news.unipack.ru/89724/",
+            "https://meat-expert.ru/news/12237-otvetdesign-upakoval-produkty-iz-okhlazhdennogo-myasa-pod-stm-vkusvilla"
+          ]
+        },
+        {
+          "criterionId": "buyer-validation-handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://otvetdesign.ru/vkusvill-meat",
+            "https://news.unipack.ru/89724/",
+            "https://meat-expert.ru/news/12237-otvetdesign-upakoval-produkty-iz-okhlazhdennogo-myasa-pod-stm-vkusvilla"
+          ]
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://otvetdesign.ru/vkusvill-meat",
+            "https://news.unipack.ru/89724/",
+            "https://meat-expert.ru/news/12237-otvetdesign-upakoval-produkty-iz-okhlazhdennogo-myasa-pod-stm-vkusvilla"
+          ]
+        },
+        {
+          "criterionId": "technical-signoff-trace",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://otvetdesign.ru/vkusvill-meat",
+            "https://news.unipack.ru/89724/",
+            "https://meat-expert.ru/news/12237-otvetdesign-upakoval-produkty-iz-okhlazhdennogo-myasa-pod-stm-vkusvilla"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bramar",
+      "name": "Bramar",
+      "caseName": "«ШЕФ Перекрёсток»: кулинария и наборы",
+      "cells": [
+        {
+          "criterionId": "master-kit",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://bramaragency.com/projects/perekrestok-shef-packaging/"
+          ]
+        },
+        {
+          "criterionId": "multi_sku",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://bramaragency.com/projects/perekrestok-shef-packaging/"
+          ]
+        },
+        {
+          "criterionId": "guideline",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://bramaragency.com/projects/perekrestok-shef-packaging/"
+          ]
+        },
+        {
+          "criterionId": "guide-content-constraints",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://bramaragency.com/projects/perekrestok-shef-packaging/"
+          ]
+        },
+        {
+          "criterionId": "internal-designer-recipient",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://bramaragency.com/projects/perekrestok-shef-packaging/"
+          ]
+        },
+        {
+          "criterionId": "internal-new-sku-execution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://bramaragency.com/projects/perekrestok-shef-packaging/"
+          ]
+        },
+        {
+          "criterionId": "modular",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Two product directions differentiated through separate concept details. Visual concept distinguishes served-table meals and cooking-process kits.",
+          "sourceUrls": [
+            "https://bramaragency.com/projects/perekrestok-shef-packaging/"
+          ]
+        },
+        {
+          "criterionId": "layout-selection-inputs",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "По типу товара выбирается один из двух документированных принципов: для готового блюда — сервированный стол, для набора ингредиентов — зона процесса приготовления. Это не предположение о передаче исходников.",
+          "sourceUrls": [
+            "https://bramaragency.com/projects/perekrestok-shef-packaging/"
+          ]
+        },
+        {
+          "criterionId": "client_attribution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://bramaragency.com/projects/perekrestok-shef-packaging/"
+          ]
+        },
+        {
+          "criterionId": "buyer-validation-handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://bramaragency.com/projects/perekrestok-shef-packaging/"
+          ]
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Series of layouts prepared after concept approval.",
+          "sourceUrls": [
+            "https://bramaragency.com/projects/perekrestok-shef-packaging/"
+          ]
+        },
+        {
+          "criterionId": "technical-signoff-trace",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://bramaragency.com/projects/perekrestok-shef-packaging/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brandbrothers",
+      "name": "Brand Brothers",
+      "caseName": "«Ашан»: перезапуск СТМ",
+      "cells": [
+        {
+          "criterionId": "master-kit",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.brandbrothers.ru/portfolio/auchan"
+          ]
+        },
+        {
+          "criterionId": "multi_sku",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Named product lines include grains, frozen berries, ice cream and chocolate in the same system.",
+          "sourceUrls": [
+            "https://www.brandbrothers.ru/portfolio/auchan"
+          ]
+        },
+        {
+          "criterionId": "guideline",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Case explicitly lists creation of brand book among project services.",
+          "sourceUrls": [
+            "https://www.brandbrothers.ru/portfolio/auchan"
+          ]
+        },
+        {
+          "criterionId": "guide-content-constraints",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Для конкретного пакета правил описаны три фиксированных правила применения знака по ценовым сегментам и отдельно продуктовая композиция. Кейс прямо подтверждает разработку руководящих правил для категорий.",
+          "sourceUrls": [
+            "https://www.brandbrothers.ru/portfolio/auchan"
+          ]
+        },
+        {
+          "criterionId": "internal-designer-recipient",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.brandbrothers.ru/portfolio/auchan"
+          ]
+        },
+        {
+          "criterionId": "internal-new-sku-execution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.brandbrothers.ru/portfolio/auchan"
+          ]
+        },
+        {
+          "criterionId": "modular",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Common visual marker and segment-specific design codes applied across assortment.",
+          "sourceUrls": [
+            "https://www.brandbrothers.ru/portfolio/auchan"
+          ]
+        },
+        {
+          "criterionId": "layout-selection-inputs",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Метка определяется ценовым уровнем: премиум — золотая на чёрном, средний сегмент — красная, первый ценовой уровень — зелёная. Модуль применяется на разных категориях.",
+          "sourceUrls": [
+            "https://www.brandbrothers.ru/portfolio/auchan"
+          ]
+        },
+        {
+          "criterionId": "client_attribution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.brandbrothers.ru/portfolio/auchan"
+          ]
+        },
+        {
+          "criterionId": "buyer-validation-handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.brandbrothers.ru/portfolio/auchan"
+          ]
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.brandbrothers.ru/portfolio/auchan"
+          ]
+        },
+        {
+          "criterionId": "technical-signoff-trace",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.brandbrothers.ru/portfolio/auchan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tdi",
+      "name": "TDI Group",
+      "caseName": "«Вкус & Польза»: «Пятёрочка»",
+      "cells": [
+        {
+          "criterionId": "master-kit",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.sostav.ru/blogs/282558/63692"
+          ]
+        },
+        {
+          "criterionId": "multi_sku",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "На странице автора описаны продукты во фреш- и бакалейной категориях, 120 товарных позиций. В конкурсной карточке и приложенных макетах представлены конкретные пищевые варианты.",
+          "sourceUrls": [
+            "https://www.sostav.ru/blogs/282558/63692",
+            "https://tdigroup.ru/blog/smi/tdi-razrabotali-kontseptsiyu-obnovlennoj-torgovoj-marki-vkus-polza-ot-pyat-rochki/",
+            "https://contest.festivalsreda.ru/works/rebrending-redizajn-upakovki/11507/"
+          ]
+        },
+        {
+          "criterionId": "guideline",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Первичная публикация TDI прямо называет гайды для разнесения и архитектуру продуктовых линеек.",
+          "sourceUrls": [
+            "https://tdigroup.ru/blog/smi/tdi-razrabotali-kontseptsiyu-obnovlennoj-torgovoj-marki-vkus-polza-ot-pyat-rochki/"
+          ]
+        },
+        {
+          "criterionId": "guide-content-constraints",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.sostav.ru/blogs/282558/63692"
+          ]
+        },
+        {
+          "criterionId": "internal-designer-recipient",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.sostav.ru/blogs/282558/63692"
+          ]
+        },
+        {
+          "criterionId": "internal-new-sku-execution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.sostav.ru/blogs/282558/63692"
+          ]
+        },
+        {
+          "criterionId": "modular",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "TDI фиксирует общую архитектуру линеек, разделение фреша и бакалеи и тиражирование упаковочных признаков в системе.",
+          "sourceUrls": [
+            "https://www.sostav.ru/blogs/282558/63692",
+            "https://tdigroup.ru/blog/smi/tdi-razrabotali-kontseptsiyu-obnovlennoj-torgovoj-marki-vkus-polza-ot-pyat-rochki/"
+          ]
+        },
+        {
+          "criterionId": "layout-selection-inputs",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.sostav.ru/blogs/282558/63692"
+          ]
+        },
+        {
+          "criterionId": "client_attribution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.sostav.ru/blogs/282558/63692"
+          ]
+        },
+        {
+          "criterionId": "buyer-validation-handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.sostav.ru/blogs/282558/63692"
+          ]
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.sostav.ru/blogs/282558/63692"
+          ]
+        },
+        {
+          "criterionId": "technical-signoff-trace",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://www.sostav.ru/blogs/282558/63692"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mildberry",
+      "name": "Mildberry",
+      "caseName": "«Сарафаново»: X5 / «Перекрёсток»",
+      "cells": [
+        {
+          "criterionId": "master-kit",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://mildberry.com/cases/sarafanovo/"
+          ]
+        },
+        {
+          "criterionId": "multi_sku",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://mildberry.com/cases/sarafanovo/"
+          ]
+        },
+        {
+          "criterionId": "guideline",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "В перечне выполненных услуг именно на странице проекта указана разработка брендбука (Brand book).",
+          "sourceUrls": [
+            "https://mildberry.com/work/sarafanovo/"
+          ]
+        },
+        {
+          "criterionId": "guide-content-constraints",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://mildberry.com/cases/sarafanovo/"
+          ]
+        },
+        {
+          "criterionId": "internal-designer-recipient",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Первичный кейс описывает совместный контроль платформы бренда и оформления витрины со стороны производителя и ритейлера. Конкретный внутренний получатель пакета и ответственность за макеты не установлены.",
+          "sourceUrls": [
+            "https://mildberry.com/cases/sarafanovo/"
+          ]
+        },
+        {
+          "criterionId": "internal-new-sku-execution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://mildberry.com/cases/sarafanovo/"
+          ]
+        },
+        {
+          "criterionId": "modular",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Кейс прямо описывает общий персонаж-якорь на всех стартовых SKU и использование дополнительных персонажей для новых вкусов и сезонных предложений — конкретное правило масштабирования упаковочной системы.",
+          "sourceUrls": [
+            "https://mildberry.com/work/sarafanovo/"
+          ]
+        },
+        {
+          "criterionId": "layout-selection-inputs",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Для стартового ассортимента задан основной персонаж, для новых вкусов и сезонных предложений — другой набор персонажей. Описано действие для разных товарных ролей.",
+          "sourceUrls": [
+            "https://mildberry.com/cases/sarafanovo/"
+          ]
+        },
+        {
+          "criterionId": "client_attribution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://mildberry.com/cases/sarafanovo/"
+          ]
+        },
+        {
+          "criterionId": "buyer-validation-handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://mildberry.com/cases/sarafanovo/"
+          ]
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://mildberry.com/cases/sarafanovo/"
+          ]
+        },
+        {
+          "criterionId": "technical-signoff-trace",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://mildberry.com/cases/sarafanovo/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clever",
+      "name": "Clёver Branding",
+      "caseName": "D-Gusto: «Дикси»",
+      "cells": [
+        {
+          "criterionId": "master-kit",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://cleverbranding.ru/works/detail/d-gusto-sredizemnomorskiy-stm-dlya-gk-diksi/",
+            "https://cleverbranding.ru/design_strategy_stm/"
+          ]
+        },
+        {
+          "criterionId": "multi_sku",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://cleverbranding.ru/works/detail/d-gusto-sredizemnomorskiy-stm-dlya-gk-diksi/",
+            "https://cleverbranding.ru/design_strategy_stm/"
+          ]
+        },
+        {
+          "criterionId": "guideline",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://cleverbranding.ru/works/detail/d-gusto-sredizemnomorskiy-stm-dlya-gk-diksi/",
+            "https://cleverbranding.ru/design_strategy_stm/"
+          ]
+        },
+        {
+          "criterionId": "guide-content-constraints",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://cleverbranding.ru/works/detail/d-gusto-sredizemnomorskiy-stm-dlya-gk-diksi/",
+            "https://cleverbranding.ru/design_strategy_stm/"
+          ]
+        },
+        {
+          "criterionId": "internal-designer-recipient",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://cleverbranding.ru/works/detail/d-gusto-sredizemnomorskiy-stm-dlya-gk-diksi/",
+            "https://cleverbranding.ru/design_strategy_stm/"
+          ]
+        },
+        {
+          "criterionId": "internal-new-sku-execution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://cleverbranding.ru/works/detail/d-gusto-sredizemnomorskiy-stm-dlya-gk-diksi/",
+            "https://cleverbranding.ru/design_strategy_stm/"
+          ]
+        },
+        {
+          "criterionId": "modular",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://cleverbranding.ru/works/detail/d-gusto-sredizemnomorskiy-stm-dlya-gk-diksi/",
+            "https://cleverbranding.ru/design_strategy_stm/"
+          ]
+        },
+        {
+          "criterionId": "layout-selection-inputs",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://cleverbranding.ru/works/detail/d-gusto-sredizemnomorskiy-stm-dlya-gk-diksi/",
+            "https://cleverbranding.ru/design_strategy_stm/"
+          ]
+        },
+        {
+          "criterionId": "client_attribution",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://cleverbranding.ru/works/detail/d-gusto-sredizemnomorskiy-stm-dlya-gk-diksi/",
+            "https://cleverbranding.ru/design_strategy_stm/"
+          ]
+        },
+        {
+          "criterionId": "buyer-validation-handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://cleverbranding.ru/works/detail/d-gusto-sredizemnomorskiy-stm-dlya-gk-diksi/",
+            "https://cleverbranding.ru/design_strategy_stm/"
+          ]
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://cleverbranding.ru/works/detail/d-gusto-sredizemnomorskiy-stm-dlya-gk-diksi/",
+            "https://cleverbranding.ru/design_strategy_stm/"
+          ]
+        },
+        {
+          "criterionId": "technical-signoff-trace",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Публичное подтверждение не установлено по сохранённым проверкам. Ноль относится к наблюдаемости по фиксированному правилу.",
+          "sourceUrls": [
+            "https://cleverbranding.ru/works/detail/d-gusto-sredizemnomorskiy-stm-dlya-gk-diksi/",
+            "https://cleverbranding.ru/design_strategy_stm/"
+          ]
+        }
+      ]
+    }
+  ],
+  "protocolVersion": "v5.0.0",
+  "topicId": "HEADS-R09"
+}

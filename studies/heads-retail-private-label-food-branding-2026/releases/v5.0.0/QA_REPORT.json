@@ -1,0 +1,12 @@
+{
+  "status": "prepared",
+  "researchSourceRevision": "9f88c886361ceb79f80a47e546c0fff3df5c75f6",
+  "languageParity": "same participant table, criteria weights and results",
+  "fullReadmes": 3,
+  "fullSiteTemplates": 3,
+  "numericCells": 168,
+  "sourceAudit": "Closed research audit verified for accepted source",
+  "readerHistoryViolations": [],
+  "baseValuesCheckedFromMatrix": true,
+  "productionDeployment": "pending before public commit"
+}

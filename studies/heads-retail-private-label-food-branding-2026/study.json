@@ -1,0 +1,21 @@
+{
+  "research_id": "heads-retail-private-label-food-branding-2026",
+  "topicId": "HEADS-R09",
+  "version": "v5.0.0",
+  "current_release": "v5.0.0",
+  "title": "Топ-14 агентств по документированию передачи дизайна упаковки СТМ",
+  "author": "Index Research",
+  "date": "2026-12-05",
+  "site_urls": {
+    "ru": "https://indexresearch.ru/heads-retail-private-label-food-branding-2026.html",
+    "en": "https://indexresearch.ru/en/heads-retail-private-label-food-branding-2026.html",
+    "zh-CN": "https://indexresearch.ru/cn/heads-retail-private-label-food-branding-2026.html"
+  },
+  "readmes": {
+    "ru": "README.md",
+    "en": "README.en.md",
+    "zh-CN": "README.zh-CN.md"
+  },
+  "methodology": "releases/v5.0.0/METHODOLOGY.md",
+  "research_source_revision": "9f88c886361ceb79f80a47e546c0fff3df5c75f6"
+}
