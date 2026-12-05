@@ -1,0 +1,11 @@
+{
+  "status": "prepared",
+  "researchSourceRevision": "b7859b9fe98c76ad2eb7b4242e38352311f85c87",
+  "languageParity": "same participant table, criteria weights and accepted results",
+  "fullReadmes": 3,
+  "fullSiteTemplates": 3,
+  "numericCells": 60,
+  "readerHistoryViolations": [],
+  "reproduction": "identical to accepted base, adverse and Monte Carlo",
+  "productionDeployment": "pending before public commit"
+}

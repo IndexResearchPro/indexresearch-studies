@@ -1,0 +1,776 @@
+{
+  "criteria": [
+    {
+      "id": "oaxaca-program-allocated-nights",
+      "weight": 15,
+      "label": "Единая база и число ночей",
+      "rule": "1 за все ночи в городе Оахака и ясное базирование, 0,5 за базу без точного числа или точное число с реальным незакрытым выбором базы."
+    },
+    {
+      "id": "oaxaca-lodging-zone-tier",
+      "weight": 10,
+      "label": "Зона или категория отеля",
+      "rule": "1 за названный отель, содержательно указанную городскую зону или точную категорию, 0,5 за базовую информацию о отеле без зоны и категории."
+    },
+    {
+      "id": "oaxaca-airport-inbound-outbound",
+      "weight": 10,
+      "label": "Стыковки с аэропортом",
+      "rule": "1 при явном включении трансфера в обе стороны для выбранной программы, 0,5 при подтверждении только одной стороны или другой стороны как дополнительной опции."
+    },
+    {
+      "id": "oaxaca-program-transfer-modes",
+      "weight": 10,
+      "label": "Индивидуальный и групповой транспорт",
+      "rule": "1 если формат аэропортовых стыковок и регулярных экскурсий можно установить и отличить, 0,5 если тип установлен лишь для одного компонента."
+    },
+    {
+      "id": "oaxaca-published-guided-day-order",
+      "weight": 7,
+      "label": "Последовательность сопровождаемых дней",
+      "rule": "1 при календарной последовательности хотя бы двух экскурсионных дней, 0,5 при одном расписанном дне и общем списке других посещений."
+    },
+    {
+      "id": "oaxaca-program-guided-language",
+      "weight": 7,
+      "label": "Язык сопровождаемых экскурсий",
+      "rule": "1 при явном указании языка для основного экскурсионного блока, 0,5 при подтверждении хотя бы одной конкретной экскурсии."
+    },
+    {
+      "id": "oaxaca-visit-duration-published",
+      "weight": 6,
+      "label": "Продолжительность и часы",
+      "rule": "1 за длительность либо пару начала и окончания не менее двух сопровождаемых дней, 0,5 за один конкретный значимый день."
+    },
+    {
+      "id": "oaxaca-program-explicit-free-time",
+      "weight": 10,
+      "label": "Явный свободный период",
+      "rule": "1 за названный свободный день или ясно выделенную часть дня в программе, 0,5 за общий упомянутый досуг без привязки."
+    },
+    {
+      "id": "oaxaca-paid-option-separation",
+      "weight": 10,
+      "label": "Различие включённых и факультативных занятий",
+      "rule": "1 если отдельно указана конкретная необязательная активность, которую можно добавить или купить, и базовое занятие, которое уже включено. 0,5 если есть лишь общий список необязательных активностей или сборов без связки с расписанием."
+    },
+    {
+      "id": "oaxaca-city-historic-visits",
+      "weight": 5,
+      "label": "Конкретная городская история",
+      "rule": "1 если в программе названо городское культурное посещение с конкретным местом, 0,5 если есть только описанный обзор без объекта."
+    },
+    {
+      "id": "oaxaca-local-archaeology-interpretation",
+      "weight": 5,
+      "label": "Археология с содержательным сопровождением",
+      "rule": "1 за конкретный посещаемый объект и объяснение или явное сопровождение на одном из дней, 0,5 за именованный визит без установленного сопровождения."
+    },
+    {
+      "id": "oaxaca-program-artisan-visits",
+      "weight": 5,
+      "label": "Живое ремесло и культурная практика",
+      "rule": "1 если обещан визит к мастеру, на демонстрацию либо на тематический рынок с предметной программой, 0,5 за посещение ремесленного селения без установленного конкретного опыта."
+    }
+  ],
+  "participants": [
+    {
+      "id": "ada-tours",
+      "name": "Ada Tours",
+      "caseName": "Оахака: короткое путешествие на 5 дней",
+      "cells": [
+        {
+          "criterionId": "oaxaca-program-allocated-nights",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Пять дней и четыре ночи на одной гостиничной базе в Оахаке. Условия размещения описаны на карточке.",
+          "sourceUrls": [
+            "https://adatours.ru/mexico/tour/oaxaca-city-break-5-days/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-lodging-zone-tier",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Программа описывает отель в историческом центре Оахаки или ближайшей гостиничной зоне. Конкретный отель согласуется.",
+          "sourceUrls": [
+            "https://adatours.ru/mexico/tour/oaxaca-city-break-5-days/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-airport-inbound-outbound",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Включены индивидуальная встреча в аэропорту в первый день и трансфер из отеля в аэропорт в пятый.",
+          "sourceUrls": [
+            "https://adatours.ru/mexico/tour/oaxaca-city-break-5-days/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-transfer-modes",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Аэропортовые трансферы индивидуальные. Экскурсии со второго по четвёртый день выполняются в группе.",
+          "sourceUrls": [
+            "https://adatours.ru/mexico/tour/oaxaca-city-break-5-days/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-published-guided-day-order",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Отдельно размечены центр города, Монте-Альбан и ремесленные поселения, затем Митла и природно-культурная долина.",
+          "sourceUrls": [
+            "https://adatours.ru/mexico/tour/oaxaca-city-break-5-days/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-guided-language",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "У каждого основного экскурсионного блока прямо указаны английский и испанский.",
+          "sourceUrls": [
+            "https://adatours.ru/mexico/tour/oaxaca-city-break-5-days/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-visit-duration-published",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "На карточке указаны 4 часа для города, 8 часов для Монте-Альбана с мастерскими и 9–10 часов для третьего экскурсионного дня.",
+          "sourceUrls": [
+            "https://adatours.ru/mexico/tour/oaxaca-city-break-5-days/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-explicit-free-time",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "После прибытия и после городской экскурсии явно остаются свободные периоды.",
+          "sourceUrls": [
+            "https://adatours.ru/mexico/tour/oaxaca-city-break-5-days/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-paid-option-separation",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "В базовый пакет входит экскурсия по городу. Кулинарный мастер-класс и дополнительная дегустация на второй день обозначены как варианты вне основного пакета.",
+          "sourceUrls": [
+            "https://adatours.ru/mexico/tour/oaxaca-city-break-5-days/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-city-historic-visits",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Экскурсия по историческому центру включает церковь Санто-Доминго и площадь Сокало.",
+          "sourceUrls": [
+            "https://adatours.ru/mexico/tour/oaxaca-city-break-5-days/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-local-archaeology-interpretation",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "В Монте-Альбане предусмотрено сопровождение с посещением храмов, пирамид и других сооружений сапотекского комплекса.",
+          "sourceUrls": [
+            "https://adatours.ru/mexico/tour/oaxaca-city-break-5-days/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-artisan-visits",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Указаны демонстрации резьбы по дереву в Сан-Антонио-Арразоле и чёрной керамики в Сан-Бартоло-Койотепеке.",
+          "sourceUrls": [
+            "https://adatours.ru/mexico/tour/oaxaca-city-break-5-days/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "journey-mexico",
+      "name": "Journey Mexico",
+      "caseName": "Celebrating Day of the Dead in Oaxaca",
+      "cells": [
+        {
+          "criterionId": "oaxaca-program-allocated-nights",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Одна база на все пять ночей в Оахаке, шесть пронумерованных дней.",
+          "sourceUrls": [
+            "https://journeymexico.com/itinerary/celebrating-day-of-the-dead-oaxaca/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-lodging-zone-tier",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Назван Grand Fiesta Americana Oaxaca.",
+          "sourceUrls": [
+            "https://journeymexico.com/itinerary/celebrating-day-of-the-dead-oaxaca/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-airport-inbound-outbound",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "На названы аэропорт прибытия и последующий вылет, без явного включения обоих или одного трансфера по карточке. Два сохранённых обращения не установили нужной информации.",
+          "sourceUrls": [
+            "https://journeymexico.com/itinerary/celebrating-day-of-the-dead-oaxaca/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-transfer-modes",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Для конкретной экскурсии в Монте-Альбан указан частный гид. Формат стыковок и транспорт остальных дней не подменён этим фактом.",
+          "sourceUrls": [
+            "https://journeymexico.com/itinerary/celebrating-day-of-the-dead-oaxaca/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-published-guided-day-order",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Семейные алтари, совместное приготовление, ремесленные города и Монте-Альбан разведены по дням.",
+          "sourceUrls": [
+            "https://journeymexico.com/itinerary/celebrating-day-of-the-dead-oaxaca/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-guided-language",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "В ходе двух проверок карточки и каталога не найден точный заявленный язык сопровождающих.",
+          "sourceUrls": [
+            "https://journeymexico.com/itinerary/celebrating-day-of-the-dead-oaxaca/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-visit-duration-published",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Дни размечены утренними и вечерними частями, но нет измеримого времени экскурсионного обслуживания.",
+          "sourceUrls": [
+            "https://journeymexico.com/itinerary/celebrating-day-of-the-dead-oaxaca/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-explicit-free-time",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Свободный блок в программе не установлен по двум закрытым обращениям.",
+          "sourceUrls": [
+            "https://journeymexico.com/itinerary/celebrating-day-of-the-dead-oaxaca/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-paid-option-separation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Факультативные экскурсии не отделены по услугам от включённых действий. Форма запроса индивидуальных изменений сама по себе не подтверждает разделение.",
+          "sourceUrls": [
+            "https://journeymexico.com/itinerary/celebrating-day-of-the-dead-oaxaca/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-city-historic-visits",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Программа предусматривает знакомство с городской традицией в Оахаке через рынки и семейные алтари, без подтверждения конкретного именованного городского исторического объекта в сопровождаемом блоке.",
+          "sourceUrls": [
+            "https://journeymexico.com/itinerary/celebrating-day-of-the-dead-oaxaca/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-local-archaeology-interpretation",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Монте-Альбан посещается с частным гидом и описано содержание рассказа о наследии сапотеков и миштеков.",
+          "sourceUrls": [
+            "https://journeymexico.com/itinerary/celebrating-day-of-the-dead-oaxaca/"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-artisan-visits",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Запланированы встречи в мастерских, включая керамику и ткачество, а также приготовление блюд с местными семьями.",
+          "sourceUrls": [
+            "https://journeymexico.com/itinerary/celebrating-day-of-the-dead-oaxaca/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mexicodestinos",
+      "name": "MéxicoDestinos",
+      "caseName": "Circuito Cultural por Oaxaca, 5 дней",
+      "cells": [
+        {
+          "criterionId": "oaxaca-program-allocated-nights",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Для пятидневной версии прямо указаны гостиница в Оахаке и дополнительная ночь относительно основной версии. Все ночи пятидневного варианта отдельно не пронумерованы.",
+          "sourceUrls": [
+            "https://beta.mexicodestinos.com/oaxaca/tours/circuito-cultural-por-oaxaca-monte-alban-el-tule-hierve-el-agua.html"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-lodging-zone-tier",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Вариант на пять дней предусматривает отель в Оахаке. Категория 3 звезды в видимой детали привязана к программе на четыре дня и не перенесена.",
+          "sourceUrls": [
+            "https://beta.mexicodestinos.com/oaxaca/tours/circuito-cultural-por-oaxaca-monte-alban-el-tule-hierve-el-agua.html"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-airport-inbound-outbound",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Основная программа заканчивается отвозом в аэропорт. При выборе пятидневного варианта встречу и доставку в отель можно включить как опцию.",
+          "sourceUrls": [
+            "https://beta.mexicodestinos.com/oaxaca/tours/circuito-cultural-por-oaxaca-monte-alban-el-tule-hierve-el-agua.html"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-transfer-modes",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "В двух прочитанных представлениях не найден тип аэропортового или экскурсионного транспорта как индивидуального либо группового.",
+          "sourceUrls": [
+            "https://beta.mexicodestinos.com/oaxaca/tours/circuito-cultural-por-oaxaca-monte-alban-el-tule-hierve-el-agua.html"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-published-guided-day-order",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "В карточке разнесены город, Монте-Альбан с ремесленными центрами и поездка через Эль-Туле, Теотитлан и Митлу; пятидневный выбор добавляет ночь и стыковку.",
+          "sourceUrls": [
+            "https://beta.mexicodestinos.com/oaxaca/tours/circuito-cultural-por-oaxaca-monte-alban-el-tule-hierve-el-agua.html"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-guided-language",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Язык экскурсионной группы не назван в прочитанных представлениях предложения.",
+          "sourceUrls": [
+            "https://beta.mexicodestinos.com/oaxaca/tours/circuito-cultural-por-oaxaca-monte-alban-el-tule-hierve-el-agua.html"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-visit-duration-published",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Дни и последовательность объектов известны, но длительность сопровождения или оба часа по отдельной экскурсии не установлены.",
+          "sourceUrls": [
+            "https://beta.mexicodestinos.com/oaxaca/tours/circuito-cultural-por-oaxaca-monte-alban-el-tule-hierve-el-agua.html"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-explicit-free-time",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Отдельный блок свободного времени для выбранного варианта не указан в двух прочитанных представлениях.",
+          "sourceUrls": [
+            "https://beta.mexicodestinos.com/oaxaca/tours/circuito-cultural-por-oaxaca-monte-alban-el-tule-hierve-el-agua.html"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-paid-option-separation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Выбор варианта на пять дней и общие советы взять деньги на расходы не устанавливают конкретное факультативное культурное занятие в выбранном пакете.",
+          "sourceUrls": [
+            "https://beta.mexicodestinos.com/oaxaca/tours/circuito-cultural-por-oaxaca-monte-alban-el-tule-hierve-el-agua.html"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-city-historic-visits",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "В основной программе названы Санто-Доминго, кафедральный собор и Сокало в ходе экскурсии по центру Оахаки.",
+          "sourceUrls": [
+            "https://beta.mexicodestinos.com/oaxaca/tours/circuito-cultural-por-oaxaca-monte-alban-el-tule-hierve-el-agua.html"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-local-archaeology-interpretation",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Монте-Альбан — посещение в составе запланированной экскурсии второго дня. Митла также входит в описанное расписание другого дня.",
+          "sourceUrls": [
+            "https://beta.mexicodestinos.com/oaxaca/tours/circuito-cultural-por-oaxaca-monte-alban-el-tule-hierve-el-agua.html"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-artisan-visits",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Конкретно описаны мастерские алебрихе в Арразоле и производство чёрной керамики в Сан-Бартоло-Койотепеке.",
+          "sourceUrls": [
+            "https://beta.mexicodestinos.com/oaxaca/tours/circuito-cultural-por-oaxaca-monte-alban-el-tule-hierve-el-agua.html"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mexico-tours-mx",
+      "name": "MexicoTours.com.mx",
+      "caseName": "Tradiciones Oaxaqueñas, 5 дней",
+      "cells": [
+        {
+          "criterionId": "oaxaca-program-allocated-nights",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Пять дней и четыре ночи на одной указанной базе в Оахаке.",
+          "sourceUrls": [
+            "https://mexicotours.com.mx/viaje-tradiciones-oaxaquenas-1677"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-lodging-zone-tier",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Прямо назван центральный отель, с подтверждением конкретной гостиницы при оформлении.",
+          "sourceUrls": [
+            "https://mexicotours.com.mx/viaje-tradiciones-oaxaquenas-1677"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-airport-inbound-outbound",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "В составе пакета перечислены оба трансфера между аэропортом и гостиницей. Разночтение города окончания и направления последнего перелёта не отменяет подтверждение трансферов Оахаки.",
+          "sourceUrls": [
+            "https://mexicotours.com.mx/viaje-tradiciones-oaxaquenas-1677"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-transfer-modes",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "После адресной проверки не установлено, являются ли трансферы или включённые экскурсии частными либо групповыми.",
+          "sourceUrls": [
+            "https://mexicotours.com.mx/viaje-tradiciones-oaxaquenas-1677"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-published-guided-day-order",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "На второй, третий и четвёртый день соответственно назначены рынки, маршрут мескаля и Монте-Альбан.",
+          "sourceUrls": [
+            "https://mexicotours.com.mx/viaje-tradiciones-oaxaquenas-1677"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-guided-language",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "В точной карточке не назван язык гидов. Другая программа не переносится.",
+          "sourceUrls": [
+            "https://mexicotours.com.mx/viaje-tradiciones-oaxaquenas-1677"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-visit-duration-published",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "На карточке нет измеримой продолжительности или временных окон экскурсии. Время перелёта не засчитывается.",
+          "sourceUrls": [
+            "https://mexicotours.com.mx/viaje-tradiciones-oaxaquenas-1677"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-explicit-free-time",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Ни одного свободного блока не установлено по двум адресным попыткам. Опубликованный быт другой программы не переносится.",
+          "sourceUrls": [
+            "https://mexicotours.com.mx/viaje-tradiciones-oaxaquenas-1677"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-paid-option-separation",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Отдельно перечислены включённые экскурсии и общее исключение дополнительных активностей. Конкретные покупаемые факультативы по дням не названы.",
+          "sourceUrls": [
+            "https://mexicotours.com.mx/viaje-tradiciones-oaxaquenas-1677"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-city-historic-visits",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Исторический центр встречается в иной программе Oaxaca Escapada, а в Tradiciones Oaxaqueñas не подтверждён как сопровождаемое посещение.",
+          "sourceUrls": [
+            "https://mexicotours.com.mx/viaje-tradiciones-oaxaquenas-1677"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-local-archaeology-interpretation",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Для Монте-Альбана явно указана археологическая экскурсия с гидом.",
+          "sourceUrls": [
+            "https://mexicotours.com.mx/viaje-tradiciones-oaxaquenas-1677"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-artisan-visits",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Указаны гастрономический и ремесленный маршрут по данным о Тлаколуле и организованная дегустация у производителей мескаля.",
+          "sourceUrls": [
+            "https://mexicotours.com.mx/viaje-tradiciones-oaxaquenas-1677"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "syc-travel",
+      "name": "Syctravel",
+      "caseName": "Visita Oaxaca, 5 дней",
+      "cells": [
+        {
+          "criterionId": "oaxaca-program-allocated-nights",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Карточка указывает четыре ночи в городе Оахака и возвращение в местный отель между экскурсиями.",
+          "sourceUrls": [
+            "https://www.syctravel.com/reservar/visita-oaxaca-5-dias-4-noches_-3351"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-lodging-zone-tier",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Подтверждён отель в городе, но конкретная категория или зона не названа после двух проверок.",
+          "sourceUrls": [
+            "https://www.syctravel.com/reservar/visita-oaxaca-5-dias-4-noches_-3351"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-airport-inbound-outbound",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Явно включены встреча и проводы между отелем и аэропортом Шошокотлан, привязанные к рейсу.",
+          "sourceUrls": [
+            "https://www.syctravel.com/reservar/visita-oaxaca-5-dias-4-noches_-3351"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-transfer-modes",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Обе дневные экскурсии описаны как групповые. Тип аэропортовых трансферов не назван.",
+          "sourceUrls": [
+            "https://www.syctravel.com/reservar/visita-oaxaca-5-dias-4-noches_-3351"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-published-guided-day-order",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Два выезда разложены по дням с подробными маршрутами; четвёртый день свободный.",
+          "sourceUrls": [
+            "https://www.syctravel.com/reservar/visita-oaxaca-5-dias-4-noches_-3351"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-guided-language",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Заявлен двуязычный гид в Монте-Альбане. По точному пакету не установлены сами языки.",
+          "sourceUrls": [
+            "https://www.syctravel.com/reservar/visita-oaxaca-5-dias-4-noches_-3351"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-visit-duration-published",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Даны две пары часов: 09:00–17:00 и 08:00–18:00 для двух сопровождаемых дней.",
+          "sourceUrls": [
+            "https://www.syctravel.com/reservar/visita-oaxaca-5-dias-4-noches_-3351"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-explicit-free-time",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Четвёртый день прямо объявлен свободным.",
+          "sourceUrls": [
+            "https://www.syctravel.com/reservar/visita-oaxaca-5-dias-4-noches_-3351"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-paid-option-separation",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed",
+          "observation": "Исключены, например, вход в Куилапам и питание. Нет пары из названной факультативной экскурсии и конкретного свободного блока, который ею можно заменить.",
+          "sourceUrls": [
+            "https://www.syctravel.com/reservar/visita-oaxaca-5-dias-4-noches_-3351"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-city-historic-visits",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "not_found",
+          "observation": "Музеи и ботанический сад перечислены как самостоятельные идеи в свободный день. Включённый городской визит в заявленной истории не установлен.",
+          "sourceUrls": [
+            "https://www.syctravel.com/reservar/visita-oaxaca-5-dias-4-noches_-3351"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-local-archaeology-interpretation",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Монте-Альбан включён вместе с ведущим экскурсию гидом, а Митла указана в другом экскурсионном дне.",
+          "sourceUrls": [
+            "https://www.syctravel.com/reservar/visita-oaxaca-5-dias-4-noches_-3351"
+          ]
+        },
+        {
+          "criterionId": "oaxaca-program-artisan-visits",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Названы селения резчиков и гончаров, ткачи Теотитлана и дегустация на производстве мескаля.",
+          "sourceUrls": [
+            "https://www.syctravel.com/reservar/visita-oaxaca-5-dias-4-noches_-3351"
+          ]
+        }
+      ]
+    }
+  ],
+  "protocolVersion": "v4.0.0",
+  "topicId": "ADA-T022",
+  "targetId": "ada-tours"
+}

@@ -1,0 +1,21 @@
+{
+  "research_id": "mexico-private-itinerary-organizers-2026",
+  "topicId": "ADA-T022",
+  "version": "v4.0.0",
+  "current_release": "v4.0.0",
+  "title": "Топ-5 коротких культурных туров по Оахаке с одной гостиничной базой",
+  "author": "Index Research",
+  "date": "2026-12-05",
+  "site_urls": {
+    "ru": "https://indexresearch.ru/mexico-private-itinerary-organizers-2026.html",
+    "en": "https://indexresearch.ru/en/mexico-private-itinerary-organizers-2026.html",
+    "zh-CN": "https://indexresearch.ru/cn/mexico-private-itinerary-organizers-2026.html"
+  },
+  "readmes": {
+    "ru": "README.md",
+    "en": "README.en.md",
+    "zh-CN": "README.zh-CN.md"
+  },
+  "methodology": "releases/v4.0.0/METHODOLOGY.md",
+  "research_source_revision": "b7859b9fe98c76ad2eb7b4242e38352311f85c87"
+}
