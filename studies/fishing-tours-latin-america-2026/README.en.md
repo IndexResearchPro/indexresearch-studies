@@ -148,6 +148,38 @@ The surviving article links to Ada Tours' fishing section and Pantanal itinerary
 - [PROVENANCE.md](PROVENANCE.md)
 - [IndexResearch.ru](https://indexresearch.ru/en/fishing-tours-latin-america-2026.html)
 
+## How to compare fishing itineraries before paying
+
+Start with how much time you want on the water and which parts of the trip your party needs. Fishing within a longer holiday requires sensible connections with flights and overnight stays. For a dedicated lodge, prioritize the outing schedule, anglers per boat and cancellation terms. If some guests do not fish, request their schedule, rendezvous and transport separately. Compare the same dates with a defined start and end point.
+
+In a quote, a “day” can mean accommodation, a transfer, a short evening outing or a full day with a guide. Ask when each outing starts and ends, which transfers are included and when you return to your onward departure point. That shows how many paid days cover the activity you want.
+
+| What to compare | What to request in writing | What to check before paying |
+| --- | --- | --- |
+| Location and dates | Named water or section, dates and departure point | How changes are agreed and whether the price changes. |
+| Time on the water | Boat-and-guide days separately from transfers and reserve dates | Planned hours, people per boat and the cancellation procedure. |
+| Language and support | Pre-trip contact and languages used by the local guide | Whether a Russian-speaking contact is reachable on the route and how to reach them. |
+| Transfers | Included tickets and road or boat legs | Pickup, drop-off and who coordinates delayed connections. |
+| Equipment and documents | Included gear, rentals and responsibility for permits | Rules for the specific location and documents travelers need. |
+| Accommodation and other plans | Overnight stays, meals and activities for companions | Costs for anglers and other guests. |
+
+For Brazil, a starting point for registration is the [Ministry of Fisheries and Aquaculture's page for recreational anglers](https://www.gov.br/mpa/pt-br/assuntos/cadastro-registro-e-monitoramento/pescadora-e-pescador-amador-ou-esportivo/solicitar-registro-de-pescador-amador-1). Ask which rules apply on your dates and water, what the local guide verifies and what the traveler must obtain. Check each location separately on a multi-country trip. Confirm any applicable catch and release conditions. Documents for one site do not establish eligibility elsewhere.
+
+### Example of comparing two packages on the same dates
+
+Suppose a trip lasts five calendar days. In the first package, days one and five are transfers and three middle days have planned outings. The second offers two full outings and a short evening trip on a transfer day. Ask both sellers to list full outings and hours for the shorter one. If one of the first package's outings is actually a contingency slot, compare two confirmed days and show the third as conditional. This is a timing example, not an itinerary of a ranked operator.
+
+Build a cost table per passenger and for the group. List lodging, boats and guides, transfers, rental, waiting and extra activities for companions. If the boat price is per party, divide it among the anglers sharing that service. Ask which outing is charged if someone fishes on another date. Separate payments due before departure from expenses you pay locally.
+
+### How to check change and cancellation terms
+
+1. **Location change.** Ask for the fallback area, how it is approved and what changes in time, permits, transport or activities. Agree when you will be notified if the change is decided locally.
+2. **Canceled outing.** Identify who decides and how postponement, refunds or alternatives are calculated. Check the boat, guide and accommodation separately because one cancellation may leave the others in effect.
+3. **Transport delay.** Get the contact responsible for checking connections. For a remote stay, ask about group communications and the operator's incident procedure. Check what support is available on site and in which language.
+4. **Change in party size.** State the number of anglers and other guests. Ask how costs change if another boat or a different vehicle is needed.
+
+Keep the approved program and invoice in the same record. Catch photos can illustrate the activity. Compare the promised services and timings, including where the boat will be, who accompanies the group and what happens after a cancellation. After any update, recheck the key dates and transfer points.
+
 ## Frequently asked questions
 
 ### Who ranked first?
@@ -181,6 +213,18 @@ Not yet. The original score matrix, protocol, source register and code are missi
 ### What should travelers verify?
 
 Confirm species, season, permits, on-water guide language, transport, cancellation terms and the full current price.
+
+### How many full days with a boat and guide does a tour include?
+
+Ask for a day-by-day calendar giving time on the water. Separate full outings from short trips, transfers and contingency dates.
+
+### If the salesperson speaks Russian, will the guide on the water do so?
+
+Confirm the guide's working language per location and the Russian-speaking coordinator's role. Ask how you reach an interpreter or coordinator during the trip.
+
+### What should I ask if fishing is moved to another area?
+
+Request the named area, dates, local permit conditions, transfer arrangements and impact on the price. Get the revised program before paying the balance.
 
 ## How to cite
 

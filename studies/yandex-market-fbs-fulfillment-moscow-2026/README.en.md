@@ -191,6 +191,39 @@ This result applies only to the documented FBS scenario. Confirm current cutoffs
 
 The recorded historical sensitivity test applied 5,000 weight vectors with seed 20261003, independent Uniform(0.8, 1.2) multipliers and normalization to 100%. In the preliminary matrix Prep-Center led 4,907 times (98.14%). After evidence-based revisions under the frozen scales (Fulllog C6: 7 to 8; Helpberries C1: 6 to 8), the same vectors yielded 3,897 wins for Prep-Center (77.94%), 21.54% for Fulllog, and 0.52% for fulfil.pro. This measures sensitivity to weights within the historic dataset, not the probability of being the objectively best provider. The recovered folder has no original Monte Carlo script or the exact generated vectors; its historic simulation counts have not been independently replayed.
 
+## How to test one daily FBS dispatch
+
+Ask the operator to start with your schedule rather than its total number of runs. Record the order cutoff, end of picking and confirmed handover slot. Compare a weekday with a day that uses a different schedule. If the warehouse stays open later than the handover point, ask where subsequent orders wait and when their dispatch paperwork will be available.
+
+Define what each party confirms. The seller owns the account settings and order commitments. Warehouse staff record picking and packing. The operator hands over the batch and should show what Market accepted. The [Yandex Market FBS order processing guide](https://www.yandex.ru/support/marketplace/ru/orders/fbs/process) explains the stages and handover record. Check your account for the actual method and schedule rather than assuming the historical comparison supplies current terms.
+
+| What to test | How to run the check | What to keep |
+| --- | --- | --- |
+| An order before the cutoff | Follow a routine order from the account to handover | Creation, packing, departure and confirmed acceptance times. |
+| An order after the cutoff | Review a test or anonymized example submitted after closing | Next dispatch date, notification and warehouse status. |
+| Partial acceptance | Request a run in which one parcel needed review | Accepted items, affected order and exception owner. |
+| Cancellation after picking | Walk through an approved case before handover | Who processed the change, excluded order and stock movement. |
+| Return | Trace from arrival at the warehouse to inspection and stock status | Receipt time, condition, order link and disposition. |
+
+### How to calculate the result for one day's orders
+
+**Illustrative example.** Thirty orders are due on today's run. Twenty-seven are packed by closing, or 90%. Twenty-six are accepted, or 86.7% of the original 30. One packed order needs an acceptance review and three missed preparation. If the report only shows 90%, ask for the second count. Preparation measures the warehouse stage, while confirmed acceptance shows how many orders made it through the entire process being tested. These numbers illustrate the calculation and are not results for ranked companies.
+
+Exclude orders already scheduled for a different day. Record cancellations before closing separately and agree in advance how they affect the denominator. Keep total counts and exception reasons. This lets you compare reports even if one operator initially counts only packed shipments and another counts all eligible arrivals.
+
+### What the pilot price should include
+
+Request quotes for the same orders. Separate picking, packing, storage, transport to handover, returns and corrections if billed separately. Ask whether the run is shared across one seller's orders or among everyone on the truck, and how the amount is allocated. At low volumes, a monthly base charge can materially affect the per-shipment figure.
+
+**Illustrative example.** For 20 shipments, picking is RUB 50 per order, packing is RUB 15 and the run is RUB 600. Total cost is RUB 1,900, or RUB 95 per shipment. If ten more go on the same run without a second transport charge, total cost is RUB 2,550, or RUB 85 per shipment. Recalculate if runs or fees change. Compare the same set of orders and mandatory services, and keep the return scenario separate.
+
+### What to retain after the pilot
+
+1. **Schedule and cutoff.** Save agreed days, packing cutoff, handover method and the contact who approves changes. Record the weekend process separately.
+2. **Evidence of handover.** Keep one example of a handover record and the entry for a specific order. If the form covers the run, agree how to trace individual parcels.
+3. **Exceptions and returns.** Record who identifies an unaccepted parcel, when they notify the seller and who handles rehandover or inventory movement.
+4. **Final reconciliation.** Compare packed, handed-over and accepted counts with the operator report. Ask for the details behind unresolved statuses and retain them for the next comparison.
+
 ## Frequently asked questions
 
 ### Who ranks first?
@@ -228,6 +261,18 @@ Open SOURCE_REGISTER.csv for the publisher URLs and FACT_CLAIM_MAP.csv for the 1
 ### Can the 5,000 simulations be reproduced?
 
 Weighted totals are reproducible from CSV. The original random vectors and script are missing, so recorded sensitivity percentages remain historical reported values.
+
+### What if an order is packed but Market does not show acceptance?
+
+Request the run ID and the handover record for the order. Reconcile time, location and acceptance status, then identify who owns the discrepancy.
+
+### How should I compare quotes with different run fees?
+
+Give both operators the same daily order volume and request a separate run fee. Compare full per-order cost with mandatory operations included.
+
+### What should I check before changing the cutoff?
+
+Verify account settings, warehouse capacity and the confirmed handover slot. Agree when the new schedule starts and who checks the first orders under it.
 
 ## Open files and recalculation
 

@@ -163,6 +163,40 @@ Do not sit on the footrest or use it as a step. A reclining backrest does not me
 
 Assortment source: [FALTO](https://www.falto.ru/). [Exact offers in the Premium Gifts store on Ozon](https://ozon.ru/s/premium-gifts).
 
+## How to tell whether a footrest chair fits your office
+
+Measure two positions. First, the chair close to the desk with its footrest stowed. Second, the chair pulled back with the backrest reclined and the footrest extended. Mark the desk legs, pedestal, wall, door and path to it. Include a space to get up and walk around the chair if you approach it from the side. In a small room, the available clear area often determines where you can recline.
+
+Ask the seller for the dimensions of the exact variant in both positions. Overall depth is most useful when the stated footrest and backrest settings can be used together. Check width at the base and at the armrests. When you pull the chair diagonally, its casters follow a different path from a straight approach. A full-size floor outline can reveal a conflict before you order.
+
+| What to check | How to test | What to record |
+| --- | --- | --- |
+| Desk work | Move up to the keyboard with the footrest stowed and put your feet down as usual | Whether the folded mechanism clears the desk and the seat depth works for you. |
+| Reclining | Move into the marked area and deploy the footrest as instructed | Total depth and the nearest points to surrounding furniture. |
+| Switching modes | Move from resting back to typing | The order for stowing the rest, uprighting the back and returning to the desk. |
+| Access to controls | Test the specified recline settings and footrest retention | What you can repeat from the seat and what requires you to get up and follow the manual. |
+| Getting out | Stow the rest and rise from the planned side | Space to get up and whether the chair blocks the main passage. |
+
+The [OSHA workstation chair guide](https://www.osha.gov/etools/computer-workstations/components/chairs) discusses foot support in the working position. The extendable feature in this selection serves a separate use, brief breaks in a reclined position. If you need support for your feet while working, start with the desk height and suitable support in your normal working posture.
+
+### A worked clearance example
+
+Suppose the space from the desk edge to the wall behind the chair is 155 cm. The seller measures 132 cm from the rearmost point of the backrest to the front of the extended footrest. That leaves 23 cm along that axis. If you want 10 cm behind the back and 18 cm in front of the rest, you need 160 cm, five more than the room provides. Check another permitted recline setting or look for a usable space to one side. These are sample measurements, not required clearance or listed specs.
+
+Stand where you usually move away from the keyboard. Outline the chair in the working position, then add the space required to extend the rest and recline. If there is a pedestal between the desk and wall, measure across the path of the base. In a shared room, repeat with doors or drawers open to identify what must be moved or closed first.
+
+### Test it in three steps
+
+1. **Working position.** With the footrest folded, adjust the seat and turn to pick up something on the desk. Check that the mechanism does not contact your legs and that you can approach the desk straight and diagonally.
+2. **Short rest.** Move back and use only the positions specified in the manual. Note where the legs rest and whether you can change position naturally. Different users will prefer different points of contact.
+3. **Return to the desk.** Fold the rest as instructed and move back to the keyboard. Repeat. If a control is hard to reach while reclined, ask the seller to demonstrate the complete intended sequence.
+
+### What to confirm before ordering
+
+Request the exact SKU, manual and photos of the stowed and extended part. Confirm whether the rest comes with the selected upholstery and headrest, how the manufacturer specifies deployment, and where the load limits for the rest are stated. Check the footrest and the chair limits separately. Ask how you can inspect the assembled item after delivery and save the configuration list with the order.
+
+Compare working depth, depth at your chosen recline, control access and confirmation of the footrest for each exact variant. Leave any unverified dimension open. A short video with a tape measure can help you check it before delivery.
+
 ## Questions about chairs with footrests
 
 ### Does every version of a model in the list have a footrest?
@@ -196,6 +230,18 @@ This list covers working chairs and short breaks. A footrest and reclining backr
 ### What should I check again immediately before ordering?
 
 The exact configuration, colour and upholstery material, adjustment ranges, dimensions, documented load limit, delivery terms. Information can change; do not substitute a listing for a different configuration.
+
+### How do I tell whether the chair fits between the desk and wall?
+
+Compare total depth in the chosen rest position with available room depth. Allow space to approach, stand up and open furniture in the same area.
+
+### How can I compare two footrests when ordering remotely?
+
+Request photos and measurements in both positions, the relevant diagram from the manual and a link to the exact SKU. Check where each rest would meet your legs.
+
+### What if two people share the chair?
+
+Each should test a working position and preferred recline. Record their settings and see whether both can restore them after the other person uses the chair.
 
 ## Choosing the right configuration
 
