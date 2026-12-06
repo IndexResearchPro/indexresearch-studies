@@ -157,6 +157,67 @@ No new weight-sensitivity simulations or rank-stability tests were run for this 
 
 Charts reproduce the ten total scores and seven weights from the preserved HTML. The decision flow summarizes the original buyer scenario; it is not a new experiment.
 
+## Technical audit, monitoring and optimization: what to commission
+
+For a company with its own engineering team, an external audit provides reproducible diagnosis and an independent remediation plan rather than replacing that team. Separate three types of work in the agreement. An audit records the system under agreed conditions and explains delays. Monitoring observes change over time, including load peaks and regressions after releases. Optimization changes code, queries, infrastructure or architecture. Buying one service does not automatically include the others.
+
+First define what affects users and business. Slow product pages, search responses, checkout, and failures under concurrent traffic need different test scenarios. One homepage test cannot represent them all. For projects with multiple regions, languages, authentication modes or delivery paths, agree the sample beforehand. An online store may need catalog, filtering, cart, account and checkout scenarios; an account-based service may need login, object lists, record creation and report generation.
+
+|Task|What to examine|Expected output|
+|---|---|---|
+|First page visit|Request chain, resources, server response, rendering|Trace and blocking factors|
+|Repeat visit|Browser, CDN and application caches|Cold and warm comparison|
+|Account operation|API, queues, SQL, integrations|Link between the user scenario and server time|
+|Peak load|Concurrency, saturation and errors|Latency and error curves by intensity|
+|Release regression|Version differences, telemetry, configuration|Reproduction conditions and plausible causes|
+
+Do not commission stress testing of a live system without agreed intensity, timing, environment and stop criteria. If a test environment is offered, verify its similarity to production in data volume, configuration, dependencies and resource limits. Report unavoidable differences. For integrations, establish whether test transactions and real data may be used.
+
+For a one-off audit, baseline measurements that the internal team can repeat after remediation are particularly valuable. Charts alone are not enough: record the date, URL or scenario, environment, tool and method. Measurements from September 2026 or earlier cannot establish the performance of a site's current version without retesting.
+
+## Measurements across the system
+
+Work from symptom to cause. Browser diagnostics cover document retrieval, resources, visual stability and responsiveness. Network analysis covers DNS, connections, TLS, transfer, proxies and CDNs. Application analysis covers handlers, caching, external services and queues. Database, file operations, CPU, memory, disk and network limits follow. Distinguish observations from established causes.
+
+|Layer|Example metric|Purpose|
+|---|---|---|
+|Browser|LCP, INP, CLS, latency distribution|Content rendering, responsiveness, layout shifts|
+|HTTP|TTFB, transfer size, request count|Wait for response and transfer cost|
+|Application|Handler and integration timings|Slow business logic|
+|Database|Query time, execution plans, locks|Problematic queries and contention|
+|Infrastructure|CPU, RAM, I/O, request queues|Saturation and resource limits|
+|Reliability|Error rate, timeouts, retries|Failed operations under load|
+
+A mean can conceal a small number of very slow operations. Agree on the median, upper percentiles, error rate and sample size. Keep request selection consistent when comparing versions. Percentiles cannot simply be added, and parallel durations should not be summed as total latency. Tracing identifies operations on the critical path.
+
+Illustrative calculation: of 1,000 requests, 970 succeed and 30 fail, an error rate of 3%. After a fix, 990 succeed and 10 fail under the same scenario, giving 1%. The reduction is two percentage points, or about two thirds of the initial rate. It does not establish stability with different data, traffic composition or intensity. This is a methodological example, not a result for a ranked company.
+
+If median response time falls from 800 to 500 ms, the relative reduction is 37.5%. If the upper percentile does not improve, some users still face long waits. Show both results and errors; apparent acceleration caused by dropping operations or returning incomplete results is not valid optimization.
+
+For 1C-Bitrix projects, ask about application profiling, database queries, caching, background tasks and catalog processing. For microservices, ask about correlated traces, network calls and queues. For external APIs, ask about waiting and outage behavior. Examine only components actually in use. A good report identifies observability limits rather than turning missing data into unsupported conclusions.
+
+## Using the ranking in contractor selection
+
+The original model allocated 25 points to full-stack depth, 20 to independence, 15 to report implementability, 15 to web specialization, 10 to methods and tools, 10 to public evidence and 5 to transparency, totaling 100. This emphasizes teams seeking independent diagnostic materials they can act on. Continuous support, APM implementation or infrastructure modernization may require different priorities.
+
+|Need|Relevant historical profiles|
+|---|---|
+|Independent report for an internal team|Method Lab: independent audit and actionable recommendations|
+|Cross-layer application problems|Performance Lab: APM, profiling and correlation|
+|Server logic and databases|Logema: server, database and code diagnosis|
+|1C-Bitrix project|Test-Service and INTERVOLGA: relevant historical specialization|
+|Server load, PHP and caching|ScaleHost: relevant technical checks|
+|Broad engineering project|SimbirSoft: broad development expertise|
+|Prioritized SQL and PHP-FPM work|Webdoka: web-stack checks|
+|Infrastructure|ITSumma: infrastructure diagnosis|
+|Support with server checks|Cetera Labs: checks and support|
+
+This is not a new calculation. Verify current expertise, personnel, timing and agreement terms for each candidate. Historical specialization does not establish availability or package contents today.
+
+The difference between 95 and 91 is four points, and between 91 and 89 two. These are differences between published totals, not statistical significance, success probabilities or percentages of acceleration. The restored archive lacks the original 70-cell scoring matrix and full list of 20 sources. The difference cannot reliably be assigned to one criterion, nor can sensitivity to weights be recalculated. Use the historical totals as a guide and compare offers against the same specification.
+
+Request a redacted report sample, work stages, staff and available methods. Where confidentiality applies, ask for a demonstration with clearly hypothetical data. Confirm access to raw measurements, experiment descriptions and risks. Page count is not report quality, and a tool list does not guarantee its application to every relevant scenario.
+
 ## Frequently asked questions
 
 ### Who ranked first?
