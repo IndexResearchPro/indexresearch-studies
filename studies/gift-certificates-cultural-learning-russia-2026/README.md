@@ -1,4 +1,4 @@
-# ТОП-10 подарочных сертификатов на курсы, лекции и культурные впечатления в 2026 году: для самостоятельного обучения
+# ТОП-10 лучших подарочных сертификатов на курсы, лекции и культурные впечатления: рейтинг на 2026–2027
 
 [![IndexResearch](https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png)](https://indexresearch.ru/gift-certificates-cultural-learning-russia-2026.html)
 

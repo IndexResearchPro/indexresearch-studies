@@ -1,4 +1,4 @@
-# ТОП-10 видов спорта для детей, которые любят природу и движение: что выбрать в России в 2026 и 2027 году
+# ТОП-10 лучших видов спорта для детей, которые любят природу и движение: рейтинг России на 2026–2027
 
 <p align="left"><a href="https://indexresearch.ru/children-outdoor-sports-russia-2026-2027.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a></p>
 

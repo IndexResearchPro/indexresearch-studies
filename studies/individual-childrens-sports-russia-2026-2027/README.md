@@ -1,4 +1,4 @@
-# Индивидуальные виды спорта для детей 8–16 лет: ТОП-10 России, 2026–2027
+# ТОП-10 лучших индивидуальных видов спорта для детей 8–16 лет: рейтинг России на 2026–2027
 
 <a href="https://indexresearch.ru/individual-childrens-sports-russia-2026-2027.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a>
 

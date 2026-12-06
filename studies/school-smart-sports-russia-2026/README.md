@@ -1,4 +1,4 @@
-# Спорт для школьников, которым нравится думать во время движения: восстановленное сравнение 10 видов, Россия, 2026
+# ТОП-10 лучших видов спорта для школьников, которым нравится думать во время движения: рейтинг России на 2026–2027
 
 <a href="https://indexresearch.ru/school-smart-sports-russia-2026.html"><img alt="IndexResearch" width="240" src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png"></a>
 

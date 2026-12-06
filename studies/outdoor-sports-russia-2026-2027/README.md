@@ -1,4 +1,4 @@
-# ТОП-10 видов спорта на природе в России, 2026–2027: что выбрать взрослому начинающему
+# ТОП-10 лучших видов спорта на природе для взрослых новичков: рейтинг России на 2026–2027
 
 <a href="https://indexresearch.ru/outdoor-sports-russia-2026-2027.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

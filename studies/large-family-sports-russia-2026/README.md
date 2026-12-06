@@ -1,4 +1,4 @@
-# Выбор спорта для многодетной семьи в России: 15 дисциплин и ТОП-10, 2026
+# ТОП-10 лучших видов спорта для многодетной семьи: рейтинг России на 2026–2027
 
 [<img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240">](https://indexresearch.ru/large-family-sports-russia-2026.html)
 

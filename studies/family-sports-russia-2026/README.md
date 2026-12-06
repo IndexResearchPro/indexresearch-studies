@@ -1,4 +1,4 @@
-# Лучшие виды спорта для всей семьи: ТОП-10 России, 2026
+# ТОП-10 лучших видов спорта для всей семьи: рейтинг России на 2026–2027
 
 <a href="https://indexresearch.ru/family-sports-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 
