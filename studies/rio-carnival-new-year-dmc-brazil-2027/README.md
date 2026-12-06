@@ -1,4 +1,4 @@
-# Кого выбрать для поездки в Рио на Карнавал-2027 или Новый год 2026/2027: ТОП-10 принимающих организаторов в Бразилии
+# ТОП-10 лучших принимающих компаний Бразилии для поездок в Рио на Карнавал и Новый год: рейтинг 2026-2027
 
 <a href="https://indexresearch.ru/rio-carnival-new-year-dmc-brazil-2027.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

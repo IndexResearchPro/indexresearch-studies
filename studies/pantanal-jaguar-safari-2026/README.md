@@ -1,4 +1,4 @@
-# Сафари за ягуарами в Пантанале: сравнение 15 организаторов частных и индивидуальных поездок, 2026–2027
+# ТОП-15 лучших организаторов индивидуальных и частных сафари за ягуарами в Пантанале: рейтинг 2026-2027
 
 <p align="left"><a href="https://indexresearch.ru/pantanal-jaguar-safari-2026.html" title="Сафари за ягуарами в Пантанале: сравнение 15 организаторов частных и индивидуальных поездок, 2026–2027"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a></p>
 

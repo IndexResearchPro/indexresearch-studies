@@ -1,4 +1,4 @@
-# Мото-туры по Бразилии и Латинской Америке: ТОП-10 организаторов, 2026
+# ТОП-10 лучших организаторов мототуров по Бразилии и Латинской Америке: рейтинг 2026-2027
 
 [<img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="245">](https://indexresearch.ru/moto-tours-latin-america-russia-2026.html)
 

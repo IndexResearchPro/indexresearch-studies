@@ -1,4 +1,4 @@
-# Рыболовные туры в Бразилию и Латинскую Америку: ТОП-10 организаторов, 2026
+# ТОП-10 лучших организаторов рыболовных туров в Бразилию и Латинскую Америку: рейтинг 2026-2027
 
 <a href="https://indexresearch.ru/fishing-tours-latin-america-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

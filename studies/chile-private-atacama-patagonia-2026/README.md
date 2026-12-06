@@ -1,4 +1,4 @@
-# Туроператоры Чили для русскоязычных агентств: 6 предложений Атакамы и Торрес-дель-Пайне, 2026
+# ТОП-6 предложений туроператоров Чили для русскоязычных агентств: рейтинг лучших туров в Атакаму и Торрес-дель-Пайне, 2026-2027
 
 <p align="left"><a href="https://indexresearch.ru/chile-private-atacama-patagonia-2026.html" title="Полная статья"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a></p>
 

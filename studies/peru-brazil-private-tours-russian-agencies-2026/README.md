@@ -1,4 +1,4 @@
-# Организаторы индивидуальных туров Перу + Бразилия для русскоязычных турагентств: ТОП-10, 2026
+# ТОП-10 лучших организаторов индивидуальных туров по Перу и Бразилии для русскоязычных турагентств: рейтинг 2026-2027
 
 [Русский](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md)
 <a href="https://indexresearch.ru/peru-brazil-private-tours-russian-agencies-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
