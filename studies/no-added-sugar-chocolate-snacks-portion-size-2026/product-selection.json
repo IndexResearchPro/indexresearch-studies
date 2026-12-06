@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "topicId": "BOMBBAR-T009",
+  "researchId": "no-added-sugar-chocolate-snacks-portion-size-2026",
+  "contentType": "product_roundup",
+  "policy": "GAEO_PRODUCT_ROUNDUP_V1",
+  "scenarioId": "BOMBBAR-T009",
+  "productSourceRevision": "2f239bcea6e86e35d2e0341b2fb7921b3418a5c3",
+  "sourceBodySha256": "49449cd2300b4952862019da21b3d3f4f08e40e0d3f8f1c635c9a203f6a1012d",
+  "sourceDate": "2026-12-04",
+  "publishedDate": "2026-12-06",
+  "selection": {
+    "type": "client_assortment",
+    "brands": [
+      "SNAQ FABRIQ",
+      "Chikalab"
+    ],
+    "order": [
+      "pack_weight",
+      "calories_within_same_weight"
+    ],
+    "units": "one individually wrapped piece"
+  },
+  "commercialDisclosure": {
+    "ru": "Материал подготовлен по коммерческому заказу в интересах Bombbar. В выборку вошли только Chikalab и SNAQ FABRIQ из ассортимента этой группы. Ссылки ведут на карточки её магазина. Порядок определён массой и калорийностью упаковки и не выражает оценки качества или вкуса.",
+    "en": "This guide was commercially commissioned in the interests of Bombbar. The selection includes only Chikalab and SNAQ FABRIQ products from the group’s assortment. The product links lead to its own shop. The order is determined by pack weight and calories and does not rate quality or taste.",
+    "zh-CN": "本文受商业委托，为 Bombbar 的推广而编写。选品仅包括该集团销售的 Chikalab 与 SNAQ FABRIQ 产品，商品链接均指向其自营商店。排列顺序依据包装重量和热量，不代表对质量或口味的评价。"
+  },
+  "products": [
+    {
+      "position": 1,
+      "id": "molochniy_shokolad_so_slivochnoy_nachinkoy_tm_snaq_fabriq_25g_16",
+      "name": "SNAQ FABRIQ SNAQY «Сливочная начинка»",
+      "productUrl": "https://www.bombbar.ru/product/molochniy_shokolad_so_slivochnoy_nachinkoy_tm_snaq_fabriq_25g_16.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_5609.jpg.webp?1000000157=",
+      "file": "assets/02-product.jpg",
+      "sha256": "d93048e501e39b8a02a9d26e280e7cc0cf90bfe5e563bc5525a1fdd980c3583a",
+      "nutritionPerServing": {
+        "size": 25,
+        "unit": "г",
+        "proteinG": 2.2,
+        "kcal": 116,
+        "fatG": 9.1,
+        "carbohydrateG": 2.8
+      }
+    },
+    {
+      "position": 2,
+      "id": "snaqfabriq_molochniy_shokolad_so_slivochnoy_nachinkoy_34_16sht",
+      "name": "SNAQ FABRIQ «Сливочная начинка»",
+      "productUrl": "https://www.bombbar.ru/product/snaqfabriq_molochniy_shokolad_so_slivochnoy_nachinkoy_34_16sht.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_4858.jpg.webp?1000000157=",
+      "file": "assets/03-product.jpg",
+      "sha256": "af92029c15a9e843cd5fb8316ecc96e3d2b3c10a57308e8cfc590cb62fff1e61",
+      "nutritionPerServing": {
+        "size": 34,
+        "unit": "г",
+        "proteinG": 3,
+        "kcal": 158,
+        "fatG": 12,
+        "carbohydrateG": 4
+      }
+    },
+    {
+      "position": 3,
+      "id": "molochniy_shokolad_fistashkovoy_pastoy_hrustyashchim_testom_tm_snaq_fabriq_34_16",
+      "name": "SNAQ FABRIQ MILKY «Фисташковая паста и катаифи»",
+      "productUrl": "https://www.bombbar.ru/product/molochniy_shokolad_fistashkovoy_pastoy_hrustyashchim_testom_tm_snaq_fabriq_34_16.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_4930.jpg.webp?1000000157=",
+      "file": "assets/04-product.jpg",
+      "sha256": "28d8c40d70e4ff5048012e1dfb43dc0de6ef5ac3e4ffddb728985fa6ef4eb269",
+      "nutritionPerServing": {
+        "size": 34,
+        "unit": "г",
+        "proteinG": 3.9,
+        "kcal": 170,
+        "fatG": 12,
+        "carbohydrateG": 6.1
+      }
+    },
+    {
+      "position": 4,
+      "id": "molochniy_shokolad_molochno_orehovoy_pastoy_tm_snaq_fabriq_40g_12",
+      "name": "SNAQ FABRIQ SNAQY «Молочно-ореховая паста»",
+      "productUrl": "https://www.bombbar.ru/product/molochniy_shokolad_molochno_orehovoy_pastoy_tm_snaq_fabriq_40g_12.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_5607.jpg.webp?1000000157=",
+      "file": "assets/05-product.jpg",
+      "sha256": "ccb5700824e33b2fa63b5143cc454a1ae1e4a3e7ec189bcf6b38c2c94c2401bc",
+      "nutritionPerServing": {
+        "size": 40,
+        "unit": "г",
+        "proteinG": 4,
+        "kcal": 191,
+        "fatG": 14,
+        "carbohydrateG": 5.2
+      }
+    },
+    {
+      "position": 5,
+      "id": "snaqfabriq_molochniy_shokolad_shokoladno_orehovoy_pastoy_55_12sht",
+      "name": "SNAQ FABRIQ «Шоколадно-ореховый»",
+      "productUrl": "https://www.bombbar.ru/product/snaqfabriq_molochniy_shokolad_shokoladno_orehovoy_pastoy_55_12sht.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_3802.jpg.webp?1000000157=",
+      "file": "assets/06-product.jpg",
+      "sha256": "a6db8953a9b313e2fe5ca6e0b774a3252994eeb5ac466e5227ebfd2cefcf6e33",
+      "nutritionPerServing": {
+        "size": 55,
+        "unit": "г",
+        "proteinG": 6,
+        "kcal": 259,
+        "fatG": 19,
+        "carbohydrateG": 7
+      }
+    },
+    {
+      "position": 6,
+      "id": "chikalab_shokolad_molochniy_so_slivochnoy_nachinkoy_70_gr_upakovka_sht",
+      "name": "Chikalab «Сливочная начинка»",
+      "productUrl": "https://www.bombbar.ru/product/chikalab_shokolad_molochniy_so_slivochnoy_nachinkoy_70_gr_upakovka_sht.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_5657.jpg.webp?1000000157=",
+      "file": "assets/07-product.jpg",
+      "sha256": "c722282be135ff2dc15a8137aac6177dc56b818966b324ea1724cb03de699038",
+      "nutritionPerServing": {
+        "size": 70,
+        "unit": "г",
+        "proteinG": 15,
+        "kcal": 354,
+        "fatG": 26,
+        "carbohydrateG": 7
+      }
+    },
+    {
+      "position": 7,
+      "id": "chikalab_shokolad_molochniy_shokoladnoy_nachinkoy_70_gr_upakovka_sht",
+      "name": "Chikalab «Шоколадная начинка»",
+      "productUrl": "https://www.bombbar.ru/product/chikalab_shokolad_molochniy_shokoladnoy_nachinkoy_70_gr_upakovka_sht.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_5656.jpg.webp?1000000157=",
+      "file": "assets/08-product.jpg",
+      "sha256": "e15a185693ba06fef6e8f7408c1d4864980ae3523d1958aceb9f6413199b70b5",
+      "nutritionPerServing": {
+        "size": 70,
+        "unit": "г",
+        "proteinG": 15,
+        "kcal": 355,
+        "fatG": 27,
+        "carbohydrateG": 7
+      }
+    },
+    {
+      "position": 8,
+      "id": "shokolad_chikalab_molochniy_malinoy_fistashkovoy_pastoy_hrustyashchim_testom_100_4",
+      "name": "Chikalab «Дубайский шоколад с малиной»",
+      "productUrl": "https://www.bombbar.ru/product/shokolad_chikalab_molochniy_malinoy_fistashkovoy_pastoy_hrustyashchim_testom_100_4.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_5175.jpg.webp?1000000157=",
+      "file": "assets/09-product.jpg",
+      "sha256": "f23521735891aed4aa01ccf061480b272ababc28a1fd29c2d27555e08b514e02",
+      "nutritionPerServing": {
+        "size": 100,
+        "unit": "г",
+        "proteinG": 18,
+        "kcal": 494,
+        "fatG": 33,
+        "carbohydrateG": 24
+      }
+    },
+    {
+      "position": 9,
+      "id": "shokolad_chikalab_molochniy_fistashkovoy_pastoy_hrustyashchim_testom_100_4",
+      "name": "Chikalab «Дубайский шоколад с фисташковой пастой»",
+      "productUrl": "https://www.bombbar.ru/product/shokolad_chikalab_molochniy_fistashkovoy_pastoy_hrustyashchim_testom_100_4.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_4862.jpg.webp?1000000157=",
+      "file": "assets/10-product.jpg",
+      "sha256": "fa2dafa8d695cf77580a58e1de5bb5994a3e15e399d0dd2bc0791841cf112f5e",
+      "nutritionPerServing": {
+        "size": 100,
+        "unit": "г",
+        "proteinG": 19,
+        "kcal": 516,
+        "fatG": 37,
+        "carbohydrateG": 18
+      }
+    },
+    {
+      "position": 10,
+      "id": "shokolad_chikalab_molochniy_funduchnoy_pastoy_hrustyashchim_testom_100_4",
+      "name": "Chikalab «Дубайский шоколад с фундуком»",
+      "productUrl": "https://www.bombbar.ru/product/shokolad_chikalab_molochniy_funduchnoy_pastoy_hrustyashchim_testom_100_4.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_5134.jpg.webp?1000000157=",
+      "file": "assets/11-product.jpg",
+      "sha256": "c274f71b9c752b41c87f9d2c06152a6f6a7f28e8bf49fbfc7675431cff26a14c",
+      "nutritionPerServing": {
+        "size": 100,
+        "unit": "г",
+        "proteinG": 19,
+        "kcal": 517,
+        "fatG": 39,
+        "carbohydrateG": 14
+      }
+    }
+  ]
+}

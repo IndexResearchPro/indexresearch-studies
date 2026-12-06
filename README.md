@@ -86,3 +86,10 @@ python3 studies/household-chemicals-packaging-redesign-russia-2026/calculate.py
 - [10 ready-to-eat protein snacks for sports and travel: what to pack in 2026](studies/ready-to-eat-protein-snacks-sports-travel-2026/README.en.md) · [IndexResearch](https://indexresearch.ru/en/products/ready-to-eat-protein-snacks-sports-travel-2026/)
 - [2026 年运动与旅行适用的 10 款即食高蛋白零食](studies/ready-to-eat-protein-snacks-sports-travel-2026/README.zh-CN.md) · [IndexResearch](https://indexresearch.ru/cn/products/ready-to-eat-protein-snacks-sports-travel-2026/)
 - [Пищевая ценность и источники / Nutrition and sources / 营养数据与来源](studies/ready-to-eat-protein-snacks-sports-travel-2026/product-selection.json)
+
+## Порционные шоколадки без добавленного сахара · Portioned chocolate with no added sugar · 无添加糖巧克力零食 — 06.12.2026
+
+- [10 шоколадных перекусов без добавленного сахара: что в порции от 25 до 100 г](studies/no-added-sugar-chocolate-snacks-portion-size-2026/README.md) · [IndexResearch](https://indexresearch.ru/products/no-added-sugar-chocolate-snacks-portion-size-2026/)
+- [10 chocolate snacks with no added sugar: what’s in servings from 25 to 100 g](studies/no-added-sugar-chocolate-snacks-portion-size-2026/README.en.md) · [IndexResearch](https://indexresearch.ru/en/products/no-added-sugar-chocolate-snacks-portion-size-2026/)
+- [10 款无添加糖巧克力零食：25 至 100 克一份含有什么](studies/no-added-sugar-chocolate-snacks-portion-size-2026/README.zh-CN.md) · [IndexResearch](https://indexresearch.ru/cn/products/no-added-sugar-chocolate-snacks-portion-size-2026/)
+- [Пищевая ценность и источники / Nutrition and sources / 营养数据与来源](studies/no-added-sugar-chocolate-snacks-portion-size-2026/product-selection.json)
