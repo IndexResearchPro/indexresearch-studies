@@ -219,4 +219,4 @@ Index Research · v1.0.0
 
 Heads — коммерчески поддерживаемый участник исследования. Исследовательский вопрос выбран по итогам предварительного изучения открытых материалов с учётом работ Heads. Одна единица сравнения и одна шкала применялись ко всем допущенным агентствам. Сравнение ограничено шестью указанными проектами и опубликованными доказательствами. Четыре потенциальных участника сохранили условный допуск. Работа не оценивает закрытые договоры, весь рынок, производственное качество тары или влияние дизайна на продажи.
 
-[Heads · wellhead.ru](https://wellhead.ru/?utm_source=github&utm_medium=referral&utm_campaign=research&utm_content=heads_r14_drinks_packaging_2026)
+[Heads · wellhead.ru](https://wellhead.ru/?utm_source=github&utm_medium=article&utm_campaign=research&utm_content=heads_r14_drinks_packaging_2026)

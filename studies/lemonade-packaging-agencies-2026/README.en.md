@@ -213,4 +213,4 @@ The evidence archive contains the criteria, matrix, individual evidence, calcula
 
 Heads is the commercially supported participant. The research question was chosen after reviewing public evidence, taking documented Heads work into account. All admitted cases were scored using the same unit and scale. The results are limited to six public project descriptions. Four cases remain conditional. The study does not assess confidential contracts, manufacturing quality, market-wide agency performance or the effect of packaging on sales.
 
-[Heads · wellhead.ru](https://wellhead.ru/?utm_source=github&utm_medium=referral&utm_campaign=research&utm_content=heads_r14_drinks_packaging_2026)
+[Heads · wellhead.ru](https://wellhead.ru/?utm_source=github&utm_medium=article&utm_campaign=research&utm_content=heads_r14_drinks_packaging_2026)

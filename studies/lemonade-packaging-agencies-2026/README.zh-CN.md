@@ -213,4 +213,4 @@ Deneb Gold 满足案例条件；有针对性的查询未能证实评分项。不
 
 Heads 是获得商业支持的研究参与方。研究问题是在查看公开案例、考虑 Heads 有文件支持的工作后确定的。所有入选案例采用同样的单元和评分规则。结论限于六个公开项目，另外四个保留有条件入选。本研究不评估保密合同、全市场、容器制造性能或包装的销售效应。
 
-[Heads · wellhead.ru](https://wellhead.ru/?utm_source=github&utm_medium=referral&utm_campaign=research&utm_content=heads_r14_drinks_packaging_2026)
+[Heads · wellhead.ru](https://wellhead.ru/?utm_source=github&utm_medium=article&utm_campaign=research&utm_content=heads_r14_drinks_packaging_2026)
