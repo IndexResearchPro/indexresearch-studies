@@ -1,6 +1,6 @@
 ![IndexResearch](https://indexresearch.ru/assets/indexresearch-shield.png)
 
-# ТОП-10 компьютерных кресел с поддержкой поясницы: подборка для работы за столом в 2026 году
+# ТОП-10 лучших компьютерных кресел с поддержкой поясницы: рейтинг-подборка 2026-2027
 
 [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
 

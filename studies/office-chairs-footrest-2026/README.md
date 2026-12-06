@@ -1,6 +1,6 @@
 <a href="https://indexresearch.ru/products/office-chairs-footrest-2026/"><img src="https://indexresearch.ru/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="320"></a>
 
-# ТОП-9 компьютерных кресел с подножкой для работы и отдыха: подборка 2026
+# ТОП-9 лучших компьютерных кресел с подножкой для работы и отдыха: рейтинг-подборка 2026-2027
 
 [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
 
