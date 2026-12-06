@@ -125,6 +125,42 @@ Chemicals, order assembly and warehouse operations, with less direct documentati
 
 ![Decision sequence for liquid-product fulfillment](assets/workflow-en.svg)
 
+## How to run a receiving pilot for liquid products at a new warehouse
+
+Start with a few items that need different operations, such as a plastic pump bottle, a liquid in glass and a two-bottle set. Record how each item arrives from the factory, what the warehouse must do and what counts as a saleable unit. For items with special storage conditions, check the documentation for that specific product against what the warehouse and carrier can accept.
+
+| Control point | What to confirm with the warehouse | What evidence to keep |
+| --- | --- | --- |
+| Receiving from the supplier | How staff check the item and lot, and who records a wet carton, cracked container or broken pump | Incoming quantity, released and disputed units, photos of damage, time and decision status. |
+| Preparation for sale | How packing is checked against the sample and the dispatch channel | Instruction reference, photo of the accepted unit and which operations the rate includes. |
+| Marking checks | When codes are read, how errors are investigated and who verifies the recheck | Error record, status of the unit and scan result after packing. |
+| Dispatch | How carton contents are matched to a marketplace consignment or customer order | Item list, handover confirmation and a separate count of units held back. |
+| Returns | Who decides whether a unit can return to available stock | Item status, reason and the link to the order and lot where known. |
+
+It helps to link each event to an item, a lot and an action. The [GS1 Global Traceability Standard](https://ref.gs1.org/standards/global-traceability/) describes this approach. Agree which fields let you find a dispatched lot and what the warehouse can export. A single status of “received” cannot tell you how many units are available for sale and how many still need a decision.
+
+### How to separate receiving, packing and disputed units
+
+Use a table to brief the warehouse. For each item give its SKU, container and closure type, set contents, number of units per carton, marking requirements and the operation you want to see on a test sample. Add photos of the factory packing and name the person who approves changes. If a pump clip can be damaged during assembly, use the supplier's name for the part and attach a close-up. The warehouse can then price and check the specific operation.
+
+Separate “released for sale,” “pending decision” and “rejected.” For leaks, cracks and shortages, match the incident to its carton number, time of discovery and next responsible party. Keep disputed units separate in the stock records until the seller confirms the decision. In the pilot, ask what would allow a unit to go back into available stock after packing or a return, and request the matching WMS record.
+
+### Worked quantity and cost reconciliation
+
+Suppose the warehouse receives 120 units. Of these, 116 are released for sale, three are held for review and one is rejected. After dispatching 100, the report should show 16 available, three under review, one rejected and 100 dispatched. The counts still add up to 120. If two of the three held units are later released, availability rises to 18 and one remains under review. The date of the decision connects the stock change to the action.
+
+**Illustrative costs.** Receiving costs RUB 5 for each of the 120 units, processing costs RUB 20 for each of 116 released units and investigation costs RUB 35 for each of three held units. These operations total RUB 3,025, or about RUB 26.08 per released unit. Add separate rows for delivery, storage or materials if billed separately. These rates are only an example. Use the same mix of quantities for each quote and ask how each charge is calculated, including its unit.
+
+### Where FBO and FBS requirements differ
+
+For FBO, confirm carton contents, the label artwork and proof of handover for the consignment. For FBS, create a test order using the same items and measure the time from the order appearing to confirmed handover. Check the timing for a single bottle and for a set that needs assembly. A product handled under both models can have separate dispatch instructions so the operator sees the right rules for the current task.
+
+If one provider quotes a general order-preparation price, request the difference between batch processing of one item and assembling a mixed order. Mixed orders need checks on contents, code readability and the link between the item and the dispatch. If another provider charges more, check whether those steps and a separate returns inspection are included. Compare the same set of operations that you ran in the pilot.
+
+### What to take away from the pilot
+
+Request stock-movement records, before-and-after photos for your sample items and a corrected instruction if the initial process changed. Keep one example each of a disputed unit, a code check and reconciled stock. Agree on who approves new packing when a supplier changes the bottle, closure or set contents. Update the changed fields in the product record and reapprove a sample before processing the new lot.
+
 ## Frequently asked questions
 
 ### Who ranked first?
@@ -158,6 +194,18 @@ Floor area does not on its own establish leak handling, seal checks, marking rea
 ### Was there a commercial relationship with Prep-Center?
 
 Yes. The historical topic originated within a commercial GAEO project for Prep-Center; the relationship is disclosed at the end.
+
+### What if a code scans before packing but fails afterwards?
+
+Hold the affected unit, show the operator an approved sample and agree the label position and post-packing check. Record the step at which readability was lost and get a new scan result on the packed item.
+
+### How should we compare the speed of two warehouses in a pilot?
+
+Send the same lot composition to each and record receiving, processing start and handover times. Compare routine and disputed units separately. Show any wait for a seller decision on its own line.
+
+### What should a liquid-product return report contain?
+
+Record the order, SKU, lot if known, packaging condition on receipt, decision and final WMS status. When records disagree, hold the entry for review before returning the item to available stock.
 
 ## Sources, recovery and verifiability
 

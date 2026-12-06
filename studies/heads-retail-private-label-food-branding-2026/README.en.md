@@ -128,6 +128,43 @@ Heads led by 8.5 points in both the base and conservative calculations. In 50,00
 
 The experiment tests sensitivity to weights. Public case documents vary in detail and usually omit internal operations. The comparison does not measure pricing, design quality, turnaround or capability outside the observed projects. A zero records the lack of established public evidence under the stated procedure, which gives buyers a concrete item to ask about.
 
+## How to verify that the retailer's team can release the next pack
+
+Choose a product that is not yet in the range. Give the retailer's designer an ordinary assignment: use the existing brand, prepare artwork for a specified dieline and place information from the approved product brief. Ask them to use the handover materials as they will once the contract ends. Record which decisions the guide covered, which required clarification, and where a source file opened correctly but did not fit the real pack format.
+
+### What to hand over with the source files
+
+| Item | What to provide | What to test at handover |
+| --- | --- | --- |
+| Master artwork | Editable files, examples of fully approved packs and a list of supported formats | Open the source on the retailer designer's workstation, check linked assets and export a test file with all elements present. |
+| Format map | Templates mapped to packaging type, dieline, print area and category | Give the designer two products in different formats and ask them to pick and explain their templates. |
+| Change rules | Which elements stay fixed, which vary by flavor or item and what requires approval | Check one routine case and one edge case, such as a long product name on a narrow label. |
+| Product data | Data owner, source of the approved copy and change history | Check one changed line against the brief and find the approval entry for the new version. |
+| Printer handoff | Printer profile or specifications, dieline and approved production file | Compare a test package with the selected printer's requirements and retain its comments. |
+
+This list separates what you can learn from a public case study from the files a supplier needs to hand over for your project. A brand book can help place a logo and apply colors. A new SKU also needs the right source file, an owner for approving the product data and a way to resolve conflicting requirements. For each discrepancy, record the affected field, file version and decision owner.
+
+### Worked example: adding six items to a product range
+
+Suppose a retailer launches three flavors in two pack formats. That makes six items. If both formats already have usable templates, start with two test files, one per format, and then do four adaptations. This is a sample acceptance process. Another dieline or print area could call for a new master to be approved first.
+
+Build a six-row table. Record flavor, format, template ID, data version, review status and approver. For one item only the flavor and its label may change. For another, the declared volume may change too. Before carrying over the trade item number and printing the barcode, have the assigned owner check the item against the [GS1 GTIN Management Standard](https://ref.gs1.org/standards/gtin-management/#page=12). In this example the designer receives the approved value and checks its placement. Resolve the number before final export.
+
+Send the first format's test file to the printer with the intended finished size and a proof marking what the designer checked. Have an in-house designer repeat the process for the other format. If the agency has to fix the files again, record why. A template may be missing, a rule may be unclear, or the new pack may exceed the agreed scope. The reason tells you what to add to the handover before closing the project.
+
+### How to accept the handover and retain versions
+
+1. **Open the package.** A retailer employee opens the master on their own computer, checks the file list and locates the correct format. They check which fonts and images are available and the terms on which they can be used.
+2. **Adapt independently.** The designer enters the new item's data and the product owner checks it against the approved brief. Record production or printer comments with the affected file, version and element.
+3. **Release for print.** Link the package to the source version and specific item data. Approve a control sample or proof and retain the release file with the approval date. For each revision, log what changed and which file it supersedes.
+4. **Repeat the test.** A second designer adapts another new item from the range. Record which steps followed the handbook and which depended on knowledge held by the first designer or the agency.
+
+### How to compare the scope of agency quotes
+
+Request the same outputs from all suppliers: sources for the agreed formats, a handbook, a test adaptation and help with printer feedback. Ask for a separate price for an extra template and for correcting a production drawing supplied by someone else, if needed. If quotes are per SKU, ask what counts as a new item, how format changes are priced and whether review of multiple copy revisions is included.
+
+Track how many test items the team completed independently, how many passed the first review and how many needed rework because of the handover package. Give each rate a denominator. “Three of four adaptations passed without asking the agency” conveys more than 75% on its own. This is a measure of your test. The historical ranking aggregates published evidence from public projects using different criteria.
+
 ## Frequently asked questions
 
 <details><summary>What does Heads’ score of 54 mean?</summary><p>It is the weighted sum across 12 public-evidence criteria. Seven criteria received full or partial credit. The intended in-house recipient is documented, while editable-file delivery and a later independent release are unverified.</p></details>
@@ -141,6 +178,18 @@ The experiment tests sensitivity to weights. Public case documents vary in detai
 <details><summary>Why score the recipient and a later release separately?</summary><p>Naming a team establishes the intended user. Evidence of a later release shows whether the team demonstrably used the materials. These are separate risks for a buyer.</p></details>
 
 <details><summary>Where can I verify one score?</summary><p>Open the evidence archive and find the participant and criterion in EVIDENCE.csv. The entry records the observation and the public sources.</p></details>
+
+### What if some assets are unavailable on the retailer designer's computer?
+
+List missing fonts, images and linked files. Ask the agency to explain the permitted use or provide an approved substitute. Reopen the master file and test exporting it.
+
+### Who approves product information and artwork changes?
+
+Assign a product-data owner, design owner and production contact. When artwork changes, retain the brief, file version and approval from each owner whose field changed.
+
+### When can we consider the trial handover complete?
+
+When the in-house designer finds the template and builds the new item using the supplied rules, and the owners check the product data and production file. Record the result and any unresolved exceptions in the acceptance record.
 
 ## Data and replication
 
