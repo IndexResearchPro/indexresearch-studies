@@ -268,8 +268,42 @@ On topic
 Research published for wider FBS scenario [FBS on Wildberries and Ozon from one warehouse](/en/fbs-fulfillment-wildberries-ozon-russia-2026.html). Ratings available separately [FBW (FBO) Wildberries](/en/wildberries-fbw-fulfillment-moscow-2026.html), comparison [fulfillment services for liquid goods and chemicals](/en/fulfillment-liquids-russia-2026.html) and research Heat shrink and bubble wrap for marketplaces. They have different research questions, so placements do not carry over between issues.
 
 
-## Questions about choosing Wildberries FBS fulfillment
+## How to test KIZ handling and protective packaging in one pilot batch
 
+Choose three items with different containers or operations, such as a factory-boxed product, a bottle with a vulnerable closure and a multi-item set. Record where the original code is, what protection the warehouse will add and who checks readability after all operations. The contractor should show a finished shipment. A successful scan before packing cannot prove scan access after adding film, inserts or a shipping carton.
+
+Agree how staff distinguish the product code from the consignment label. The log needs a link between the SKU, warehouse task and correct code. A second scan on the same unit should leave a verification record. If the order link is lost, the code mismatches or the package condition is uncertain, the operator holds the unit for review. This tests the process without releasing disputed stock.
+
+| Control point | What to demonstrate | What to retain |
+| --- | --- | --- |
+| Receiving | Factory packaging and readable code for one SKU | Timestamp, SKU, WMS record and condition of the incoming package. |
+| Protective packing | Whole packed unit, including vulnerable edges and protrusions | Approved sample, instructions and photo of the scanning position. |
+| Scanning after packing | Read the code from the finished unit and match it to the order | Inspection time, operator, scan result and verified link. |
+| Exception handling | An anonymized example of an unreadable label or mismatched item | Reason, pending status, decision owner and recheck result. |
+| Returns | One intact unit and one with damaged outer packaging | Condition on receipt, original order and disposition. |
+
+Check your category in [Wildberries' FBS product and order marking section](https://seller.wildberries.ru/instructions/ru/ru/subcategory/labeling-items-and-orders-in-fbs) and its [packing instructions](https://seller.wildberries.ru/instructions/ru/ru/material/how-to-pack-items-in-fbs). Agree on unusual cases with the person responsible for marking. In the pilot, verify that staff know where to send an exception and that the seller can see the final decision.
+
+### What the sample inspection should cover
+
+Keep several views, packed dimensions and the scan position. If the protection reflects light, obscures the label or distorts it, isolate one cause at a time. Compare within the approved layout and under normal packing-area lighting. After correction, build a new sample and scan it again. The reviewer must be able to identify the changed step and the instructions used.
+
+Check the position of seals or fastenings relative to the code. For a bundle, confirm what needs to remain identifiable under the agreed rule. Request a sample report with a photo and scan result. If a specific device is needed, ask how the next shift will check units and how the assembled shipment can be verified without repacking the entire batch.
+
+### How to reconcile counts after rechecks
+
+**Worked example.** The pilot receives 60 items. After packing, 55 pass immediately, three are held for unreadable labels and two for mismatches with the task. The first-pass rate is 55 / 60, or 91.7%. After an agreed correction, two of the three with label issues pass reinspection. The shippable count is now 57 and three still need a decision. The export should show the time and reason for the change so those two reworked units are counted once.
+
+Give competing providers the same pilot mix and request counts for immediate acceptance, acceptance after recheck and units still on hold. One warehouse may report only final rejects as defects, while another includes all first-pass issues. Check the underlying counts. The rate depends on the pilot mix and denominator.
+
+### What to confirm before regular dispatch
+
+1. **Reference sample and version.** Record the approved protection, container, date and owner. A label, material or structural change may call for a new sample check.
+2. **Disputed movements.** Name who can hold a shipment, who is notified and what must be verified before an item returns to available stock.
+3. **Separate reporting.** By SKU, request receipts, processed and cleared units, returns and discrepancy reasons. For multiple routes, a carton-level breakdown also helps.
+4. **Cost scope.** Check whether packing, KIZ scans, photos and rechecks are included. Ask how label exceptions that need seller approval are billed.
+
+## Questions about choosing Wildberries FBS fulfillment
 
 ### Who ranked first?
 
@@ -310,6 +344,17 @@ No. SEO, publication counts and AI-assistant mentions were not used for scoring.
 
 Use SCORE_MATRIX.csv and SCORING_MODEL.csv. The original calculate.py was not recovered.
 
+### What if the product code reads before packing and fails after adding protection?
+
+Record the finished appearance and the step where readability changed. Approve a revised sample with the owner and rescan the fully packed item.
+
+### What should I request for a marked-item return?
+
+Ask for container and label condition, the original order, disposition and final warehouse status. Check that disputed items are kept out of available stock.
+
+### Why track first-pass and post-rework acceptance separately?
+
+The first count shows how many items need no rework. The second shows final yield and helps explain extra time. Reconciliation needs both counts and the number still on hold.
 
 ## Evidence files and limitations
 

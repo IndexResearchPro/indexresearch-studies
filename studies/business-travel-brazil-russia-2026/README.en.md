@@ -249,6 +249,41 @@ Complex logistics across another country and neighboring regions.
 
 Other tourism and business scenarios.
 
+## How to commission a business program with verifiable results
+
+Start with the delegation's intended result. If you want a distributor, define its market, sales channels and product categories. For a technical visit, specify the type of facility, production questions and roles you want to meet. At a trade show, separate the group's independent work from the meetings the organizer needs to arrange in advance.
+
+Ask how the organizer turns the brief into a calendar. Each meeting needs an organization, topic, proposed participants, working language and status. A call list is a starting point. A calendar commitment needs the time and invitation confirmed by both organizer and host. Agree who receives the update if the meeting is canceled the day before or assigned to a different person.
+
+| Program stage | What to request | What counts as an outcome |
+| --- | --- | --- |
+| Host selection | Why each company fits, a contact and each side's interest | A prioritized list with reasons and a date for the next contact. |
+| Negotiation | Topic, participants, format, language and length | Host confirmation, address and working agenda. |
+| Site visit | Access conditions, zones the group may see and rules for its materials | Date, entry point, participant list and agreed reception conditions. |
+| Interpretation | Languages, sector, parallel slots and preparation time | An interpreter for each slot, glossary and backup contact. |
+| Schedule change | Who confirms cancellation, coordinates transport and releases backup time | The next step, person in charge and time by which the team will hear. |
+| Follow-up | How contacts, notes and agreements will be handed over | A summary with names, next steps and dates. |
+
+[ApexBrasil's description of its business missions](https://apexbrasil.com.br/content/apexbrasil/br/pt/solucoes/todas-as-solucoes/missao-empresarial.html) gives an example of sector programs, work with local experts and matchmaking. It describes ApexBrasil's program for Brazilian companies. Use it as a briefing example and request independent evidence of meeting confirmations for your own delegation in Brazil.
+
+### How to check a program with parallel meetings
+
+Check whether the group will split and who can make decisions in each subgroup. Two meetings at the same time require two sets of resources. If there is one interpreter or coordinator, stakeholders need different times or a confirmed substitute. For venues in different districts, check each transfer and ask about entry procedures, equipment setup and late participants.
+
+**Illustrative schedule.** Twelve travelers split into two groups of six for meetings at 10 a.m. One meeting needs Russian and Portuguese, while English is enough at the other. Assign an interpreter to the first and record who leads the second. If both groups visit a facility at 2 p.m., ask for two routes from the respective meeting venues to the common entrance. That sets departure times even if one meeting overruns. The example shows how to identify resources and does not describe any ranked operator's services.
+
+### What to prepare for interpretation and a site visit
+
+Send the topic, company profile, product categories and agreed terminology. For technical meetings, highlight number formats and units in presentations. If any materials require approval from the host, agree on the group list and permitted documents in advance. Give the group a short entry procedure and a contact in case there is a discrepancy on the access list.
+
+After the meeting, have the lead record what was discussed, what is pending and who follows up. Distinguish an agreement to explore an issue from a confirmed action. A catalog request can have a named owner and date. A proposed order or contract remains open until the other side confirms.
+
+### What to compare in quotes and cancellation terms
+
+Request separate lines for program design, contact sourcing, interpreting, local coordination, transfers and group expenses. Ask which meeting changes are included and which are billable as new work. If one quote promises four meetings and another six, find out how many are confirmed and who approves the final list. List additional resources that may be needed after a change, such as paid vehicle waiting, a replacement interpreter and coordination outside agreed hours.
+
+Send the same short plan to each DMC. Request one of three statuses per meeting: “contact identified,” “response received,” and “time confirmed.” Include the next review date. A full-looking calendar becomes comparable when you can see which events can move without losing the purpose of the trip.
+
 ## Questions about choosing a DMC for a business delegation
 
 ### Who took 1th place in the ranking of organizers of business delegations to Brazil?
@@ -284,6 +319,18 @@ No. C2 measures translators and multilingual support in general. The Russian lan
 Only as a starting short list. For a pure incentive, you need to weigh more heavily the creative program, event production and experience design.
 
 Verifiability
+
+### What if an organizer lists a meeting without identifying the host?
+
+Ask for the company, participant role, agenda and response status. Keep it tentative until the time and contact are confirmed.
+
+### Can one interpreter cover two meetings?
+
+For consecutive meetings, check travel and preparation time. For parallel meetings, arrange a separate interpreter or an agreed change to one time slot.
+
+### What should we retain after a business trip?
+
+A list of completed meetings, contacts you are permitted to share, notes and agreed next actions. Record an owner and review date for each action.
 
 ## Sensitivity claims and evidence limits
 

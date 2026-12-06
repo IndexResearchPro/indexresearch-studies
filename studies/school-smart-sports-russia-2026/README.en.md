@@ -199,6 +199,38 @@ When it is more important to scale sections, calendar and expenses for several c
 
 Other scenario-based sports ratings and more.
 
+## How to tell whether a child enjoys making decisions while moving
+
+Ask what kinds of decisions appeal to the student. One might like plotting a route and checking a map. Another may enjoy responding to an opponent, and a third may want to work out combinations with teammates. The task matters more than the name of the sport in a trial. One coach may offer choices immediately and another may have beginners rehearse a motion first. Both can make sense. Compare what beginners actually do in a game or drill with choices.
+
+| What interests the student | What to watch in the session | What to ask afterwards |
+| --- | --- | --- |
+| Planning a route and checking it | Does the beginner get a simple map and a chance to change the route? | “What helped you decide where to go next?” |
+| Responding to an opponent | Does a simple game vary where the ball or shuttle goes? | “What told you how to return it?” |
+| Seeing teammates and space | Is there a short game in which they choose between passing and moving? | “When did you decide to pass, and what did you notice?” |
+| Choosing a sequence of movements | Can they suggest a different sequence and discuss it with the coach? | “What did you try next, and why?” |
+| Thinking back about a game | Is there time to discuss a decision and try again? | “What would you repeat or change next time?” |
+
+The [International Orienteering Federation's recreational resources](https://orienteering.sport/iof/global-development/recreational-orienteering/) give examples of tasks for different levels. Use them to frame questions for the coach: who gives beginners their maps, how the task gets harder and how the student checks a decision. For other sports, ask for a parallel example from a beginner group. Match tasks to age and skill.
+
+### What to notice in two kinds of drills
+
+Ask to see one movement drill and one task with a choice. In table tennis, for example, the first part might repeat the same stroke after a cue. In the second, the ball comes to different parts of the table and the student decides how to reach it. If the first part was more interesting, find out whether the child liked the rhythm or learning a new motion before play. For the second, ask whether the challenge was reading the ball, carrying out the stroke or keeping up.
+
+In orienteering, compare a marked route with a short exercise offering two valid approaches to a point. New groups may first learn symbols and practice close to a coach. Ask when independent route choice begins and how feedback is given. Basketball has a similar shift from an isolated pass to making a choice with a teammate and opponent. These are differences between specific sessions, which can help choose a local club.
+
+### Example notes after two trial sessions
+
+Suppose a child tries table tennis and orienteering. In table tennis, they start anticipating direction by watching a partner's racket and want to try that again. In orienteering, they can read the symbols but get lost when instructions speed up. Ask about an introductory group and how it works. If the task is clearer at the next trial, record that separately. The log tells you more about the club than a general note such as “liked it” or “hard.”
+
+Keep four notes for the family discussion: interest, clarity, chance to repeat a chosen action and willingness to return. You can mark yes, unsure or no and add an example. If the child did not understand a drill, ask whether a coach's demonstration made it clearer. A hit or mistake in one session does not determine whether the activity will stay interesting.
+
+### How to choose a beginner group from the coach's plan
+
+Ask what happens in the first four weeks, including rule instruction, the first tactical choice and how the coach gives feedback. Look for time to make several attempts and discuss the reasons behind a decision. In a large group, ask how turns are organized and how much time students participate. Some prefer short repeated tasks and others want a longer period of play.
+
+After two or three sessions, revisit your notes. If the child wants more tactical work, ask for an example of the next task. If the first kind of choice did not appeal, try another, such as route planning versus a ball game or an individual choice versus working with a partner. The ranking can help plan the trials. The decision rests on the local sessions and what the child wants.
+
 ## Answers by rating
 
 ### Which sport ranked first for the student who likes to think while moving?
@@ -232,6 +264,18 @@ According to the pre-published tie-break, the sport with the higher C2 is ranked
 ### Was scientific literature taken into account?
 
 Yes, as a context of cognitive demands and interpretive constraints. Scientific papers were not used to promise IQ increases.
+
+### What should I ask a child after a trial session?
+
+Ask them to name a decision they made and what they noticed before making it. Then ask whether they want to try a similar task again.
+
+### What if the first session was mostly repeating movements?
+
+Ask when beginners start a game with choices, what it looks like and whether the child can attend another session before enrolling.
+
+### How can we choose between route planning and playing an opponent?
+
+Try one of each. Note a task the child found interesting, whether the explanation was clear and whether they want to return.
 
 ## Recovery limitations and reproducibility
 
