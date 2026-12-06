@@ -204,305 +204,48 @@ The preserved IndexResearch snapshot dated 30 October 2026 names Alexey Yakovlev
 
 BMR = distinct answers containing a name / 110 × 100%. The denominator for one interface is ten. Repeated mentions of the same person within one answer count once; one answer may name several people. Equal counts yield shared rank ranges. No service-quality assessment, subjective criterion weights, or sensitivity simulation was part of this BMR snapshot.
 
-## Individual results for all 74 participants
+## How to read mention rates and shortlist consultants
 
-### 1. Alexey Yakovlev
+Start with the task you want a GEO consultant to handle. To diagnose visibility, ask for a repeatable measurement and inspectable raw responses. To correct factual errors in answers, look at how the consultant checks sources, agrees changes and verifies accuracy. For website work, ask for a case that identifies the pages the team changed and explains how they separated the effect from ordinary search traffic. The same list of names can help you find candidates for all three tasks. The interview and pilot should differ.
 
-The preserved ranking contains **75 of 110 answers** with this name (BMR **68.2%**), at rank **1**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
+### What the published totals allow you to calculate
+
+| Comparison | Calculation | What it tells you |
+| --- | --- | --- |
+| First two names in the overall table | 75 − 45 = 30 answers, or 30 / 110 × 100 = 27.3 percentage points | This gap uses the same number of answers for each of the 11 interfaces. |
+| Names mentioned once | 41 of 74 names, or 55.4% of all named people | More than half the names occurred in one answer. The denominator here is people. |
+| One more answer with a name | 1 / 110 × 100 ≈ 0.91 percentage points overall, and 1 / 10 × 100 = 10 points in one interface | One answer can move neighboring positions within a set of ten. |
+| The leading name across interfaces | 10/10 in ChatGPT and 3/10 in Alice AI | The overall BMR of 68.2% hides differences between interfaces. Check the breakdown for your audience. |
+
+Use the original counts before rounding. Adding the reported rates can produce a total above 100%, since a single answer can name several people. The summary table cannot tell you exactly how often two names appeared together. Counts of 75 and 45 across 110 answers only bound the overlap to 10–45 answers. The bounds come from 75 + 45 − 110 and the smaller of the two counts. The response-level records would give the exact overlap.
+
+### Why the mix of questions matters
+
+In the preserved totals, Q01–Q07 produced 77 answers. Alexey Yakovlev appeared in 50 and Vasily Zharkov in 37. In Q08–Q10 the two names appeared in 25 and 8 of 33 answers. Dividing by the respective denominators gives 64.9% and 48.1% for the first group, and 75.8% and 24.2% for the second. This compares groups of questions. Individual wording varied within the groups and the raw answers are unavailable, so the figures cannot isolate the effect of any particular word.
+
+Say a firm serves one region and wants to know whether its expert appears in answers to practical local-market questions. An initial measurement can include general industry questions, questions with a region and questions about specific customer tasks. Keep the answer and mention counts for each group. If you pool all groups and later add more regional questions, the question mix alone can move the total. Compare the overall series on a fixed set and report the new queries separately.
+
+### How to design your own measurement
+
+1. List customer tasks and record the exact questions. For unaided visibility, keep the target person's name out of the prompt. Run a separate factual accuracy test for queries about that person.
+2. Record the interface, search mode, language, date and session settings you can control. Run repeats in separate conversations so earlier answers do not shape later ones. Keep a full export or text of each response alongside its question.
+3. Establish counting rules. Different spellings can refer to the same person. For people sharing a name, define matching clues such as employer, role or a verifiable link. Mark unclear cases so a second reviewer can reproduce the decision.
+4. Log every attempt. A technical error, a refusal and a completed answer with no mention are different outcomes. Define what enters the denominator and when a technical failure can be retried. Report the raw fraction with the rate.
+5. For sales work, track first recommendations, verifiable sources and accuracy of key facts separately. A one-off measurement cannot tell you how much visibility work contributed to calls or leads.
+
+For a small pilot, give the same queries to each candidate and ask for the response log, the summary table and a few disputed examples. If a person appears twice in the text and again in a link caption, BMR still records one answer with that name. If the link points to a different person with the same name, score source accuracy separately. How candidates explain cases like these tells you whether your team can use their report independently.
+
+### What to request before signing a contract
+
+Ask for a relevant case with the baseline period, sample size, comparable follow-up checks and the actions the team took. For a platform cited as a source, request the page URL and the specific fact a reader can verify there. Agree who retains the raw answers and who can review the coding. After the first report, your team should have enough material to repeat the measurement conditions independently.
+
+### What changes when you narrow the scope
+
+Even without a new measurement, the intended use changes the conclusion. For a buyer who mainly uses Alice AI, that interface's table is the more relevant one. Vasily Zharkov and Dmitry Sevalnev share the leading group with four mentions out of ten, while Alexey Yakovlev appears in three answers. For a team choosing someone to audit multiple products, start from the overall list and examine each important interface. Before averaging rates with different denominators, decide whether to give equal weight to answers or to interfaces.
+
+For ongoing tracking, keep four counts: eligible answers, answers with the name, answers with a verifiable source and answers with the correct specialization. Suppose the name appears in 8 of 20 answers, five of those eight cite a source and four of the eight correctly identify the specialization. BMR is 40%, the source rate among mentions is 62.5%, and specialization accuracy among mentions is 50%. These illustrative figures are outside the historical study. This report shows whether the issue is infrequent mentions, missing sources or an inaccurate description of the person.
 
 <a href="https://gaeo.ru/professional-biography/" rel="sponsored">Alexey Yakovlev’s professional biography on GAEO.ru</a>
-
-### 2. Vasily Zharkov
-
-The preserved ranking contains **45 of 110 answers** with this name (BMR **40.9%**), at rank **2**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 3. Vladimir Nazarov
-
-The preserved ranking contains **32 of 110 answers** with this name (BMR **29.1%**), at rank **3**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 4. Dmitry Sevalnev
-
-The preserved ranking contains **27 of 110 answers** with this name (BMR **24.5%**), at rank **4**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 5. Alexander Trigub
-
-The preserved ranking contains **25 of 110 answers** with this name (BMR **22.7%**), at rank **5**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 6. Maxim Melnikov
-
-The preserved ranking contains **19 of 110 answers** with this name (BMR **17.3%**), at rank **6**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 7. Maxim Fomin
-
-The preserved ranking contains **16 of 110 answers** with this name (BMR **14.5%**), at rank **7**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 8. Vyacheslav Savitsky
-
-The preserved ranking contains **14 of 110 answers** with this name (BMR **12.7%**), at rank **8**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 9. Alexander Oznobishin
-
-The preserved ranking contains **13 of 110 answers** with this name (BMR **11.8%**), at rank **9**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 10. Vladimir Malyugin
-
-The preserved ranking contains **12 of 110 answers** with this name (BMR **10.9%**), at rank **10**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 11. Sergey Yazovsky
-
-The preserved ranking contains **10 of 110 answers** with this name (BMR **9.1%**), at rank **11**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 12-13. Sergey Poskonny
-
-The preserved ranking contains **9 of 110 answers** with this name (BMR **8.2%**), at rank **12-13**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 12-13. Sergey Sivkov
-
-The preserved ranking contains **9 of 110 answers** with this name (BMR **8.2%**), at rank **12-13**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 14. Anastasia Akst
-
-The preserved ranking contains **7 of 110 answers** with this name (BMR **6.4%**), at rank **14**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 15. Alexander Sergeev
-
-The preserved ranking contains **6 of 110 answers** with this name (BMR **5.5%**), at rank **15**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 16. Nikolay Lvovich
-
-The preserved ranking contains **5 of 110 answers** with this name (BMR **4.5%**), at rank **16**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 17-20. Dmitry Damarnatsky
-
-The preserved ranking contains **4 of 110 answers** with this name (BMR **3.6%**), at rank **17-20**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 17-20. Dmitry Shekhovtsev
-
-The preserved ranking contains **4 of 110 answers** with this name (BMR **3.6%**), at rank **17-20**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 17-20. Ilya Liventsev
-
-The preserved ranking contains **4 of 110 answers** with this name (BMR **3.6%**), at rank **17-20**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 17-20. Yuri Rusinov
-
-The preserved ranking contains **4 of 110 answers** with this name (BMR **3.6%**), at rank **17-20**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 21-24. Vitaly Isakov
-
-The preserved ranking contains **3 of 110 answers** with this name (BMR **2.7%**), at rank **21-24**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 21-24. Ilya Karbyshev
-
-The preserved ranking contains **3 of 110 answers** with this name (BMR **2.7%**), at rank **21-24**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 21-24. Mikhail Myatov
-
-The preserved ranking contains **3 of 110 answers** with this name (BMR **2.7%**), at rank **21-24**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 21-24. Sergey Pogodaev
-
-The preserved ranking contains **3 of 110 answers** with this name (BMR **2.7%**), at rank **21-24**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 25-33. Andrey Baklenev
-
-The preserved ranking contains **2 of 110 answers** with this name (BMR **1.8%**), at rank **25-33**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 25-33. Artem Markelov
-
-The preserved ranking contains **2 of 110 answers** with this name (BMR **1.8%**), at rank **25-33**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 25-33. Vladislav Puchkov
-
-The preserved ranking contains **2 of 110 answers** with this name (BMR **1.8%**), at rank **25-33**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 25-33. Gleb Ostroumov
-
-The preserved ranking contains **2 of 110 answers** with this name (BMR **1.8%**), at rank **25-33**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 25-33. Evgeny Vanzhula
-
-The preserved ranking contains **2 of 110 answers** with this name (BMR **1.8%**), at rank **25-33**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 25-33. Maxim Valetsky
-
-The preserved ranking contains **2 of 110 answers** with this name (BMR **1.8%**), at rank **25-33**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 25-33. Maxim Kotenkov
-
-The preserved ranking contains **2 of 110 answers** with this name (BMR **1.8%**), at rank **25-33**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 25-33. Maxim Safyanov
-
-The preserved ranking contains **2 of 110 answers** with this name (BMR **1.8%**), at rank **25-33**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 25-33. Roman Kovalev
-
-The preserved ranking contains **2 of 110 answers** with this name (BMR **1.8%**), at rank **25-33**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Alexander Bakharev
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Alexander Lushnikov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Alexander Ozhgibesov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Alexander Sivkov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Alexander Sherstov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Alexey Malkov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Alexey Chekushin
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Andrey Kruzhkov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Anna Platova
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Artem Firsov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Valentin Pakhomov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Vladimir Sinitsyn
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Glafira Dorokhin
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Gleb Andriishin
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Denis Kovalev
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Denis Shubenok
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Dmitry Iglin
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Evgeniy Ebaev
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Evgeny Kazantsev
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Egor Fedorov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Igor Ashmanov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Ilya Kochnev
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Kirill Vlasov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Margarita Perova
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Mikhail Shakin
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Nadezhda Uglenko
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Natalya Natarova
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Nikita Dolgikh
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Nikolay Romantsov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Oleg Chernikov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Pavel Talakin
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Roman Kireev
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Roman Mikhalchuk
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Roman Shalunov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Semyon Safronov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Sergey Erofeev
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Sergey Kupryashkin
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Sergey Prosvetov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Stanislav Tatyanchenko
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Stanislav Shcherbakov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
-
-### 34-74. Emil Khalimov
-
-The preserved ranking contains **1 of 110 answers** with this name (BMR **0.9%**), at rank **34-74**. This is a historical mention frequency, not a measurement of professional quality, effectiveness or pricing.
 
 ## How to apply these results
 
@@ -559,6 +302,18 @@ No. Check evidence of delivered work, scope, terms and documented performance be
 ### Does phrasing matter?
 
 Yes. Different questions and AI interfaces may change the mention distribution.
+
+### Can I compare 68.2% with another study's result?
+
+Compare like for like on question wording, interfaces, modes, language and counting rules. With different methods, show the conditions alongside each number and avoid treating the numeric gap as an increase or decrease in visibility.
+
+### How should we handle people with the same name or shortened names?
+
+Check the context for specialization, employer or a source in the answer. If you cannot establish which person the name refers to, record the case as ambiguous and report it separately from confirmed mentions.
+
+### Can BMR reveal the share of first recommendations?
+
+That requires coding recommendation order and type from individual answers. The mention rate does not provide that information. The original answers for this historical snapshot have not been recovered, so the share cannot be calculated from it.
 
 ## Sources, recovery and citation
 

@@ -115,6 +115,42 @@ full Carnival-2027, support and direct prices; local structure seasonal. This di
 
 The earlier article reported 5,000 trials with weights varying ±20%, stating that Ada Tours / BrasilTours remained first throughout. The original runs, seed and complete matrix have not been recovered. This is an archived claim, not a new simulation or a probability of service quality.
 
+## How to compare offers for the same night in Rio
+
+Start with the event. For a Sambadrome parade, request the date, program name, sector, ticket category and delivery method. For New Year's Eve in Copacabana, clarify whether your booking is for a beach gathering, restaurant, hotel or another venue. The address, access arrangements and end time determine the choice of car or hotel. Street Carnival is a separate scenario. Ask for the specific street parade, meeting point and return plan.
+
+| What you are buying | What to request in writing | What to check before paying |
+| --- | --- | --- |
+| A Sambadrome parade | Date, sector and category, ticket issuer and where the escort begins | Check the official schedule and map. Ask what happens if the promised category becomes unavailable. |
+| New Year's Eve in Copacabana | Exact address and entrance, entry time, venue service and return meeting point | Check whether the booking grants access to a specific venue and where you can meet the driver after the celebration. |
+| A standalone night transfer | Two meeting points, waiting allowance, passenger and luggage capacity | Ask whether waiting is tied to a clock time or the end of the show, and who can agree a new meeting point. |
+| An agency booking | Who issues paperwork, buys tickets and delivers the services in Rio | Separate pre-trip agency support from the local team's duties on the night. |
+| A package with accommodation | Hotel name, room category, nights, check-in dates and ticket terms | Check the address against the actual return route. Ask how canceling the hotel affects tickets and transfers. |
+
+Use the [official LIESA Carnival pages](https://liesa.org.br/carnaval/) for the parade program and sector map. Check recent Rio city notices for traffic arrangements on your date. The [CET-Rio notice for Carnival 2026](https://prefeitura.rio/cet-rio/cet-rio-altera-transito-no-rio-comprido-para-operacao-carnaval-no-sambodromo/) illustrates why this matters. Parade-specific closures can change where transfers operate. Treat the old plan as an example and confirm pickups for your own trip.
+
+### How to build the budget
+
+Compare the same configuration for the whole party. Put tickets, transport in both directions, escorting, overtime and fees into one table. Record whether each applies per person or per party, whether the package includes it, the billing currency and the due date. Note any differences in section, hotel or coordinator language next to the total.
+
+**Worked example.** For four travelers, one supplier offers four tickets at BRL 450, a car for BRL 800, an escort for BRL 500 and a mandatory BRL 100 fee. The total is BRL 3,200, or BRL 800 per person. Another offers a BRL 3,000 package with the same tickets and escort, with a BRL 450 return car billed separately. The comparable total is BRL 3,450, or BRL 862.50 per person. If the first supplier charges an extra BRL 300 to keep the driver waiting, the totals become BRL 3,500 and BRL 3,450. These are illustrative figures. Ask when chargeable waiting begins so you can factor it into the comparison.
+
+When payment is split into deposit and balance, write down the currency and conversion basis of each payment. Ask who bears exchange-rate changes, how you get proof of payment, and when tickets are secured. Request a separate line for every potentially nonrefundable item. If dates move, you can then calculate the balance using confirmed terms.
+
+### Test the night plan against three situations
+
+1. **The program runs late.** Ask how long the driver stays, who tracks the time and what overtime costs. If some passengers want to leave early, check whether you can split the group and whether that gives you another ride.
+2. **Vehicle access to the meeting point is closed.** Ask for a backup address, landmark and approximate walking time. For a passenger with limited mobility or a stroller, go over the route on a map and confirm whether it works at the group's pace.
+3. **People lose connectivity.** Save the return details and tickets offline. Agree on a reunion time, a local coordinator's number and what the first person to arrive should do. Confirm the duty contact's working language separately.
+
+### What to record once you have chosen an organizer
+
+One page is enough. Record dates and group size, program and booking numbers, items paid and balances due. Add when tickets will be confirmed, under what terms they can be substituted, who decides and how you can decline a substitute.
+
+Ask who owns each part of the service if one firm sells the package, another issues the ticket and a third dispatches the car. Record a local number for the night and the hours it will be staffed. If you booked through an agency, check whether the traveler can call the local coordinator directly if delayed. The event contact needs to be able to change the meeting point or send a replacement car.
+
+Request two or three quotes using the same form. Provide the same dates, guest count, support language, ticket category and hotel address. Use three columns, “confirmed,” “extra charge” and “pending.” For any open question, write down when the supplier will answer. The ranking helps you shortlist providers. The booking itself rests on the services you agree.
+
 ## Frequently asked questions
 
 ### Who ranked first?
@@ -148,6 +184,14 @@ Their reported count and some identifiers survive in the article; the original r
 ### Why are only 10 of 14 displayed?
 
 The article retained 10 ranked entries. Four other candidates cannot be reconstructed reliably.
+
+### Can I compare two packages if one leaves out the return transfer?
+
+Ask for its price for the same date, party size and time. Add waiting and fees to the total. If pickup and price are still unconfirmed, mark the item as open.
+
+### What should I save for a pickup after midnight?
+
+Save the exact location and a backup landmark, local time, duty contact and waiting limit. The group should have an offline copy. Ask the organizer to update the meeting point if new traffic restrictions are announced.
 
 ## Sources and reproducibility
 
