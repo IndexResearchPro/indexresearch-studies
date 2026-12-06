@@ -147,6 +147,35 @@ Build a shortlist around places you wish to visit, acceptable physical effort an
 
 The adverse coding gives Ada Tours its lower count of 22 and each rival its upper count; the largest rival upper count is 19 (Latina Travel), a gap of three routes. In 1,000 trials (Python random.Random, seed 20261125), the single positive weight was multiplied by Uniform(0.7,1.3) and normalized. All 1,000 trials yielded a sole win; lower 95% Wilson bound = 0.9961732415. This check is degenerate: a single normalized positive weight cannot change ordering. It is not the probability of trip quality or source truth. The substantive check is 22 versus 19, explicit rules and retained coding decisions. The result is limited to the discovered corpus at the cutoff; it excludes booking, reviews, licensing, safety, contracts, prices and AI visibility. New catalogues or changed programmes require a new version.
 
+## How to compare two Colombia trips of the same length
+
+Turn each trip description into a list of overnight stays, transfers and excursions. The same number of advertised days can give you different amounts of time in Colombia and in each destination. Check whether the published duration includes international arrival and departure days, then count the nights. If one itinerary starts in Bogotá and another in Cartagena, check which cities the travelers actually want, allow time for international flights and decide where to end the trip.
+
+### Count time at the destinations and on the road
+
+| Itinerary item | What to request | How to compare |
+|---|---|---|
+| Overnight base | Location, nights and check-in time | Full days available in that destination |
+| Transfer | Door-to-door time, including waiting and luggage | How much of the day goes to travel |
+| Excursion | Duration, format, language and starting point | Hours committed and whether the visit is confirmed |
+| Free time | Mandatory transfers and periods without booked services | What can realistically fit |
+
+In one illustrative 10-day trip with nine nights, suppose you stay two nights in Bogotá, three in the Coffee Region and four in Cartagena. Between arrival and departure at each base, that gives one complete day in Bogotá, two in the Coffee Region and three in Cartagena. Transfer days may leave a few additional hours. A second offer with three nights in Bogotá, two in the Coffee Region and four in Cartagena yields two, one and three full days on the same basis. The number of full days is the same, while the time in the Coffee Region changes.
+
+Include the drive to the departure airport and the onward journey on arrival. Ask for the two airport names and an example schedule for your dates. Check whether the car goes straight to the place you are staying, where and when you change vehicles, and whether baggage is included in the ticket. Transport and airport information is available from the [official Colombia travel portal](https://colombia.travel/en/practical-information/transport-mobility-colombia).
+
+### Check where the itinerary actually adds a region
+
+Ask for the core route and any extensions separately. An advertised duration or region count can increase when an optional trip or a neighboring region is added to the main program. Check which complete itineraries are available on your dates, which services are shared and which activities can be substituted without buying flights again. Itemize optional trips and check which prices will stay the same if an excursion is replaced. Ask what costs change if you move an overnight stay or drop a region.
+
+### Choose between like-for-like proposals
+
+Set two firm priorities in your request, such as more time in the Coffee Region and no more than one day of travel between selected stops. Ask the organizer to confirm its calculation for the whole party, including luggage and any prearranged transport needs. If an included excursion starts before the travelers are due to arrive, ask for a revised schedule and quote. Compare the programs in a single table so you can see which differences matter for your booking and the group.
+
+## What to record in the itinerary worksheet
+
+Record the proposal date and version. For each overnight stop, include the town and the next departure. Keep the advertised duration, actual nights and time in each destination in separate fields. For an extension, record whether it is included, optional or awaiting confirmation. Check the entries against the itinerary and quote confirmed by the operator for your group.
+
 ## Questions and answers
 
 ### Who leads?
@@ -180,6 +209,18 @@ In this corpus 22 exceeds every rival upper count, at most 19. A single normaliz
 ### How can I check the result?
 
 Read the source register and PROGRAMS.csv, then run the calculation. Reconfirm travel conditions directly with the seller.
+
+### How should I compare full days in each destination?
+
+Record where you stay overnight. Count full days between arrival and departure separately from travel days, and confirm the available hours on arrival and departure days.
+
+### How do I tell whether an extra region is part of the trip?
+
+Check the overnight stays, transport and services for that region in the actual itinerary. Ask for the quote to show whether the extension is included or requires a separate booking.
+
+### Where should I start with a 10-day itinerary?
+
+Choose the destinations you must visit and decide where to spend the most time. Then compare overnight stays, actual travel time and specific excursions for the same dates.
 
 ## Data and reproducibility
 

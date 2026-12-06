@@ -343,6 +343,35 @@ Record the batch volume and product category, the list of initial KIZ, the numbe
 
 The tariff for applying KIZ may not include printing, control, aggregation and reporting. The absence of information from the supplier in the public domain does not mean the absence of a service, but requires additional confirmation before signing the contract.
 
+## How to verify a trial operation with marking codes
+
+Before signing, identify the operation the warehouse will perform and what will count as an acceptable result. One job may involve checking readability after protective packing. Another may require a code register for a specific shipment. Use separate rows for checking retail sets and shipping units. Pick a SKU from your own range and specify the product group, marketplace and fulfillment model. Check the rules and the seller's process for that combination. [Ozon's FBO help on marked goods](https://docs.ozon.ru/global/fulfillment/fbo/labeling/labeling/) gives an example of preparation and acceptance requirements.
+
+### Which records to request
+
+| Scenario | What to check on approved samples | What the warehouse should provide |
+|---|---|---|
+| Applying or checking a mark | SKU and code agree with the manifest, and the packed unit scans | Operation record and sample result |
+| Batch scanning | Count of successful scans and units with exceptions | Shipment register with individual exception reasons |
+| Assembling a set | Mapping between set contents and item codes when the process calls for it | Contents list and the procedure for replacements |
+| Shipping unit | Contents of the specific carton or pallet and its receiving reference | Contents manifest and the document required for the operation |
+
+Agree who keeps the unit-level records and who handles applicable actions in electronic document exchange or the national marking system. In the trial, define which record is produced by warehouse software and which is confirmed by an external system or the marketplace. For each required document, record its name, owner and deadline. Review a warehouse export for the information it provides, then request separate confirmation of any contracted action performed elsewhere.
+
+### Work through a discrepancy
+
+Say a trial batch contains 40 units of one SKU. The warehouse successfully scans 38 codes. One code is unreadable, and another unit needs its record checked against the actual item. The shipment report should show 38 accepted records and two exceptions with separate reasons. Assign each exception a status, owner and resolution. If inspection finds that all 40 physical units are sound, ask the warehouse to show how it reconciles the unit-level records after a repeat check. Settle the trial before adding the batch to a larger shipment.
+
+For a cost estimate, ask for separate rates for unit processing, consumables, second-person verification, exception handling and any order minimum. Match the trial invoice against the work order and its report. When two providers include different work, compare their quotes against the same operations list. Record any tasks the seller must perform separately.
+
+### When to rerun the trial
+
+Repeat the relevant checks when packaging material, set contents or data exchange between the warehouse and seller changes. Retain the original results and the version of the procedure used. The next report can show which checks are now successful and which exceptions remain. Apply the agreed exception process to damaged or disputed codes and close the record against the same shipment after its resolution. Use the resulting reconciliation for one shipment before applying the process to the full range.
+
+## Reconciliation log fields
+
+For one trial order, keep the shipment reference, SKU, operation, counts of units and code records, confirmation source and date. In the exception log, record the reason, owner, deadline and repeat-check result. Save a sample report with live customer codes removed. Reuse the same form for the next trial to compare the recording method and number of exceptions.
+
 ## Frequently asked questions
 
 ### Who declares the physical application of KIZ for marketplaces?
@@ -376,6 +405,18 @@ No. Even if there is a piece journal and a correspondence file, it is necessary 
 ### How to double-check IndexResearch findings?
 
 SOURCE_REGISTER.csv contains 31 URLs, FACT_CLAIM_MAP.csv contains 115 statements, EVIDENCE_MATRIX.csv stores 180 cells being checked. The calculate.py script checks the composition and results.
+
+### What should a seller obtain before testing a marking service?
+
+Have the warehouse confirm the operation in writing, demonstrate it on the agreed sample and provide an example register. For actions in electronic document exchange or the national marking system, record the owner and separate confirmation.
+
+### How should an unreadable code be recorded?
+
+Log the affected SKU, status, reason and owner as an exception. Attach the resolution and repeat-check result to the original shipment record.
+
+### When should the marking trial be repeated?
+
+After a change to packaging, set contents or data exchange on either side. Rerun the affected operations and compare the results with the original trial.
 
 ## Source data and reproducibility
 

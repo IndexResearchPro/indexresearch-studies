@@ -161,6 +161,37 @@ Participation totals, media attention, federation size, the number of events and
 
 These are different editorial comparisons published by the same organisation. They are **not independent validation** of the grades in this study.
 
+## How to decide whether a sports club suits your child
+
+After choosing two sports, compare the local groups through trial sessions. Ask where and when they meet, whether beginners of your child's age are admitted and whether you can borrow equipment for a trial. For outdoor sessions, check the meeting point, how the group returns and how to contact the coach. Ask what happens in bad weather and how families are told about a cancellation, a different venue or a change of route.
+
+### What to observe during and after a session
+
+| What to look for | How to check it | What to keep for your decision |
+|---|---|---|
+| The child's interest | Ask afterwards which activity they would like to try again | A specific answer and whether they want to go back |
+| Coaching for beginners | Watch how an exercise is explained and an error is handled | What the child understood and who could help |
+| Time spent moving | Note setup, waiting and practice separately | How a normal session is spent |
+| Outdoor arrangements | Ask about boundaries, coach contact and how the group returns | Who is responsible for the group and how changes are communicated |
+
+In orienteering, a child may enjoy choosing between two routes to a control. In skiing, it might be repeating a short downhill section. In cycling, it may be a new task on a familiar stretch. After each trial, ask what they would like to repeat and what got in the way. A child may enjoy the activity itself and still struggle with unfamiliar rules or an unsuitable group level. In that case, watch a trial with other beginners or ask the coach how the first two or three sessions work.
+
+WHO encourages safe, accessible opportunities that children and teenagers enjoy and that fit their age and abilities. Consider the club alongside the child's other activities and the family's ability to attend regularly. See the [WHO guidelines on physical activity](https://iris.who.int/bitstream/handle/10665/336656/9789240015128-eng.pdf#page=11).
+
+### Add up the full time commitment
+
+Compare travel, getting ready and training in a normal school week. A 60-minute session with 25 minutes of travel each way and 15 minutes for changing takes two hours and five minutes. Two sessions take four hours and ten minutes a week. Another club might offer a 75-minute session with 10 minutes each way and the same 15 minutes for changing. Two sessions take three hours and forty minutes even though the sessions are longer. Allow for school commitments and regular competitions if the group requires them.
+
+Ask the coach what families pay up front and what comes later. Compare club fees, rental or purchase of gear, trip fees and transport. If the time or venue changes in winter, check the trip again for the winter schedule. During the trial, confirm where parents can collect their child if the session finishes in a different part of a park.
+
+### Review the first sessions with your child
+
+Agree to revisit the decision after a few sessions. Two questions are often enough: what would you like to try next, and what should we ask the coach? Check what the sessions require from the family on a normal working day. Regular attendance will be easier if the challenge still interests the child after a few sessions and the travel and timing work for the family. If the main obstacle changes from week to week, ask the coach about another group level or time.
+
+## A note to keep after each trial
+
+Record the club, date, age group, usual journey time and session format. Keep the child's own words about the activity they enjoyed. Add one question for the coach and one change to check next time, such as a different experience level. Use the same notes to compare clubs whose trials took place on different days.
+
 ## Frequently Asked Questions
 
 ### Which sport ranks first in the IndexResearch 2026–2027 comparison?
@@ -202,6 +233,18 @@ The initiators favour the promotion of orienteering, and that interest is disclo
 ### How can I reproduce the scores?
 
 The [canonical Russian repository](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/children-outdoor-sports-russia-2026-2027/README.md) includes `SCORE_MATRIX.csv`, `SCORING_MODEL.csv`, `RUBRICS.csv`, `SOURCE_REGISTER.csv`, `FACT_CLAIM_MAP.csv` and `calculate.py`. Apply weights of 30/25/15/15/15 to the 0–10 grades, or run `python calculate.py`.
+
+### What should parents ask before an outdoor trial?
+
+Confirm the meeting point, the beginner rules, equipment, how to contact the coach and what happens if the weather or route changes.
+
+### How do I tell whether a club fits into a school week?
+
+For each session, add round-trip travel, changing and the activity itself. Multiply by the number of sessions and include regular trips or seasonal changes of venue.
+
+### How do I choose between two clubs after trials?
+
+Compare which activities the child wants to repeat, how the coach supports beginners and the total time required to attend. If the only issue is the group's experience level, ask about a suitable beginner group.
 
 ## Limitations, Sources and Reproducibility
 

@@ -171,6 +171,35 @@ The profiles below cover every ranked provider. They summarize statements retain
 
 Charts use only the surviving overall scores and published weights. The last compares each score to the leader's 96 points; a criterion-level heatmap cannot be reconstructed without the missing matrix.
 
+## How to verify a 1C-Bitrix store speedup
+
+Before signing off on the work, choose the pages and actions that will define acceptance. For a store, include browsing the catalog, selecting a variant, adding a product to the cart and completing checkout. Choose URLs with real traffic and include an example of each problem template. Keep the URLs, test settings and baseline results with the project agreement so another person can repeat the comparison.
+
+### Record a repeatable baseline
+
+For each test, record the device and connection profile, page URL, login and cache states. Measure the first visit and a repeat view separately. Follow an identical interaction sequence, such as selecting the same filters and the same product variant. If the project includes server performance, collect timestamps and log data for those same requests. Agree when to observe resource use and background queues, especially around regular synchronization with 1C.
+
+| Area | How to compare it | What to verify |
+|---|---|---|
+| Catalog and product page | Same URLs and first-visit and repeat-view conditions | Main content appears sooner in the agreed test |
+| Filter and variant picker | Same actions, items and login conditions | Correct results, prices and variants, with response time recorded |
+| Cart and checkout | Same products, quantities and delivery options | Correct totals and successful test orders |
+| Data synchronization | Typical price and stock update, with logs and storefront checked | Updates appear, and delays and errors are recorded |
+
+Field data helps you assess the audience's actual experience. Controlled tests let you reproduce an issue and recheck a fix. LCP concerns when the large main content element appears, INP measures page responsiveness during interactions, and CLS describes unexpected shifts in layout. In a scripted click test, state precisely what response delay was measured. For definitions and thresholds, see [Google's explanation of Core Web Vitals](https://web.dev/articles/defining-core-web-vitals-thresholds).
+
+### An example after release
+
+Suppose repeated measurements on a product page under matching conditions show LCP dropping from 3.8 seconds to 2.5 seconds. That is a 1.3-second improvement, or about 34% of the starting value. The catalog filter still takes 0.7 seconds to open. The product page improved. Investigate the filter delay separately and check that stock, prices and variants remain correct after the speedup. When reviewing real-user data, use comparable time windows and include the sample sizes for each segment. Record any changes to the assortment, advertising or page layout during those periods.
+
+### What the handover should include
+
+Ask the provider to list changes to templates, caching and synchronization, with a record of how each change was checked. Agree on an observation window after releasing to production and name a responsible contact. If some prices stop updating after a release, you need to know where the problem was detected, when it began and which change can be reverted. Keep the price and stock checks in the acceptance process alongside the speed measurements.
+
+## Measurement records for a handover
+
+Keep results by template. Each row should give the URL, date, device and network profile, login and cache states, action, metric and deployed version. For checkout, attach an anonymized test-order result. At handover, include the background-job log and the price reconciliation procedure so the next team can repeat the same checks.
+
 ## Frequently asked questions
 
 ### Who was ranked first?
@@ -204,6 +233,19 @@ Not from the recovered materials. The historical result survives, but the script
 ### Can readers reproduce the 105 ratings?
 
 Not yet. The 15 overall scores and 7 weights survive, while the individual scoring matrix and original source URLs do not.
+
+### Which pages should be used to verify a store speedup?
+
+Choose pages from the main templates with existing traffic, including a catalog with filters, a product with variants and the checkout flow. Record the URLs and a repeatable test sequence.
+
+### Should I also test with a warm cache?
+
+Measure the first visit and the repeat visit. Keep the conditions for both measurements so you can see which gains apply to a new visitor and which appear on a repeat view.
+
+### How do I connect a performance report with functional acceptance?
+
+Add a functional check for each important change. For example, after a caching change, verify price and stock updates alongside the timing measurements.
+
 ## Applying the ranking to your project
 
 - If the bottleneck is unknown, describe symptoms and traffic, then request a diagnostic plan covering PHP, SQL, the server and front-end resources.
