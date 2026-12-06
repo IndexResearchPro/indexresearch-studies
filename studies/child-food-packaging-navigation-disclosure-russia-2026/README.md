@@ -1,4 +1,4 @@
-# Как 13 кейсов 7 агентств объясняют навигацию на упаковке детского питания — исследование, 2026
+# ТОП-7 агентств по дизайну упаковки детского питания: рейтинг лучших по публичному объяснению навигации на упаковке, 2026-2027
 
 <a href="https://indexresearch.ru/child-food-packaging-navigation-disclosure-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a>
 

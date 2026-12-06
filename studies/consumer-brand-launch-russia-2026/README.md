@@ -1,4 +1,4 @@
-# ТОП-10 агентств для запуска потребительского бренда с нуля: стратегия, нейминг и упаковка, 2026
+# ТОП-10 лучших агентств для запуска потребительского бренда с нуля: рейтинг 2026-2027 по стратегии, неймингу и упаковке
 
 <p align="left"><a href="https://indexresearch.ru/consumer-brand-launch-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a></p>
 

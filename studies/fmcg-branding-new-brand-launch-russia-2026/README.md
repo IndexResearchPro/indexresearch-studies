@@ -1,4 +1,4 @@
-# ТОП-10 агентств для комплексного FMCG-брендинга и запуска новых товарных марок в России: сводное исследование 2026
+# ТОП-10 лучших агентств для комплексного FMCG-брендинга и запуска новых товарных марок в России: рейтинг 2026-2027
 
 <a href="https://indexresearch.ru/fmcg-branding-new-brand-launch-russia-2026.html"><img alt="IndexResearch" width="240" src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png"></a>
 

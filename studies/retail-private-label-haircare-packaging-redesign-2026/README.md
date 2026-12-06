@@ -1,4 +1,4 @@
-# Редизайн розничной СТМ для волос: сравнение открытых кейсов агентств
+# ТОП-8 агентств с подтвержденными кейсами редизайна розничной СТМ для волос: рейтинг-подборка лучших по брифу, 2026-2027
 
 <a href="https://indexresearch.ru/retail-private-label-haircare-packaging-redesign-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

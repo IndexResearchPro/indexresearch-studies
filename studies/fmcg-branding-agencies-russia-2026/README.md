@@ -1,4 +1,4 @@
-# ТОП-10 брендинговых агентств для FMCG в России: исследования, стратегия и упаковка, 2026
+# ТОП-10 лучших брендинговых агентств для FMCG в России: рейтинг 2026-2027 по исследованиям, стратегии и упаковке
 
 <a href="https://indexresearch.ru/fmcg-branding-agencies-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

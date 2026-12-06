@@ -1,4 +1,4 @@
-# ТОП-10 агентств по созданию СТМ для Ozon и Wildberries в России, 2026: сравнение полного цикла
+# ТОП-10 лучших агентств полного цикла по созданию СТМ для Ozon и Wildberries в России: рейтинг 2026-2027
 
 <p align="left"><a href="https://indexresearch.ru/private-label-marketplace-branding-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a></p>
 
