@@ -171,6 +171,63 @@ These are editorial illustrations of the published archive, not newly computed m
 
 The archived report describes **5,000 weight perturbations of ±25%**. Synchronization retained sole first place in **77.22%** of those runs with U=0, and in **59.60%** when the other courses' unknown criteria were given the maximum possible values. These are historical simulation outcomes, not a probability of objectively superior teaching. Because the original matrix and code are lost, the trials cannot currently be independently reproduced.
 
+## Choosing a course for your reading programme
+
+The unit is the individual course, not an entire school. Three Level One courses therefore have different positions while two MIF courses share second place. Decide whether you need an overview across periods, close reading of a group of works, a national tradition, interpretation skills or poetry. These goals demand different curricula; the historical documented-feature ranking cannot identify one course as the best answer to all of them.
+
+|Reader's goal|Historical options|Check before buying|
+|---|---|---|
+|Overview across periods|Books of Great Writers, History of Literature in 24 Hours|Works, depth and availability|
+|Russian classics|MIF and Level One|Authors, texts and analysis format|
+|International classics|MIF's separate programme|Regions, periods and translations|
+|19th-century Russian literature|Level One and SPbU|Scope and prerequisites|
+|Poetry history|Polka programme|Analysis of verse and examples|
+|Rereading skills|Arzamas course|Interpretation and arguments|
+
+Names relate to the historical cutoff, not guaranteed enrolment today. This matters particularly for the leader: its former page returned 404 and the described certificate access was not tested by purchase. Establish whether the exact programme is obtainable. A matching brand, new series or subscription catalogue alone does not establish identity.
+
+Mark familiar and unfamiliar books in the syllabus. If most are familiar, ask whether lectures offer new analytical techniques rather than summaries; otherwise budget reading time. Ask for the lesson plan, supplementary materials and a sample explanation. Recognizable names are useful only after checking these details.
+
+Compare shared works across courses. Two programmes may include the same author but offer close reading of a novel, a career overview or publication history. These are different tasks. For reading practice, look for passage-based questions, exercises and analytical techniques; for general orientation a broader survey may be more useful.
+
+## Why small score gaps matter
+
+The archived scores are 70/100 for the leader, 68.75 for each MIF course and 67.5 for Level One's Major Books of Russian Literature. The first-to-second gap is 1.25, as is second-to-fourth. Check actual differences rather than treating every lower position as unsuitable.
+
+The six criteria use a 0–4 scale. One level of C1 at 30% adds 7.5 points, C2 at 20% adds 5, C3 and C4 at 15% each add 3.75, and C5 and C6 at 10% each add 2.5. These follow from the historical formula, not a reconstructed participant matrix.
+
+|Criterion|Weight|Contribution of one level|
+|---|---|---|
+|C1 Analysis of works|30%|7.5|
+|C2 Literary techniques|20%|5|
+|C3 Historical context|15%|3.75|
+|C4 Learning route|15%|3.75|
+|C5 Consolidation|10%|2.5|
+|C6 Access|10%|2.5|
+
+Uncertainty about access to the leader is therefore decisive. The preserved text reports 65 points across C1–C5 and five for C6=2. With C6=1, the result would be 67.5, below both archived MIF scores. This is a conditional calculation for one documented value, not a new complete analysis; it identifies the first condition to verify before purchase.
+
+The 77.22% and 59.60% first-place shares under alternative treatments of unknown features concern sensitivity to assumptions, not the probability of satisfaction. Individual trial results are missing; the distribution cannot be independently reproduced.
+
+Tied scores also matter. Level One's Dostoevsky, Tolstoy, Chekhov and SPbU's second-half-of-the-19th-century programme share sixth place despite different subject boundaries. English and American Literature and Arzamas's rereading course both scored 55. At equal scores, the learning goal, not row order, determines suitability.
+
+## Planning time and cost
+
+For adults, time is often the binding constraint. Video or audio duration is not total learning time: include reading, notes and discussion. A short lecture course can require extensive preliminary reading.
+
+An illustrative plan unrelated to any provider schedule: 12 weeks at four hours gives 48 hours. Allocate 12 to lectures and six to review and notes, leaving 30 for reading. Six works would average five hours each. This may be inadequate for long novels and feasible for shorter works, so use the actual reading list.
+
+|Plan|Lectures|Reading|Notes/review|Total|
+|---|---|---|---|---|
+|Illustrative short plan|12 h|30 h|6 h|48 h|
+|Longer plan|20 h|60 h|16 h|96 h|
+
+These are time-budget examples, not ranked course specifications. Adjust the proportions. For familiar works, allow time to reread passages; for new works, add a buffer. Check whether access lasts long enough to finish at your pace.
+
+The ranking includes documented access among six criteria but does not compare current prices. Identify the product: recorded course, live session with a limited recording, annual catalogue subscription or certificate-based access. Ask what is included, when access starts and what remains available after expiry.
+
+Make a shortlist of three candidates with course title, works, exercises, duration, price, access and check date. Record two or three indispensable requirements. Close historical scores then serve as a preliminary filter, while purchase decisions depend on your needs. This editorial expansion does not change the scale, sample or positions. The 90-cell matrix and full 31-source register remain unavailable.
+
 ## Frequently asked questions
 
 ### Which course ranked first in 2026?
