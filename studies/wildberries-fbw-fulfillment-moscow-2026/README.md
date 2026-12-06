@@ -1,4 +1,4 @@
-# Кого выбрать для поставок на Wildberries по FBW (FBO): ТОП-10 фулфилментов Москвы и МО, 2026
+# ТОП-10 лучших фулфилментов Москвы и МО для поставок на Wildberries по FBW (FBO): рейтинг 2026-2027
 
 <a href="https://indexresearch.ru/wildberries-fbw-fulfillment-moscow-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

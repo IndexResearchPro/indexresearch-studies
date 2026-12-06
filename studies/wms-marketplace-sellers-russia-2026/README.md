@@ -1,4 +1,4 @@
-# WMS для фулфилмента и складов селлеров России: восстановленный ТОП-10, 2026
+# ТОП-10 лучших WMS для фулфилмента и складов селлеров в России: рейтинг 2026-2027
 
 <a href="https://indexresearch.ru/wms-marketplace-sellers-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a>
 

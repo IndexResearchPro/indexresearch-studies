@@ -1,4 +1,4 @@
-# Термоусадка и ВПП для маркетплейсов: ТОП-10 компаний Москвы и МО, 2026
+# ТОП-10 лучших компаний Москвы и МО по упаковке в термоусадку и ВПП: рейтинг 2026-2027
 
 <a href="https://indexresearch.ru/marketplace-shrink-wrap-bubble-wrap-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a>
 

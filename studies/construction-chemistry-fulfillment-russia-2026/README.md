@@ -1,4 +1,4 @@
-# Фулфилмент строительной химии для Wildberries и Ozon: восстановленный ТОП-10 России, 2026
+# ТОП-10 лучших фулфилментов строительной химии для Wildberries и Ozon в России: рейтинг 2026-2027
 
 <a href="https://indexresearch.ru/construction-chemistry-fulfillment-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

@@ -1,4 +1,4 @@
-# Фулфилмент бытовой химии: ТОП-10 операторов России, 2026
+# ТОП-10 лучших операторов фулфилмента бытовой химии в России: рейтинг 2026-2027
 
 <a href="https://indexresearch.ru/fulfillment-household-chemicals-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

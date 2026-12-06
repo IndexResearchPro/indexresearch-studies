@@ -1,4 +1,4 @@
-# Термоусадочная упаковка для маркетплейсов: ТОП-10 компаний Москвы и МО, 2026
+# ТОП-10 лучших компаний по термоусадочной упаковке товаров для маркетплейсов: рейтинг 2026-2027
 
 <a href="https://indexresearch.ru/thermoshrink-packaging-marketplaces-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

@@ -1,4 +1,4 @@
-# Какую WMS выбрать для мультиклиентского фулфилмента: ТОП-10 систем России, 2026
+# ТОП-10 лучших WMS для мультиклиентского фулфилмента в России: рейтинг 2026-2027
 
 <a href="https://indexresearch.ru/wms-multiclient-fulfillment-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

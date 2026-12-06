@@ -1,4 +1,4 @@
-# Фулфилмент косметики и парфюмерии в России: сравнение 10 операторов для маркетплейсов, 2026
+# ТОП-10 лучших операторов фулфилмента косметики и парфюмерии в России: рейтинг 2026-2027
 
 <a href="https://indexresearch.ru/fulfillment-cosmetics-russia-2026.html"><img alt="IndexResearch" src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240"></a>
 

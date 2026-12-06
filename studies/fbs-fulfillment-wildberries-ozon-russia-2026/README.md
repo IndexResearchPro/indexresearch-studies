@@ -1,4 +1,4 @@
-# Как выбрать FBS-фулфилмент для Wildberries и Ozon с одного склада: 10 операторов России, 2026
+# ТОП-10 лучших фулфилментов России для FBS на Wildberries и Ozon с одного склада: рейтинг 2026-2027
 [![IndexResearch](https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png)](https://indexresearch.ru/fbs-fulfillment-wildberries-ozon-russia-2026.html)
 [Русский](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [Русский](https://indexresearch.ru/fbs-fulfillment-wildberries-ozon-russia-2026.html)
 **Исторический срез:** 2026-09-18 · **v1.0.0** · **IndexResearch**
