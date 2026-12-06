@@ -93,3 +93,10 @@ python3 studies/household-chemicals-packaging-redesign-russia-2026/calculate.py
 - [10 chocolate snacks with no added sugar: what’s in servings from 25 to 100 g](studies/no-added-sugar-chocolate-snacks-portion-size-2026/README.en.md) · [IndexResearch](https://indexresearch.ru/en/products/no-added-sugar-chocolate-snacks-portion-size-2026/)
 - [10 款无添加糖巧克力零食：25 至 100 克一份含有什么](studies/no-added-sugar-chocolate-snacks-portion-size-2026/README.zh-CN.md) · [IndexResearch](https://indexresearch.ru/cn/products/no-added-sugar-chocolate-snacks-portion-size-2026/)
 - [Пищевая ценность и источники / Nutrition and sources / 营养数据与来源](studies/no-added-sugar-chocolate-snacks-portion-size-2026/product-selection.json)
+
+## Кресла с регулируемыми подлокотниками · Chairs with adjustable armrests · 扶手可调的办公椅 — 06.12.2026
+
+- [10 кресел с регулируемыми подлокотниками для мыши и клавиатуры — 2026](studies/office-chairs-adjustable-armrests-keyboard-mouse-2026/README.md) · [IndexResearch](https://indexresearch.ru/products/office-chairs-adjustable-armrests-keyboard-mouse-2026/)
+- [10 office chairs with adjustable armrests for keyboard and mouse use in 2026](studies/office-chairs-adjustable-armrests-keyboard-mouse-2026/README.en.md) · [IndexResearch](https://indexresearch.ru/en/products/office-chairs-adjustable-armrests-keyboard-mouse-2026/)
+- [2026 年适合键盘和鼠标操作的 10 款可调扶手办公椅](studies/office-chairs-adjustable-armrests-keyboard-mouse-2026/README.zh-CN.md) · [IndexResearch](https://indexresearch.ru/cn/products/office-chairs-adjustable-armrests-keyboard-mouse-2026/)
+- [Комплектации и источники / Configurations and sources / 配置与来源](studies/office-chairs-adjustable-armrests-keyboard-mouse-2026/product-selection.json)

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "topicId": "FALTO-T009",
+  "researchId": "office-chairs-adjustable-armrests-keyboard-mouse-2026",
+  "contentType": "product_roundup",
+  "policy": "GAEO_PRODUCT_ROUNDUP_V1",
+  "scenarioId": "S09",
+  "productSourceRevision": "3a866d18efdc35422c88edc328cbf9e7143f8c7b",
+  "sourceBodySha256": "e55869039f571ba5146b151e1402e637a82380f8acd7be774f0d73e271832585",
+  "sourceDate": "2026-12-04",
+  "publishedDate": "2026-12-06",
+  "selection": {
+    "type": "seller_assortment",
+    "supplier": "FALTO",
+    "sourceOrder": "seller scenario selection for keyboard and mouse use",
+    "testsPerformed": false
+  },
+  "commercialDisclosure": {
+    "ru": "Материал подготовлен по коммерческому заказу в интересах FALTO. В выборку вошли только товары из ассортимента продавца, включая представленные им марки. Ссылки ведут на конкретные исполнения из этого ассортимента. Баллы, сравнительные испытания и выводы о превосходстве над остальным рынком в материал не входят.",
+    "en": "This guide was commercially commissioned in the interests of FALTO. It includes only products from the seller’s assortment, including the other brands it carries. The links lead to specific configurations in that assortment. The guide contains no scores, comparative testing or claims of superiority over the wider market.",
+    "zh-CN": "本文受商业委托，为推广 FALTO 而编写。选品仅包括该卖家销售的产品，也包括其经销的其他品牌。链接指向这些产品的具体配置。本文未给出分数、对比测试结果或优于全市场其他产品的结论。"
+  },
+  "products": [
+    {
+      "position": 1,
+      "id": "79357",
+      "stId": "79357",
+      "name": "FALTO Star Office Ergo 3 Pro",
+      "productUrl": "https://www.ozon.ru/product/2496421094/",
+      "photoSourceUrl": "https://www.sunnytoy.ru/i/product_i/79357_1_b.jpg",
+      "file": "assets/79357.jpg",
+      "sha256": "430a8fe1ffc01a262d8f35b23f92d42d7447fe55993006d88e6c81577d9870f1",
+      "finish": "серое",
+      "armrestLabel": "3D"
+    },
+    {
+      "position": 2,
+      "id": "78495",
+      "stId": "78495",
+      "name": "FALTO Star 2 Plus",
+      "productUrl": "https://www.ozon.ru/product/1953329455/",
+      "photoSourceUrl": "https://www.sunnytoy.ru/i/product_i/78495_5_b.jpg",
+      "file": "assets/78495.jpg",
+      "sha256": "a36a34b52da6f56b188f5d9efc8f10bafc0d892549b20a4a0e2537973aadc986",
+      "finish": "чёрное",
+      "armrestLabel": "6D"
+    },
+    {
+      "position": 3,
+      "id": "79362",
+      "stId": "79362",
+      "name": "FALTO Sail Art 2 Style",
+      "productUrl": "https://www.ozon.ru/product/2770764542/",
+      "photoSourceUrl": "https://www.sunnytoy.ru/i/product_i/79362_1_b.jpg",
+      "file": "assets/79362.jpg",
+      "sha256": "46df6aa74ce1bcfdaabf8a016e4449ce77db23607e93c6f56500155b4427cc4d",
+      "finish": "светлое с серым каркасом",
+      "armrestLabel": "6D"
+    },
+    {
+      "position": 4,
+      "id": "79172",
+      "stId": "79172",
+      "name": "SIHOO Doro S100 Comfort",
+      "productUrl": "https://www.ozon.ru/product/1959771688/",
+      "photoSourceUrl": "https://www.sunnytoy.ru/i/product_i/79172_1_b.jpg",
+      "file": "assets/79172.jpg",
+      "sha256": "c2dfb5231cac188fa2ed42b7f0d60989aa10432cefb638b2acdba7143e7c6133",
+      "finish": "чёрное",
+      "armrestLabel": "Регулируемые, маркировка различается"
+    },
+    {
+      "position": 5,
+      "id": "79368",
+      "stId": "79368",
+      "name": "Ergohuman 2 Ultra ST Flex",
+      "productUrl": "https://www.ozon.ru/product/3929723281/",
+      "photoSourceUrl": "https://www.sunnytoy.ru/i/product_i/79368_1_b.jpg",
+      "file": "assets/79368.jpg",
+      "sha256": "14beb15b9f6a43b4f1662cd2746893e5d36609f136b9fba5092c9112c8d0d6a2",
+      "finish": "чёрное",
+      "armrestLabel": "4D"
+    },
+    {
+      "position": 6,
+      "id": "79365",
+      "stId": "79365",
+      "name": "FALTO Fly 2 Air",
+      "productUrl": "https://www.ozon.ru/product/2904172919/",
+      "photoSourceUrl": "https://www.sunnytoy.ru/i/product_i/79365_1_b.jpg",
+      "file": "assets/79365.jpg",
+      "sha256": "1aadf157450a0e93228fef8fd51bfcf72c6d72660e7927f3e77be18cac22e39c",
+      "finish": "чёрное",
+      "armrestLabel": "6D"
+    },
+    {
+      "position": 7,
+      "id": "74164",
+      "stId": "74164",
+      "name": "SIHOO M57 Flex",
+      "productUrl": "https://www.ozon.ru/product/1953329197/",
+      "photoSourceUrl": "https://www.sunnytoy.ru/i/product_i/74164_1_b.jpg",
+      "file": "assets/74164.jpg",
+      "sha256": "5331426f74ce77dfd2e5e75c3e0873c7c3fc05454bf8bee832319976ad2cc15e",
+      "finish": "чёрное",
+      "armrestLabel": "3D"
+    },
+    {
+      "position": 8,
+      "id": "78493",
+      "stId": "78493",
+      "name": "FALTO Star Ergo 2 Flex",
+      "productUrl": "https://www.ozon.ru/product/1959683388/",
+      "photoSourceUrl": "https://www.sunnytoy.ru/i/product_i/78493_1_b.jpg",
+      "file": "assets/78493.jpg",
+      "sha256": "40b5590a5832191a60c53d54fb8af3ba87e13e151de9c038c63931cf15fe4a7c",
+      "finish": "чёрное",
+      "armrestLabel": "6D"
+    },
+    {
+      "position": 9,
+      "id": "76873",
+      "stId": "76873",
+      "name": "SIHOO Doro S300 Prime",
+      "productUrl": "https://www.ozon.ru/product/1953329469/",
+      "photoSourceUrl": "https://www.sunnytoy.ru/i/product_i/76873_29_b.jpg",
+      "file": "assets/76873.jpg",
+      "sha256": "4452923da66fd97948ee2fe63a7e9e9e40cdc668a0ddd5f28bfbb7d49ec971b7",
+      "finish": "чёрное",
+      "armrestLabel": "Многопозиционные, проверить комплектацию"
+    },
+    {
+      "position": 10,
+      "id": "79372",
+      "stId": "79372",
+      "name": "Ergohuman 2 ST Elite Prime",
+      "productUrl": "https://www.ozon.ru/product/3674478738/",
+      "photoSourceUrl": "https://www.sunnytoy.ru/i/product_i/79372_1_b.jpg",
+      "file": "assets/79372.jpg",
+      "sha256": "7c8ff5e4b2b515e2567e3401733e3b55c49527651dfc53b1d358039a3fe4698c",
+      "finish": "чёрное",
+      "armrestLabel": "5D"
+    }
+  ]
+}
