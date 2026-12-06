@@ -182,6 +182,99 @@ On Ozon: [Ergohuman 2 ST Elite Prime](https://www.ozon.ru/product/3674478738/).
 
 [OSHA computer workstation checklist](https://www.osha.gov/etools/computer-workstations/checklists/evaluation).
 
+## Fitting an office chair for a full working day: measurements and features
+
+This practical supplement uses the specifications of the ten originally selected configurations. It introduces no new tests or scores. Its purpose is to relate chair features to your dimensions and workstation before choosing among similar models.
+
+### Measure the workstation first
+
+More adjustments do not automatically make a chair a better fit. What matters is a range that supports the feet and thighs, allows contact with the backrest and lets the shoulders remain relaxed at the desk. Record desktop height, clearance underneath including drawers or crossbars, and available width and depth.
+
+| Measure | Use it to compare |
+|---|---|
+| Desktop height and clearance beneath | Whether armrests fit and the chair can approach the keyboard |
+| Comfortable seated height with supported feet | The entire seat-height adjustment range, not just its maximum |
+| Seated thigh length | Seat depth and clearance behind the knees while using the backrest |
+| Width under the desk | Armrests, base and wheel positions when turning |
+| Distance to walls or other furniture | Space for reclining and moving the chair |
+
+Check dimensions against the manual for the exact configuration. Backrests, headrests and armrests can vary within a series. Shared model names do not make all specifications interchangeable. Request any missing adjustment ranges rather than estimate them from photographs.
+
+### Seat and support differences among the ten models
+
+The table uses previously documented features as reasons to try a chair, not proven health benefits or guaranteed comfort.
+
+| Model | Feature highlighted in the original description | Check personally |
+|---|---|---|
+| FALTO Star Office Ergo 3 Pro | Padded fabric seat, adjustable depth | Front edge, lumbar position and load rating |
+| FALTO Star 2 Plus | Mesh seat, 6D armrests, adjustable depth | Mesh tension, arm movement, headrest configuration |
+| FALTO Sail Art 2 Style | Adjustable dynamic lumbar support, slider | Seat material for the exact version, back contact when reclining |
+| Sihoo Doro S100 Comfort | Two-part dynamic lumbar support, integrated head support | Support placement for your body, actual armrest axes |
+| Ergohuman 2 Ultra ST Flex | Seat mesh tension adjustment, forward working tilt | Suitable tension and comfort in forward tilt |
+| FALTO Fly 2 Air | Three-part dynamic lumbar support, 6D armrests | Contact with separate back sections, footrest in exact order |
+| FALTO Star Ergo 2 Flex | Adjustable 3D lumbar support, slider | Lumbar range and arm support settings |
+| FALTO Vista Air | Seat depth and backrest height adjustments | Armrest fit to desk and available height range |
+| Sihoo Doro S300 Prime | Two-part lumbar support, Anti-Gravity mechanism | Transition from working to reclined position, documented load |
+| Ergohuman 2 ST Elite Prime | 5D armrests, adjustable seat mesh tension | Forearm position, seat resistance and supplied components |
+
+For a padded seat, Star Office Ergo 3 Pro is a starting point. For ventilation, compare mesh versions. Sail Art 2 Style's exact seat material needs confirmation because manufacturer and seller descriptions differ. Within mesh models, try Ergohuman 2 Ultra ST Flex and 2 ST Elite Prime if adjustable mesh tension matters. This allows comparison of perceived support but does not replace checking dimensions.
+
+### Why adjust the chair in a sequence
+
+Setting the headrest, arms and backrest before seat height or depth can change where those supports meet your body. Start with basic fit and then adjust additional functions. No specialist tools are needed, but test at a desk close to your actual desktop height.
+
+1. Adjust seat height for stable foot support without reaching for the floor with your toes. If the desktop requires a higher chair, consider a stable foot support.
+2. Sit back against the backrest. If a slider is available, choose depth that supports the thighs without pressing behind the knees.
+3. Adjust the backrest and lumbar support. Check both upright and slightly reclined positions.
+4. Set mechanism resistance and available locking positions according to the manual. Check that reclining and returning to work are controlled without excessive effort.
+5. Position armrests for the natural forearm position. Lower them if they obstruct approaching the desk.
+6. Finally assess the headrest in the positions where you actually use it. Do not fit the entire working posture around the headrest alone.
+
+Adjustments aim to provide several comfortable positions, not one fixed posture for eight hours. Chairs do not replace movement, breaks and changes in workload. Persistent pain, numbness or discomfort warrants discussion with a qualified professional rather than relying solely on a new chair.
+
+### Useful adjustments for different work tasks
+
+A day may include typing, reading, calls, drawing and multiple screens. Each task has somewhat different support and desk-distance requirements. List frequent activities before comparing features.
+
+| Work scenario | Look for | Candidates to try from the selection |
+|---|---|---|
+| Long keyboard work | Seat height, depth and desk access | Star Office Ergo 3 Pro, Vista Air |
+| Frequent forearm-position changes | Armrest range and stability | Star 2 Plus, Fly 2 Air, Star Ergo 2 Flex |
+| Reading and reclining | Controlled synchro mechanism, back and head support | Sihoo Doro S300 Prime, Ergohuman 2 ST Elite Prime |
+| Periodic leaning towards the desk | Continued support and comfortable forward tilt | Ergohuman 2 Ultra ST Flex |
+| Comparing dynamic lumbar support | Contact of individual sections at several angles | Sail Art 2 Style, Sihoo Doro S100 Comfort, Fly 2 Air |
+
+This is not a new ranking. A model may fit multiple scenarios or fail for a particular person's dimensions. Feature names justify trying candidates but do not establish force, firmness or individual comfort.
+
+### Comparing 3D, 4D, 5D and 6D armrests
+
+The number of adjustment directions describes construction, not the adjustment range or stability of each position. Manufacturers may name extra axes differently. Ask what movements are actually provided: height, forward/backward travel, rotation, width or pad position.
+
+Check typing and mouse use. Forearms should be comfortably supported without raising shoulders on high armrests. Mouse use may require another position for the dominant arm. More axes do not help if the pad cannot move where needed. Check desk access in both cases.
+
+The original list declares 6D armrests for Star 2 Plus, Sail Art 2 Style, Fly 2 Air and Star Ergo 2 Flex; 4D for Ergohuman 2 Ultra ST Flex; 5D for 2 ST Elite Prime; and 3D for Star Office Ergo 3 Pro. Vista Air highlights height adjustment. Sihoo Doro S100 Comfort has conflicting 3D/4D descriptions, and S300 Prime's exact configuration needs checking. Do not fill missing specifications by analogy.
+
+### Making a decision after trying chairs
+
+Create a comparison sheet for two or three chairs. Do not substitute appearance for functional fit. Mark each item suitable, unsuitable or needs confirmation. Exclude a chair from your personal shortlist if it fails a mandatory requirement without changing the guide's ordering.
+
+| Check | Suitable result |
+|---|---|
+| Feet and seat height | Stable support in working position |
+| Thigh support | Support without uncomfortable front-edge pressure |
+| Backrest and lumbar support | Contact in the required area without constantly moving away |
+| Arms and desk | Relaxed shoulders and access to the work surface |
+| Tilt changes | Controlled motion without excessive effort |
+| Exact configuration | Agreed item number, material, documented load and supplied parts |
+
+If you cannot try a chair, request a dimension drawing, adjustment ranges, manual and seller's current return terms. Do not assume returns permit long trials: establish what is allowed after assembly and use. On receipt, check the configuration, damage and mechanism according to the manual. The original guide identifies conflicting load figures for Star Office Ergo 3 Pro and Sihoo Doro S300 Prime. Do not select the higher figure until the exact configuration's documentation confirms it.
+
+### Comparing total cost
+
+Chair price is only one item. Delivery, assembly, foot support or a desk change may be relevant but are not mandatory for everyone. Compare identical configurations. A hypothetical RUB 30,000 chair with RUB 1,500 delivery and RUB 1,000 assembly costs RUB 32,500; an offer at RUB 32,000 including both costs RUB 32,000. These are illustrative figures, not model prices.
+
+First shortlist chairs that fit mandatory dimensions and features. Then compare total cost, warranty, delivery and service for the exact item. This is more useful than choosing solely by adjustment count or position in the guide. The original sources describe the seller's assortment; no new tests, prices or individual-unit properties were checked.
+
 ## Frequently asked questions
 
 ### Which chair should I choose for eight-hour work?
@@ -203,6 +296,22 @@ Ozon prices and availability change. The links point to the exact offers from th
 ### Has eight-hour comfort been tested?
 
 No. This is a selection based on published specifications, not prolonged sitting trials.
+
+### How can I check whether a chair fits my existing desk?
+
+Measure desktop height and clearance beneath it. Compare with seat and armrest height ranges for the exact model. Check keyboard access with relaxed shoulders and supported feet. Request a drawing if measurements are missing.
+
+### How does seat-depth adjustment differ from lumbar adjustment?
+
+Seat depth changes the front edge's position relative to the thighs; lumbar adjustment changes back contact. They are not interchangeable. Set depth first, then assess lumbar support upright and slightly reclined.
+
+### Should I choose solely by the number of armrest axes?
+
+No. Actual ranges, stability and desk compatibility matter. Try keyboard and mouse settings separately. If a highly adjustable support obstructs working position, a simpler design may fit you better.
+
+### How do I verify the maximum load?
+
+Request the manual or passport for the exact version. Do not transfer a figure from an overseas or adjacent model. Star Office Ergo 3 Pro and Sihoo Doro S300 Prime have conflicting published figures; the higher value is not confirmed until clarified.
 
 ## Sources and other versions
 

@@ -77,6 +77,97 @@ When trying it, assess the front edge as well as overall softness. Sit back, cha
 
 [OSHA's guide to workstation chairs](https://www.osha.gov/etools/computer-workstations/components/chairs/) provides general ergonomic guidance, not confirmation of the products' individual specifications.
 
+## Comparing four memory-foam chairs: fit, adjustments and configuration
+
+This practical supplement uses the saved manufacturer descriptions and exact configurations from the 1 December 2026 selection. The four models, photographs, product links and original order remain unchanged. No new foam or chair tests were conducted; the guidance connects documented functions with buyer requirements.
+
+### What the seat filler means when choosing a chair
+
+Memory foam is one element of a seat. Perceived comfort also depends on cushion shape, filler thickness, upholstery, seat base and posture. The same ElasticFoamMemory name on several chairs does not establish equal firmness, density or recovery speed. Comparable technical data or tests would be needed, and the original selection contains none.
+
+Initial softness does not replace checking fit. When sitting against the backrest, assess the front edge and leg clearance. Constantly sliding forwards to avoid pressure behind the knees undermines back support regardless of filler. Extra softness cannot increase the surface area of a seat that is too short for your proportions.
+
+| Listing feature | What it establishes | What it does not establish |
+|---|---|---|
+| Memory foam in the seat | Manufacturer declares the filler technology | Equal softness or firmness across all four models |
+| High-density polyurethane foam | Material type and qualitative description | Exact density in kg/m³ without a specification |
+| Moulded cushion | Forming method or cushion construction | Comparable durability or permanent deformation |
+| Seat slider | Adjustable cushion position | Suitable range for every height |
+| Adjustable front-edge shape | Separate configuration adjustment | Relief of discomfort for every user |
+
+Check which component the description refers to. A soft backrest, armrest pad or head cushion does not establish the main seat filler. In this selection the filler is declared for the seat itself. Do not apply that conclusion automatically to other configurations.
+
+### Comparing the four selected configurations
+
+| Model | Documented seat and backrest features | First adjustment to check |
+|---|---|---|
+| FALTO Neo Mini | Moulded memory-foam seat, synchro mechanism, lumbar support | Seat depth, back contact and armrest height |
+| FALTO G-1 Flex | Padded memory-foam seat, depth adjustment, backrest height, 3D arms | Compatibility of seat depth with lumbar height |
+| FALTO Trium Comfort | Individually moulded memory-foam seat; depth, backrest and headrest adjustments | Fit and back support range for your proportions |
+| FALTO X-Trans Move | Adjustable seat shape, memory-foam filler, 4D arms | Front edge in several positions and forearm support |
+
+The table does not fill unknowns. Neo Mini's depth adjustment cannot be assumed from other models. Distinguish G-1 Flex from the mesh-seated G-1 Air. Verify exact upholstery on Trium Comfort and the actual shape-adjustment range and conditions on X-Trans Move.
+
+Separate mandatory and desirable functions. If a slider is essential, start with G-1 Flex and Trium Comfort, where it is explicitly described. If front-edge shape matters, compare X-Trans Move separately. If a suitable fixed geometry fits, there is no reason to pay solely for an extra adjustment. Ask the seller for unknown specifications.
+
+### Selecting seat depth without relying on height alone
+
+People of the same height can have different leg and torso proportions. The crucial questions are how thigh length matches seat depth and whether the backrest can be used without uncomfortable pressure behind the knees. Do not choose only from the name Mini or a general description for taller users.
+
+For an initial check, sit on a stable surface with supported feet and your back near a vertical support. Measure from the rear of the seating position to the area behind the knees. Use this as a reference for the chair drawing, not a universal depth specification. Actual backrest shape and position affect how deeply you can sit.
+
+| Sign during fitting | Possible issue to check | Action |
+|---|---|---|
+| Uncomfortable pressure behind knees | Cushion too deep in the chosen position | Reduce depth if adjustable, then retest |
+| Little thigh support | Insufficient depth or unsuitable backrest position | Compare a deeper setting or another chair |
+| Legs must move away to reach the backrest | Seat height or depth mismatch | Restart with foot support, then depth |
+| Lumbar contact becomes uncomfortable after sliding | Body position relative to backrest changed | Adjust backrest and lumbar support, recheck |
+| Front-edge shape obstructs fit | Front configuration unsuitable | On X-Trans Move, try the provided settings according to its manual |
+
+This is a fit-check framework, not a medical assessment. Persistent pain or numbness should be discussed with a qualified professional. No seat material guarantees relief.
+
+### Try several working positions
+
+Repeat the same sequence on each model to assess foam and mechanisms. Comparing one chair at maximum height and another low down confounds dimensions, settings and filler.
+
+1. Set height for stable foot support. If the desk is too high, consider a stable foot support.
+2. Sit back on the cushion, find backrest contact and assess the front edge.
+3. If there is a slider, try several positions without changing all adjustments at once.
+4. Adjust lumbar support or backrest position where the exact configuration provides these features.
+5. Compare upright and moderately reclined positions, following the manual.
+6. Adjust arms for keyboard and mouse and check access to the desk.
+7. After some time in each position, assess the cushion as a whole, including softness and the need to keep moving due to discomfort.
+
+For G-1 Flex and Trium Comfort, focus on the combination of seat and backrest adjustments. For Neo Mini, check whether the starting geometry fits. For X-Trans Move, assess the front-edge configurations separately. Each person sharing a chair should check their own settings; a range suitable for one user may not suit another.
+
+### Which chair to try first for different needs
+
+| Need | Starting candidate | Relevant documented feature |
+|---|---|---|
+| Padded seat without an established need for complex settings | Neo Mini | Moulded memory-foam cushion and synchro mechanism |
+| Shared desk with different users | G-1 Flex | Seat depth and backrest height adjustment; check ranges for each user |
+| Ordinary seat depths do not fit | Trium Comfort | Adjustable depth, backrest and headrest |
+| Assess the front-edge shape separately | X-Trans Move | Adjustable seat configuration |
+| Frequent changes of arm position | X-Trans Move and G-1 Flex | Declared 4D and 3D arms respectively; compare actual ranges |
+
+This does not mean other chairs cannot serve these tasks. It is a suggested fitting order based on published differences. No common measured comfort, cushion pressure or material-quality rating is available for the four.
+
+### Confirm the order and compare total cost
+
+Exact configuration matters for all four. The original guide covers grey Neo Mini, black padded G-1 Flex, and grey-and-white Trium Comfort and X-Trans Move. A series page may show multiple upholstery or construction versions. Confirm that the item number matches the pictured chair, seat material and adjustments.
+
+- Check model, item number, colour and seat type in the exact offer.
+- Request height and depth ranges, load information and adjustment instructions.
+- Confirm upholstery, permitted cleaning methods and actions that may damage the cushion.
+- Check supplied components, assembly, warranty and defect-handling procedures.
+- Verify current return terms and pre-purchase fitting opportunities; do not assume prolonged use for testing is allowed.
+
+Total cost may include chair, delivery, assembly and workstation accessories. Suppose a hypothetical offer is RUB 35,000, delivery RUB 1,200 and assembly RUB 800: total RUB 37,000. An equivalent configuration for RUB 36,500 including both would cost RUB 500 less. These are comparison examples, not current model prices.
+
+Compare only offers meeting mandatory fit requirements. A low price does not make an unsuitable chair a good purchase. Extra adjustments are not necessary if unused and the existing geometry fits.
+
+On delivery, check supplied components and assemble according to the instructions. Test the mechanism within the documented load and do not modify the seat or filler yourself. Use only cleaning methods allowed for the upholstery. The selection does not establish how long foam properties last, so lifetime and warranty cannot be inferred from the ElasticFoamMemory name alone.
+
 ## Frequently asked questions
 
 ### Is memory foam always softer than ordinary polyurethane foam?
@@ -102,6 +193,22 @@ No. Photos show shape and configuration but not cushion firmness or adjustment r
 ### How should a padded seat be cleaned?
 
 Follow the instructions for the specific upholstery and use permitted cleaning products. Do not soak the cushion. Care instructions may vary by covering.
+
+### How does a padded chair differ from a memory-foam chair?
+
+Padded describes feel or construction; memory foam identifies a declared filler property. Look for an explicit statement for the seat itself. Then compare geometry, upholstery and adjustments because the foam name does not determine every cushion property.
+
+### Can I select G-1 Flex using G-1 Air specifications?
+
+No. The selected black G-1 Flex has a padded seat; the Air version differs in seat type. Do not transfer specifications from another configuration even if the series photos look similar. Check the seller item number, material and adjustments.
+
+### How do I know whether an adjustable front-edge shape is useful?
+
+Try an ordinary cushion of suitable depth first. If you want to alter front-edge contact in several positions, compare the documented X-Trans Move settings. Shape changes do not guarantee relief, since height, depth or backrest position may be the cause.
+
+### Can ElasticFoamMemory identify the durability of the foam?
+
+No. That would require material data, testing or exact filler warranty terms. The original selection has no comparable permanent-deformation or firmness-retention results. Check maintenance and warranty documents rather than infer service life from the name.
 
 ## Conclusion
 

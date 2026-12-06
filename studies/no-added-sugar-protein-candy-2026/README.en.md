@@ -102,6 +102,94 @@ The chewy packaging specifies +2 to +6 °C, expressed on the product pages as +4
 
 Because of this temperature requirement, the official delivery text covers Moscow and the Moscow Region. For an office or journey, first check whether you can maintain the required temperature. Milk ingredients, bovine collagen and gelatin are also relevant when choosing a recipe.
 
+## Protein candies: comparing portions, ingredients and practical use
+
+This editorial supplement uses the saved product pages and selection register from 28 November 2026. Figures are put on comparable bases, with calculated examples distinguished from manufacturer declarations. The three chewy flavours remain the main selection and the two classic date-based candies remain a separate format comparison.
+
+### Pouch, candy and box are different units
+
+A prominent protein number on packaging does not necessarily refer to the amount you intend to eat. The chewy range declares 25 g protein for a whole 50 g pouch, not each piece inside. Classic candies declare 5.4 g per individual 18 g candy. Establish the weight before comparing.
+
+| Format | Individual unit | Protein per unit, g | Protein per 100 g, g | Retail set |
+|---|---:|---:|---:|---|
+| Chewy Watermelon | 50 g | 25 | 50 | 3 pouches, 150 g |
+| Chewy Mango–Passion Fruit | 50 g | 25 | 50 | 3 pouches, 150 g |
+| Chewy Kiwi–Chia | 50 g | 25 | 50 | 3 pouches, 150 g |
+| Classic flax, hazelnut, date | 18 g | 5.4 | 30 | 20 candies, 360 g |
+| Classic date, coconut, cashew | 18 g | 5.4 | 30 | 20 candies, 360 g |
+
+At equal weight the chewy range declares more protein, 50 versus 30 g per 100 g. But this is not the only purchasing consideration. Classic candies have a smaller individual unit; chewy products have different protein sources and require refrigeration. The figures do not establish superiority in amino-acid profile or digestibility.
+
+### Converting protein to the chosen weight
+
+Assuming uniform composition, multiply the chosen weight by 0.5 for the chewy range and 0.3 for classic candies. Other nutritional fields in the saved classic pages contained inconsistencies, so only the consistently declared protein value is converted here.
+
+| Comparison amount | Weight, g | Chewy: estimated protein, g | Classic: estimated protein, g |
+|---|---:|---:|---:|
+| Weight of one classic candy | 18 | 9 | 5.4 |
+| Half a chewy pouch | 25 | 12.5 | 7.5 |
+| Whole chewy pouch weight | 50 | 25 | 15 |
+| 100 g | 100 | 50 | 30 |
+
+For whole classic candies, two weigh 36 g and contain a declared 10.8 g protein; three weigh 54 g and contain 16.2 g. The 50 g comparison is calculated, not an integer number of 18 g candies. The number of individual pieces in a chewy pouch was not established, so a per-piece calculation without weighing is unreliable.
+
+When using part of a pouch, follow the after-opening instructions: no more than 24 hours at +2 to +6 °C. These proportional estimates are not recommendations to divide or finish a particular pack; preferences and overall diet matter.
+
+### Energy values of the three refrigerated flavours
+
+The saved register gives the same main figures per pouch for Watermelon and Mango–Passion Fruit. Kiwi–Chia declares slightly more energy and fat, with the same protein and fibre. None of these differences are independent laboratory results.
+
+| Per 50 g pouch | Watermelon | Mango–Passion Fruit | Kiwi–Chia |
+|---|---:|---:|---:|
+| Energy, kcal | 116 | 116 | 120 |
+| Protein, g | 25 | 25 | 25 |
+| Fibre, g | 5 | 5 | 5 |
+| Fat, g | 0.1 | 0.1 | 0.4 |
+| Carbohydrates, g | 1.2 | 1.2 | Not established consistently |
+
+For 25 g of Watermelon or Mango–Passion Fruit, the consistent figures yield about 58 kcal, 12.5 g protein, 2.5 g fibre and 0.6 g carbohydrates. For Kiwi–Chia they give 60 kcal, 12.5 g protein and 2.5 g fibre, but carbohydrates are excluded.
+
+Why not simply accept the 1.5 g carbohydrate figure per Kiwi–Chia pouch? The saved page gives both 10 g per 100 g and 1.5 g per 50 g. The former would yield 5 g per pouch; the latter implies 3 g per 100 g. Ordinary rounding to tenths cannot resolve this. Until the actual label or manufacturer clarification is checked, do not choose a convenient figure, average the values or silently correct the page. The saved JSON leaves the comparative carbohydrate value undefined.
+
+### What the multi-unit set contains
+
+Three chewy pouches weigh 150 g. Adding the per-pouch figures gives 75 g protein, 15 g fibre and about 348 kcal for Watermelon or Mango–Passion Fruit, or 360 kcal for Kiwi–Chia. This is the aggregate of three packs, not a recommended single serving. A classic box of twenty 18 g candies weighs 360 g and declares 108 g protein in total. These purchasing figures represent different weights.
+
+Compare price per actual unit and price per 100 g. For a hypothetical three-pouch set costing RUB 450, a pouch costs RUB 150 and 100 g costs RUB 300. For a hypothetical twenty-candy box costing RUB 900, one candy costs RUB 45 and 100 g costs RUB 250. These are arithmetic examples, not current BOMBBAR prices. Account separately for temperature-controlled delivery and any applicable minimum order.
+
+| Purchase information | Compare by |
+|---|---|
+| Three-pouch set price | Divide by 3 for pouch price and scale from 150 g to 100 g |
+| Classic box price | Divide by 20 for candy price and scale from 360 g to 100 g |
+| Individual candy price | Check its weight and number of units; do not assume the number of chewy pieces |
+| Different delivery terms | Compare total order cost including delivery, not only product price |
+
+### Ingredient differences worth checking
+
+The three refrigerated flavours list milk proteins, hydrolysed bovine collagen and bovine gelatin. Classic date-based candies list whey protein isolate. Equalising total protein does not make these sources equivalent. The quantities of individual protein components in the chewy mixture are not disclosed, so its 25 g cannot be allocated specifically to milk protein.
+
+| If this matters to you | Check |
+|---|---|
+| Milk ingredients | Full ingredient list and allergen labelling where relevant |
+| Animal protein ingredients | Bovine collagen and gelatin are explicitly listed in the chewy range |
+| Nuts and seeds | Classic variants list hazelnut and flax or cashew and coconut; Kiwi–Chia includes chia |
+| Sweeteners | Sorbitol and sucralose in the chewy range; stevioside in the two classic variants |
+| Exact sugar wording | Read the package claim, naturally occurring sugars and specific recipe |
+
+For ingredient intolerance, check both the flavour and trace-allergen warning. Absence from a short marketing summary does not establish absence from the recipe. Discuss medical restrictions with a qualified professional. The manufacturer warns that excessive consumption of the chewy range may have a laxative effect; account for this warning when deciding the portion.
+
+### Planning a purchase around refrigeration
+
+A refrigerated pouch and classic candy serve different practical situations. For travel, establish how the required temperature is maintained throughout the journey. Refrigeration only at the destination does not establish safe storage during transport. In an office, check storage for unopened and opened packs. The saved classic pages did not establish the temperature regime, so neither the chewy instructions nor an assumption of prolonged warm storage should be transferred to them.
+
+- Check the exact weight, package count and wording on the current label.
+- For refrigerated products, confirm delivery and storage at +2 to +6 °C.
+- Plan opened-pack use around the stated maximum of 24 hours refrigerated.
+- For Kiwi–Chia, verify carbohydrates on the exact pack rather than substituting a guessed figure.
+- Compare equal weights or explicitly identify whole consumer units.
+
+This approach uses actual format, ingredients and practical conditions. The guide does not establish superior taste, therapeutic effects or meal replacement. Original facts refer to the pages and packs checked on 28 November 2026; new prices and inventory were not checked.
+
 ## Questions before ordering
 
 ### How many chewy pouches are in the current set?
@@ -135,6 +223,14 @@ They have an 18 g portion, a different recipe and “sugar-free” packaging. We
 ### Which ingredient details should be checked before ordering?
 
 Check milk ingredients, nuts and seeds, sweeteners and allergen traces on the exact package. The chewy range's page warns that excessive consumption may have a laxative effect.
+
+### How much protein is in a set of three chewy pouches?
+
+If all three pouches weigh 50 g and each declares 25 g protein, the set contains 75 g protein and weighs 150 g. This describes the purchase, not a recommendation to eat three pouches at once. Recalculate from the current pack if the configuration changes.
+
+### Can a chewy pouch price be compared directly with a classic candy price?
+
+No; the weights differ, 50 and 18 g. Compare price per 100 g or the actual selected serving. For sets, include the number of units and delivery cost. Price per gram of protein alone does not capture the protein blend or other product features.
 
 ## Choosing a format
 
