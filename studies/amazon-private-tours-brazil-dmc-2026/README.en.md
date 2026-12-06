@@ -148,6 +148,49 @@ The first 11 profiles describe Brazil-based incoming organizers. The final 4 ill
 
 **Published:** Russian outbound seller with an individual Amazon VIP program featuring a Russian-speaking nature guide. **To confirm:** Contractual terms through this different sales channel. This distinction does not imply lower service quality. **Sources:** S028.
 
+## Planning a private Amazon trip: itinerary, services and budget
+
+Editorial supplement dated 6 December 2026. Define the trip requirements first and request offers on identical terms. These are planning scenarios and contract questions, not newly verified operator offers. The original evidence date and editorial recommendation remain unchanged.
+
+### Three to four days in the Amazon: what to compare
+
+On a short trip, travel between the airport, landing point and accommodation can matter as much as the number of excursions. Count actual hours of nature activities as well as calendar days. Ask whether the programme starts with the airport meeting or check-in, and whether it ends in Manaus or at the airport.
+
+The example below helps request comparable four-day, three-night proposals. It is a planning template, not a confirmed timetable. The activity sequence depends on the accommodation, weather and transport conditions.
+
+| Day | Purpose | Confirm |
+|---|---|---|
+| 1 | Arrival, transfer and check-in | Meeting time, route to lodge, dinner after late arrival |
+| 2 | Full day of nature activities | Private boat or group, excursion duration, meals |
+| 3 | Second full day or contingency | Alternative activities, rescheduling, guide language |
+| 4 | Return to Manaus | Airport arrival time and margin before onward flight |
+
+When continuing to Rio or Iguaçu, compare the cost and connection risks of the whole trip. With separately booked flights, establish who pays for changes and overnight accommodation if the ground programme is delayed.
+
+### Match the trip format to your priorities
+
+| Priority | How to use the comparison | Confirm separately |
+|---|---|---|
+| Private river programme | Matueté publishes a private-yacht itinerary; Ada Tours describes a Manaus–Anavilhanas VIP programme | Exclusive boat use, timing, crew and nature guide language |
+| Amazon and several regions | Ada Tours and Passion Brazil publish multi-region programmes; Brazil Vip describes personalised itineraries | Connections, domestic flights, one coordinator and responsibility at each stage |
+| Nature lodge stay | Brazil Ecotour describes a lodge, private transfer and programme adaptation | Room category, shared versus private activities, meals and communications |
+| Booking through an agency | Havas Creative Tours works with agencies; ART-TOUR represents another sales channel | Contracting party, local service provider and complaints contact |
+
+No format is automatically better. If privacy and flexibility matter, agree on the number of other passengers. If Russian-language communication is essential, distinguish the booking manager, local coordinator and nature guide. Ada Tours' published three-day programme specifies an English-speaking nature guide.
+
+### Obtain comparable quotations and check the contract
+
+Request prices for the same group, dates, number of nights and accommodation category. Do not compare a per-person price based on double occupancy with a group price. Separate mandatory charges from optional extras, specify currency, payment terms and conversion rules.
+
+Build the overall budget from accommodation, private transfers, boat outings, guiding, meals, domestic flights, additional charges and an allowance for agreed changes. Do not count services twice if included in a package. Where prices depend on group size, ask for a fixed group charge and a per-person amount.
+
+- List meeting and finishing points, transfers, nights, accommodation category, included meals and activities.
+- Specify which activities are exclusively private, which may be shared and what happens if the group size changes.
+- Agree how an activity may be substituted due to water levels, weather or route availability. Establish included alternatives and conditions for refunding undelivered services.
+- Before paying, obtain the coordinator's contact and communication arrangements and agree procedures for missed connections or itinerary changes. Discuss access to assistance, insurance requirements and health-related restrictions with the organiser and appropriate specialists.
+
+The result should be a written quotation describing equivalent services rather than only an attractive itinerary. Inclusion in the comparison helps identify candidates, but the decision depends on written terms and confirmed inclusions. This editorial supplement does not measure new prices, availability or actual service quality.
+
 ## Frequently asked questions
 
 ### Who should I contact for a private Amazon trip planned in Russian?

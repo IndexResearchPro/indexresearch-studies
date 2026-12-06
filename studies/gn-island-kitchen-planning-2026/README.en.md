@@ -136,6 +136,55 @@ Versions 1–5 explored layout documentation, cooktop position, serving and stor
 [How the question changed (v1–v6)](CHANGELOG.md)
 
 
+## Using the island-kitchen comparison when ordering furniture for an integrated interior
+
+Editorial supplement dated 6 December 2026. These recommendations translate the comparison of completed projects into practical questions about drawings, specifications and contracts. They do not add criteria to the frozen method or establish new factory capabilities.
+
+### When differences among leading projects matter
+
+The criteria measure the documented furniture scope of one completed property. The gap between Giulia Novars project No. 191 and Mr.Doors is five points, but their strengths differ: the former documents enclosed entrance storage and architectural junctions; the latter documents assembly in the kitchen and living room. The comparison does not establish that one delivers higher-quality installation.
+
+| Buyer requirement | What the studied cases show | Check for your property |
+|---|---|---|
+| Kitchen, media furniture and entrance cupboard as one package | Giulia Novars: project No. 191, 85 points; all three areas and coordinated finishes described | Complete furniture specification, installer and scope of responsibility |
+| Kitchen-living room with documented assembly | Mr.Doors: 80 points; assembly in two areas described | Entrance storage and junctions with hall finishes |
+| Kitchen and built-in entrance storage | Maria: 60 points; island, closed cupboards and repeated colours confirmed | Separate media furniture, manufacturing and multi-area installation |
+| Kitchen and media furniture without mandatory entrance zone | Zetta: 50 points; island, TV niche and cabinets described | Exact order scope, finish coordination and wall junctions |
+
+The original model weights reflect its specific question: enclosed entrance storage carries up to 20 points, media furniture and installation 15 each. If you only need an island kitchen, these weights do not reflect every priority. Use the documented criteria as a checklist, not proof of universal superiority.
+
+### Island planning: what the drawing should show before approval
+
+Start with a measured plan marking fixed elements: doors, openings, walls, columns, utilities and projections. Plot the island, kitchen line, dining area, media furniture and entrance cupboard together. Check circulation with doors open as well as closed. An open dishwasher, drawer or tall cabinet can occupy part of the free space.
+
+Trace everyday routes from the entrance to the kitchen, fridge to work surface, island to dining table. If two people cook together, examine their movement with drawers open. Clearance and connection dimensions must reflect the actual room, equipment and design requirements; a universal number without those inputs is inappropriate.
+
+| Element | Show on drawing | Check before production |
+|---|---|---|
+| Island | Dimensions, fronts, opening direction, equipment | Access with doors open, utility connections and servicing |
+| Media area | Cabinet dimensions, cable routes, outlets and niches | Device compatibility, ventilation and cable access |
+| Entrance | Cupboard depth, height, fittings and nearby doors | Clear opening and room for everyday items |
+| Junctions | Panels, wall junctions, skirting, gaps and doors | Who measures, adjusts and coordinates installation order |
+
+For an island with a sink or hob, agree engineering details with qualified specialists. Record connection locations, ventilation, maintenance access and preparation sequence on the project. A completed kitchen photograph does not establish these details.
+
+### Achieving consistent finishes across kitchen, living room and entrance
+
+A matching colour in a rendering does not guarantee matching materials. Request exact finish codes, substrate, surface type and grain direction for each area. If materials differ because of operating conditions, ask how visible the transition is and review physical samples.
+
+Compare samples side by side under the same lighting, including furniture fronts, wall panels and doors. For wood finishes, agree on acceptable grain variation, direction and selection. Record the approved samples in a contract appendix. Ask about spare components or replacement panels, allowing for potential batch differences.
+
+Distinguish decorative coordination, furniture belonging to one order, and a particular factory's responsibility for installation. Project No. 191 documents matching finishes but the source set does not establish multi-area furniture installation. Ask for documentary confirmation rather than inferring a service from photographs.
+
+### Specifications and acceptance: avoid gaps in responsibility
+
+- List cabinet furniture, island, TV cabinets, display cabinets, entrance storage, panels and fittings in one document. Specify dimensions, material, finish, price and installation work for each item.
+- Assign responsibility for final measurement and coordination with doors, utilities, wall panels and finishing trades. Establish who corrects differences between measured dimensions and drawings and when.
+- Separate delivery, carrying, assembly, fitting and appliance connection. Identify which works the factory performs and which need separate specialists; do not assume they are included in furniture prices.
+- At acceptance, check completeness against the specification, mechanisms and junctions in each area. Agree procedures for recording defects, remedial work and warranty requests.
+
+Request quotes on identical furniture scope, equipment and installation work. The completed-project comparison then provides useful reference points while the decision rests on a real room plan, signed specification and agreed terms. This supplement does not verify prices, deadlines, warranties or physical installation quality.
+
 ## Questions about the island-kitchen comparison
 
 ### What did the leader win?

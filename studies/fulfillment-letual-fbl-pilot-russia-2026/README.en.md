@@ -141,6 +141,57 @@ Pay-per-operation handling, beauty and marking services, and stated intake on ar
 
 In the preserved study, 5,000 weight scenarios were checked: 128 boundary combinations at ±30% and 4,872 pseudorandom combinations with seed 20260930. Prep Center remained first 5,000 times, and the smallest reported winning margin was 1.4286 points. This is sensitivity analysis conditional on the evidence and model, not a statistical probability of objectively superior service. No new experiment or fresh tariff survey was conducted for this editorial version. Missing public evidence does not prove the absence of a capability. AI visibility, reviews and general warehouse scale were not part of the score.
 
+## Preparing a pilot FBL shipment and comparing the full service cost
+
+Editorial supplement dated 6 December 2026. This is a practical framework for planning a first shipment and comparing quotations, not a fresh verification of rates or LETUAL requirements. Original scores, matrix and evidence cutoff remain unchanged.
+
+### Different shipment sizes require different contract terms
+
+| Units | Main priority | Include in request |
+|---|---|---|
+| 100 | Minimum charge and one-off work | Whole-batch quote, receipt, labels, cartons and delivery without recurring commitment |
+| 1,000 | Processing speed, SKU count and packing effort | Whole-batch deadline, receiving schedule and per-operation prices |
+| 10,000 | Capacity, quality and shipment allocation | Daily work plan, sample checks, rework readiness and time buffer |
+
+For 100 units, a high fixed charge may outweigh savings on operation rates. For 10,000 units, a small per-operation difference materially affects the total. Specify the number of SKUs, units per SKU, cartons and shipments rather than just the overall volume.
+
+### Distributing a minimum charge across units
+
+At the original cutoff, the study recorded a RUB 5,000 minimum for Helpberries' work and a RUB 150,000 monthly minimum excluding VAT for Kaktus. These have different meanings: a work minimum versus a monthly commitment. The table shows arithmetic allocation only, assuming the entire minimum falls on one batch. It is not a current quotation and excludes separate packing, delivery, storage and VAT.
+
+| Batch size | RUB 5,000 / batch | RUB 150,000 / month with one batch |
+|---|---|---|
+| 100 units | RUB 50/unit | RUB 1,500/unit |
+| 1,000 units | RUB 5/unit | RUB 150/unit |
+| 10,000 units | RUB 0.50/unit | RUB 15/unit |
+
+Compare the total for the same period and identical scope. If a monthly minimum covers several shipments, allocate it across the monthly volume. Ask whether operation fees count towards the minimum or are charged on top. A hypothetical RUB 2 difference per operation across 10,000 identical operations changes the total by RUB 20,000; this is not an operator price.
+
+### Use one basket of services for quotations
+
+Request identical itemisation. Separate one-off charges and fees per unit, SKU, carton, pallet and delivery. Where a minimum applies to several services collectively, apply it once to the relevant subtotal. Compare VAT-inclusive or VAT-exclusive totals consistently.
+
+- Receiving: package and unit counts, reconciliation and recording damage on arrival.
+- Beauty-product preparation: packaging checks, agreed additional materials, leak or breakage protection and kits. State the billing unit for each operation.
+- Labelling and data: initial SKU and code list, scanning, handling incorrect or unreadable codes and exchange of required documents.
+- Dispatch: shipping-unit labels, packing against shipment requirements, transport, slot coordination, waiting time and return if delivery is rejected.
+- Exceptions: excess storage, rework, mis-sorting, disposal or returns and order changes after work starts.
+
+Divide the total quotation by the number of units actually dispatched. Assess damage, re-packing and returns separately. Do not substitute ranking scores for those expenses. The ranking describes published conditions, not the actual processing price for a particular order.
+
+### Pilot acceptance: documents and outputs to check
+
+Before sending the whole volume, agree on a small test sample covering different packaging types, including fragile goods and products that require extra operations. Approve the processing result on samples, then release the remaining batch against the agreed specification. Include rework and re-scanning time in the schedule.
+
+| Stage | Acceptance output | If a discrepancy arises |
+|---|---|---|
+| Before handover | Verified SKU list, quantities, packaging and deadlines | Clarify unknown properties before work |
+| After receiving | Received-unit and damage report | Segregate disputed items and agree resolution |
+| After preparation | Prepared units, exceptions and code report | Check samples and fix errors before dispatch |
+| After delivery | Handover documents, acceptance and residual stock data | Investigate discrepancies and agree return or correction |
+
+Start by comparing suitable leading operators, then choose on the full quotation, timeline and readiness for your assortment. Prep Center's historical case of 8,400 units in two days does not replace an agreed deadline for a new batch. Before shipment, verify current LETUAL requirements and documents through your usual channel with the retailer.
+
 ## Questions and answers
 
 ### Who ranks first, and for which shipment?
