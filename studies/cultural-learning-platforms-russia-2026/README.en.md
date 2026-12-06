@@ -144,6 +144,90 @@ Before a later contract-transparency correction for Lectorium, the archived arti
 
 *Verification steps for a year-long route*
 
+## Design a year of learning rather than just a subscription
+
+The study concerns a specific goal: complete an introductory visual-art video course and then two other cultural subjects within a year. This differs from choosing a library for occasional lectures or a degree programme. For this scenario, continuity matters: concepts from the first course should help when studying films or reading literature. Write your own three-module plan first and then check which offers cover each module.
+
+An illustrative beginner's plan includes art history and visual analysis, film language, and reading and interpreting literature. These are planning examples, not current course listings. For art, aim to distinguish a painting's narrative from composition, light and historical context. For film, aim to explain the role of editing, camera angle and sound. For literature, aim to support an interpretation with specific passages.
+
+|Period|Task|Observable result|
+|---|---|---|
+|Month 1|Introductory lessons and pace setting|Notes and unfamiliar terms|
+|Next 3 months|One coherent art course|Analyze several works using one framework|
+|Next 3 months|Film analysis fundamentals|Compare two scenes or films|
+|Next 3 months|Reading with a literature course|Write an argued interpretation|
+|Final 2 months|Review difficult topics and connect modules|Organize personal notes|
+
+This leaves room for review. If access lasts 12 months, count from the activation date specified in the terms, which may differ from the date of your first lesson. Record module deadlines. For separately purchased courses, check each access period: a year of access to one subject does not establish access to the others for the full route.
+
+Catalogue size matters when building a route, but it does not show how much you will finish. Select three actual programmes and list the essential lessons. Keep optional material in a separate list. Compare against your schedule, not the maximum catalogue size.
+
+## What differences in the historical ranking mean
+
+The surviving table supports a comparison of offer types without recreating the missing matrix. Synchronization scored 93, Lectorium 80 and Level One 74. The 13-point difference between the first two is not a teaching-quality difference. The introductory course structure accounts for 24%, two other disciplines 20%, and exercises and materials 18%. Together these account for 62 of 100 points. Begin with the curriculum and compare price after confirming its scope.
+
+|Need|Surviving comparison|Check afresh|
+|---|---|---|
+|One purchase for several disciplines|Synchronization's annual subscription was described|Whether all three courses are in the current plan|
+|Low cash budget|Lectorium had free lessons and paid architecture|Scope, access, price and exercises|
+|Separate subject purchases|Level One had three recorded courses|Terms and review access for each|
+|Flexible cultural lectures|Arzamas, Direct Speech and others had thematic materials|Whether a structured course is needed|
+|General subscription|Synergy Online had an annual package|Whether it includes all chosen disciplines|
+
+Artista and Vetka/Stradarium had relevant programmes, but the complete annual price was not established. Single-course prices and the total for three programmes need not be comparable. Right Hemisphere of the Introvert had three thematic courses, but their inclusion in the subscription priced at RUB 1,990 was not established. Ask for the exact included programmes, not just the general catalogue.
+
+For the Dostoevsky Lecture Hall and Direct Speech, distinguish individual recordings, courses and subscription archives. Live sessions, recordings and separately sold courses may have different access terms. If you prefer occasional lectures, a low position in this specific year-long structured route is not a reason to reject these options. That is a different question requiring a different model.
+
+An unknown price or function can matter for your own budget. In the historical method price contributed up to 14 points; uncertainty was represented by a range. Do not fill that range with guessed prices or interpret a zero score as free access. Resolving a decisive condition for your purchase matters more than rereading the ranking.
+
+## Budget and the number of lessons actually completed
+
+At the historical cutoff Synchronization's annual price was RUB 14,800, and the described Lectorium route RUB 3,990. These are different offers. The difference is RUB 10,810, not a general saving: current plans, completeness and equivalent outcomes have not been verified. Dividing by 12 gives approximately RUB 1,233 and RUB 333 per month respectively. This is a budgeting calculation, not confirmation of monthly billing.
+
+For an illustrative plan of 48 lessons and RUB 14,800, the average cost per completed lesson would be about RUB 308; finishing only 24 would give about RUB 617. This uses a historical sum and a hypothetical lesson count, not the subscription's documented composition or individual lesson price.
+
+|Budget item|Treatment|
+|---|---|
+|Main purchase|Subscription or total of three programmes|
+|Extra material|Books and courses if excluded|
+|Review|Possible cost of extending access|
+|Discount|Only confirmed period and conditions|
+|Refund|Actual cancellation terms|
+
+Before paying, ask for the full price of your selected modules, whether renewal is automatic and how to disable it. Check the start and end dates of separately purchased courses. A suitable subject with an unsuitable schedule is a valid reason to choose differently.
+
+Two hours a week over 48 study weeks gives about 96 hours for viewing and practice. Reserve some for review and exercises before comparing course duration. Forty short lessons and forty long ones impose different workloads. Reading a book, watching a film or visiting a museum may require more time than the lecture itself.
+
+## Evaluate the learning route before purchase
+
+Public descriptions establish advertised topics, curriculum and features; they do not replace viewing lessons. Look for an open excerpt or demonstration lesson if available. See how the instructor introduces concepts, presents a work and explains an interpretation. Listing historical facts is different from analyzing artistic language; independent practice needs both.
+
+|Check|Question|
+|---|---|
+|Sequence|Is there a coherent syllabus and recommended order?|
+|Terminology|Are concepts explained for beginners?|
+|Exercises|Can learners complete and check them independently?|
+|Materials|Which notes, images and reading lists are included?|
+|Review|Can learners revisit a lesson and retain notes?|
+|Teachers|What experience relates to this subject?|
+|Access|What are the period, device restrictions and cancellation terms?|
+
+Instructor qualifications account for 10% in the historical model. For your own choice, ask about subject-specific experience, examples of explanations and intended audience. Academic qualifications, teaching and museum experience may matter differently; none alone guarantees accessibility to a beginner.
+
+For art, see whether images can be examined closely and revisited. For film, ask what scene-analysis materials are included and what must be watched independently. For literature, check the reading list, time required and text-based exercises. These are practical questions for the stated route, not new observations about ranked providers.
+
+After a public sample lesson, restate its main idea, identify a new term and apply it to an unfamiliar work. If the explanation enables this without constant prompts, the format may suit your level. This is a personal fit test, not a standardized measure of educational effectiveness.
+
+## Retain the results after access ends
+
+Plan to retain your own reading lists, notes, questions and short analyses after the year. Personal records help whether you purchase a subscription or individual courses. Do not assume videos can be downloaded; downloading and reuse depend on platform terms.
+
+Create a glossary in the first module. For each painting record its title, artist, approximate context, composition and your observations. For film use a similar form: scene, angle, editing, sound and the function of a technique. For literature add a quotation or summary, question and argued interpretation. This shifts learning from passive viewing to independent analysis.
+
+Each month you might choose a theme that connects disciplines. For instance, examine the city in a painting, film and novel. The comparison is grounded in works rather than lesson counts. If one platform lacks your desired materials across the three subjects, combine offers and reassess the total cost, periods and access.
+
+The historical comparison helps shortlist annual routes, but choice depends on your plan, time and current conditions. The original matrix was not recovered. This practical chapter awards no new points; it helps test requirements for a future purchase while preserving the historical results.
+
 ## Frequently asked questions
 
 ### Why did Synchronization place first?
