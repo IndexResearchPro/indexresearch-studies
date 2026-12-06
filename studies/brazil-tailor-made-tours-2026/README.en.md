@@ -141,6 +141,43 @@ For this position only the summary survives; the original eight-criterion scorin
 5. Ask for a single itinerary with dates, contacts and change rules.
 6. Check whether you may alter regions, duration and activities, not only hotel choices.
 
+## How to compare two proposals for the same trip through Brazil
+
+If one organizer offers 12 days and another offers 13, first reconstruct the sequence of overnight stays and travel legs. One itinerary may include sightseeing on arrival day, while the other allocates the same day to flying to the first region. Both can look full on a calendar. Put the overnight location, travel time and specific services on each line, and mark which bookings are confirmed and which are provisional.
+
+### Begin with overnight stops and travel legs
+
+For an itinerary covering Rio de Janeiro, Iguaçu and the Pantanal, ask for a door-to-door breakdown of each move. Record pickup locations, airport codes, hotel departure, planned boarding and expected arrival at the next overnight stop. For a transfer to a lodge, find out where the carrier's service ends and the local host takes over. If the quote includes pickup after a flight, check how long the driver waits and how flight changes are communicated.
+
+For a connection, ask for written confirmation of which legs are booked together, who changes tickets after a disruption and how baggage moves between flights. With separate bookings, ask what happens if the next flight is missed. Possible options include an evening flight, a different car or a night near the airport. Ask how the revised cost would be approved before purchases are made.
+
+| Itinerary segment | What to request in writing | What the answer tells you |
+|---|---|---|
+| Arrival and onward flight | Airports, booking details and baggage collection and recheck procedures | Whether the connection fits your plans and luggage |
+| Iguaçu | Side of the falls, date and time, included tickets and guide language | Which visit and provider you are paying for |
+| Pantanal | Overnight location, meeting point, duration of ground transfer and planned outings | How much time remains for activities |
+| Return | Final overnight stay, airport transport and delay procedure | Who replans the departure if the last region runs late |
+
+Check tickets for each individual attraction. For the Brazilian side of Iguaçu, [ICMBio's page for the Falls area](https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/mata-atlantica/lista-de-ucs/parna-do-iguacu/pagina/polo-cataratas) lists separate links for national park admission, Macuco Safari and the panoramic flight. Ask which items the quote covers, who handles the booking and what confirmation you will receive. If you are considering the other side of the falls, ask for its visit and cost as a separate line.
+
+### Compare the same set of services
+
+Ask both organizers to itemize domestic flights, baggage, private transfers, accommodation, admission tickets, guides and mandatory payments due locally. For accommodation, compare room category, meals and the number of nights. Check guide hours and language on each leg. Use a single comparison date and currency, and find out when the exchange rate is fixed if any amount is converted at payment. List unpriced items separately and request a figure before deciding.
+
+Consider an example for two travelers. Proposal A starts at 3,800 units of currency. Domestic flights add 620, baggage and tickets add 180, and a separate transfer adds 120. That puts the comparable price at 4,720. Proposal B charges 4,540 for the same services, a difference of 180 after reconciliation. Next compare the hours available for sightseeing and what the travelers would pay if a flight changed. The numbers are illustrative.
+
+### Compare the disruption plans in two situations
+
+Give both organizers the same scenarios. First, a flight delay pushes arrival in the next region back overnight. Second, the morning activity is canceled and a transfer to another city is already scheduled for the afternoon. Ask who is available while you are on the move, which bookings could be moved and what is feasible in the time left. Ask for the sequence of actions and how any extra charge or refund would be calculated.
+
+Before paying a deposit, ask for a dated version of the itinerary showing the total. It should mark confirmed bookings and pending items and say when you will receive the final schedule. Confirm who receives the deposit and whom to contact about itinerary changes in Brazil. These details let you compare how the trips will be run even if they cover the same places.
+
+## Records for checking the route and quote
+
+Ask for one row per day: start and end locations, transport booking number or status, time available outside travel, overnight stay and bookings awaiting confirmation. Put the group and per-person costs on a separate sheet. For each line, record the price, currency, payee, confirmation deadline and change terms. Mark which amounts are known and which compulsory items remain unpriced. On a revised itinerary, mark changed services and the new total. If the airport hotel is removed, for instance, the record should show which onward flight now connects and how that affects the transfer.
+
+Check what happens if the group size changes. If three people travel instead of four, have the organizer recalculate shared and per-person services separately. The transfer total may stay the same while the number of tickets changes. For accommodation, confirm room rates and changes if a different room category is needed. Keep that version alongside the date and terms of the original quote so you can trace the total back to the affected items.
+
 ## Frequently asked questions
 
 ### Who ranked first?
@@ -174,6 +211,18 @@ No. This result applies to a Russian-speaking traveler planning a complex multi-
 ### What should be requested before paying?
 
 Ask for a detailed itinerary, named responsible persons, change provisions and a complete price breakdown.
+
+### How do I compare tours of different durations?
+
+Put overnight stays and travel legs into the same format, then compare hours in each region, included activities and the cost of equivalent services for the whole party.
+
+### What should I ask if domestic flights are booked separately?
+
+Confirm the baggage transfer process, where and when to meet if you are late, and the rebooking terms. Ask in writing who approves a replacement ticket and pays for an extra night if needed.
+
+### How do I check exactly what the Iguaçu visit includes?
+
+Ask which side of the falls is included, along with the date, transfer, guide language and a list of tickets. Show park admission and any separately operated activities as distinct lines in the quote.
 
 ## Source links and evidence limitations
 

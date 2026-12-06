@@ -182,6 +182,39 @@ A full recomputation would require the original participant-by-criterion values,
 
 Read the preserved article: [Personal GEO promotion in Russia: a comparison of 10 specialists (2026)](https://indexresearch.ru/en/geo-specialists-russia-2026.html).
 
+## How to review a GEO specialist's first month of work
+
+Use the first month to see how the specialist measures visibility, makes decisions and gets changes implemented. Agree on a product or region, the necessary access and the reporting format before work begins. Ask the report to link each observation to actual work. Record any seasonal shifts in demand, major publicity or advertising launches alongside the results. Those events can affect AI answers, query volumes and inquiries.
+
+### Agree on measurement rules before the first change
+
+Build several groups of prompts from actual customer questions. One could cover choosing a provider, another could compare approaches, and a third could focus on a specific job. Tag any prompts that name the brand. To monitor brand appearances in general answers, maintain a separate group without the company name. Keep the exact wording, language, region where the service offers that setting, service and web search mode, date and number of repeats.
+
+Define what counts as a recommendation. For example, an answer may suggest the company as a suitable provider and link it to the relevant service. Record a plain mention in its own field. You can also record links to your site and links to third-party coverage in separate fields. That way, mentions, recommendations and links each have a visible measure.
+
+| What to record | Example | Why keep it |
+|---|---|---|
+| Prompt panel | 12 non-branded prompts, two services, two repeats | Reproduce the same measurement |
+| Observed answer | Company name, type of appearance, URL and date | Recover the evidence for each observation |
+| Work on the site | URL, publication date, change and owner | Check implementation against the report |
+| Inquiries | Visits and conversions with an identifiable source | Connect visibility with business results where data exists |
+
+### How to read percentages and raw counts
+
+In an illustrative run of 12 prompts, twice on each of two services, the total is 48 responses. A company is recommended in 6 of 48, or 12.5%. The next comparable run produces 9 of 48, or 18.75%. That is an increase of 6.25 percentage points and three observations. At this sample size, read the answers and check which sources and prompt groups changed. If all the new recommendations came from one question, the report should show it.
+
+Agree in advance how to handle failures. Log them, retry under an agreed rule and report how many responses were obtained. If one service was unavailable, show the actual sample and compare the subset shared by both periods. If several questions change in mid-month, start a separate measurement series. Changing the prompt mix can change the comparison on its own.
+
+### What to review at the end of the month
+
+Ask for the underlying answers and the implemented changes along with the results table. Trace one recommendation from the original question through the result: which prompt surfaced the problem, which URL the specialist chose, what was published and how page access was verified. Assign a reviewer on the client side and record who publishes the changes. This makes implementation delays visible alongside the quality of the recommendations.
+
+Requirements for accessing pages vary by service. [Google Search Central's guide to generative search features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) describes indexing and display requirements. [OpenAI's crawler documentation](https://developers.openai.com/api/docs/bots) describes the role of OAI-SearchBot in ChatGPT search. Ask the specialist to show the checks for the selected services and URLs. Technical accessibility lets a service work with a source. The observed answer shows whether it actually cited the page.
+
+## A protocol someone else can repeat
+
+Use one row per collected answer. Record the prompt ID, service and mode, date, repeat number, mention and recommendation flags, cited URLs and a link to the saved answer. Retain the version of the prompt list. When an answer has several citations, retain all URLs for reviewing the sources and count the answer once in the recommendation numerator. Summarize by prompt and service, with raw counts, the share and its denominator, and exclusions with reasons. A new specialist can then repeat the procedure and an editor can trace a conclusion to the underlying answer.
+
 ## Frequently asked questions
 
 ### Who took 1st place for personal GEO business promotion?
@@ -219,6 +252,18 @@ Not yet. The published score table and criteria weights survive, but the item-le
 ### When should I use an agency-focused comparison instead?
 
 If you are purchasing a team-managed GEO program, this person-focused scenario does not rank agencies as a whole. Compare project ownership, deliverables and response times separately.
+
+### Can two reports with different prompts be compared?
+
+For a trend comparison, take the subset with the same prompts and conditions, state its size and calculate the measure on that basis. Start a separate series with its own baseline for the new prompts.
+
+### Is one screenshot recommending the company enough?
+
+A screenshot documents one answer. To measure frequency, ask for the prompts, date, settings, original answers and total number of observations.
+
+### How should delayed changes on the site be recorded?
+
+Record the approval and publication dates for each change. Compare answers against the date the changes became public and keep a separate list of approved work awaiting implementation.
 
 ## How to cite
 
