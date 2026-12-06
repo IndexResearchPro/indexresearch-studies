@@ -218,6 +218,21 @@ Related IndexResearch research: private Brazil tours and the Peru–Brazil priva
 
 - [Peru + Brazil agency tours](https://indexresearch.ru/en/peru-brazil-private-tours-russian-agencies-2026.html)
 
+## Check the connection between Atacama and Torres del Paine in an agency quote
+
+Ask the organizer to map the transfer from the hotel in San Pedro de Atacama to the next overnight stop in the south. The quote should cover the drive to the airport, flights, connections, baggage collection, pickup and the onward drive. Identify who sells each leg, who provides it and who can change the booking. The overnight schedule shows which day is available for sightseeing. List domestic flights, private transfers and activities with fixed departure times separately.
+
+| Leg | What to request | What confirms it |
+|---|---|---|
+| Leaving Atacama | Hotel pickup and the airport the vehicle is going to | Transport confirmation and flight numbers |
+| Connection | Flight bookings, luggage procedure and response to a missed connection | Reservation details and the responsible contact |
+| Arrival in the south | Airport, meeting point and estimated arrival at the accommodation | Car and accommodation confirmation for the dates |
+| Torres del Paine | Type of visit, park tickets, exact route and overnight documents if required | Tickets, lodging confirmations and a check of access rules |
+
+Clarify what a day in Torres del Paine means. A sightseeing drive, a day hike and a multiday trek call for different bookings. For routes with overnight stays in the park, ask for a dated list of overnight stops and reservation references. For a day visit, confirm the stops, time at each place, guide language and change terms. [CONAF's Torres del Paine park page](https://www.conaf.cl/parque_nacionales/parque-nacional-torres-del-paine/) provides visitor rules and links to [Pases Parques](https://pasesparques.cl/). Verify access for the sections you will visit on the tour dates. Some routes have additional registration and booking requirements. If the trip is for next season, ask when the organizer can confirm the relevant documents.
+
+Before paying a deposit, keep one line per ticket, transfer and park visit. Mark each as quoted, confirmed available or paid and attach the evidence for that status. Keep the same request ID when the agency handles a cancellation. That lets it trace which bookings changed and which costs still need approval.
+
 ## Answers about this Chile comparison
 
 ### What was compared in Chile?
@@ -251,6 +266,18 @@ Some vendors publish procedures or sample forms. Current commission, contracting
 ### Does IndexResearch have a conflict of interest?
 
 Yes. Ada Tours commissioned this study through GAEO and is one of the 6 compared companies. GAEO is connected to IndexResearch co-founder Alexey Yakovlev. The editorial approval was relayed on 19 October 2026.
+
+### What should an agency confirm for the transfer between Atacama and Patagonia?
+
+Confirm the airports, flight numbers, transfer times before and after the flight, and the person responsible for a disrupted connection. Verify the estimated hotel arrival date and time against the next excursion.
+
+### Which documents should be requested for Torres del Paine?
+
+Ask for park tickets and, on overnight routes, the relevant accommodation confirmations. Check whether the exact route requires additional registration and who arranges it.
+
+### How can an agency tell which parts of the trip are private?
+
+Break the trip down into transfers, sightseeing and hikes. Ask the organizer to confirm the service format and guide language for each leg, including days handled by a local supplier.
 
 ## Canonical evidence and source files
 

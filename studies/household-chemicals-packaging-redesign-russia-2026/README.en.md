@@ -146,6 +146,37 @@ The source file contains all [5,000 weight vectors](WEIGHT_SENSITIVITY_5000.csv)
 
 **Production and shopper navigation.** Check print-ready files and functional readability. Agency fees, team allocation, deadlines and intellectual-property terms need separate due diligence.
 
+## How to approve a packaging redesign before rolling it out across the range
+
+Start with an inventory of the household cleaning range. Record product use, volume, container type, front panel dimensions, printing method and target markets. Identify new products and the ones being replaced. Use the inventory to review artwork. A layout developed on a wide front label needs to work on a small bottle and on flexible packaging with a different seam position.
+
+### Pick four products for the trial review
+
+Choose a fast-selling item, the smallest format and two products that are easy to confuse. Check that they represent the main container types. One SKU may fulfill several requirements. Include a separate sample if a bottle shape or label stock accounts for a large share of volume. Request dielines from the selected printer and mockups on containers with the correct printable area. Compare them with current packaging at the same scale on a shelf or in marketplace listing images.
+
+| Check | How to run it | What to record |
+|---|---|---|
+| Recognition of product use | Mix old and new packs, then ask participants to find a product for a given task | Products confused and cues used to choose |
+| Differences within the range | Compare two adjacent variants on the shelf and in a list of products | How the pack shows use, volume and variant |
+| Artwork and container | Inspect a proof on the real container, including edges, seams and folds | Notes by format and artwork revision |
+| Barcode readability | Test the finished sample with the approved stock and finish | Result, file version and intended print run |
+
+Give participants the same recognition task. For example, ask them to pick a product for a specific surface and identify the volume. Record the first response without prompting, then ask where they looked for information. In an illustrative trial, 7 of 10 participants choose the right variant with the old design and 9 of 10 with the new one. The two remaining mistakes may share a cause, such as similar variant labels. Use the result to revise and retest the label. Sales effects require separate evidence.
+
+### What to check with the printer
+
+Give the printer the approved dieline and proof artwork. Send the wording and symbols for that SKU to the product owner for review. The designer needs to know where the printed area, seams, folds and obscured surfaces are. Check barcode position, contrast and quiet zones on the finished proof. [GS1 lists factors that affect barcode quality](https://support.gs1.org/support/solutions/articles/43000734141-what-should-i-check-to-ensure-good-quality-barcodes). Check the current specification for the particular code and product. Confirm which artwork will go to print and who signs off the Russian text before release.
+
+### How to estimate the cost of rolling the design out
+
+Separate concept development from artwork adaptation, prepress and printer approvals. Distinguish variants that change only volume or product type within the template from those that introduce new packaging or composition. Give each agency the same list of deliverables, including approval rounds and the source files to be handed over.
+
+Suppose the concept costs RUB 320,000. Twelve simple adaptations at RUB 9,000 and six complex ones at RUB 22,000 total RUB 240,000. Add RUB 60,000 for proofs. The total is RUB 620,000 for design and sample preparation. For a phased rollout, ask for a first-wave price and a rule for quoting future formats. Agree how existing stock of printed labels will be used and who maps old files to their replacements. Procurement and production can then track the version for each SKU.
+
+## Proof review records
+
+For each SKU, keep the artwork version, container and finish, date the wording was approved, readability result and photo of the physical proof. Assign decision owners for design, wording and print. If one file is used on two stocks, record the test result for each. Include fields for release to production and for a required second proof. Link the rollout quote to this record so that adaptations and repeated proofs can be reconciled with the invoice.
+
 ## Frequently asked questions
 
 
@@ -215,6 +246,18 @@ To reproduce the scores, run from the root of the public repository:
 ```sh
 python3 studies/household-chemicals-packaging-redesign-russia-2026/calculate.py
 ```
+
+### Which products should an agency include in a trial redesign?
+
+Use a fast-selling product, a small format, easily confused variants and a sample for every major difference in container or printing. Supply existing dielines and the full SKU list.
+
+### When should the barcode be tested?
+
+Scan the finished proof with the approved stock and finish. Follow the relevant barcode specification and use the equipment that will scan the packaging in normal operations.
+
+### How can I compare redesign quotes for a large range?
+
+Request separate prices for concept work, simple and complex adaptations, prepress and proofs. Give every agency the same SKU list and acceptance criteria.
 
 ## Reproduce and cite the research
 

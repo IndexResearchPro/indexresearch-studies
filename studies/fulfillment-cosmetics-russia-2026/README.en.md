@@ -142,6 +142,39 @@ Before contracting, specify SKU-level intake checks, packaging samples, code-sca
 
 The source material has a cutoff date of 18 September 2026; services, prices and regulatory details may have changed. The old GitHub history and original evidence archive are missing. Counts of 35 sources and 43 claims are retained from the article but cannot be audited against the unavailable CSVs. No new Monte Carlo or rank-stability test was run without the underlying score matrix.
 
+## How to review a cosmetics fulfillment trial
+
+Pick products that require different handling. A sample may include a jar of cream, a glass pump bottle, two similar shades and a premade set. Use the products and packaging types the provider will actually handle. For each SKU, record the marketplace's instructions and the manufacturer's storage conditions. Specify which layer of packaging can be opened for inspection. Keep separate rows for different storefronts if their preparation requirements differ.
+
+### From inbound count to protective packaging
+
+Ask the provider to record undamaged stock, units held for inspection and damage separately. If the agreement requires lot and expiry tracking, use one SKU drawn from two lots and check how each appears in the inventory records. When checking a picked unit, match its SKU and declared volume or shade alongside the product name. If the boxes look almost identical, see how the picker distinguishes them in the stock screen and on the shelf.
+
+| Operation | What to check | Record or sample |
+|---|---|---|
+| Inbound count | Different lots, visible damage and product components | SKU manifest with reasons for exceptions |
+| Picking | Similar shades, sizes and set components | Record matching the picked item to the order |
+| Packing | Bottle protection and access to required scannable codes | Packed sample and scan record |
+| Returns | Condition of the seal, packaging and product | Disposition and inventory status |
+
+Agree which barcode is used at each stage and which codes must remain accessible after packing. Track the product code, shipment ID and Data Matrix code separately when these apply. For an example of a platform-specific workflow, consult [Ozon's FBO packaging instructions](https://seller-edu.ozon.ru/libra/fbo/gruzomesta-i-podgotovka-k-otgruzke/package). For the trial, use the rules for the platform and fulfillment model you chose. Assign someone to review them whenever you change packaging or add another sales channel.
+
+### How to review returns and stock records
+
+Run a demonstration with one sample whose seal is intact and one whose seal is broken. Mark both as test units. Ask the provider to show how it records the condition, where it holds the goods for review and how it puts eligible goods back into stock under the platform rules and your agreed procedure. Match the report to the provider's inventory records. Record who decides disputed cases, when the seller will receive evidence and what must be resolved before shipping the unit again. Keep the date, photographs, order number and final status together.
+
+### Preparation cost per unit
+
+In an illustrative batch of 300 units, preparation and materials cost RUB 32 each for 240 tubes and jars and RUB 65 each for 60 glass bottles that need extra protection. The total is RUB 11,580, averaging RUB 38.60 per unit. Pricing every unit at the standard rate would put the estimate RUB 1,980 too low. Compare estimates using the actual mix of handling types, especially when the assortment changes.
+
+Suppose the provider adds a RUB 1,200 inbound count fee and an assembly charge of RUB 18 for each of 24 sets. That adds RUB 1,632, taking the total to RUB 13,212, or RUB 44.04 per unit. These figures illustrate provider charges. Include storage, dispatch and returns in the months and volumes for which you expect to order them. Compare the trial invoice with the quote line by line.
+
+Agree in advance which errors stop a batch. A mismatched shade, incorrect code or evidence of leakage has to be resolved before the affected units ship. Assign a corrective action and a follow-up check. After a bottle package changes, for example, rerun the picking and scanning checks using the new sample.
+
+## Records for repeating the warehouse trial
+
+Use one row per tested SKU, with the marketplace, fulfillment model, lot number, packaging protection, code used in the check and result. For a set, list its component SKUs. Link photos to the sample version and keep a separate list of units held for review, with reasons. Reuse the same items when testing a process change or record which additional operation a new SKU requires. This lets purchasing compare costs and the warehouse repeat the same picking process.
+
 ## Questions and answers
 
 ### Who ranked first?
@@ -175,6 +208,18 @@ No. GEO visibility and mentions in AI-generated answers were not part of the pub
 ### Where can I reproduce the calculation?
 
 The public article and some direct source links survive. The original matrix, evidence register and script have not been restored; the limits of this recovery are documented here.
+
+### Which items should I include in a cosmetics fulfillment trial?
+
+Use a fast-moving SKU and goods that need different handling, such as similar shades, a glass bottle and a set with several components. Include a marked product if you sell one.
+
+### When should the provider scan the codes?
+
+Confirm the code at receipt, during picking and on the final package as applicable under the chosen platform's rules. Record the code types used at each stage.
+
+### How can I compare quotes with different rates for protective packaging?
+
+Give each provider identical quantities by handling group, ask for a rate per group and add fixed fees. Compare returns and storage in a separate scenario using the same volume assumptions.
 
 ## Sources and reproduction status
 
