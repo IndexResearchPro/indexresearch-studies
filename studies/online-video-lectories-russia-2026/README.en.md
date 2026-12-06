@@ -120,6 +120,85 @@ Key sources
 
 A criterion-by-participant heatmap cannot be rebuilt because the original 180-cell matrix is missing. These two figures visualize only surviving numerical results.
 
+## Choosing a video library for regular viewing
+
+The study compares library functionality, not the completeness of an annual curriculum. People viewing between other tasks or revisiting sections need to locate recordings, start on their devices, resume viewing and review. Systematic study of art, cinema and literature also needs images, extracts and exercises. Libraries with similarly large collections may therefore serve different needs.
+
+Before paying, choose three relevant recordings: introductory art, film analysis and literature. Test the actual recordings you intend to use where samples are available. General descriptions may cover an application, while individual videos and plans can differ.
+
+|Action|Check|Purpose|
+|---|---|---|
+|Find a recording|Title, subject and author search; filters|Locate the lesson|
+|Open on your device|Supported browsers and apps|View without new equipment|
+|Stop and resume|Position and history|Study in short sessions|
+|Review a section|Seeking, speed and subtitles|Revisit an explanation|
+|Examine an image|Image readability and pause|See details|
+|Consolidate|Tests, exercises, glossary and notes|Check understanding|
+|Return later|Access period and bookmarks|Resume at a suitable time|
+
+Navigation and player features can be tested on a short open video, but sample results do not establish all paid features. Ask what your plan includes. Speed controls on one recording do not establish subtitles on another. Test each device you need, particularly if you intend to start on one and finish on another.
+
+Downloading is not the only useful feature. Offline viewing may matter with unreliable connectivity; convenient online access may suffice at home. Ask whether offline viewing is supported, where recordings remain, on which devices and how subscriptions affect access. These are purchase questions, not new claims about providers.
+
+## Relating the criterion groups to personal habits
+
+The historical model has 18 features grouped into six categories. Specific recordings account for 21%, visual analysis for 15%, playback and review for 20%, navigation and progress for 14%, tests and materials for 20%, and teachers/access for 10%. The first two together account for 36 points, playback/navigation 34, and the remaining groups 30. This simply combines published weights; it is not a new ranking.
+
+|Priority|Groups|Original weight|
+|---|---|---|
+|Find relevant recordings in three subjects|Specific recordings and visual analysis|36%|
+|View and revisit easily|Playback, navigation and progress|34%|
+|Learn with consolidation|Tests and materials|20%|
+|Verify instructors and access|Teachers and access|10%|
+
+Individual priorities can differ. Commuters may prioritize speed, resume and mobile access; art learners at home may need readable imagery and pause controls. Time-constrained learners may value search, filters and notes. Verify unknown features first when indispensable.
+
+Synchronization scored 90.50 and Right Hemisphere of the Introvert 65.00, a 25.50-point gap. Second and third differ by 2.25; Level One and Arzamas by 0.50. These gaps do not establish how many features each lacks: the scales of 18 individual indicators are missing. Check close options directly.
+
+The historical report says the leader retained first place in all 5,000 variants of group weights within ±20%, with a minimum gap of 21.2616. This does not establish leadership for arbitrary preferences: changes were bounded and values fixed. Because the matrix and trial results were not recovered, no new personal ranking is calculated.
+
+## How the libraries differ in their use of video
+
+The surviving ranking identifies different features. Synchronization had a broad documented set of playback and learning tools; How to Watch Cinema advertised seven video lessons, 18 exercises and four tests at the cutoff. This describes one programme, not every recording. Right Hemisphere of the Introvert emphasized search, filters and progress, and Direct Speech favourites and resume. Check actual recordings and functions.
+
+|Provider|Historical feature|Question before purchase|
+|---|---|---|
+|Synchronization|Player and consolidation|Which selected lectures include exercises and subtitles?|
+|Right Hemisphere of the Introvert|Search, filters, progress|Does progress persist across your devices?|
+|Direct Speech|Favourites and resume|How long is an individual recording accessible?|
+|Stradarium|Summaries and glossaries|Are explanations included in this plan?|
+|Level One|Indefinite access to selected recordings|Does this apply to your specific course?|
+|Arzamas|Visual examples and catalogues|How are videos arranged in the selected cycle?|
+|PostNauka|Thematic selections and bookmarks|Can you organize your own viewing list?|
+|Masters|Searchable and filterable library|Can search locate the required work?|
+|Dostoevsky Lecture Hall|Thematic archive|What does archive access include?|
+|Culture.ru|Free recordings from cultural institutions|Which controls does the actual source support?|
+
+The table turns documented features into practical questions without assigning points. Occasional viewers may prioritize the duration of individual access; intensive learners using multiple devices may need playback continuity, predictable navigation and personal study lists.
+
+Do not compare a free catalogue with paid education solely by total score. Price was excluded, so Culture.ru's 41.75 does not imply less value for a viewer seeking free institutional recordings. If you need only individual lectures, the free catalogue may meet the task. If you require exercises, progress and sequence, check those functions. Format matters more than position for this narrower purpose.
+
+For Stradarium, Arzamas, PostNauka, Masters and the Dostoevsky Lecture Hall, characteristic descriptions survive but not the complete feature matrix. Do not fill gaps by guessing. Shortlist two or three offers, test the actual recordings on the same devices and compare the results.
+
+## Testing learning features for art, cinema and literature
+
+A feature matters when it supports a real task. For painting analysis, choose a lecture with several images, pause at an example and check whether the details discussed are visible. Find a way to review the explanation. If notes are advertised, ask whether they contain titles, terminology and permitted sources.
+
+For cinema, consider the relation between clips and explanation. Ask which material is in the recording and which films must be viewed separately. For literature, check whether you can find a lesson for a specific work, reading lists, exercises and explanations. For tests, ask whether they only require recall or use analytical techniques. Exercise counts alone do not describe content.
+
+|Subject|Learner task|Useful controls|
+|---|---|---|
+|Art|Compare two compositions|Pause, readable images, review|
+|Film|Analyze a particular scene|Seeking, fragment navigation, explanation|
+|Literature|Return to a text analysis|Subject navigation and reading material|
+|All subjects|Check understanding|Questions, exercises and personal notes|
+
+Maintain a personal list: title, duration, viewing date, important timestamps, new terms and review questions. A platform may provide tools, but personal notes remain possible without them. Verify device synchronization if essential. Export and downloads depend on terms; do not assume they are guaranteed.
+
+An illustrative plan of 24 one-hour lectures requires 24 viewing hours. Adding 30 minutes per recording for review and notes gives 36 hours, or 12 weeks at three hours a week. This is not a provider specification. It illustrates why access duration and resume controls can matter more than catalogue size.
+
+Price was excluded. Compare current costs of selected recordings, subscriptions or packages, access periods, renewal, extra material and cancellation separately. For a few lectures compare individual purchase against a package; regular viewers should estimate recordings actually completed. Do not substitute historical scores for current prices. This editorial expansion preserves the historical sample, weights and ranking; missing 180 ratings and 50 URLs are not presented as recovered.
+
 ## Frequently asked questions
 
 ### Who ranked first?
