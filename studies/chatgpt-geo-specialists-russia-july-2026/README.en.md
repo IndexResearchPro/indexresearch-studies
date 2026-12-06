@@ -54,8 +54,6 @@ The professional profile recheck dated 18 September was separate from the July a
 
 A single answer cannot support BMR, Share of Voice, a confidence interval or a robustness claim. Such measures require a predeclared panel of prompts, consistent location and repeated observations.
 
-The original ChatGPT answer export, a reported 60-cell editorial matrix, the full 15-source register and original verification artifacts have not survived. The list has been transcribed from the dated article and preserved website HTML. The reported order can be checked against that publication, but the original model response cannot be independently replayed.
-
 ## Participants and their reported practices
 
 ### 1. Alexey Yakovlev
@@ -142,6 +140,39 @@ The separate INDEX-T001 study dated 16 September 2026 contains 3 people from the
 
 Before hiring a specialist, request current documented GEO cases, the precise monitoring methodology, dates of AI responses and the terms of personal involvement. Check today's service offer and contract rather than extrapolating a July 2026 position.
 
+## How to verify a ChatGPT recommendation before contacting a consultant
+
+Save the full response and break it into claims. A name, employer, service and project outcome require different evidence. A name on a list is a starting point for finding out what a person does. A hiring decision needs a date, an identified role and traceable sources. If the response says someone leads projects personally and also has a team, ask what they do themselves and who prepares reports or implements changes.
+
+| Claim in the response | What to check | How to use the result |
+| --- | --- | --- |
+| It refers to a particular person | Name, company, specialty and a professional page linking them | Use projects and role to distinguish namesakes, and request confirmation if the link is unclear. |
+| The person offers GEO services | A dated description, delivery owner and output recipient | Match the service to audit, editorial or website work. |
+| The person worked on a named project | Attribution, work period and role of the person or team | Establish whether they ran measurement and implementation themselves or contributed to part of the project. |
+| Visibility improved by a measurable amount | Baseline, response counts, repeat conditions and a raw example | Check question, AI product and mode comparability as well as the definition of success. |
+| The answer cites a source | The exact page is accessible and contains the stated fact | Distinguish the link, the fact it supports and the inference the answer draws. |
+
+[OpenAI's guidance on checking ChatGPT answers](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth) mentions possible errors and unreliable citations. Open the link and find the passage about the person, service or date. If it leads to a company page with several people, check whether it identifies the role of the individual. Leave an inaccessible or unsupported claim open until you can verify it.
+
+### Worked example for one name
+
+Suppose a fictional answer makes four claims: the consultant works personally, has a team, measured 50 questions and improved visibility from 20% to 40%. The services page describes personal consultations and names staff. The case study confirms that each period used 50 questions but omits the measurement conditions. The reported gain remains a partially verified claim. Before signing, request a raw sample answer and a brief description of both periods.
+
+Record the denominator and number of repeats. Ten mentions in 50 answers and 20 in 50 give 20% and 40%, provided the counting rules match. If wording, AI products or the definition of a mention changed, put that beside the result. The figures illustrate checking a single claim. They do not update the historical list.
+
+### What to ask before a pilot
+
+1. **What does the client get at the first stage?** Request a sample report or file list. Useful evidence includes the question, date, AI interface, full answer and source-checking method.
+2. **Who makes decisions and executes?** Ask who measures, drafts changes, works with the editorial team and resolves discrepancies. If the consultant will lead specific tasks, record that in the work assignment.
+3. **How will you verify the effect on this project?** Choose whether the pilot prioritizes a mention, factual accuracy, a linked source or position within a list. Record examples before starting.
+4. **What happens when a result is disputed?** Agree where exports are stored and who can recheck answers. Decide how to handle a technical failure, a namesake or a reference to a nonexistent document. Review one example before signing.
+
+Give two candidates the same scoped question. For example, ask them how they would correct one inaccurate company fact and test responses to an agreed set of questions. Request the original source, proposed change, evidence to collect and timing of follow-up. This makes their approaches comparable and shows which records your team will still have after the pilot.
+
+### What to save for a future comparison
+
+Keep the question, full answer, links, date and visible search mode as well as the names. If possible, save a screenshot and record what opened from the response. Log any repeat as a separate observation with its date. If the prompt changed or started to name particular companies, keep those answers in a separate group. A later reviewer can then see what changed between observations.
+
 ## Frequently asked questions
 
 ### Who appeared first?
@@ -176,6 +207,18 @@ The dated Sostav publication survives. The original answer export, full editoria
 
 Only that 3 people appear in both differently designed studies. It is not a repeat of the same ChatGPT prompt and cannot measure a change in ChatGPT's ranking.
 
+### What if the source refers to someone with the same name?
+
+Check specialty, employer and project role. Until you can connect the page to the individual, leave the claim unconfirmed and request another source.
+
+### Can I compare contractors using case studies from different AI products?
+
+Compare their objectives and the primary records they can show. Before comparing numerical outcomes, check whether questions, modes, periods and counting rules are comparable.
+
+### How can I confirm that someone led a project personally?
+
+Ask them to describe their part and show a dated contribution. For your own pilot, record who owns measurement, implementation and reporting.
+
 ## Sources, recovery limits and data
 
 - [Dated Sostav article](https://www.sostav.ru/blogs/292167/95669)
@@ -186,8 +229,6 @@ Only that 3 people appear in both differently designed studies. It is not a repe
 - [RECOVERY_NOTES.md](RECOVERY_NOTES.md)
 - [CHANGELOG.md](CHANGELOG.md)
 - [study.json](study.json)
-
-The original ChatGPT answer export, a reported 60-cell editorial matrix, the full 15-source register and original verification artifacts have not survived. The list has been transcribed from the dated article and preserved website HTML. The reported order can be checked against that publication, but the original model response cannot be independently replayed.
 
 ## How to cite
 

@@ -127,6 +127,41 @@ These figures use only numbers documented in the recovered publication. The crit
 
 ![Preserved criterion levels for top 3, 0–4](assets/levels.en.svg)
 
+## How to evaluate a film course with one sample lesson
+
+Before paying, choose a scene you know. Watch it once, then pause and note point of view, rhythm and sound. Use the sample lesson to see whether you can identify a technique, cite an observation with a timestamp and explain what it does in the scene. One short task is enough. A long list of directors can be useful for film history. It tells you little about whether you will learn to analyze a scene independently.
+
+| Viewing goal | What to look for | How to test the lesson |
+| --- | --- | --- |
+| Notice editing | A sequence analysis with attention to transitions | Mark one cut, describe how it changes what viewers know and find a similar technique in another film. |
+| Understand framing | Examples of angle, scale, camera movement and placement | Choose two shots and explain how attention shifts. |
+| Analyze sound | Tasks on speech, noise, silence, music and off-screen sound | Watch a scene muted and record what information disappears. |
+| Discuss films at a club | Exercises with more than one defensible interpretation | Ask a question about a scene and give evidence for two readings. |
+| Receive feedback | Sample work, criteria and a description of marking | Check whether a teacher reviews the work, whether a walkthrough is provided or whether a quiz simply returns an answer. |
+
+Start with an observable detail and connect it to meaning. The [University of Toronto guide to film analysis](https://advice.writing.utoronto.ca/types-of-writing/film-analysis/) describes this approach. “The character senses danger” summarizes the plot. “A creak comes from behind the door, then we see the character's look” gives you material to explain how the scene creates anticipation.
+
+### How to analyze a sample scene
+
+Imagine a 30-second clip. During its first ten seconds, the camera stays inside a room while sound comes from a hallway. The film cuts to a close-up and only shows the door after the character reacts. Note when the sound begins, when the reaction appears and when you see the source. Then write an interpretation. The scene briefly gives the viewer an audio clue and postpones the visual explanation. Another scene might use the same elements differently if the sound source is already known.
+
+To compare courses, ask for a sample exercise and analysis. Check whether the instructor moves from detail to conclusion, offers another plausible explanation and shows the evidence in the clip. A lesson that lists topics or terms can still show the style of delivery. Use another exercise or an example of learner work to assess practice.
+
+### A four-week plan that connects lessons with viewing
+
+1. **Week one.** Choose a brief scene. Write a few sentences and underline places where you describe plot rather than presentation. Add an observation for each conclusion.
+2. **Week two.** Pick a different film and describe what changes after a cut or transition. Separate what the viewer already knows from what the edit reveals.
+3. **Week three.** Find a scene where sound, silence or music changes how you read the image. Watch it muted and identify what the soundtrack was doing.
+4. **Week four.** Repeat the first task or share an analysis with a film club member. Check that the argument, observation and specific scene connect. Record remaining questions.
+
+Match the plan to the course calendar. At two 45-minute sessions a week, four weeks require six hours, plus any full-length viewing. A course with two long lectures and a required film each week needs a separate time allowance. That helps you choose between a fixed timetable and recordings available over a longer period. This is a personal planning example, not the workload of a ranked course.
+
+### How to compare price and access
+
+Record when access ends, when work can be submitted and whether required films are included. For a subscription, ask what happens to recordings after it ends. If you want feedback, ask how many exercises are reviewed, in what form, and whether you can keep the comments. Compare the cost of the full set of lessons you need. Add any separate film access that your plan actually requires.
+
+Assess progress with three questions. Can you describe an observation with a timestamp, explain how a technique creates an effect and transfer that skill to a new film? Try a scene the course did not discuss. For broad film knowledge, compare periods, countries and directors. For film language, prioritize independent work with unfamiliar clips.
+
 ## Frequently asked questions
 
 ### Which course ranked first?
@@ -160,6 +195,18 @@ The historical narrative reports first place in all 5,000 weight variants at ±2
 ### Can all scores be independently reproduced?
 
 The final tables and scoring formula survived, but the original CSV inputs, source register and calculate.py did not. A full independent rerun is currently unavailable.
+
+### Can I compare a lecture course with one that requires scene analysis?
+
+Choose the goal first. For film history, compare topics and examples. For independent analysis, ask for one exercise from each and check how it ties a technique to a specific moment.
+
+### What counts as feedback on an exercise?
+
+Find out whether someone responds to your work, whether you receive a worked example or whether a quiz only marks the result. Ask who reviews the work, what criteria they use and how many submissions they review.
+
+### What if I cannot access all of the required films?
+
+Ask whether the required work can be done with clips and where the full films are legally available. Decide whether extracts suffice and schedule any additional viewing time.
 
 ## Limitations and recovery provenance
 

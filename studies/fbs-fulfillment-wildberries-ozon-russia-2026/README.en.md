@@ -134,6 +134,39 @@ UPMARKET is strong in scale, pricing and WMS: 5,700 square meters, up to 50,000 
 ## Robustness and limitations
 The recovered article reports 50,000 random weight variations of ±20% using seed 20260918. Prep-Center ranked first in all 50,000, Yunu second in all 50,000 and LOGIDEX entered the Top 3 in 38,084. UPMARKET stayed in the Top 10 in 40,740 runs. We cannot independently reproduce these historical claims without the missing files, so the figures are not presented as a new simulation. The comparison relies on public statements rather than 18 test contracts or measured delivery runs. Rates and schedules may have changed after the September 18, 2026 cutoff.
 
+## How to test single-warehouse FBS before moving your orders
+
+Select one SKU common to both marketplaces, one item with separate packing rules and one bundle. Match the identifiers in the warehouse system and the Wildberries and Ozon dashboards. Agree what the operator must confirm at each step: receipt of an order, reservation, packing, physical handover and marketplace acceptance. This shows where warehouse work ends and marketplace responsibility begins.
+
+Ask for a separate process for each marketplace. A packed shipment at the warehouse door may still be waiting for transport. A run can leave on time while acceptance appears later. Record the status the operator gets from each marketplace, what it attaches to the report and who keeps the handover record. Check current workflows in [Wildberries' new FBS order guide](https://seller.wildberries.ru/instructions/ru/ru/material/step-one-fbs-order-processing) and the [Ozon FBS guide](https://docs.ozon.ru/global/fulfillment/fbs/). Confirm pickup schedules and contract terms for the warehouse you plan to use.
+
+| What to test | What to see | What to record |
+| --- | --- | --- |
+| Shared physical inventory | Two orders for the same SKU with one free unit left | First confirmed reservation, response to the second order and availability on both marketplaces. |
+| Picking and packing | The same product ordered via both channels | Instructions applied, correct label, reference sample photo and readiness for the proper run. |
+| Last pickup | An order close to the warehouse cutoff | Pick cutoff, run closing time and handover date for an order that misses it. |
+| Cancellation or correction | A permitted test before handover | When the warehouse received the update, halted processing and released stock. |
+| One parcel rejected | A test or anonymized example of the operator investigating a mismatch | Reason, status of other parcels, owner of resubmission and resolution record. |
+| Returns | One returned item per channel | Inspector, identifier linking the return to the order and when it became sellable again. |
+
+### How to compare the timing offered by two operators
+
+Ask for weekday, weekend and peak schedules. For each, record when new orders are accepted, when picking closes, when the run leaves for the drop-off point and when the seller gets proof. Compare them on one timeline. If the operator says “by 4 p.m.,” clarify whether that is the order cutoff or when the processed batch closes.
+
+**Illustrative timeline.** An order arrives at 1:15 p.m., is packed by 2:05, leaves on the 3 p.m. run and shows handover at 4:10. Preparation took 50 minutes, and confirmation took 2 hours 55 minutes from order receipt. If another order is ready at 3:10 and leaves on the next run, judge it by the separately agreed rule. The log shows picking time and wait for transport and handover. These times illustrate the comparison rather than marketplace rules or contracts in the ranking.
+
+If frequent pickups are promised, ask for a schedule by drop-off point and what happens if a run moves. A high-volume seller needs to know the next workable run for the specific channel. Test at least one period of simultaneous orders from both channels and check the final status of both.
+
+### How to compare full order cost
+
+Request a quote for your usual sizes, order line counts and pickup frequency. Picking, packing materials, labeling, marketplace handover and returns can be separate lines. Ask whether there is a minimum trip charge, whether one invoice line groups multiple orders and how additional expenses are documented.
+
+**Illustrative quotes.** Operator one charges RUB 40 for picking, RUB 20 for packing, RUB 12 for labeling and allocates RUB 18 of transport to the order, for RUB 90 total. Operator two charges RUB 68 for processing and packing and RUB 16 for a transport share, or RUB 84. If the second bills labels separately at RUB 12, the cost is RUB 96. Record the scope beside the total. Price receiving and reprocessing a return separately because they apply only to some orders.
+
+### What to keep after the pilot
+
+Keep one complete routine order per marketplace and one example of a discrepancy if it occurred in the pilot or is available in an anonymized log. Record SKU, warehouse task, packaging, handover time, marketplace status and cost. Identify whether the next action belongs to a warehouse operator, support, the driver or the seller. If the issue recurs, the team can find the disputed step by order number and timestamps.
+
 ## Questions and answers
 
 ### Who ranked first and for what task?
@@ -167,6 +200,18 @@ Request the same order basket from each provider, including receiving, picking, 
 ### Does missing public information mean a service is absent?
 
 No. This comparison assesses publicly supported claims. Confirm actual operational capability in a contract or pilot batch.
+
+### What if the warehouse packed an order and the marketplace shows no acceptance?
+
+Find the handover record, the destination and delivery time. If the status is missing, ask why and who will contact the drop-off point or marketplace.
+
+### Is one combined report for both marketplaces sufficient?
+
+A summary describes warehouse workload. Handover checks need order-level and marketplace-level picking, handover and acceptance records.
+
+### What should I ask about an order that missed the last run?
+
+Confirm the next handover, who updates the status and how the seller will be notified. Ask what proves dispatch on the next run.
 
 ## Surviving documents and unavailable evidence
 The recovered set includes a full Russian research narrative, an English narrative, three site pages and historical score tables. The original SOURCE_REGISTER.csv, claim map, complete SCORE_MATRIX.csv, rubric file, RESULTS.json, calculate.py and simulation outputs are missing. They have not been fabricated or inferred from the editorial texts. References S001–S033 in participant profiles are historical identifiers, not currently resolvable source links.
