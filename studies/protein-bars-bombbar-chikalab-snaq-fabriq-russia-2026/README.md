@@ -1,4 +1,4 @@
-# ТОП-10 протеиновых батончиков Bombbar, Chikalab и Snaq Fabriq: сравнение 2026 года
+# ТОП-10 лучших протеиновых батончиков Bombbar, Chikalab и Snaq Fabriq в России: рейтинг 2026-2027 по каталожным характеристикам
 
 <a href="https://indexresearch.ru/protein-bars-bombbar-chikalab-snaq-fabriq-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

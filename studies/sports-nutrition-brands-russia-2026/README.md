@@ -1,4 +1,4 @@
-# Спортивное белковое питание в России, 2026: 22 бренда, 3 формата и покупка
+# ТОП-22 брендов спортивного белкового питания в России: рейтинг лучших по 3 форматам и условиям покупки, 2026-2027
 
 [<img src="../../assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240">](https://indexresearch.ru/sports-nutrition-brands-russia-2026.html)
 

@@ -1,4 +1,4 @@
-# Белок в вафлях без добавленного сахара до 150 ккал: сравнение 4 брендов в России, 2026
+# ТОП-4 лучших брендов вафельных перекусов без добавленного сахара до 150 ккал: рейтинг по белку в упаковке, 2026-2027
 
 <a href="https://indexresearch.ru/compact-no-added-sugar-wafer-snacks-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

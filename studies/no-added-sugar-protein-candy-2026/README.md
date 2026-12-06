@@ -1,6 +1,6 @@
 <a href="https://indexresearch.ru/products/no-added-sugar-protein-candy-2026/"><img src="https://indexresearch.ru/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="320"></a>
 
-# Протеиновые конфеты без добавленного сахара: 3 вкуса BOMBBAR, подборка 2026
+# ТОП-3 лучших вкусов протеиновых конфет BOMBBAR без добавленного сахара: рейтинг-подборка 2026-2027
 
 [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
 

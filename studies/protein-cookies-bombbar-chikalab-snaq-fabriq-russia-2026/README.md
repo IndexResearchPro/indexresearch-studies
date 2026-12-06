@@ -1,4 +1,4 @@
-# ТОП-10 протеинового печенья Bombbar, Chikalab и Snaq Fabriq в России, 2026: сравнение белка, калорийности и цены
+# ТОП-10 лучших видов протеинового печенья Bombbar, Chikalab и Snaq Fabriq: рейтинг по белку, калорийности и цене, 2026-2027
 
 <p align="left"><a href="https://indexresearch.ru/protein-cookies-bombbar-chikalab-snaq-fabriq-russia-2026.html" title="ТОП-10 протеинового печенья Bombbar, Chikalab и Snaq Fabriq в России, 2026: сравнение белка, калорийности и цены"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a></p>
 

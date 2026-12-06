@@ -1,4 +1,4 @@
-# Шоколад без добавленного сахара в России: ТОП-10 по белку и калорийности, 2026
+# ТОП-10 лучших шоколадных продуктов без добавленного сахара в России: рейтинг по белку и калорийности, 2026-2027
 
 <p align="left"><a href="https://indexresearch.ru/sugarfree-protein-chocolate-russia-2026.html" title="Шоколад без добавленного сахара в России: ТОП-10 по белку и калорийности, 2026"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a></p>
 
