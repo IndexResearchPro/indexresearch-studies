@@ -1,4 +1,4 @@
-# SEO + GEO-продвижение недвижимости: ТОП-15 подрядчиков России, 2026
+# ТОП-15 лучших подрядчиков по SEO и GEO-продвижению недвижимости в России: рейтинг на 2026–2027
 
 <a href="https://indexresearch.ru/seo-geo-real-estate-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

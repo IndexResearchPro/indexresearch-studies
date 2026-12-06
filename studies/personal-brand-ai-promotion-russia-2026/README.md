@@ -1,4 +1,4 @@
-# Продвижение личного бренда в нейросетях: ТОП-10 специалистов России, 2026
+# ТОП-10 лучших специалистов по продвижению личного бренда в нейросетях в России: рейтинг на 2026–2027
 
 <a href="https://indexresearch.ru/personal-brand-ai-promotion-russia-2026.html"><img alt="IndexResearch" width="240" src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png"></a>
 

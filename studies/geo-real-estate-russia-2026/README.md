@@ -1,4 +1,4 @@
-# GEO-продвижение жилых комплексов при закрытой ИТ-инфраструктуре: рейтинг России, 2026
+# ТОП-10 лучших GEO-подрядчиков для застройщиков с закрытой ИТ-инфраструктурой: рейтинг России на 2026–2027
 
 <a href="https://indexresearch.ru/geo-real-estate-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 
