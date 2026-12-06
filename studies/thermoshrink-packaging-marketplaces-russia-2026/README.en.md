@@ -127,6 +127,42 @@ The preserved article refers to source IDs S001–S011 and a historical total of
 
 This record reflects September 2026; current pricing, production equipment and lead times may differ. Supplier pages describe claimed capabilities but do not establish observed production quality. A missing public confirmation is not proof a company lacks that capability. Only overall scores and criterion weights survive; the scoring matrix, individual rules and random-weight simulations are missing. No new simulation was performed, and the charts are not a substitute for the lost calculation.
 
+## How to qualify a shrink-wrap production run before ordering the full batch
+
+The main pilot result for a buyer is the number of shippable units within an agreed time. An empty carton can show appearance, while the actual item adds bundle contents, container shape, labeling and its condition after cooling. Give the contractor the current version of the product. If the run contains several formats, choose a sample for each and include one that requires a genuine setup change in the throughput trial.
+
+| Stage | What to check | What to collect |
+| --- | --- | --- |
+| Product handover | Dimensions, container material, factory label and allowable processing conditions | SKU and configuration record, including limits stated by the manufacturer. |
+| Package approval | Seal, appearance, shape after cooling and accessible codes | Photos from all sides, sample ID and a sample showing agreed variation where applicable. |
+| Pilot run | Units processed, first-pass units and rework | Time log, count and reasons for stopping the run. |
+| Changeover | How the operator changes size or label and who approves the first example | Downtime, sign-off and product counts before and after the switch. |
+| Batch completion | Location of held, reworked and accepted units | Reconciliation by SKU and carton, shippable quantity and open exceptions. |
+
+For final acceptance, check the packaging rules of the actual dispatch channel. [Wildberries FBS](https://seller.wildberries.ru/instructions/ru/ru/material/how-to-pack-items-in-fbs) and [Ozon FBO](https://docs.ozon.ru/global/fulfillment/fbo/process-details/packaging-requirements-fbo/) are different models. Confirm the right category and model before production. Verify the intended code on the shrink-wrapped item, beyond checking an unapplied label sample.
+
+### How to define acceptable and unacceptable variations
+
+At approval, agree which issues count as defects and when they can be corrected. For example, identify four categories for your product: broken seals, distorted containers, unreadable codes and appearance outside the approved sample range. Add photos and name the decision owner. If film makes it hard to distinguish a bundle variant, show where the marking must be visible and what the warehouse counts as a complete set.
+
+Specify when to inspect. Some issues appear straight off the line. Others only become apparent after cooling or packing into cartons. Agree which check comes first, how the operator separates disputed units and who approves resumption. For a recurring defect, identify the last accepted unit, the interval up to the next confirmed check and what to reinspect. The production record then helps locate the affected section of the run.
+
+### How to estimate delivery from an actual trial
+
+Ask what the quoted speed measures. Rated equipment capacity, throughput on your item and accepted output per shift are different figures. Allow for breaks, feeding, changeovers, code reads and output checks. In the pilot, record start and stop times, units processed and units that passed the first time.
+
+**Worked example.** The line processes 600 units in 75 minutes, or 480 an hour. Of those, 576 pass the first check, or 96%. Assume five hours of effective production time for the item in the planned shift. At the same rate the line would process 2,400 units and yield about 2,304 accepted units at first pass. An order for 3,000 accepted units needs part of a second shift or additional agreed capacity. Keep the 24 held pilot units separate until rework and reinspection establish how many can return to the accepted batch. The figures illustrate a schedule check and do not come from the ranking.
+
+If the batch has three formats, ask for a sequence. Include time to approve the first sample in each format and the duration of transitions. One format can move to day two while the first two are accepted separately, if logistics can support partial handover. Agree that in advance once you know which SKUs can ship separately.
+
+### What to confirm in the order and collect at handover
+
+1. **At the start.** Assign the sample ID, label version, billing unit and accepted quantity. Specify whether the order is for 3,000 wrapped units or 3,000 that pass inspection.
+2. **During the run.** Request one shift log with counts, material substitutions, defect photos and the decision-maker. A change to the product or film calls for a repeat trial under the agreed rule.
+3. **At handover.** Reconcile accepted, reworked and held units with cartons and shipment records. For multiple formats, get a breakdown for each with an inspection photo and date. This is especially helpful if the balance moves to another shift.
+
+Ask who pays for setup, extra inspection and rework. Compare suppliers on the cost of producing accepted units for your item and identify costs if format changes after the first trial. Keep one calculation with its assumptions so the final invoice can be checked against it.
+
 ## Frequently asked questions
 
 ### Who came first?
@@ -160,6 +196,18 @@ Not fully. The original matrix and calculation script are missing from the recov
 ### What should a buyer verify?
 
 Request sample packs, film parameters, actual throughput, the full price schedule and delivery responsibilities.
+
+### How does line speed differ from accepted output per shift?
+
+Line speed describes a stage. Final output also reflects breaks, changeovers and the share that passes inspection. Ask for both figures for the same SKU.
+
+### Can work on the next format start as soon as the tooling changes?
+
+Arrange a first-item inspection for the new format. Start the run once the operator verifies the seal, product appearance and the required code.
+
+### What if the contractor counts disputed units as finished?
+
+Request separate counts for first-pass units, reworked units cleared after another check and items still on hold. Compare those with the acceptance definition and shipment register.
 
 ## How to cite
 

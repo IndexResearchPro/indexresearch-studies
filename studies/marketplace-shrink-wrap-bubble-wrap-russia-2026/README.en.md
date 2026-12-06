@@ -161,6 +161,38 @@ If one film suffices, compare that one operation. For public pricing information
 
 *Packaging decision diagram*
 
+## How to order bubble wrap, shrink wrap and combined packaging in one batch
+
+Group items by what their packaging needs to do. One item needs surface and protrusion protection in a carton. Another needs a bundle held in place. Some have both risks. List the SKUs and identify where the contractor must protect an individual item, assemble a set or prepare a shipping carton. This allows separate quotes for bubble wrapping, shrink wrapping and combined operations.
+
+| Item type | What to agree with the contractor | What to check on the finished sample |
+| --- | --- | --- |
+| Fragile boxed item | The vulnerable side, corner protection and how the product is secured in the carton | Protection stays in place after packing, and fragile parts are separated from other items. |
+| Set with several items | Component count, arrangement, bundle shape and finished set ID | Parts stay in position, the correct code is readable and the set matches the list. |
+| Product sensitive to heat or pressure | Container material, conditions specified by the manufacturer and a possible heat-free method | Inspect shape and label after the trial and check the position of protective elements. |
+| Different items in one carton | Which items travel together, separators and label position | Actual contents, ability to distinguish items and protection in the agreed layout. |
+
+Distinguish individual product packing from the shipping carton and consignment label. Check your channel's rules: [Wildberries FBS](https://seller.wildberries.ru/instructions/ru/ru/material/how-to-pack-items-in-fbs), [Ozon FBS](https://docs.ozon.ru/global/fulfillment/fbs/ozon-logistics/trebovania-k-upakovke/) and [Ozon FBO](https://docs.ozon.ru/global/fulfillment/fbo/process-details/packaging-requirements-fbo/). Ask to see the packaging result for your category and delivery model. Record which steps the contractor handles and what information it needs from the seller.
+
+### How to pilot a mixed batch
+
+1. **Choose three different items.** Use one bubble-wrapped item, one shrink-wrapped set and one product that might need both operations. Include a photo of each item before packing and identify the defect you want to avoid.
+2. **Approve a sample for each group.** Ask to see all sides, including seals and marks. Specify where codes need to be visible and who checks bundle contents. If necessary, approve the shipping carton separately.
+3. **Record size, weight and volume.** Measure the finished package and compare it with the carton. If outer dimensions change, check carton capacity and shipping calculations.
+4. **Set a substitution rule.** If the contractor changes materials or arrangement because supplies run out, approve a revised sample. Log the old method, reason for substitution and inspection result.
+
+**Illustrative volume.** An original box at 22 × 15 × 10 cm occupies 3,300 cm³. At 25 × 18 × 13 cm with added protection, it occupies 5,850 cm³, about 77% larger. This measures the change in dimensions. For a live shipment, verify weight, packing pattern and the tariff parameters of the channel. A revised carton layout can be more useful than estimating capacity from unpacked product dimensions.
+
+### How to price a batch with several operations
+
+Request three separate per-unit rates, with separate lines for setup, materials, marking and shipping cartons where charged. Find out which group is subject to a minimum batch. If combined work and materials have one price, ask which operations it covers and what triggers a surcharge.
+
+**Illustrative costs.** A batch of 1,500 units has 700 for bubble wrap at RUB 18, 500 for shrink wrap at RUB 12 and 300 for both operations at RUB 27. Processing totals RUB 26,700. A RUB 2,400 setup fee takes the total to RUB 29,100, or RUB 19.40 per unit on average. If another provider prices each operation separately, ask them to quote the same volumes and explain differences in scope. These figures illustrate quote comparison and do not represent the ranked providers' rates.
+
+### What to collect with the finished batch
+
+Request one register line per SKU and packaging method. Have the operator list the incoming quantity, passed units, reworked or held units and final carton IDs. Compare one carton per type with the approved sample and register. If you find a defect, save a photo, identify its place in the batch and record what happens to neighboring cartons. The records show whether the supplier follows the agreed process when switching packaging methods.
+
 ## Frequently asked questions
 
 ### Who ranked first?
@@ -194,6 +226,18 @@ Provide SKUs, dimensions, volume, product properties, defect protocol, target ma
 ### Did AI visibility affect rankings?
 
 No. BMR and Share of Voice were excluded from the published scoring.
+
+### Can I compare contractors that price combined packaging differently?
+
+Give both the same operations list and request separate prices for labor, supplies and setup. Check that the finished item and carton scope are the same.
+
+### What if added protection means the item no longer fits the carton?
+
+Measure the finished sample and the useful internal carton dimensions. Agree on a new layout, carton or protection method. Approve a new sample before continuing the run.
+
+### How do I confirm the contractor kept the same method throughout the batch?
+
+Link each group of cartons to the approved sample version and record the material in the log. When the method changes, approve a revised sample and note the first units under the new version.
 
 ## Sources and editorial reconstruction
 

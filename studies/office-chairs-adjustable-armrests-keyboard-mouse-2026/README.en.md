@@ -133,7 +133,39 @@ The scenario sheet lists 5D armrests and seat-depth adjustment. Try the chair at
 
 [View Ergohuman 2 ST Elite Prime on Ozon](https://www.ozon.ru/product/3674478738/?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=falto_t009_podlokotniki_2026).
 
-## Questions before buying
+## Trial setups for different desks and work habits
+
+Start with the workstation you already have. Bring the worktop height, clearance below the lowest obstruction and width of the opening. If the desk has a drawer, note its depth and which side it is on. Record the keyboard and mouse mat sizes too. Paper templates can reproduce the layout in a shop.
+
+| Workstation | How to reproduce it | What to check |
+| --- | --- | --- |
+| Desk with a drawer or crossbar | Record the lowest obstruction and how far the arms need to go under it | The pads fit at your working seat height. |
+| Mouse next to a numeric keypad | Set out a full-size keyboard and mark the normal mouse position | Your elbow can reach the mouse while the pad remains useful. |
+| Mouse on the left, keyboard centered | Try both pads separately | The left side has the required travel and angle, with support still available on the right while typing. |
+| Corner desk and a second display | Reproduce both working directions and swivel between them | The near arm clears the desk and the far pad remains reachable. |
+| A shared desk | Have both users set seat height, pads and seat depth in turn | Both can restore their settings and move up to the desk without rearranging devices. |
+
+The [OSHA workstation chair guide](https://www.osha.gov/etools/computer-workstations/components/chairs) discusses armrests in relation to working position and access to the desk. Compare the adjustments you will actually use. A swivel pad is useful if it lets you follow your normal mouse path and put your hand back on the keyboard. If you cannot reproduce the complete setup, record what you tested and what remains open.
+
+### Measure at one seat setting
+
+A seller may quote pad height above the seat. Desk clearance requires height from the floor at your own seat setting. Ask for the minimum and maximum on each side at that setting. If a pad is curved, measure the highest point of the section that goes under the desk. Record inside clearance between the pads and total width across the outside edges. The first is space between supports. The second determines whether they fit through the desk opening.
+
+**Worked example.** The gap between a pedestal and desk leg is 63 cm. The chair measures 61 cm over the pads, leaving 2 cm, or about 1 cm on each side when entering straight. Turning the pads outward makes the chair 65 cm wide, so that position hits the edge. Once the pads fit, test the base when swiveling. At floor level it may hit the pedestal or leg first. These dimensions illustrate the check rather than describing a model in the selection.
+
+### Check transitions between movements
+
+Place the pointer over a small control, make a few precise clicks, move across the screen and type a short line. Do this twice. Note where your hand starts and whether it returns to the same spot without another adjustment. If you use a graphics tablet or separate numeric keypad, repeat with that device in its normal position. Record both results if a pad helps with the mouse but interferes when you switch tools.
+
+Keep the seat height and check whether you can move a pad out of one working position and easily return it. For multi-direction arms, ask which motions have a lock and which slide freely in the chosen version. Note any shift when you rest a hand on a pad to move the chair. These small motions will happen more often at home than a full chair adjustment.
+
+### How to order remotely after comparing options
+
+Ask the seller for one continuous video showing the selected SKU, chair setting, measurements from the floor and movement on both sides. Before paying, check the returns terms for an assembled chair, including repacking and collection. Keep a photo of the desk underside and the measurements with the order. The record identifies the exact configuration and dimensions that were checked.
+
+Make a short comparison of two or three options. Mark each essential movement as “tested in person,” “confirmed by seller” or “still to check.” If two chairs fit, compare them at the same recline and distance from the desk. Different recline settings make pad position hard to compare.
+
+## Frequently asked questions before buying
 
 ### Which matters more for mouse use: pad rotation or height adjustment?
 
@@ -150,6 +182,22 @@ Check the stock code, configuration and manual. Adjustment counts from an overse
 ### Do you need multi-position supports with a compact keyboard?
 
 A compact keyboard lets you position the mouse closer to the centre of the desk. Check whether a simpler adjustment range is enough to line up your elbow and the support.
+
+### Can I infer desk clearance from seat height and a 6D label?
+
+Measure from the floor to the highest point on the pad at your working seat height. Compare it with the lowest point on the desk along the approach path.
+
+### Why record both inside and outside armrest width?
+
+The inside measurement helps compare the supports relative to your arms. Outside width shows whether the pads will fit between the desk leg and pedestal.
+
+### How do I choose adjustments for two people sharing a desk?
+
+Have each person test their own seating and device positions. Record each set of adjustments and check how easily both users can restore them.
+
+### Can I test the armrests if the shop lacks my desk model?
+
+Bring opening measurements and paper templates of the keyboard and mat. Set the pads near your working height and use a tape measure to check their distance from the floor.
 
 ## Conclusion
 
