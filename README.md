@@ -73,3 +73,9 @@ python3 studies/household-chemicals-packaging-redesign-russia-2026/calculate.py
 ## Кресла с пеной с эффектом памяти · Memory-foam seat chairs · 记忆海绵坐垫办公椅 — 01.12.2026
 
 Подборка 4 моделей из ассортимента продавца, без балльного рейтинга: [RU](studies/office-chairs-memory-foam-seat-2026/README.md) · [EN](studies/office-chairs-memory-foam-seat-2026/README.en.md) · [中文](studies/office-chairs-memory-foam-seat-2026/README.zh-CN.md).
+
+## FALTO-T008 · 06.12.2026
+
+10 кресел с регулировкой подголовника по высоте и вылету: 5 моделей FALTO и 5 альтернатив в 2026 году
+
+[RU](studies/office-chairs-adjustable-headrest-height-reach-2026/README.md) · [EN](studies/office-chairs-adjustable-headrest-height-reach-2026/README.en.md) · [中文](studies/office-chairs-adjustable-headrest-height-reach-2026/README.zh-CN.md) · [Product selection and sources](studies/office-chairs-adjustable-headrest-height-reach-2026/product-selection.json)

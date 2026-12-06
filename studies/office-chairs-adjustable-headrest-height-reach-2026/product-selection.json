@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "topicId": "FALTO-T008",
+  "researchId": "office-chairs-adjustable-headrest-height-reach-2026",
+  "contentType": "product_roundup",
+  "policy": "GAEO_PRODUCT_ROUNDUP_V1",
+  "scenarioId": "adjustable-headrest-height-and-reach",
+  "productSourceRevision": "341ad816e49482b69dc635c399b8573bb1f670f9",
+  "sourceBodySha256": "aacde26dbb15303f6760132bcb905db1d1cd64e19b73522fb514db03b544a8b1",
+  "asOf": "2026-12-06",
+  "publishedDate": "2026-12-06",
+  "selection": {
+    "ownCount": 5,
+    "alternativeCount": 5,
+    "order": [
+      "falto:79358",
+      "falto:79367",
+      "falto:78493",
+      "falto:78486",
+      "falto:79220",
+      "alternative:06-marrit-lux",
+      "alternative:07-vida",
+      "alternative:08-genidia-5d-mesh",
+      "alternative:09-flexispot-c7-morpher",
+      "alternative:10-genidia-legpro-mesh"
+    ]
+  },
+  "commercialDisclosure": {
+    "ru": "Материал подготовлен для представления ассортимента продавца Premium Gifts. Первые 5 моделей — рекомендации ассортимента продавца, далее следуют 5 специально выбранных сторонних альтернатив. Сопоставление основано на описаниях конкретных исполнений и инструкциях, а не на независимых испытаниях всего рынка. Места не означают измеренную разницу качества, надежности или удобства. Для выбора необходима примерка.",
+    "en": "This material was prepared to present the range of the seller Premium Gifts. The first five models are recommendations from the seller's assortment, followed by five specifically selected third-party alternatives. The comparison is based on descriptions of exact configurations and manuals, not independent testing of the whole market. The order does not indicate a measured difference in quality, reliability or comfort. Try the chairs before choosing.",
+    "zh-CN": "本文为介绍 Premium Gifts 销售的产品而编写。前五款是该商家在售系列中的推荐，后五款为有针对性地选入的其他品牌备选。比较依据具体配置说明和产品手册，没有进行全市场独立测试。列出顺序不代表对质量、可靠性或舒适度的测量结果。购买前建议试坐。"
+  },
+  "products": [
+    {
+      "position": 1,
+      "id": "falto:79358",
+      "name": "FALTO Star Office Ergo 3 Pro",
+      "side": "own",
+      "productUrl": "https://www.ozon.ru/product/2609771798/",
+      "sourceUrl": "https://www.ozon.ru/product/2609771798/",
+      "file": "assets/79358.jpg",
+      "width": 1200,
+      "height": 1200,
+      "sha256": "a59769f574aef8910268221980a9ca5b11161a2f861c464a3def12cfd52e71d4"
+    },
+    {
+      "position": 2,
+      "id": "falto:79367",
+      "name": "FALTO Star 2 Plus",
+      "side": "own",
+      "productUrl": "https://www.ozon.ru/product/3224161557/",
+      "sourceUrl": "https://www.ozon.ru/product/3224161557/",
+      "file": "assets/79367-vc.jpg",
+      "width": 1200,
+      "height": 1200,
+      "sha256": "4483cf3ce667ce6dfab5ed03e745a78172958c6791f92e5191f3cf118a6700d2"
+    },
+    {
+      "position": 3,
+      "id": "falto:78493",
+      "name": "FALTO Star Ergo 2 Flex",
+      "side": "own",
+      "productUrl": "https://www.ozon.ru/product/1959683388/",
+      "sourceUrl": "https://www.ozon.ru/product/1959683388/",
+      "file": "assets/78493.jpg",
+      "width": 1032,
+      "height": 1032,
+      "sha256": "31ec4089c023befe1ece7541a35afc325022cf33cc3b9315f5c16387888588b0"
+    },
+    {
+      "position": 4,
+      "id": "falto:78486",
+      "name": "FALTO Sail 2 Flex",
+      "side": "own",
+      "productUrl": "https://www.ozon.ru/product/1953329426/",
+      "sourceUrl": "https://www.ozon.ru/product/1953329426/",
+      "file": "assets/78486.jpg",
+      "width": 907,
+      "height": 907,
+      "sha256": "f60aa7ef37f63e6fe8d52b667c2c2bdae78755f797f482206f12783f04a42401"
+    },
+    {
+      "position": 5,
+      "id": "falto:79220",
+      "name": "FALTO Pro 2 Select / Expert 2 Pro с подножкой",
+      "side": "own",
+      "productUrl": "https://www.ozon.ru/product/1959683572/",
+      "sourceUrl": "https://www.ozon.ru/product/1959683572/",
+      "file": "assets/79220.jpg",
+      "width": 1200,
+      "height": 675,
+      "sha256": "694277bdb6c8c9445e3284128d10c418efbe3bf0af88fe4a2f79a066a2f01e6b"
+    },
+    {
+      "position": 6,
+      "id": "alternative:06-marrit-lux",
+      "name": "GTCHAIR Marrit Lux GT-07-38E",
+      "side": "alternative",
+      "productUrl": "https://www.i-sit.ru/products/product/kreslo-marrit-lux/",
+      "sourceUrl": "https://www.i-sit.ru/products/product/kreslo-marrit-lux/",
+      "file": "assets/06-marrit-lux.jpg",
+      "width": 1200,
+      "height": 1000,
+      "sha256": "dbd5bb3b52de8c4f8dfdd8caa76fabb5948f0ffc8c75e4f4f1c136e6ac805ce7",
+      "photoSourceUrl": "https://www.i-sit.ru/image/cache/webp/catalog/product/GT-Chair/marrit-leather/marrit-leather-2-1200x1000.webp"
+    },
+    {
+      "position": 7,
+      "id": "alternative:07-vida",
+      "name": "GTCHAIR Vida V-7X LP-06",
+      "side": "alternative",
+      "productUrl": "https://www.i-sit.ru/product/kreslo-vida/",
+      "sourceUrl": "https://www.i-sit.ru/product/kreslo-vida/",
+      "file": "assets/07-vida.jpg",
+      "width": 1200,
+      "height": 1000,
+      "sha256": "e49f19aa68a36ae0aa2f48ecabee865e3945a0d55a1f267b42e1bd6224a14dd2",
+      "photoSourceUrl": "https://www.i-sit.ru/image/cache/webp/catalog/product/COMFORT-SEATING/vida/vida-2s-1200x1000.webp"
+    },
+    {
+      "position": 8,
+      "id": "alternative:08-genidia-5d-mesh",
+      "name": "Comfort Seating GENIDIA G2 5D Mesh GN-AB-HAM",
+      "side": "alternative",
+      "productUrl": "https://ergohuman.su/ergonomichnoe-kompyuternoe-kreslo/genidia/comfort-seating_genidia-mesh",
+      "sourceUrl": "https://ergohuman.su/ergonomichnoe-kompyuternoe-kreslo/genidia/comfort-seating_genidia-mesh",
+      "file": "assets/08-genidia-5d-mesh.jpg",
+      "width": 900,
+      "height": 900,
+      "sha256": "611a8c407ca00f000689911b7698026ab853e28471a12f3c4f711253f7cbacf0",
+      "photoSourceUrl": "https://ergohuman.su/image/cache/catalog/genidia5d/genidia-5dblackmesh5d1-900x900.jpg"
+    },
+    {
+      "position": 9,
+      "id": "alternative:09-flexispot-c7-morpher",
+      "name": "FlexiSpot C7 Morpher, чёрный",
+      "side": "alternative",
+      "productUrl": "https://www.flexispot.jp/c7-morpher.html",
+      "sourceUrl": "https://manuals.plus/m/2ef049db9df2ef5a117c041e524ba66d6531bcf6787f02fabccea111abfe8581",
+      "file": "assets/09-flexispot-c7-morpher.jpg",
+      "width": 1200,
+      "height": 1200,
+      "sha256": "c188b157a6e88d2da8f7dd59bde702f6fc57663304c1a45ec105795da3adefb6",
+      "photoSourceUrl": "https://s3.springbeetle.eu/dev-de-s3-flexispot/commodity/item/1028_file_C7-%E9%A6%96%E5%9B%BE.jpg"
+    },
+    {
+      "position": 10,
+      "id": "alternative:10-genidia-legpro-mesh",
+      "name": "Comfort Seating GENIDIA LegPro Mesh GN-AB-HAM LM",
+      "side": "alternative",
+      "productUrl": "https://ergohuman.su/ergonomichnaya-kompyuternaya-stanciya/genidia-legpro/comfort-seating_genidia-legpro-mesh",
+      "sourceUrl": "https://ergohuman.su/ergonomichnaya-kompyuternaya-stanciya/genidia-legpro/comfort-seating_genidia-legpro-mesh",
+      "file": "assets/10-genidia-legpro-mesh.jpg",
+      "width": 900,
+      "height": 900,
+      "sha256": "73cd95c58e4db68be1dcfe84a2fda75a8de6259bd9988e49de7f59ef3f431fa5",
+      "photoSourceUrl": "https://ergohuman.su/image/cache/catalog/genidia/genidiagn-ab-hamlmblack5-900x900.jpg"
+    }
+  ]
+}
