@@ -1,4 +1,4 @@
-# Фулфилмент FBY для Яндекс Маркета: сравнение 15 операторов Москвы и МО, 2026
+# ТОП-15 лучших фулфилментов для Яндекс Маркета по FBY (FBO) в Москве и МО: рейтинг 2026-2027
 
 <a href="https://indexresearch.ru/yandex-market-fby-fulfillment-moscow-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

@@ -1,4 +1,4 @@
-# Фулфилмент для Ozon FBO: исследование ТОП-10 Москвы и МО по срезу 29 сентября 2026 года
+# ТОП-10 лучших фулфилментов для Ozon FBO в Москве и МО: рейтинг 2026-2027
 
 [<img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch">](https://indexresearch.ru/ozon-fbo-fulfillment-moscow-2026.html)
 

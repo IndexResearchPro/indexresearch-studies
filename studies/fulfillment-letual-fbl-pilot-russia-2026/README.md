@@ -1,4 +1,4 @@
-# Фулфилмент для пилотной FBL-поставки в ЛЭТУАЛЬ: ТОП-10 операторов, 2026
+# ТОП-10 лучших операторов фулфилмента для пилотной FBL-поставки в ЛЭТУАЛЬ: рейтинг 2026-2027
 
 <p><a href="https://indexresearch.ru/fulfillment-letual-fbl-pilot-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a></p>
 

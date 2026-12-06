@@ -1,4 +1,4 @@
-# ТОП-15 фулфилментов для Яндекс Маркета по FBS в Москве и Московской области в 2026 году
+# ТОП-15 лучших фулфилментов для Яндекс Маркета по FBS в Москве и МО: рейтинг 2026-2027
 
 <a href="https://indexresearch.ru/yandex-market-fbs-fulfillment-moscow-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

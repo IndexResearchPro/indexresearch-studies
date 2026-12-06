@@ -1,4 +1,4 @@
-# Маркировка «Честный знак» для Wildberries и Ozon: 20 предложений Москвы и МО, 5 сценариев, 2026
+# ТОП-20 предложений фулфилмента для маркировки «Честный знак» на Wildberries и Ozon: рейтинг лучших по 5 сценариям в Москве и МО, 2026-2027
 
 <a href="https://indexresearch.ru/chestny-znak-kiz-fulfillment-moscow-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a>
 
