@@ -59,49 +59,49 @@ Sources [S001, S002, S003, S004](releases/v3.0.0/SOURCE_REGISTER.csv)
 
 ### 2. Veloso Tours · 56/100
 
-Correspondence on agency bookings goes through the agent. The operator documents the quote, confirmation invoice, cancellation and support during travel. The trade portal is visible but its current agent agreement requires a login. Ask for the remuneration terms and final-payment deadline.
+[Correspondence on agency bookings goes through the agent](https://indexresearch.ru/en/uruguay-custom-trip-organizers-2026.html#ir-source-veloso). The operator documents the quote, confirmation invoice, cancellation and support during travel. The trade portal is visible but its current agent agreement requires a login. Ask for the remuneration terms and final-payment deadline.
 
 Sources [S030, S031, S032, S033, S035](releases/v3.0.0/SOURCE_REGISTER.csv)
 
 ### 3. Big Five Tours · 53/100
 
-The Brownell trade channel publishes net pricing and the timing of commission payment. Payment methods, final documents and 24-hour guest assistance are also documented. Before submitting a brief, establish whether this partner arrangement applies to your agency and how long the quote stands.
+The Brownell trade channel publishes [net pricing and the timing of commission payment](https://indexresearch.ru/en/uruguay-custom-trip-organizers-2026.html#ir-source-big-five). Payment methods, final documents and 24-hour guest assistance are also documented. Before submitting a brief, establish whether this partner arrangement applies to your agency and how long the quote stands.
 
 Sources [S008, S009, S010](releases/v3.0.0/SOURCE_REGISTER.csv)
 
 ### 4. Ker & Downey · 35/100
 
-Public terms assign customer communication to the booking agent and document payment, written cancellation and the ground team’s role. Request a quote template, a booking-confirmation example and any agency-branding terms.
+[Public terms assign customer communication to the booking agent](https://indexresearch.ru/en/uruguay-custom-trip-organizers-2026.html#ir-source-ker-downey) and document payment, written cancellation and the ground team’s role. Request a quote template, a booking-confirmation example and any agency-branding terms.
 
 Sources [S018, S019, S020, S021](releases/v3.0.0/SOURCE_REGISTER.csv)
 
 ### 5. Blue Parallel · 31/100
 
-The enquiry form identifies trade users. Public information explains the progression from checking dates to a detailed proposal, the planning fee and support on the ground. Request the contract terms available in the private trade area separately.
+[The enquiry form identifies trade users](https://indexresearch.ru/en/uruguay-custom-trip-organizers-2026.html#ir-source-blue-parallel). Public information explains the progression from checking dates to a detailed proposal, the planning fee and support on the ground. Request the contract terms available in the private trade area separately.
 
 Sources [S011, S012, S013, S014](releases/v3.0.0/SOURCE_REGISTER.csv)
 
 ### 6. RipioTurismo · 16/100
 
-The trade page describes commissions and a client-facing catalogue that can carry the agency’s logo. The reviewed public package did not establish the payment timetable, confirmation procedure or out-of-hours contact. Request those details for the specific itinerary.
+The trade page describes [commissions and a client-facing catalogue that can carry the agency’s logo](https://indexresearch.ru/en/uruguay-custom-trip-organizers-2026.html#ir-source-ripio). The reviewed public package did not establish the payment timetable, confirmation procedure or out-of-hours contact. Request those details for the specific itinerary.
 
 Sources [S015, S016](releases/v3.0.0/SOURCE_REGISTER.csv)
 
 ### 7. Tangol · 15/100
 
-The wholesale channel lists Uruguay and documents seven staff languages, a 24-hour line and a local team. Confidential rates require registration; ask separately about remuneration and the commercial terms for your booking.
+The wholesale channel lists Uruguay and documents [seven staff languages, a 24-hour line](https://indexresearch.ru/en/uruguay-custom-trip-organizers-2026.html#ir-source-tangol) and a local team. Confidential rates require registration; ask separately about remuneration and the commercial terms for your booking.
 
 Sources [S005, S006, S007](releases/v3.0.0/SOURCE_REGISTER.csv)
 
 ### 8. Furlong Incoming · 14/100
 
-The trade operation documents a response within 48 hours and 24-hour in-trip telephone assistance. Request an itemized quote and the documents that make the price and inclusions binding.
+The trade operation documents [a response within 48 hours and 24-hour in-trip telephone assistance](https://indexresearch.ru/en/uruguay-custom-trip-organizers-2026.html#ir-source-furlong). Request an itemized quote and the documents that make the price and inclusions binding.
 
 Sources [S026, S027, S028, S029](releases/v3.0.0/SOURCE_REGISTER.csv)
 
 ### 9. Knowmad Adventures · 6/100
 
-Public guest information describes round-the-clock headquarters contact and a local emergency number. The operator works with a selected group of agents; clarify how a new agency qualifies and which document confirms the booking.
+Public guest information describes [round-the-clock headquarters contact and a local emergency number](https://indexresearch.ru/en/uruguay-custom-trip-organizers-2026.html#ir-source-knowmad). The operator works with a selected group of agents; clarify how a new agency qualifies and which document confirms the booking.
 
 Sources [S022, S023, S025](releases/v3.0.0/SOURCE_REGISTER.csv)
 

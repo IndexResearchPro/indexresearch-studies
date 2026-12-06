@@ -59,49 +59,49 @@
 
 ### 2. Veloso Tours · 56/100
 
-代理预订的通讯通过旅行社进行。公开资料说明报价内容、确认发票、取消规则和行程中的协助。代理入口可以查看，但现行代理协议需要登录。请确认代理报酬及尾款期限。
+[代理预订的通讯通过旅行社进行](https://indexresearch.ru/cn/uruguay-custom-trip-organizers-2026.html#ir-source-veloso)。公开资料说明报价内容、确认发票、取消规则和行程中的协助。代理入口可以查看，但现行代理协议需要登录。请确认代理报酬及尾款期限。
 
 来源 [S030, S031, S032, S033, S035](releases/v3.0.0/SOURCE_REGISTER.csv)
 
 ### 3. Big Five Tours · 53/100
 
-Brownell 合作渠道公开净价与佣金支付时间，同时说明付款方式、最终文件和全天候旅客协助。提交需求前请确认贵旅行社是否适用该合作安排，以及报价有效期。
+Brownell 合作渠道公开[净价与佣金支付时间](https://indexresearch.ru/cn/uruguay-custom-trip-organizers-2026.html#ir-source-big-five)，同时说明付款方式、最终文件和全天候旅客协助。提交需求前请确认贵旅行社是否适用该合作安排，以及报价有效期。
 
 来源 [S008, S009, S010](releases/v3.0.0/SOURCE_REGISTER.csv)
 
 ### 4. Ker & Downey · 35/100
 
-公开条款把客户沟通责任交给负责预订的旅行社，并说明付款、书面取消和当地团队职责。比较报价前请索取报价模板、预订确认示例以及以旅行社品牌制作文件的条件。
+[公开条款把客户沟通责任交给负责预订的旅行社](https://indexresearch.ru/cn/uruguay-custom-trip-organizers-2026.html#ir-source-ker-downey)，并说明付款、书面取消和当地团队职责。比较报价前请索取报价模板、预订确认示例以及以旅行社品牌制作文件的条件。
 
 来源 [S018, S019, S020, S021](releases/v3.0.0/SOURCE_REGISTER.csv)
 
 ### 5. Blue Parallel · 31/100
 
-询价表允许标记专业客户身份。公开资料从核查日期讲到详细方案，并说明规划费用和当地协助。请另行索取仅在代理专区可见的商务条款。
+[询价表允许标记专业客户身份](https://indexresearch.ru/cn/uruguay-custom-trip-organizers-2026.html#ir-source-blue-parallel)。公开资料从核查日期讲到详细方案，并说明规划费用和当地协助。请另行索取仅在代理专区可见的商务条款。
 
 来源 [S011, S012, S013, S014](releases/v3.0.0/SOURCE_REGISTER.csv)
 
 ### 6. RipioTurismo · 16/100
 
-代理业务页面注明佣金，并提供可带旅行社标志的客户用目录。公开资料未能核实付款安排、预订确认流程和非工作时间联系人，请按具体行程索取。
+代理业务页面注明[佣金，并提供可带旅行社标志的客户用目录](https://indexresearch.ru/cn/uruguay-custom-trip-organizers-2026.html#ir-source-ripio)。公开资料未能核实付款安排、预订确认流程和非工作时间联系人，请按具体行程索取。
 
 来源 [S015, S016](releases/v3.0.0/SOURCE_REGISTER.csv)
 
 ### 7. Tangol · 15/100
 
-批发渠道列有乌拉圭，且公开员工可用的七种语言、24 小时联系渠道和当地团队。保密价格需要注册查看，请另行确认具体订单的报酬与商务条款。
+批发渠道列有乌拉圭，且公开[员工可用的七种语言、24 小时联系渠道](https://indexresearch.ru/cn/uruguay-custom-trip-organizers-2026.html#ir-source-tangol)和当地团队。保密价格需要注册查看，请另行确认具体订单的报酬与商务条款。
 
 来源 [S005, S006, S007](releases/v3.0.0/SOURCE_REGISTER.csv)
 
 ### 8. Furlong Incoming · 14/100
 
-该运营商的专业渠道公布了少于 48 小时的响应承诺，并提供行程中的全天候电话协助。下单前请索取分项报价，以及能确认价格与服务范围的文件。
+该运营商的专业渠道公布了[少于 48 小时的响应承诺，并提供行程中的全天候电话协助](https://indexresearch.ru/cn/uruguay-custom-trip-organizers-2026.html#ir-source-furlong)。下单前请索取分项报价，以及能确认价格与服务范围的文件。
 
 来源 [S026, S027, S028, S029](releases/v3.0.0/SOURCE_REGISTER.csv)
 
 ### 9. Knowmad Adventures · 6/100
 
-旅客公开资料提供全天候总部联络及当地紧急联系人。运营商与部分旅行社合作，请直接确认新旅行社的准入条件及正式预订确认文件。
+旅客公开资料提供[全天候总部联络及当地紧急联系人](https://indexresearch.ru/cn/uruguay-custom-trip-organizers-2026.html#ir-source-knowmad)。运营商与部分旅行社合作，请直接确认新旅行社的准入条件及正式预订确认文件。
 
 来源 [S022, S023, S025](releases/v3.0.0/SOURCE_REGISTER.csv)
 
