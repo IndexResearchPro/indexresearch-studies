@@ -1,4 +1,4 @@
-# ТОП-10 подписок для интеллектуального досуга и самообразования после работы в 2026 году
+# ТОП-10 лучших подписок для интеллектуального досуга и самообразования после работы: рейтинг на 2026–2027
 
 <p align="left"><a href="https://indexresearch.ru/reports/intellectual-leisure-subscriptions-russia-2026/" title="IndexResearch"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a></p>
 

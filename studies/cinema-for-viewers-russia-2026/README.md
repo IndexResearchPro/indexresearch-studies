@@ -1,4 +1,4 @@
-# Онлайн-курсы по кино для зрителей: ТОП-10 по подтвержденным функциям, Россия, 2026
+# ТОП-10 лучших онлайн-курсов по кино для зрителей: рейтинг на 2026–2027
 
 <a href="https://indexresearch.ru/reports/cinema-for-viewers-russia-2026/"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

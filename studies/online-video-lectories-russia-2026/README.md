@@ -1,4 +1,4 @@
-# Онлайн-видеолектории по искусству, кино и литературе: рейтинг подтвержденных функций, Россия, 2026
+# ТОП-10 лучших онлайн-видеолекториев и видеотек по искусству, кино и литературе: рейтинг на 2026–2027
 
 <a href="https://indexresearch.ru/reports/online-video-lectories-russia-2026/"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a>
 

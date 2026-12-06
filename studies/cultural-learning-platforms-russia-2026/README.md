@@ -1,4 +1,4 @@
-# Онлайн-платформы для изучения искусства и культуры: сравнение 10 предложений, 2026
+# ТОП-10 лучших онлайн-платформ для изучения искусства и культуры: рейтинг на 2026–2027
 
 <a href="https://indexresearch.ru/reports/cultural-learning-platforms-russia-2026/"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 
