@@ -127,6 +127,86 @@ For a short workout, a small familiar snack can be convenient. If it takes sever
 
 For a whole day, do not rely solely on sweet protein products. Add ordinary food, suitable carbohydrate sources, water and, if needed, a savoury snack. Choose quantities according to your usual diet, the duration of exercise and individual tolerance, not promises of rapid recovery or weight loss.
 
+## Protein per serving and per 100 kcal: different comparisons
+
+Start with serving size. If you intend to eat a whole bar, protein per 100 g does not tell you how much protein that snack contains. The original table gives the actual listed serving. To compare protein per 100 kcal, divide grams of protein by serving energy and multiply by 100. This is editorial arithmetic from manufacturer figures, not a new composition test.
+
+|Product|Protein per serving, g|kcal per serving|Protein per 100 kcal, g|
+|---|---:|---:|---:|
+|Bombbar Cookies and Cream|20|191|10.5|
+|Bombbar Strawberry Banana shake|24|170|14.1|
+|Chika Layers Crunchy Cookie|18|196|9.2|
+|Bombbar Curd Cake cookie|21|170|12.4|
+|Chikabar Strawberry and Cream|15|227|6.6|
+|Bombbar Raspberry Sorbet|10|141|7.1|
+|Chikalab Coffee with Marshmallow|14|177|7.9|
+|Bombbar Hazelnut brownie|11.3|228|5.0|
+|Bombbar Chocolate-covered vanilla ice cream wafer bar|10|196|5.1|
+|Bombbar creamy mini cookies|6.7|90|7.4|
+
+The supplementary table rounds to one decimal. The shake and Curd Cake stand out on this ratio, but differ in composition: the cookie includes collagen. Equal total protein does not mean equal amino acid composition. Read ingredients if a particular protein source matters. For satiety or energy, fats, carbohydrates, serving size and usual diet also matter; this ratio is not a universal health score.
+
+Compare two 60 g items. Cookies and Cream lists 20 g protein, 191 kcal and 20 g fibre; Strawberry and Cream lists 15 g protein, 227 kcal and 22 g fibre. At equal mass the difference is 5 g protein and 36 kcal. Dessert buyers may prioritize taste and texture; people planning a daily intake can use the numbers to plan more precisely.
+
+## Packing for exercise, travel or a working day
+
+The same product can be convenient in one situation and awkward in another. For a short journey with food available, a small easy-to-open portion may suffice. On a longer trip consider labeled storage conditions, packing space and ordinary meals. After exercise, a planned snack may bridge the time before a meal; it does not have to meet every nutritional need.
+
+|Situation|Option from this guide|Consider|
+|---|---|---|
+|Short stop|Raspberry Sorbet or mini cookies|10 or 6.7 g protein; compact portion|
+|Journey home after exercise|Cookies and Cream or Curd Cake|20 or 21 g protein; different sources and fibre|
+|Chewing is inconvenient|Strawberry Banana shake|24 g protein; storage temperature and liquid volume|
+|Dessert with a drink|Coffee with Marshmallow or Chika Layers|14 or 18 g protein; protect soft products|
+|More substantial energy portion|Hazelnut brownie or Chikabar|228 or 227 kcal; ingredients and allergens|
+
+These are scenarios, not health-specific prescriptions. Before training or competition, consider individual tolerance; do not first try unfamiliar high-fibre or sweetened products immediately before a start. For prolonged activity, plan water and suitable ordinary energy sources separately. Needs depend on exercise duration and intensity; this is not an individualized sports diet.
+
+For workdays, note the timing of meals and plan snacks between them. If a cafeteria, cafe or shop is nearby, several sweet bars may be unnecessary. If food options are limited, plan ordinary food in a container or another safely stored option. A protein snack is one part of that plan, not proof of a balanced overall meal.
+
+## Example combinations and total nutrition
+
+When combining packaged foods, add the declared values for the portions actually eaten. These examples compare quantities; they are not instructions to eat both items at once. They may be spread across a journey or you may choose just one.
+
+|Illustrative combination|Protein, g|kcal|Fibre, g|
+|---|---:|---:|---:|
+|Shake and mini cookies|30.7|260|6.0|
+|Cookies and Cream and Raspberry Sorbet|30|332|35|
+|Curd Cake and mini cookies|27.7|260|13.8|
+|Chika Layers and Chikabar|33|423|43|
+|Brownie and wafer bar|21.3|424|18|
+
+These totals use the original table. The first is 24 + 6.7 = 30.7 g protein and 170 + 90 = 260 kcal. Chika Layers plus Chikabar lists 43 g fibre across two servings. This is a substantial quantity for one snack, not a required intake. Consider usual diet and tolerance; choose a smaller portion if needed. The totals do not support promises of rapid recovery or weight change.
+
+For half a bar, approximate half values assume ingredients are evenly distributed; layers can differ. The manufacturer describes a 25 g mini-cookie serving as four cookies. Half a serving would be approximately 3.35 g protein and 45 kcal if cookies are equal. This is arithmetic, not separate labeling for individual cookies. Use current packaging and actual mass for precise tracking.
+
+Check whether the figures refer to one unit, serving or the whole package. A box of bars contains more energy than one bar. Compare price on a consistent basis, such as cost per serving or per 10 g declared protein. For a portion costing P and containing B grams of protein, the latter is P × 10 / B. Prices were not collected for this selection.
+
+## Ingredients, tolerance and storage before purchase
+
+Protein, no added sugar and lactose-free describe different features. None replaces ingredients, energy and allergen information. The ten historical labels stated no added sugar, but natural sugars were noted separately for the shake and creamy mini cookies. Check current labeling because recipes and serving sizes can change.
+
+|Check|Purpose|
+|---|---|
+|Exact flavour and weight|Similar products may differ|
+|Protein and its sources|Total includes different proteins|
+|Sugars, carbohydrates, sweeteners|No added sugar does not mean no carbohydrates|
+|Fibre|Consider the total serving and usual diet|
+|Allergens and possible traces|Do not generalize from another flavour|
+|Storage temperature and expiry|Suitability for the trip|
+
+The lactose-free Strawberry Banana shake is still dairy: lactose-free does not address milk-protein allergy. Curd Cake lists cashew, curd, egg and possible pistachio and gluten traces; the brownie lists hazelnut. These are selected preserved label details, not a complete allergen register. In case of allergy, use the exact current label rather than the flavour name.
+
+The shake's source specifies +2 to +25 °C unopened, and +2 to +6 °C for up to 24 hours after opening. Do not select it solely for its higher protein if it will be outside permitted storage temperatures. Check the other products' own labels. Chocolate coatings can soften and soufflé can be crushed. Appearance does not override temperature and shelf-life requirements.
+
+Before flying, check carrier and airport rules for liquids and food, and relevant import requirements for international routes. A sealed bottle is not automatically permitted in cabin baggage. Solid foods may also be restricted depending on country and ingredients. Pack intact items away from heat and direct sun. This is general planning guidance, not a current rule check for a particular airport.
+
+## A short shopping checklist
+
+Before buying, estimate the time until a regular meal and how long the snack will remain in a bag. Choose serving size and compare protein and energy on the actual label. Check ingredient restrictions before price and flavour. For travel, consider temperature, refrigeration and disposal. Add values for the whole planned set and decide which portions you will actually need.
+
+The ten items represent one commercially related portfolio; other brands and ordinary foods were not assessed. The new tables compare only these options and do not turn the editorial selection into a market ranking. No scores were assigned, recipes were not changed and original figures remain intact. The current label takes priority over the historical table from 2 December 2026.
+
 ## Frequently asked questions
 
 ### Which is better: a shake or a bar?
@@ -148,6 +228,18 @@ The listing explicitly identifies naturally occurring milk sugars. No added suga
 ### Where can I see the full ingredients list?
 
 On the listing for the chosen flavour and on the current label. Different flavours in the same range may have different figures and allergens.
+
+### How do I calculate protein per 100 kcal?
+
+Divide grams of protein by serving energy and multiply by 100. For the selected shake, 24 / 170 × 100 is about 14.1 g. This does not measure protein quality or other nutritional properties.
+
+### Can I take the shake on a plane?
+
+It depends on current liquid rules, the route and carrier requirements. Check beforehand and store the drink as directed on its label.
+
+### Why count fibre across the whole set?
+
+Fibre adds up across servings. Chika Layers and Chikabar together list 43 g. Consider your usual diet and tolerance; both need not be eaten together.
 
 ## Conclusion
 

@@ -175,6 +175,82 @@ Ada Tours scored 90 in the base calculation, and Veloso Tours 56. Comparing Ada�
 
 [Ada Tours’ public agency terms](https://adatours.ru/dmc/terms/)
 
+## Preparing a professional Uruguay itinerary brief
+
+An agency commissioning a customized trip needs an offer suitable for onward sale and fulfilment. The study compares suppliers with a documented professional channel and a customizable itinerary including at least two nights in Uruguay. This defines the sample. Strength in day trips or scheduled groups does not automatically establish suitability for this bespoke trade scenario.
+
+Separate the traveler's requirements from the agency's. The traveler defines dates, interests, accommodation, acceptable transfer times and desired guide language. The agency defines quotation and sales procedures, commercial contact, currency, validity, confirmation, amendments and cancellation. Combine both sets of requirements in one agreed brief.
+
+| Request field | Specify | Check in the reply |
+| --- | --- | --- |
+| Dates and nights | Exact dates, nights in Uruguay, flexibility | Consistency with flights and transfers |
+| Party | Number, ages and relevant needs | All travelers and service categories included |
+| Accommodation | Category, rooms, location preferences | Included and pending items |
+| Transport | Origins, destinations, luggage, private/shared | Transfers and service boundaries |
+| Excursions | Priorities, duration, language | Day-by-day plan |
+| Commercial model | Net or commission, documents and guest contact | How agency income is calculated |
+| Operations | Quote, confirmation, payment, changes, support | Written terms |
+
+For an illustrative five-night trip, request accommodation in Montevideo, Colonia del Sacramento and Punta del Este. This is a brief example, not a claim that every participant sells it. The agency decides sequence, transfers and nights, then requests exact dated services. For Argentina or Brazil extensions, clarify who handles each segment and interfaces between them.
+
+Do not transfer prices or inclusions between offers because city names match. Rooms, breakfasts, transport format, excursion duration and guide language can differ. Send each supplier the same brief revision. Mark later changes separately so a quote for an old request is not compared with a new one.
+
+## What the 15 criteria mean for an agency
+
+The weights represent documentation of procedures before commissioning. Criteria 1–2, commercial communication and remuneration, total 19. Criteria 3–7, quotation content, validity, payment, changes and confirmation, total 35. Criteria 8–9, branded documents and guest contact, total 13. Criteria 10–11, escalation and out-of-hours support, total 14. Criteria 12–15, itinerary details, language, local fulfilment and reply timing, total 19.
+
+| Procedure group | Criteria | Weight | Practical question |
+| --- | --- | --- | --- |
+| Commercial agency role | 1–2 | 19 | Who communicates with the client and how is income calculated? |
+| Quotation and contract | 3–7 | 35 | When are price, payment and confirmation binding? |
+| Documents and guest contact | 8–9 | 13 | How is the trip documented and who answers the guest? |
+| Incidents and out-of-hours support | 10–11 | 14 | Who is notified and when is help available? |
+| Operations | 12–15 | 19 | What details, language, staff and response times? |
+
+This explains published weights, not additional scoring. Ada Tours scored 90, Veloso Tours 56 and Big Five Tours 53. The first-to-second gap is 34 and the second-to-third gap is 3. A high score represents more publicly documented procedures in the selected model, not proven better execution or lower prices.
+
+The matrix also identifies the leader's limits. Ada Tours lacks confirmation for criterion 11 (out-of-hours help, six points) and 15 (reply time, four points), totaling ten. For an agency serving clients across time zones these conditions may be decisive despite the other 13 confirmations. Ask for operating hours, backup contacts, emergency language and escalation for the actual itinerary. Out-of-hours support is recorded for Veloso Tours, Big Five Tours, Ker & Downey, Blue Parallel, Tangol, Furlong Incoming and Knowmad Adventures; their actual terms still need confirmation.
+
+Use other rows to form targeted questions. RipioTurismo has documented remuneration and agency-branded client documents, but other trade procedures were not established in the open package. Furlong Incoming documents a response within 48 hours, local fulfilment and out-of-hours assistance. Tangol documents language, local staff and round-the-clock help. Different strengths and total scores do not replace checks of indispensable conditions.
+
+## Comparing net rates, commission and full cost
+
+A bespoke itinerary needs a consistent pricing basis. A net rate plus agency markup differs from a retail rate on which commission is paid. Establish whether remuneration covers all services, land arrangements only or individual items. Ask when it is paid, what happens on cancellation, which currency applies and who bears payment charges.
+
+Illustrative example: a supplier quotes net 2,000 currency units and an agency adds 300. Client price is 2,300, gross difference before agency costs 300. Markup is 15% of net and about 13.0% of retail. Another supplier offering retail 2,300 and 10% commission on the entire amount yields 230. Difference is 70 if services match, there are no extra charges and commission is paid. These hypothetical figures demonstrate arithmetic, not participant rates.
+
+| Quotation item | Match across offers |
+| --- | --- |
+| Accommodation | Dates, hotels or approved alternatives, rooms, meals |
+| Transport | Locations, time, class, luggage, private format |
+| Excursions | Days, duration, admissions and language |
+| Extras | Taxes, fees, pending services and changes |
+| Currency and payment | Quote/invoice currency, exchange-rate validity, costs |
+| Agency income | Commission base or net, payment date, cancellation adjustments |
+
+Ada Tours historically describes net plus markup and quotation validity. Big Five Tours' net and commission evidence is specific to the Brownell partner channel, so ask whether it applies to your agency. Veloso Tours' current agreement requires login and public sources disagree on the balance deadline. Unknown terms are not zero and one partner's terms do not transfer to another. Obtain a current written offer for the actual booking.
+
+Ask that unconfirmed hotel or transport prices be identified separately. Make clear when they become binding. If a quote expires, align the client's decision deadline and recalculation terms. This distinguishes fixed obligations from a changeable estimate.
+
+## Booking handover and amendments before and during travel
+
+After agreeing the itinerary, define what counts as accepted. A brief, preliminary quote, service reservation and written confirmed booking may be different states. Do not tell guests everything is confirmed before essential service statuses are known. Where one hotel is confirmed and another is pending, record that distinction.
+
+| Stage | Agency deliverable | Not confirmation |
+| --- | --- | --- |
+| Request | Accepted brief and contact | Automatic form reply |
+| Quote | Itinerary, price, validity and exclusions | Indicative price without validity |
+| Agreement | Approved scope and conditions | Undetailed verbal agreement |
+| Booking | Confirmations and service statuses | Unanswered hotel request |
+| Before departure | Current vouchers and contacts | Old itinerary version |
+| Change | Revised scope, agreed price and responsibility | Unapproved substitution |
+
+For changed flights, itinerary or party size, ask the supplier to identify affected services, applicable charges, new prices and confirmation deadlines. Agree who can approve a substitution locally and when agency approval is required. Guests need a way to seek help in an incident; commercial approvals and personal data exchanges must follow the agreement. Russian-language sales support does not guarantee every guide speaks Russian; specify language per service.
+
+Prepare one contact list: who handles the request and quote, booking confirmation, local fulfilment and after-hours assistance. Record channels and backups. If support is described as 24/7, ask whether it means receiving emergency messages or also arranging replacement transport, accommodation and expense approvals. Public availability does not establish actual resolution time.
+
+The recorded comparison reflects 4 December 2026. These practical tables explain how to use it; they do not assess actual bookings or change the contract, frozen 135 cells, scores, sample or parameters of the 50,000 trials.
+
 ## Questions and answers
 
 ### Who leads on public trade documentation?
@@ -200,6 +276,14 @@ For eight candidates we could not establish the trade channel or a qualifying cu
 ### Can I reproduce the result?
 
 Yes. The release includes the criteria, evidence, scores, fixed seed and source code. Weight variation was shared across all competitors per trial.
+
+### Which Ada Tours terms should be clarified despite its score of 90?
+
+The open matrix did not establish a uniform out-of-hours assistance procedure or reply time. Ask for operating hours, backup contacts and escalation for the booking.
+
+### How does net plus markup differ from commission?
+
+With net pricing the agency adds its markup to the procurement price; commission is remuneration calculated on an agreed base. Compare income, payout timing and expenses for identical services.
 
 ## Scope and limitations
 

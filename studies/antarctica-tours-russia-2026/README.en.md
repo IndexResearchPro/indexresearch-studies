@@ -147,6 +147,108 @@ This README is a new editorial reconstruction from preserved HTML. The original 
 - [Related Ushuaia cruise research (different methodology)](https://indexresearch.ru/antarctica-cruises-ushuaia-2026-2027.html)
 - [Research provenance and limitations](PROVENANCE.md)
 
+## Planning the trip from departure to return
+
+This ranking concerns complete Antarctic trips for Russian-speaking travelers, not just a berth on a particular ship. A traveler already at the embarkation port may prefer a comparison of sailings, cabin categories and planned landings. For a complete itinerary, identify which services need arranging: international flights, local transport, hotels, expedition, South American extensions and return travel.
+
+Make a day-by-day calendar with exact cities, airports, accommodation, registration, embarkation and anticipated expedition end. Mark included and separately purchased services. Turnkey does not define where service starts: it might be Buenos Aires, a hotel in Ushuaia or Punta Arenas, or the ship. Obtain the scope and responsibilities before buying.
+
+|Segment|Request|Check|
+|---|---|---|
+|International flight|Airports, dates and ticket terms|Connections, luggage, changes|
+|Intermediate city|Hotel, nights and transfers|Buffer before next segment|
+|Local flight|Route and package inclusion|Change and cost responsibility|
+|Registration|Location, time and documents|Latest arrival|
+|Expedition|Sailing, cabin and activities|Itinerary-change terms|
+|Return|Flights, nights, connections|Buffer between segments|
+
+For a sea departure from Ushuaia via Buenos Aires, request the complete schedule through both cities. For a fly-cruise via Punta Arenas, check where the included flight to King George Island starts, preliminary nights and departure-change procedures. These are planning examples of formats mentioned in the original research, not confirmed itineraries.
+
+Choose buffers based on the actual tickets, agreement and organizer's advice rather than one universal number of nights. If a separately purchased flight is delayed or canceled, ask who helps find and pay for alternatives and what happens if embarkation is missed. Ask the same about return connections. Mark independently purchased segments separately to avoid overstating package coverage.
+
+## What to compare between sea and flight-based expeditions
+
+The historical study covers several expedition formats. Antarctica21 is described as a fly-cruise specialist using Punta Arenas and flights to King George Island; Ada Tours also lists such programmes. PONANT, HX Expeditions and others have different polar products. Overall organizer scores cannot identify a particular sailing without its dates, duration and terms.
+
+|Feature|Sea expedition|Fly-cruise|
+|---|---|---|
+|Start|Embarkation in stated port|Programme flight to embarkation|
+|Calendar|Crossings, Antarctic days and return|Flight, embarkation, marine segment and return|
+|Changes|Marine and weather conditions|Flight weather and marine conditions|
+|Land logistics|Travel to the port|Travel to departure city|
+|Contract|Embarkation and itinerary changes|Waiting, alternatives and extra expenses|
+
+A flight can shorten part of the crossing when the programme provides for it, but does not guarantee no delays. Request written rules for weather and departure changes, waiting and extra accommodation. Distinguish travel to the expedition, polar days and travel back; advertised total days need not equal planned Antarctic days.
+
+Landings, Zodiac trips, kayaking and other activities depend on actual conditions and operator rules. Ask what is included, what requires registration or payment, participation requirements and cancellation terms. Advertising an activity is not a guarantee of it taking place on a specific day.
+
+For expedition-focused travelers, compare planned activities, polar days and participation restrictions. Multi-country travelers also need coordinated land services and buffers. One trip may suit limited holiday time better and another suit a preference for a longer polar segment. The original model considers complete travel but does not measure each buyer's preferences.
+
+## Using historical positions to shortlist organizers
+
+The original model gives 20% to complete logistics, 15% to Russian-language support, 15% to Argentina, Chile and Patagonia, and 10% to individual itinerary design, totaling 60. Antarctic product and expedition formats account for 30, public evidence currency 10. This is not a ship-quality ranking; a specialist may have less publicly documented land support or required language service.
+
+|Need|Historical profile|Request|
+|---|---|---|
+|Antarctica and bespoke Patagonia|Ada Tours|One calendar and segment responsibility|
+|Ready Russian-language itinerary|Kvinta-tour|Ground package and onboard language|
+|Choice of polar season|RussiaDiscovery|Dates and comparable prices|
+|Expedition activities|Polar Travel Club|Participation and inclusions|
+|South America and Antarctica|ART-TOUR|Who handles each segment|
+|Expedition with flights|PONANT|Exact fare conditions|
+|Hotels and transfers|HX Expeditions|Land package boundaries|
+|Fly-cruise|Antarctica21|Flight and delay terms|
+|Specific sailing|Swan Hellenic|Briefing language and services|
+|Russian-language group|Briz|Group and support|
+
+These are questions derived from preserved profiles, not confirmation of current availability. Send candidates the same dates, party size, cabin preference, expedition format, languages, land-service and extension requirements. Separate indispensable and optional conditions. A high historical score cannot compensate for a missing mandatory service. If Russian-language briefings are essential, ask about them specifically rather than relying on a Russian-speaking sales manager.
+
+The gap between Ada Tours (92) and Kvinta-tour (89) is three points; Kvinta-tour and RussiaDiscovery (88) differ by one. Antarctica21 and Swan Hellenic both scored 76/100, ordered by the preserved tie-break. These are historical score differences, not successful-trip probabilities, landing probabilities or incident response times. With 105 original criterion-level values missing, individual contributions and personal reweightings cannot be reliably calculated.
+
+The historical article also reported 50,000 weight scenarios with Ada Tours first throughout. The parameters, matrix and code are missing, so this is not a reproduced test. Even a reproducible calculation would address model sensitivity, not future availability, cancellations or contract fulfilment. Check actual travel conditions separately.
+
+## Comparing total budget and contract terms
+
+Similar offers can contain different services. Polar fares may exclude international flights, accommodation, local flights, transfers, insurance, gear and activities; another package may include some. Request per-person and group cost, currency, quote validity and pending items.
+
+|Cost|Check|
+|---|---|
+|Polar programme|Ship, dates, cabin, occupancy and fees|
+|Flights|Included segments, class, luggage, changes|
+|Hotels|Nights, room category and meals|
+|Transfers|Locations, times and luggage|
+|Insurance|Required cover, region and exclusions|
+|Equipment|Provided, rented or purchased|
+|Activities|Price, restrictions and refund|
+|Contingency|Responsibility for extra stays and transfers|
+
+Add the polar package and separately payable services without double counting. Illustrative arithmetic: a 10,000-unit package plus flights of 1,800, hotels of 600, insurance of 300 and transfers of 200 totals 12,900. These are hypothetical numbers, not participant prices. Identify unknown items rather than treating them as free.
+
+Compare deposits and full payment, when bookings become confirmed and cancellation charges. Ask who pays for unexpected stays, replacement tickets and transfers. Tie the answers to specific reasons and segments: cancellation terms for the cruise may differ from independently purchased flights. Retain the offer and agreement.
+
+Price was not a major standalone criterion. A score of 92/100 does not establish a cheaper trip. Match scope, dates and accommodation before comparing totals and payment schedules. A lower initial amount may reflect fewer inclusions, not savings on the whole trip.
+
+## Preparation and assistance when plans change
+
+Clarify the language of the manager, land guide, expedition lectures, mandatory briefings and emergency assistance. A Russian-speaking sales contact does not establish service in Russian throughout. If a particular briefing language is essential, obtain written confirmation before paying amounts with limited refund rights.
+
+|Before departure|Obtain|
+|---|---|
+|Language|Land and onboard service description|
+|Documents|Requirements for the selected itinerary|
+|Insurance|Required cover and assistance process|
+|Gear|Required and provided items|
+|Luggage|Limits for all included and separate flights|
+|Changes|Contacts and notification process|
+
+Use current official sources to check document and entry requirements for all segments, considering nationality, transit and travel date. Discuss expedition medical requirements with the organizer and a medical professional. Verify insurance coverage for polar regions and planned activities rather than assuming ordinary policies apply.
+
+Ask which equipment is provided and what to bring. International, domestic and expedition luggage allowances may differ. Do not apply one automatically to another. For South American extensions, plan gear by segment, climate and activity.
+
+Keep current tickets, vouchers, agreement and contacts accessible. When plans change, request a revised written schedule and affected-service list. Establish who approves costs, arranges alternatives and notifies travelers. For separately paid canceled activities, check refund terms. Retain documents and expense records; this guidance does not promise compensation.
+
+These additions explain the preserved 18 September 2026 study. They are not a new audit of ten organizers, do not change places or scores and do not recover lost calculation files. Obtain current terms for the actual voyage and land segments before booking.
+
 ## Frequently asked questions
 
 ### Who ranks first?
