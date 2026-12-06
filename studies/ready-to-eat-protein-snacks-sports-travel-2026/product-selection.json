@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "topicId": "BOMBBAR-T007",
+  "researchId": "ready-to-eat-protein-snacks-sports-travel-2026",
+  "contentType": "product_roundup",
+  "policy": "GAEO_PRODUCT_ROUNDUP_V1",
+  "scenarioId": "BOMBBAR-T007",
+  "productSourceRevision": "6fd171e08a0871a4ea0460c84e567af7ac896074",
+  "sourceBodySha256": "ef02472d9ce8f9bb1c4eea00139636e444e26b06d86e2d8091b4806f49067aa8",
+  "sourceDate": "2026-12-02",
+  "publishedDate": "2026-12-06",
+  "selection": {
+    "ownPortfolio": true,
+    "brands": [
+      "Bombbar",
+      "Chikalab"
+    ],
+    "order": [
+      "bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_pechene_krem",
+      "kokteyl_molochniy_proteinoviy_bombbar_bezlaktozniy_so_vkusom_klubnika_banan_350_6_2",
+      "chikalab_batonchik_glazirovanniy_hrustyashchee_pechene_dvoynim_shokoladom_60_gr",
+      "tvorozhniy_keks",
+      "chikalab_batonchik_glazirovanniy_nachinkoy_60_upakovka_12sht_batonchik_belom_shokolade_klubnika_so_slivkami",
+      "batonchik_glazirovanniy_bombbar_malinoviy_sorbet_40g_12",
+      "pechene_glazirovannoe_chikalab_so_vkusom_kofe_marshmellou_55_8",
+      "pechene_bombbar_brauni_fundukom_50_10",
+      "batonchik_vafelniy_bombbar_vanilniy_plombir_shokolade_45g_12",
+      "pechene_bombbar_glazirovannoe_slivochnoe_25_20_2"
+    ]
+  },
+  "commercialDisclosure": {
+    "ru": "Материал подготовлен в рамках продвижения Bombbar. В выборку включены продукты ассортиментного портфеля Bombbar и Chikalab; это не обзор всех представленных на рынке марок. Порядок отражает редакционный выбор форматов для поездок и спорта. Оценочные баллы и утверждения о превосходстве над конкурентами не использованы. Сведения о пищевой ценности — заявленные производителем, не результаты лабораторного анализа.",
+    "en": "This material was prepared as part of the promotion of Bombbar. The selection includes products from the Bombbar and Chikalab portfolio; it is not a review of all brands on the market. The order reflects an editorial choice of formats for travel and sport. No numerical scores or claims of superiority over competitors are used. Nutritional values are manufacturer declarations, not laboratory test results.",
+    "zh-CN": "本文为推广 Bombbar 而编写，所选产品均来自 Bombbar 和 Chikalab 的产品系列。排列顺序反映编辑为运动及旅行场景挑选食品形式的考虑。本文未涵盖市场上的其他所有品牌，无分数，也未声称这些产品优于竞争品牌。营养数值为厂家标示，未进行实验室检测。"
+  },
+  "products": [
+    {
+      "position": 1,
+      "id": "bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_pechene_krem",
+      "name": "Bombbar, батончик «Печенье с кремом»",
+      "productUrl": "https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_pechene_krem.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_5416.jpg.webp?1000000157=",
+      "file": "assets/product-01.jpg",
+      "sha256": "cf1dc409a1460d55f604ffb77d475c8da992b81491d5af4597057f760b9a6de6",
+      "nutritionPerServing": {
+        "size": 60,
+        "unit": "г",
+        "proteinG": 20,
+        "kcal": 191,
+        "fatG": 6.1,
+        "carbohydrateG": 4.1,
+        "fibreG": 20
+      }
+    },
+    {
+      "position": 2,
+      "id": "kokteyl_molochniy_proteinoviy_bombbar_bezlaktozniy_so_vkusom_klubnika_banan_350_6_2",
+      "name": "Bombbar, безлактозный молочный коктейль «Клубника-банан»",
+      "productUrl": "https://www.bombbar.ru/product/kokteyl_molochniy_proteinoviy_bombbar_bezlaktozniy_so_vkusom_klubnika_banan_350_6_2.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_5873.jpg.webp?1000000157=",
+      "file": "assets/product-02.jpg",
+      "sha256": "ca7fae20fe97926446e7c95981d1b0196829d5b0d754a072e01421a5e2501029",
+      "nutritionPerServing": {
+        "size": 350,
+        "unit": "мл",
+        "proteinG": 24,
+        "kcal": 170,
+        "fatG": 0.5,
+        "carbohydrateG": 18,
+        "fibreG": 0.2
+      }
+    },
+    {
+      "position": 3,
+      "id": "chikalab_batonchik_glazirovanniy_hrustyashchee_pechene_dvoynim_shokoladom_60_gr",
+      "name": "Chikalab Chika Layers «Хрустящее печенье»",
+      "productUrl": "https://www.bombbar.ru/product/chikalab_batonchik_glazirovanniy_hrustyashchee_pechene_dvoynim_shokoladom_60_gr.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_3857.jpg.webp?1000000157=",
+      "file": "assets/product-03.jpg",
+      "sha256": "c0ec4b0a08362d52ed7b0fe71b4f6aa65addac3a6f21492115f623e135b524cf",
+      "nutritionPerServing": {
+        "size": 60,
+        "unit": "г",
+        "proteinG": 18,
+        "kcal": 196,
+        "fatG": 7.5,
+        "carbohydrateG": 3.5,
+        "fibreG": 21
+      }
+    },
+    {
+      "position": 4,
+      "id": "tvorozhniy_keks",
+      "name": "Bombbar, протеиновое печенье «Творожный кекс»",
+      "productUrl": "https://www.bombbar.ru/product/tvorozhniy_keks.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_4001.jpg.webp?1000000157=",
+      "file": "assets/04-curd-cake.jpg",
+      "sha256": "6998ad34122cc0ccd165ae1f94998f5b8bdfc577b0fc54bcf43a53d00fda9b2c",
+      "nutritionPerServing": {
+        "size": 60,
+        "unit": "г",
+        "proteinG": 21,
+        "kcal": 170,
+        "fatG": 6.4,
+        "carbohydrateG": 3.2,
+        "fibreG": 8
+      }
+    },
+    {
+      "position": 5,
+      "id": "chikalab_batonchik_glazirovanniy_nachinkoy_60_upakovka_12sht_batonchik_belom_shokolade_klubnika_so_slivkami",
+      "name": "Chikalab Chikabar «Клубника со сливками»",
+      "productUrl": "https://www.bombbar.ru/product/chikalab_batonchik_glazirovanniy_nachinkoy_60_upakovka_12sht_batonchik_belom_shokolade_klubnika_so_slivkami.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_4016.jpg.webp?1000000157=",
+      "file": "assets/product-05.jpg",
+      "sha256": "44a356d08992eb90aa1ab557313de00495949303dea8fe65593dd43ae1756c3e",
+      "nutritionPerServing": {
+        "size": 60,
+        "unit": "г",
+        "proteinG": 15,
+        "kcal": 227,
+        "fatG": 11,
+        "carbohydrateG": 5.2,
+        "fibreG": 22
+      }
+    },
+    {
+      "position": 6,
+      "id": "batonchik_glazirovanniy_bombbar_malinoviy_sorbet_40g_12",
+      "name": "Bombbar, батончик в шоколаде «Малиновый сорбет»",
+      "productUrl": "https://www.bombbar.ru/product/batonchik_glazirovanniy_bombbar_malinoviy_sorbet_40g_12.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_3534.jpg.webp?1000000157=",
+      "file": "assets/product-06.jpg",
+      "sha256": "725e5828c79b0df632b5bdef8efca38911b5a690ead374734f34ad930209f8cb",
+      "nutritionPerServing": {
+        "size": 40,
+        "unit": "г",
+        "proteinG": 10,
+        "kcal": 141,
+        "fatG": 6.4,
+        "carbohydrateG": 3.4,
+        "fibreG": 15
+      }
+    },
+    {
+      "position": 7,
+      "id": "pechene_glazirovannoe_chikalab_so_vkusom_kofe_marshmellou_55_8",
+      "name": "Chikalab, печенье с суфле «Кофе с маршмеллоу»",
+      "productUrl": "https://www.bombbar.ru/product/pechene_glazirovannoe_chikalab_so_vkusom_kofe_marshmellou_55_8.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_4020.jpg.webp?1000000155=",
+      "file": "assets/product-07.jpg",
+      "sha256": "58f047f6a3d0dd1202f4545ccd9dd6e969faad25a14f64f0093dc1d71a052d86",
+      "nutritionPerServing": {
+        "size": 55,
+        "unit": "г",
+        "proteinG": 14,
+        "kcal": 177,
+        "fatG": 8.8,
+        "carbohydrateG": 3.1,
+        "fibreG": 15
+      }
+    },
+    {
+      "position": 8,
+      "id": "pechene_bombbar_brauni_fundukom_50_10",
+      "name": "Bombbar, протеиновый брауни с фундуком",
+      "productUrl": "https://www.bombbar.ru/product/pechene_bombbar_brauni_fundukom_50_10.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_4731.jpg.webp?1000000155=",
+      "file": "assets/product-08.jpg",
+      "sha256": "f5790dc961f3b19a11f3e8fbc751db45e5ac568bdfe706104d4f0a2a2f539876",
+      "nutritionPerServing": {
+        "size": 50,
+        "unit": "г",
+        "proteinG": 11.3,
+        "kcal": 228,
+        "fatG": 15.1,
+        "carbohydrateG": 5.7,
+        "fibreG": 12
+      }
+    },
+    {
+      "position": 9,
+      "id": "batonchik_vafelniy_bombbar_vanilniy_plombir_shokolade_45g_12",
+      "name": "Bombbar, вафельный батончик «Ванильный пломбир в шоколаде»",
+      "productUrl": "https://www.bombbar.ru/product/batonchik_vafelniy_bombbar_vanilniy_plombir_shokolade_45g_12.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_5181.jpg.webp?1000000157=",
+      "file": "assets/product-09.jpg",
+      "sha256": "8e35797bb09965ab65d68c0368577b159ff50b3180eef36cd70834b33f5d3da3",
+      "nutritionPerServing": {
+        "size": 45,
+        "unit": "г",
+        "proteinG": 10,
+        "kcal": 196,
+        "fatG": 13,
+        "carbohydrateG": 8,
+        "fibreG": 6
+      }
+    },
+    {
+      "position": 10,
+      "id": "pechene_bombbar_glazirovannoe_slivochnoe_25_20_2",
+      "name": "Bombbar Protein Cookie, сливочное мини-печенье в шоколаде",
+      "productUrl": "https://www.bombbar.ru/product/pechene_bombbar_glazirovannoe_slivochnoe_25_20_2.html",
+      "photoSourceUrl": "https://www.cpanel.bombbar.ru/uploads/pictures/shop/shop_nomenclature_picture_size/w500_shop_nomenclature_picture_5364.jpg.webp?1000000157=",
+      "file": "assets/product-10.jpg",
+      "sha256": "244fe57334fab9063f0c2cad26ecb1f8a759ed716e35336ad7fd8efcc0d28f98",
+      "nutritionPerServing": {
+        "size": 25,
+        "unit": "г",
+        "proteinG": 6.7,
+        "kcal": 90,
+        "fatG": 5,
+        "carbohydrateG": 1.7,
+        "fibreG": 5.8
+      }
+    }
+  ]
+}

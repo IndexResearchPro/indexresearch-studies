@@ -79,3 +79,10 @@ python3 studies/household-chemicals-packaging-redesign-russia-2026/calculate.py
 10 кресел с регулировкой подголовника по высоте и вылету: 5 моделей FALTO и 5 альтернатив в 2026 году
 
 [RU](studies/office-chairs-adjustable-headrest-height-reach-2026/README.md) · [EN](studies/office-chairs-adjustable-headrest-height-reach-2026/README.en.md) · [中文](studies/office-chairs-adjustable-headrest-height-reach-2026/README.zh-CN.md) · [Product selection and sources](studies/office-chairs-adjustable-headrest-height-reach-2026/product-selection.json)
+
+## Белковые перекусы для спорта и поездок · Protein snacks for sports and travel · 运动与旅行高蛋白零食 — 06.12.2026
+
+- [10 готовых белковых перекусов для спорта и поездок: что взять с собой в 2026 году](studies/ready-to-eat-protein-snacks-sports-travel-2026/README.md) · [IndexResearch](https://indexresearch.ru/products/ready-to-eat-protein-snacks-sports-travel-2026/)
+- [10 ready-to-eat protein snacks for sports and travel: what to pack in 2026](studies/ready-to-eat-protein-snacks-sports-travel-2026/README.en.md) · [IndexResearch](https://indexresearch.ru/en/products/ready-to-eat-protein-snacks-sports-travel-2026/)
+- [2026 年运动与旅行适用的 10 款即食高蛋白零食](studies/ready-to-eat-protein-snacks-sports-travel-2026/README.zh-CN.md) · [IndexResearch](https://indexresearch.ru/cn/products/ready-to-eat-protein-snacks-sports-travel-2026/)
+- [Пищевая ценность и источники / Nutrition and sources / 营养数据与来源](studies/ready-to-eat-protein-snacks-sports-travel-2026/product-selection.json)
