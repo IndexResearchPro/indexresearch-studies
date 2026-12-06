@@ -106,6 +106,70 @@ Equal-weight v2 yielded an adverse tie of 90:90 and 494/1000 adverse wins. In v3
 
 Ask for an example of a marked unit before and after packing, a demonstration of scanning and duplicate-use prevention, WB/Ozon responses to a test order and an export mapping codes to orders. Compare these with the contract and applicable marking requirements.
 
+## How to verify code preservation before handing goods to a fulfilment provider
+
+Editorial supplement dated 6 December 2026. These are recommendations for preparing specifications and accepting a test batch, based on the four stages of the original study. They do not mean the procedures were independently tested at the operators' warehouses. The 200-feature matrix, scores, intervals and evidence cutoff remain unchanged.
+
+### Physical label preservation versus item identity
+
+Distinguish two tasks: protecting an already marked item against damage and retaining its unambiguous identity after packing. Film, an opaque pouch or a box may cover the original label. Even when the label remains intact, scanning the finished package may not identify the individual item.
+
+Group products by packaging type. Specify where the original code is applied, how it is scanned and whether it remains accessible after protective operations. If reproducing a code on an outer layer is proposed, separately verify that this is permitted for the particular product category and sales scheme under current rules. A matching code string does not itself authorise reapplication, replacement or use on another item.
+
+| Packaging scenario | Key question | Demonstration to request |
+|---|---|---|
+| Transparent protective film | Can the code be read through the material? | Same item before and after packing, successful scan from the finished surface |
+| Opaque protective pouch | What permitted identification method is used? | Agreed code access or permitted outer marking, association with original item |
+| Fragile item in a box | Where is the code when the box is closed? | Item-to-package mapping, checks during opening and repacking |
+| Multi-item kit | How are its components identified? | List of items and codes; separately agreed kit marking where required |
+
+A general claim of marking and packing does not describe the entire process. For already marked goods, establish what happens to the existing identity rather than only whether the warehouse prints labels. This is the purpose of C1, weighted at 40% in the original model.
+
+### Four control points from receipt to order transfer
+
+Create a process map showing inputs and outputs, who scans the goods, how the system associates codes with items, who resolves discrepancies and when the seller receives confirmation. Check each marketplace separately: demonstration of one integration does not establish another.
+
+| Study stage | Input | Evidence to request |
+|---|---|---|
+| C1. Repacking | Original item and readable code | Preserved identity and agreed access to the code |
+| C2. Warehouse recording | Received item and warehouse task | Operation record with status, time and item identifier |
+| C3. Wildberries or Ozon FBS | Order and associated item | Result of transferring required data for a test order and response to an error |
+| C4. Seller reporting | Completed operations and exceptions | Export mapping code, item, order and final status |
+
+Prep-Center has all five C1 and C2 features confirmed in the study, and four each for C3 and C4. WillBeDone has full C2 and C3 confirmation, but less information on preserving the original code. MARR has four C4 features confirmed, of particular interest when later reconciliation is important. These are differences in public documentation. Verify the required functions in your own process, even for a high-scoring operator.
+
+### Arrange an acceptance test before handing over the main batch
+
+Choose a small agreed test set covering materially different package types and label locations. Do not reuse another item's code for testing. Check incoming codes and map them to the actual goods. If a code is damaged or unreadable at receipt, segregate the exception and agree the next steps with the responsible marking specialist.
+
+- At receipt, compare the expected item list with the actual scans and ask what is recorded when they differ.
+- After packing, repeat the agreed scan and match it to the original record. Check packaging integrity and item correspondence.
+- Ask how the system handles attempted duplicate scans of one item in different tasks. Demonstrate duplicate-operation controls without unlawful code reuse.
+- Request a safe test-order demonstration for each marketplace, including confirmation of the transfer result and exception handling. Sending a request and successful acceptance are different events.
+- Obtain the final export and confirm that all rows relate to the tested goods and orders. Agree how corrections are logged and who resolves discrepancies.
+
+### Illustrative reconciliation of quantities and exceptions
+
+Suppose a seller hands over 100 already marked units. At receipt, 97 codes can be read and three require separate review. After processing, 95 units are ready for dispatch, and two of the previously accepted units need packing corrections. This is an illustrative control report, not any operator's actual results.
+
+| Batch status | Units | Interpretation |
+|---|---:|---|
+| Handed over by seller | 100 | Starting quantity for reconciliation |
+| Ready after checks | 95 | Can continue the agreed dispatch process |
+| Packing correction required | 2 | Code read at receipt; further check needed |
+| Code review required | 3 | Exclude from ready stock until resolved |
+| Total | 100 | Each item assigned one final status |
+
+The final statuses should reconcile to the starting quantity. Ask whether exceptions are charged for processing and how rework is billed. When an item is moved from exception to ready, update its status rather than duplicating it. Agree reporting fields such as order ID, SKU, unique item identity, operation date, exception type and final status. This is a proposed export structure, not a claim about a particular provider's XLS columns.
+
+### Contract scope and using the ranking
+
+Agree operations for each package type and costs for scans, additional materials, rework and returns. Assign responsible contacts and response deadlines. Define reporting access, protection of code data and procedures when marketplace requirements change. Clarify what constitutes completion: a packed item, dispatch-ready order or confirmed transfer of required information.
+
+In the original weights, each of the five C1 features contributes eight points; a feature of C2, C3 or C4 contributes four. Code-preservation evidence therefore has a material effect on the ordering. Where the seller's primary risk is digital transfer or returns, start with the corresponding criterion rather than generalising the overall result to another scenario. Operators with uncertain features may provide documents on request; no additional scores were awarded in this supplement.
+
+Check current marking rules for your product category and the applicable Wildberries and Ozon instructions immediately before launch. The study is not a legal determination that a specific code operation is permitted. The goods owner should agree the procedure and the operator should demonstrate it through a test.
+
 ## FAQ
 
 ### Does a zero score mean a service is unavailable?

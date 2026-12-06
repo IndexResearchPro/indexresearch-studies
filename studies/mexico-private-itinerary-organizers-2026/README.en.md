@@ -83,6 +83,66 @@ Ada Tours led by 27 points in both the base and conservative calculations. In 50
 
 Ada Tours met all twelve documentation criteria and therefore keeps a score of 100 with positive weights. The exercise tests sensitivity to weights, not the likelihood of service delivery. A zero means the stated public-source checks found no sufficient evidence. Prices, places on specific dates, hotel condition, safety and actual guide performance were outside the scoring scope.
 
+## Choosing a four-to-six-day cultural itinerary in Oaxaca
+
+Editorial supplement dated 6 December 2026. These are ways to compare the itineraries in the study and prepare a request for an organiser. Planning examples are not new operator offers. The original evidence cutoff, criteria and scores remain unchanged.
+
+### Allocating time between the city and the valley
+
+A single hotel base is useful if you want to return to familiar accommodation each evening, avoid repeated packing and vary the pace from day to day. It does not mean that every activity is within walking distance: archaeological and craft visits may require trips outside the city. Compare travelling time, time at each site and the expected return to the hotel.
+
+| Stage of an illustrative five-day trip | Traveller's goal | Confirm in the itinerary |
+|---|---|---|
+| Day 1 | Arrival and getting to know the hotel area | Transfer, check-in time, possible evening walk |
+| Day 2 | Oaxaca's history and urban cultural sites | Walk duration, guide language, free time afterwards |
+| Day 3 | Archaeology, for example Monte Albán | Departure and return, guiding, admission tickets |
+| Day 4 | Crafts, local cuisine or a free day | Included versus optional activities and travel between sites |
+| Day 5 | Check-out and departure | Transfer time, ending point, buffer before the flight |
+
+This is a request template, not one operator's confirmed schedule. An evening arrival may leave only time for the transfer and check-in. A morning departure is also unlikely to be a full sightseeing day. Compare usable days rather than just the number in a package title.
+
+### Choosing between excursions, leisure and special events
+
+| Priority | What the published descriptions establish | Request separately |
+|---|---|---|
+| Detailed excursion days and transfers | Ada Tours: private airport transfers, three group excursion days, approximate durations of four, eight and nine to ten hours | Group size, language of each activity, exact meeting points and times |
+| A full free day | Syctravel: two group excursions and a free fourth day | Hotel area, the bilingual guide's languages, optional activity arrangements |
+| City centre, markets and mezcal producers | MexicoTours.com.mx: central hotel, markets, mezcal producers and Monte Albán | Excursion times, language, exact ending point because the listing contains conflicting information |
+| Day of the Dead | Journey Mexico: seasonal six-day package, family altars, shared cooking and craft workshops | Dates for the actual year, availability of visits, airport arrangements and changes |
+| Flexible duration | MéxicoDestinos: five-day option with an extra night and possible airport reception | Hotel category for the five-day version and all inclusions |
+
+If independent exploration is your goal, a full free day may matter more than the number of organised visits. For a festival trip, the dates and agreed events are essential. A higher documentation score reduces uncertainty before purchase, but does not make one programme automatically suitable for everyone.
+
+### Assessing the pace before booking
+
+Ada Tours' published approximate durations for the three main excursion blocks in the original study were four, eight and nine to ten hours, totalling 21–22 hours of organised programme, including route travel. Syctravel's two published windows, 09:00–17:00 and 08:00–18:00, total 18 hours. These are advertised durations, not pure sightseeing time. Without a schedule breakdown they do not measure guide quality or actual intensity.
+
+Ask for travel time, time at each site, meal breaks and free periods separately. For mixed preferences or mobility limitations, ask whether an individual excursion can be ended early, whether independent return to the hotel is possible, or whether a less demanding activity is available. Families with children should request age and transport conditions rather than rely on a general family-friendly label.
+
+### Comparing hotels and the full cost of two packages
+
+For a five-day, four-night trip, request the same room category and occupancy, breakfast arrangements, address or defined hotel area, and check-in and check-out dates. If hotels can be substituted, ask about the permitted replacement category and area. An equivalent hotel class does not guarantee equivalent access to the excursion meeting point.
+
+Compare the full group cost: base package, excluded admission, extra meals, transfers, private guiding, optional activities and any additional nights. Suppose a package for two costs 1,000 monetary units, two separate transfers cost 40 each, and a workshop costs 50 per person. These items total 1,180, or 590 per person. This is arithmetic, not a quoted price for any studied itinerary.
+
+| Expense | Check |
+|---|---|
+| Accommodation | Nights, room category, meals and single supplement |
+| Transport | Both airport transfers, excursion transport, private or shared format |
+| Cultural visits | Admission, guiding and potential on-site charges |
+| Optional activities | Workshops, extra visits, prices and minimum participation |
+| Changes | Cancellation, rescheduling and replacement of a hotel or unavailable activity |
+
+### Questions to ask before paying
+
+- Obtain a day-by-day programme with the hotel address, meeting times and expected returns.
+- Clarify which excursions are private or shared and which languages the guide speaks on your specific departure.
+- Separate paid inclusions, entrance tickets and optional activities. Ask when each is confirmed.
+- Match the programme's ending point to your onward ticket. If different finishing cities appear in the listing, obtain a clear written confirmation.
+- Establish coordinator contact, schedule-change procedures and refunds for undelivered services.
+
+Use the ranking to shortlist offers with enough information before purchase. The final decision should rest on a confirmed quotation and the terms of your actual trip. This supplement does not change the five package scores or verify current availability, hotel quality or prices.
+
 ## Frequently asked questions
 
 <details><summary>What does 100 points mean here?</summary><p>The public description substantiates all 12 documentation criteria. The score does not extend to trip quality or the provider’s other itineraries.</p></details>

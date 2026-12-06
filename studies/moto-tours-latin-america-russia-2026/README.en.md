@@ -148,6 +148,77 @@ In the original buyer scenario, Ada Tours scored highly for Brazil, complete tra
 
 - Ask for current dates and prices; a 2026 offer does not prove 2027 availability.
 
+## Choosing a Brazil or Latin America motorcycle tour for your experience and holiday
+
+Editorial supplement dated 6 December 2026. These recommendations use the surviving itinerary descriptions in the historical study. Original ranks and scores have not been recalculated and the lost calculation files have not been restored. Planning examples help prepare questions for organisers; they do not confirm current programmes, prices or dates.
+
+### Matching itineraries to experience and available time
+
+First decide whether your goal is exploring one country by motorcycle, tackling demanding unpaved sections or travelling across several countries over an extended period. These require different rental arrangements, support and time reserves. Several characteristic formats can be identified in the historical comparison.
+
+| Format | Example from the published comparison | Confirm before booking |
+|---|---|---|
+| Brazil for 12–14 days | Ada Tours: 12-day Triumph Tiger 900 itinerary; MotoQuest: 14-day paved itinerary | Surface, actual riding days, rental conditions, luggage and guide language |
+| Intensive Brazil expedition | OVERCROSS: nine days and 3,984 km along the Rally dos Sertoes route | Unpaved share, technical difficulty, required experience, support and alternatives |
+| Patagonia and Tierra del Fuego | Rus Moto Travel: historical 19-day itinerary; Ride Expeditions: 15- or 18-day options | Dates, geography, border procedures, stops and weather limitations |
+| Extended multi-country journey | Compass Expeditions: 100 days and about 24,000 km; GlobeBusters: historical 80-day expedition | Border crossings, maintenance, rest, medical and technical assistance |
+| Private format and passenger travel | RIDE Adventures described guided, private and self-guided programmes; Ayres Adventures offered passenger options | Specific product terms, rider and passenger requirements and inclusions |
+
+Names and durations come from the historical evidence cutoff of 18 September 2026. Mentioning an itinerary does not establish that it is bookable now. Identify the relevant category, then request the actual current programme.
+
+### Why average mileage does not describe the hardest day
+
+Some organisers publish total distance; others publish duration. Dividing distance by days estimates the scale of a trip, but does not replace a daily plan. Calendar duration may include flights, motorcycle handover, city visits, rest and border crossings.
+
+| Historical itinerary | Distance | Duration | Average per calendar day |
+|---|---:|---:|---:|
+| OVERCROSS, Brazil | 3,984 km | 9 days | about 443 km |
+| Compass Expeditions, South America | about 24,000 km | 100 days | about 240 km |
+| GlobeBusters, South America | about 11,000 miles (17,700 km) | 80 days | about 221 km |
+
+These are arithmetic derivatives from historical descriptions, not measured riding workloads. For example, a hypothetical 12-day trip covering 2,000 km with only eight riding days averages 250 km per riding day, versus about 167 km per calendar day. Without a segment breakdown the hardest day cannot be established.
+
+Request daily distances, approximate time on the road, surface, stops, navigation arrangements and alternatives if the itinerary changes. Examine the longest or most technically demanding day as well as the average. Where rider and passenger experience differs, clarify whether skipping an individual stage or using support transport is possible under the contract.
+
+### Motorcycle rental: agree the details before paying
+
+The make and model matter, but the name alone is insufficient. Request the class, supply conditions, luggage equipment and an opportunity to assess fit and handling. A model photograph does not guarantee delivery of a specific machine.
+
+| Parameter | Question to the organiser |
+|---|---|
+| Model and substitution | Which motorcycle is supplied and when may it be substituted? |
+| Handover and return | Where is the briefing, how is initial condition recorded and who accepts the return? |
+| Luggage and gear | What is carried on the bike or support vehicle, and what must travellers bring? |
+| Mechanical failure | Who arranges assistance, repair or replacement, and which expenses are included? |
+| Insurance and deposit | What are the coverage, exclusions, excess, deposit and refund procedure? |
+| Border documentation | Who confirms the required rental, driving and border-crossing documents? |
+
+For a demanding trip, discuss the required preparation with a qualified instructor or organiser beforehand. Agree what support is actually available on every stage and what happens if riding cannot continue. Do not assume identical assistance arrangements across countries or remote sections.
+
+### Comparing the full cost of a motorcycle trip
+
+Ask for a total quotation for the same number of travellers, motorcycle class, nights and support format. Separate base inclusions from additional expenses. A land-only tour price is not directly comparable with a package including international flights.
+
+| Budget component | Check |
+|---|---|
+| Motorcycle | Rental, mileage allowance, fuel, consumables and substitution |
+| Itinerary and support | Guide, support vehicle, luggage transport and technical assistance |
+| Accommodation and meals | Nights, room category, single supplement and included meals |
+| Travel to the start and from the finish | Flights, transfers and possible extra nights |
+| Mandatory and conditional payments | Insurance, fees, tolls, deposit and liability for damage |
+
+For example, assume a package of 3,000 monetary units, flights of 850, excluded fuel and meals of 350, and additional insurance of 150. Total expenses would be 4,350. A refundable deposit of 500 could increase the initial funds required to 4,850, but is not a final trip expense if fully returned. These figures are illustrative, not an operator quote.
+
+### Itinerary agreement checklist
+
+- Obtain a day-by-day programme with distances, surfaces, overnight locations and rest days. Compare it with your experience and holiday length.
+- Confirm the motorcycle model, rental contract, deposit, insurance coverage and restrictions on use.
+- Agree the guide language, group arrangements, breakdown assistance and individual plan changes.
+- Confirm documentation for each country with the organiser and official requirements for your travel dates. Do not assume that one country's rules apply to another.
+- Check starting and ending points, required flights, excluded expenses, and cancellation or rescheduling terms.
+
+The historical ranking is a starting point for selecting organisers, not a verification of their 2027 operations. For a short Brazil trip, compare logistics, guide language and actual riding days. For a long multi-country expedition, technical support, rest and border arrangements are especially important. Base the final decision on a confirmed itinerary and contract rather than a total score in a reconstructed historical table.
+
 ## Frequently asked questions
 
 ### Who ranked first?
