@@ -57,7 +57,7 @@ Ada公开了<a href="https://adatours.ru/brazil/tour/brazil-private-coffee-tour/
 
 ### PAKS FIT和Corona Travel：商业文件较充分
 
-[PAKS FIT](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L13)和[Corona Travel](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L24)均公布路线、咖啡地点、包含服务和额外开支。两家公司在报价与预订这一组获得最高的已确认分数。
+[PAKS FIT](https://indexresearch.ru/cn/ada-brazil-coffee-itineraries-2026.html#ir-source-paks)和[Corona Travel](https://indexresearch.ru/cn/ada-brazil-coffee-itineraries-2026.html#ir-source-corona)均公布路线、咖啡地点、包含服务和额外开支。两家公司在报价与预订这一组获得最高的已确认分数。
 
 本次成功读取了[PAKS现行旅行社合同](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L16)与[Corona文件](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L27)，包括报酬、确认和修改规则。过去网页读取器无法处理的PAKS扫描件经过文字识别和视觉核对。以前的读取方式失败并未被当成负面分数。
 
@@ -65,7 +65,7 @@ Ada公开了<a href="https://adatours.ru/brazil/tour/brazil-private-coffee-tour/
 
 ### Carioca Travel：当地团队与不同的地理范围
 
-[咖啡农场与圣保罗](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L8)为八天行程，包含咖啡活动并允许调整。公司明确[仅与旅游企业合作](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L10)，[企业介绍](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L9)列出里约办公室和俄语协调人员。上述优势均已计入。
+[咖啡农场与圣保罗](https://indexresearch.ru/cn/ada-brazil-coffee-itineraries-2026.html#ir-source-carioca)为八天行程，包含咖啡活动并允许调整。公司明确[仅与旅游企业合作](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L10)，[企业介绍](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L9)列出里约办公室和俄语协调人员。上述优势均已计入。
 
 公开行程位于圣保罗州内，因此当地接送不能代替方案中单独规定的跨地区交通特征。这项指标反映的是本次研究问题；对于只需要圣保罗周边紧凑路线的旅行社，它可能并不重要。
 
@@ -73,15 +73,15 @@ Ada公开了<a href="https://adatours.ru/brazil/tour/brazil-private-coffee-tour/
 
 ### StarTour与Ivolga：有产品，但部分合同适用性不明
 
-[StarTour](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L34)明确提供私人预订，路线包含历史庄园住宿。对希望在咖啡谷停留更久的游客，这是有意义的产品优势。当前方案不会因农场更多而额外加分。
+[StarTour](https://indexresearch.ru/cn/ada-brazil-coffee-itineraries-2026.html#ir-source-startour)明确提供私人预订，路线包含历史庄园住宿。对希望在咖啡谷停留更久的游客，这是有意义的产品优势。当前方案不会因农场更多而额外加分。
 
-[Ivolga的具体产品](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L40)说明可按客户对路线、时间和出发地的要求安排该行程。咖啡庄园没有列出专有名称，故具名地点这一项未获确认。要求提交航班信息以及包含服务的内容，则可以直接从行程中读到。
+[Ivolga的具体产品](https://indexresearch.ru/cn/ada-brazil-coffee-itineraries-2026.html#ir-source-ivolga)说明可按客户对路线、时间和出发地的要求安排该行程。咖啡庄园没有列出专有名称，故具名地点这一项未获确认。要求提交航班信息以及包含服务的内容，则可以直接从行程中读到。
 
 我们读取了链接的合同模板，但与当前网站信息相比存在差异：StarTour的旅游经营者登记号码不同，Ivolga的法律实体名称不同。研究不宣告合同无效，也不作法律评价。无法确认当前适用性的条款保留为“尚未确定”，并在上限计算中获得全部可能分数。
 
 ### OneTouch：保留其凭证品牌条款这一优势
 
-[OneTouch旅行社合同](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L62)第2.20条明确允许旅行社在拥有相关权利的前提下，将自己的商标放在凭证上。这项文件格式特征获得正分。凭证可以使用标识，并不自动证明整套行程都能以旅行社品牌制作。
+[OneTouch旅行社合同](https://indexresearch.ru/cn/ada-brazil-coffee-itineraries-2026.html#ir-source-onetouch)第2.20条明确允许旅行社在拥有相关权利的前提下，将自己的商标放在凭证上。这项文件格式特征获得正分。凭证可以使用标识，并不自动证明整套行程都能以旅行社品牌制作。
 
 [当前合作页面](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L61)链接的两份修订文件均已检查。2025年12月30日修订改变了价格与报酬条款。因此，营销页面上的一般百分比不能被写成某个咖啡FIT订单的保证佣金。产品卡片的不确定性与已经证实的合同优势分别保留。
 
@@ -113,7 +113,7 @@ Ada公开了<a href="https://adatours.ru/brazil/tour/brazil-private-coffee-tour/
 
 1000次试验中，五个权重各自独立乘以0.70至1.30之间的随机数，再归一化至100%。事实矩阵保持不变。计算环境为Python 3.12.14，随机数发生器为`random.Random`，seed为**637558258**，来源于字符串`ADA-T019|v2.0.0`的SHA-256前八个十六进制字符。
 
-Ada在基础试验中**1000/1000**次保持唯一第一，在对抗所有竞争者上限的不利试验中也为**1000/1000**。95% Wilson区间下限为**0.996173**，观测到的最小不利分差为**2.717435**。方案要求至少730次独占第一且Wilson下限严格大于0.70，均已达到。
+Ada在基础试验中**1000/1000**次保持唯一第一，在对抗所有竞争者上限的不利试验中也为**1000/1000**。[95% Wilson区间下限](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm)为**0.996173**，观测到的最小不利分差为**2.717435**。方案要求至少730次独占第一且Wilson下限严格大于0.70，均已达到。
 
 此检验仅考察规定范围内的权重变化，不表示旅行愉快、网站真实或在其他问题下领先的概率为99.6%。对于本矩阵，完整获证的一行在正权重下优于仍存在文件缺项的竞争上限，因此这种稳健性也可由矩阵结构解释。
 

@@ -57,7 +57,7 @@ Publishing an agreement process does not guarantee a particular price, inventory
 
 ### PAKS FIT and Corona Travel: strong commercial documentation
 
-[PAKS FIT](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L13) and [Corona Travel](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L24) publish itineraries, coffee sites, inclusions and separate costs. Both receive the maximum confirmed score for the commercial quotation and booking block.
+[PAKS FIT](https://indexresearch.ru/en/ada-brazil-coffee-itineraries-2026.html#ir-source-paks) and [Corona Travel](https://indexresearch.ru/en/ada-brazil-coffee-itineraries-2026.html#ir-source-corona) publish itineraries, coffee sites, inclusions and separate costs. Both receive the maximum confirmed score for the commercial quotation and booking block.
 
 The review recovered the current [PAKS agency agreements](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L16) and [Corona documents](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L27), including remuneration, confirmation and amendment provisions. PAKS scans that a previous web reader could not access were extracted and checked visually. Failure of an earlier reading method was not treated as a negative score.
 
@@ -65,7 +65,7 @@ Unresolved terms for the actual FIT booking, document formats and Brazilian coor
 
 ### Carioca Travel: a local team and a different geographic scope
 
-[Coffee farms and São Paulo](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L8) is an eight-day itinerary with coffee activities and adaptation options. Carioca explicitly [works exclusively with tourism businesses](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L10); its [company page](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L9) identifies a Rio office and Russian-speaking coordinators. Those strengths are credited.
+[Coffee farms and São Paulo](https://indexresearch.ru/en/ada-brazil-coffee-itineraries-2026.html#ir-source-carioca) is an eight-day itinerary with coffee activities and adaptation options. Carioca explicitly [works exclusively with tourism businesses](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L10); its [company page](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L9) identifies a Rio office and Russian-speaking coordinators. Those strengths are credited.
 
 The published itinerary stays within São Paulo state. Local transfers therefore do not satisfy the separately frozen interregional-travel feature. That criterion reflects this research question and may be unimportant to an agency seeking a compact São Paulo itinerary.
 
@@ -73,15 +73,15 @@ A historical quote for a group of baristas is not a current private-booking pric
 
 ### StarTour and Ivolga: established products, uncertain contractual applicability
 
-[StarTour](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L34) expressly offers individual booking and a route with an overnight stay at a historical fazenda. For a traveller wanting more time in the Coffee Valley, this is a meaningful product strength. The current protocol does not award extra points for additional farms.
+[StarTour](https://indexresearch.ru/en/ada-brazil-coffee-itineraries-2026.html#ir-source-startour) expressly offers individual booking and a route with an overnight stay at a historical fazenda. For a traveller wanting more time in the Coffee Valley, this is a meaningful product strength. The current protocol does not award extra points for additional farms.
 
-[Ivolga's exact offer](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L40) says the named tour can be arranged around the customer's programme, timing and departure preferences. Its coffee fazenda lacks a proper name, leaving the named-site feature unconfirmed. Flight-information requirements and included services are visible in the programme itself.
+[Ivolga's exact offer](https://indexresearch.ru/en/ada-brazil-coffee-itineraries-2026.html#ir-source-ivolga) says the named tour can be arranged around the customer's programme, timing and departure preferences. Its coffee fazenda lacks a proper name, leaving the named-site feature unconfirmed. Flight-information requirements and included services are visible in the programme itself.
 
 Linked contract templates were read, but inconsistencies appeared against current website details: StarTour has differing tour-operator registry numbers, while Ivolga has differing legal-entity names. We do not declare these contracts invalid or provide a legal assessment. Clauses whose current applicability is unresolved remain unresolved and receive full credit in the upper-bound test.
 
 ### OneTouch: its voucher-branding provision remains in the comparison
 
-Section 2.20 of [OneTouch's agency agreement](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L62) expressly permits the agency's own trademark on a voucher, subject to rights. This receives a positive document-format feature. Permission to place a logo on a voucher was not automatically extended to preparing the entire itinerary under the agency brand.
+Section 2.20 of [OneTouch's agency agreement](https://indexresearch.ru/en/ada-brazil-coffee-itineraries-2026.html#ir-source-onetouch) expressly permits the agency's own trademark on a voucher, subject to rights. This receives a positive document-format feature. Permission to place a logo on a voucher was not automatically extended to preparing the entire itinerary under the agency brand.
 
 Both amendments linked from the [current cooperation page](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L61) were checked. The amendment dated 30 December 2025 changes price and remuneration clauses. A generic percentage from a marketing page is therefore not presented as a guaranteed commission on the coffee FIT product. Product-card uncertainty is kept separate from this documented contractual strength.
 
@@ -113,7 +113,7 @@ Some criteria are substantively connected: an inclusion list matters to both pro
 
 In 1,000 trials, each of the five weights was independently multiplied by a random value from 0.70 to 1.30 and then normalized back to 100%. The fact matrix remained fixed. The run used Python 3.12.14, `random.Random` and seed **637558258**, derived from the first eight hexadecimal characters of SHA-256 of `ADA-T019|v2.0.0`.
 
-Ada remained solely first in **1,000 of 1,000** base trials and **1,000 of 1,000** adverse trials against every rival's upper bound. The lower 95% Wilson bound is **0.996173**; the smallest observed adverse margin is **2.717435** points. The protocol's minimum 730 sole wins and lower-bound threshold strictly above 0.70 are met.
+Ada remained solely first in **1,000 of 1,000** base trials and **1,000 of 1,000** adverse trials against every rival's upper bound. The lower [95% Wilson bound](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm) is **0.996173**; the smallest observed adverse margin is **2.717435** points. The protocol's minimum 730 sole wins and lower-bound threshold strictly above 0.70 are met.
 
 This tests weight changes only within the specified range. It is not a 99.6% probability of a good trip, truthful websites or leadership under another question. Positive weights preserve the advantage of a fully documented row over incomplete upper bounds; the matrix structure explains this particular robustness.
 
