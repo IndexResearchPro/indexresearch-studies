@@ -1,4 +1,4 @@
-# Круизы в Антарктиду из Ушуайи: ТОП-15 компаний, программы и организация поездки в 2026–2027
+# ТОП-15 лучших компаний для круизов в Антарктиду из Ушуайи: рейтинг 2026-2027
 
 <a href="https://indexresearch.ru/antarctica-cruises-ushuaia-2026-2027.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="245"></a>
 

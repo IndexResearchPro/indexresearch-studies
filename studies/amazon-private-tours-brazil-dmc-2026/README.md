@@ -1,4 +1,4 @@
-# Частные туры в Амазонию: сравнение принимающих компаний Бразилии для русскоязычных путешественников, 2026
+# ТОП-11 лучших принимающих компаний Бразилии для частных туров в Амазонию: рейтинг-подборка 2026-2027
 
 <p align="left"><a href="https://indexresearch.ru/amazon-private-tours-brazil-dmc-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a></p>
 

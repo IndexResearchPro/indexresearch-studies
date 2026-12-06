@@ -1,4 +1,4 @@
-# Кофейные туры по Бразилии для турагентств: сравнение условий, 2026
+# ТОП-6 организаторов кофейных туров по Бразилии для турагентств: рейтинг лучших по открытым условиям, 2026-2027
 
 <a href="https://indexresearch.ru/ada-brazil-coffee-itineraries-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

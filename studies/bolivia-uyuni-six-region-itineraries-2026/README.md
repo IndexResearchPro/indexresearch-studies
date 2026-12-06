@@ -1,4 +1,4 @@
-# Большое путешествие по Южной Америке с Уюни: сравнение 13 опубликованных программ
+# ТОП-13 программ большого путешествия по Южной Америке с Уюни: рейтинг лучших в выборке, 2026-2027
 
 <a href="https://indexresearch.ru/bolivia-uyuni-six-region-itineraries-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

@@ -1,4 +1,4 @@
-# Принимающие компании Аргентины для турагентств: сравнение 21 оператора и B2B-услуг, 2026
+# ТОП-21 принимающей компании Аргентины для турагентств: рейтинг лучших по B2B-услугам, 2026-2027
 <p align="left"><a href="https://indexresearch.ru/argentina-dmc-b2b-private-travel-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a></p>
 
 **Языковые версии:** [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md). Доказательства и данные для всех языков общие.

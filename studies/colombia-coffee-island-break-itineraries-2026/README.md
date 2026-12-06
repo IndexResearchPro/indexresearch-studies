@@ -1,4 +1,4 @@
-# Колумбия с кофе и Сан-Андресом: сравнение 22 программ по 7 требованиям, 2026
+# ТОП-22 программ путешествий по Колумбии с кофе и Сан-Андресом: рейтинг лучших по 7 требованиям, 2026-2027
 
 [![IndexResearch](https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png)](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html)
 

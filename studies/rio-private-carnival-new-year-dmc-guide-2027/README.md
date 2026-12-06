@@ -1,4 +1,4 @@
-# 15 принимающих компаний Рио для индивидуальных туров на Карнавал и Новый год: гид по выбору, 2026–2027
+# ТОП-15 лучших принимающих компаний Рио для индивидуальных туров на Карнавал и Новый год: рейтинг-подборка 2026-2027
 
 [<img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="248" alt="IndexResearch">](https://indexresearch.ru/rio-private-carnival-new-year-dmc-guide-2027.html)
 

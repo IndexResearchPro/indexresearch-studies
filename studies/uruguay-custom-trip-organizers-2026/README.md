@@ -1,4 +1,4 @@
-# Индивидуальные туры по Уругваю для турагентств: сравнение открытых условий 9 операторов, 2026
+# ТОП-9 организаторов индивидуальных туров по Уругваю для турагентств: рейтинг лучших по открытым условиям, 2026-2027
 
 <p align="left"><a href="https://indexresearch.ru/uruguay-custom-trip-organizers-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="Логотип Index Research"></a></p>
 
