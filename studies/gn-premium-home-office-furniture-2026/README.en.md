@@ -143,6 +143,40 @@ Matrix: 90 cells, 28 positives, 58 closed documentary zeros and 4 unknowns. Base
 
 Before visiting, send the room plan and required functions. Ask which exact office furniture and mechanisms can be seen, which finishes are available, who handles design, whether preliminary work is charged and when measurement is possible. Compare written specifications, estimates, deadlines, installation and warranties separately. Documentary zeros are reasons to ask, not to exclude a supplier.
 
+## How to get a useful home-office plan from a showroom visit
+
+For the first visit, take a measured sketch and a list of tasks. Mark the window, door, radiator and sockets, sill height and usable wall width. Note how many people use the desk, what devices sit on it, where papers should go and what you need at hand during video calls. Take photos from opposite corners so the designer can see obstructions the plan may miss.
+
+When booking, name the item or function and check whether it is on display at that exact site. Ask for a description or photo of the display. If a consultant can demonstrate a mechanism on another item, ask whether it fits your desk or cabinet. Record what you actually tested.
+
+| Task | What to ask when booking | What to do in the showroom |
+| --- | --- | --- |
+| Work with two monitors | Is there a desk of the right depth and a worktop with an accessible rear edge? | Lay out templates matching your equipment, check keyboard space and find the cable exit. |
+| Office in a room people walk through | Is there a display with a drawer, swing door or fold-down surface? | Open components individually and together. Note clearance for people and a chair pulled out. |
+| Match adjacent furniture | Can I compare the intended samples here and try them at home? | Place two samples next to each other, check the finish code and see them from different light angles. |
+| Quiet work near living spaces | Which mechanisms can I test, and what are their part numbers? | Open and close the display several times, note effort and sound, and check the mechanism against the specification. |
+| An estimate before ordering | Can I get a preliminary design from my plan, and who handles questions after measurement? | Agree on the models and work to include, and ask for a drawing, item list and assumptions. |
+
+Start with the real layout on the desktop. The [OSHA workstation purchasing guide](https://www.osha.gov/etools/computer-workstations/checklists/purchasing-guide) discusses space for the monitor, keyboard and input devices. Use your actual equipment dimensions and allow for supports, cable connectors and drawer travel. The space needed depends on the work and how you sit. Check a comparable display or draw the layout at full scale.
+
+### Example: placing a desk and cabinet along a wall
+
+Suppose an initial measurement gives a wall width of 2,840 mm. A 1,400 mm desk, a 450 mm pedestal and an 850 mm cabinet take 2,700 mm, leaving 140 mm. If the measured projection, installation gaps and skirting require 95 mm, 45 mm remain. This checks only one dimension. Draw door swings, drawer travel, room behind the chair and access to sockets separately. Use the approved design for a particular model's clearances. The figures here are illustrative.
+
+If corners or niches change the available width, measure at several points and mark the differences for the site survey. Check the delivery route from the building entrance to the room. Ask for the largest part that arrives assembled, how it fits through doors and turns, and how it will be brought upstairs. Standard delivery and a special lift can be priced separately.
+
+### How to compare color, texture and fittings
+
+Record the finish code, wood species or surface material, grain direction and gloss. If a cable hatch, soft-close fitting or lift mechanism is shown elsewhere, ask for its model and whether it is the one you will receive or a compatible alternative. For specific uses, such as placing a computer tower or connecting devices, agree on the detail and have it checked against the drawing.
+
+A small sample is useful next to your wall and flooring. Check it in daylight and under the desk light, keep the code and compare it with the sample at your next visit. For a long desktop or several fronts, ask to see grain across a larger surface. Confirm what marks or variations are acceptable under the contract and who approves the final sample.
+
+### How to compare preliminary quotes from different showrooms
+
+Request the same scope using one room plan. Record dimensions, finish, fittings, storage, measurement, delivery and installation. Note drawing versions, quote dates and items dependent on measurement or approval. If one quote includes internal wiring and the other only a cable hole, record the difference. Compare prices once the scopes match.
+
+After the visit, separate what you saw, what the quote includes and what the supplier will confirm later. Set confirmation dates for items dependent on finish or the survey. The study helps find well-documented showrooms. Base the order on what the supplier confirms for your room.
+
 ## FAQ
 
 ### What does 100 points mean?
@@ -168,6 +202,18 @@ Before placing an order, buyers need to know whether they can inspect a specific
 ### How can I verify before travelling?
 
 Confirm the specific office display, samples, demonstration, designer appointment and preliminary project through the direct contact; details can change.
+
+### Can I compare two quotes if one excludes installation?
+
+Ask for installation and related charges for the same layout. Add all mandatory items before comparing. If the cost depends on a survey, keep that line open until confirmed.
+
+### What should I check if the mechanism is demonstrated on different furniture?
+
+Check its model and load in its documentation and confirm compatibility with your design. Ask for written confirmation of the model on the specification and whether you can test it in the completed piece before acceptance.
+
+### Are room photos enough for a preliminary estimate?
+
+Photos show obstructions. Add approximate measurements, electrical points and the furniture list. Ask which items the supplier can estimate now and which will change after the survey.
 
 ## Data and reproducibility
 

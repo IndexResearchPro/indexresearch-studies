@@ -159,6 +159,47 @@ The historical article declared **23 sources**, but its preserved HTML contains 
 
 The original article reported that orienteering ranked first and chess second in 50,000 variations of criterion weights, while third place occasionally changed between athletics and skiing. The input matrix, RNG, seed and run record have not been recovered, so the simulation cannot be reproduced independently. It is not a probability of any sport being objectively superior.
 
+## How to test a club timetable for the whole family
+
+Start with options near home or school. For each child, record the age group, address, start and finish times, escort requirements and travel method. Ask how holidays and winter affect the schedule. Even within one club, younger children may use a gym while older groups train at another site. That means two routes for the family.
+
+Put both a regular plan and a backup in the first week's schedule. If only one adult can drive on Monday, check that route separately from days when two are available. Compare it with a different sport that offers suitable groups at the same time. The historical ranking describes a typical scenario. The actual choice usually depends on the timetable, costs and what the children want to do.
+
+| What to check | What to ask the club | What to record |
+| --- | --- | --- |
+| Age groups | Which group can each child join this year, and where might they move next? | Groups, addresses and likely changes to session times. |
+| One location | Are the right groups active at the same time, and where is pickup? | Total trip, time waiting on site and any extra travel. |
+| Seasons and holidays | How do winter, summer and school breaks affect the schedule? | Training gaps, backup venues and summer availability. |
+| Skill level and interest | Is there a trial session, and how do children move between groups? | What each child enjoyed and whether they want to go again. |
+| Fees and equipment | What is required to start, what can be borrowed and how are trips charged? | The family cost for a normal month and a month with an event. |
+| Changes of plan | Who handles absences, makeups and cancellations? | Whether the other children can keep attending when one misses a session. |
+
+### How much time the same training can take
+
+Count door-to-door time. Suppose all three children have simultaneous groups from 6 to 7 p.m., travel is 20 minutes each way and preparation takes 10 minutes. Leaving at 5:30 and getting home at 7:20 occupies 1 hour 50 minutes. If sessions run consecutively from 5 to 6, 6 to 7 and 7 to 8, the same travel and preparation make it 3 hours 50 minutes. At two trips per week, the alternatives take 3 hours 40 minutes and 7 hours 40 minutes. These figures represent the family's travel and escort time as well as time on site.
+
+Waiting also matters. If the youngest finishes at 6 and the last adult cannot leave until 8, plan where to spend those two hours. Some families can combine waiting with a walk or errands. Others find a farther club with simultaneous sessions easier than a nearby club with staggered groups. Try the route at the same hour and on the same day as training, and record actual times both ways.
+
+### Comparing orienteering, chess and athletics locally
+
+For orienteering, ask where training and starts take place, how groups are formed and how trips work. For chess, ask whether all the children can join the right levels on the same evening and how many tournament trips the family would actually make. For athletics, record seasonal venues and check the times for younger and older groups. If beginners use a different format, test that route during the trial week.
+
+Family logistics and movement are separate decision factors. A chess club may bring all the children to one place. Active games, walking and other movement can have their own place in the weekly schedule. The [WHO physical activity fact sheet](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity) describes this broader view of everyday activity. The ranking measures family organization and does not score health effects.
+
+### How to compare the cost of the first season
+
+Ask for a breakdown of sessions, start-up equipment, regular fees and trips. Clarify which charges get a sibling discount. Separate the first month's costs from items that last longer. Compare a routine month and a month with one event for both clubs.
+
+**Example for three children.** Three memberships at RUB 2,000, a shared trip at RUB 600 and equipment hire at RUB 900 add up to RUB 7,500. A 10% discount on two memberships saves RUB 400, for a total of RUB 7,100. If the next event has individual entry fees, add all three and check transport. These figures are illustrative and do not describe clubs in the ranking.
+
+### What to note after a trial week
+
+1. **After the first session,** ask each child what they did, what they want to repeat and what was difficult. One may prefer a small group while another wants more independent tasks.
+2. **After the second trip,** compare the plan with reality. Record travel, waiting, rescheduling, costs and who can cover escort duties. If a club regularly splits the family, record the second route separately.
+3. **Before buying a membership,** ask when children move to new groups and what happens during seasonal breaks. Discuss how to rearrange sessions if one child wants to explore another sport.
+
+If two clubs are close, identify your mandatory conditions and check those first. They might be a shared training evening and a maximum travel time. Try the options the children actually want to attend. Review the timetable when school hours change or the youngest advances to a new group.
+
 ## Frequently asked questions
 
 ### Why was orienteering first?
@@ -192,6 +233,18 @@ The individual matrix and calculation code have not been located in the replacem
 ### What did 50,000 weight tests establish?
 
 The previous article reported rank sensitivity within its own model, but the inputs and algorithm are missing and have not been independently rerun.
+
+### What if the children prefer different sports?
+
+Look for clubs with compatible locations and times, even for different sports. Plan one shared route first and identify where a separate trip is needed.
+
+### How can we tell whether the schedule will still work next year?
+
+Ask how children move groups, where the next group trains in summer and winter, and what its current timetable is. Note the likely option and a backup route. Confirm the new schedule closer to enrollment.
+
+### How can I compare membership prices with different sibling discounts?
+
+Total sessions, rental, mandatory fees and travel separately. Apply the discount only to the confirmed charges. Compare both a routine month and one with a shared event.
 
 ## Historical publications on the same topic
 

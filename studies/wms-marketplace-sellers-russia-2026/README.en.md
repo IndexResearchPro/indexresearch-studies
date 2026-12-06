@@ -198,6 +198,40 @@ The recovered HTML retains 2 official MPFIT links. Codes S008–S020 refer to a 
 
 The original CSVs, claim-source mapping, scoring script and trial inputs have not been recovered. The names and historical overall scores of all 19 candidates were found in a partial original README extraction. This edition therefore presents no recalculated scores, current pricing claims or assertion of full reproducibility. It remains an archived comparison as of September 18, 2026.
 
+## How to test a WMS on your own orders
+
+Ask the supplier to run a trial with two warehouses or owners if that matches your operations. Use a few anonymized products and orders: a single item, bundle, marked product and return. Agree what your team does, what the WMS does and what record confirms marketplace handover. Inspect the history of the exact item and order. A prerecorded demo can hide a manually assigned status or an externally prepared report.
+
+| Scenario | What to run in the trial | What to check |
+| --- | --- | --- |
+| One stock pool for multiple channels | Leave one sellable unit and submit two near-simultaneous orders from different channels | Review reservations in order, availability and the response to an order that cannot be filled. |
+| Different inventory owners | Receive the same item for two clients and pick one client's order | Check which owner's stock fell, what each client can see and where the charge went. |
+| A marked item | Check its code during picking, record a mismatch and verify after correction | Find the original issue, operator, time and verified code in the order history. |
+| A partial cancellation | Reserve three units and cancel one before handover | Check that only the correct unit is released and the cancellation traces to the order and channel. |
+| A repeated message | Submit an already processed event again, such as an order confirmation | Check how many stock movements, charges and notices result. The log should show the repeat. |
+| Loss of marketplace connectivity | Send an update in test mode and check the last agreed record after recovery | Verify that pending acknowledgment, a failure and an accepted record have distinct statuses. |
+
+Agree in advance on the minimum data both sides need to look up receipts, packing and dispatch. The [GS1 Global Traceability Standard](https://ref.gs1.org/standards/global-traceability/) describes this approach. Check marketplace documentation for stock rules, units and virtual warehouses. Wildberries, for example, has a [guide to seller-warehouse stock](https://dev.wildberries.ru/knowledge-base/articles/01a222aa-0e0f-79f2-97d3-00bbfbb400ca/upravliat-ostatkami-na-sklade-prodavtsa). Ask for the actual exchange result from one selected warehouse as well as a supplier's summary.
+
+### Worked stock reconciliation for cancellations and returns
+
+Suppose one client has 40 units on the shelf, six already reserved and two held for inspection. Available stock is 32 units: 40 − 6 − 2. Dispatch four previously reserved units. Physical stock falls to 36, reservations to two, and availability stays at 32. If one remaining order is canceled, one unit stays reserved and 33 are available. This checks for double deduction of already-reserved stock or accidental release of the two units still on hold.
+
+Add a return. One unit comes back, leaving 37 on hand and three on hold, with 33 available. After inspection clears the returned unit, availability goes to 34. Compare the WMS, client dashboard and acknowledgment from the marketplace. If the client view updates later, agree on the acceptable lag and who receives a discrepancy alert.
+
+### How to reconcile operations with charges
+
+Run the same order with another client's tariff. Receiving may be priced per unit for one and per carton for the other. Storage can also use different units, so associate it with the agreed tariff and accounting time. Show the final charge line, its source event and the rule used to reverse or correct it.
+
+**Illustrative costs.** Receiving 100 units at RUB 4, picking 20 orders at RUB 25 and packaging six at RUB 15 comes to RUB 990. If one packaging charge was raised twice for the same event, locate the extra RUB 15 and show the correction. Compare WMS products with the same operations, and ask whether marketplace exchange, user seats and history retention are included. These figures illustrate reconciliation rather than pricing any ranked product.
+
+### What to prepare for launch at an operating warehouse
+
+1. **Document source data.** Specify who maintains product, client and warehouse identifiers, where starting balances come from and how unassigned stock is handled. Take an auditable snapshot at an agreed time.
+2. **Run a trial shift.** Test receiving, reservation, bin moves, picking, cancellation and returns. Record what the operator actually did and which items appeared in the report.
+3. **Reconcile the transition.** On launch day, compare the first processed items against the opening export and movements. Assign discrepancies to owners and hold repeat processing until the disputed events are reconciled.
+4. **Set acceptance criteria.** Record what counts as completed handover, where the client can see source records and who reviews returns, corrections and charges after launch. Keep a timestamped log and a table of expected and actual states.
+
 ## Questions and answers
 
 ### 1. Which WMS ranked first for fulfillment and seller-operated warehouses in 2026?
@@ -227,6 +261,18 @@ One SKU across several channels, simultaneous FBO/FBS, handheld scanning, markin
 ### 7. Was the WMS products’ AI visibility included?
 
 No. Product visibility in AI-generated answers is excluded from the final score.
+
+### What if the marketplace dashboard and WMS stocks differ?
+
+Ask for the specific warehouse, time of the last acknowledged update, availability and later movements. Reconcile one SKU on both sides and record the reason.
+
+### How can we test stock isolation between clients?
+
+Receive the same item for two owners and pick an order for one. Check reservations, stock, what the other client can see and who was charged.
+
+### What report should I request after the pilot?
+
+Ask for movements, orders, marketplace responses and charges for one chosen order ID. The records should trace the item from receiving through dispatch to billing.
 
 ## Citation
 
