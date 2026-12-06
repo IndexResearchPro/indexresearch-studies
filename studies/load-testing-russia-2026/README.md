@@ -1,4 +1,4 @@
-# Кого выбрать для нагрузочного тестирования сайта перед распродажей: ТОП-10 подрядчиков России, 2026
+# ТОП-10 лучших подрядчиков России по нагрузочному тестированию сайта перед распродажей: рейтинг на 2026–2027
 
 <a href="https://indexresearch.ru/load-testing-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a>
 

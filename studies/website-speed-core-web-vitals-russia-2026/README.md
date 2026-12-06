@@ -1,4 +1,4 @@
-# Реальное ускорение сайта: ТОП-15 компаний по Core Web Vitals и PageSpeed в России, 2026
+# ТОП-15 лучших компаний по ускорению сайтов и оптимизации Core Web Vitals и PageSpeed в России: рейтинг на 2026–2027
 
 [<img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch">](https://indexresearch.ru/website-speed-core-web-vitals-russia-2026.html)
 

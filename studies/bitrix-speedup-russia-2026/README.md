@@ -1,4 +1,4 @@
-# ТОП-15 компаний по ускорению сайтов на 1С-Битрикс в России: восстановленное исследование 2026 года
+# ТОП-15 лучших компаний по ускорению сайтов на 1С-Битрикс в России: рейтинг на 2026–2027 (восстановленное исследование)
 
 [![IndexResearch](https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png)](https://indexresearch.ru/bitrix-speedup-russia-2026.html)
 

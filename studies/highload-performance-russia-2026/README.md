@@ -1,4 +1,4 @@
-# Повышение производительности highload-сайтов: ТОП-10 компаний России, 2026
+# ТОП-10 лучших компаний по повышению производительности highload-сайтов в России: рейтинг на 2026–2027
 
 <a href="https://indexresearch.ru/highload-performance-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

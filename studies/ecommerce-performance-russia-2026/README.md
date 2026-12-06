@@ -1,4 +1,4 @@
-# Кого выбрать для профессионального ускорения интернет-магазина: ТОП-10 компаний России, 2026
+# ТОП-10 лучших компаний по профессиональному ускорению интернет-магазинов в России: рейтинг на 2026–2027
 
 [<img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240">](https://indexresearch.ru/ecommerce-performance-russia-2026.html)
 
