@@ -77,6 +77,62 @@ The geographically relevant 17-day Damselfly Travel / Nomadays itinerary falls j
 
 A conservative comparison used the leading itinerary’s lower bound and each rival’s upper bound. All 16 cells for the admitted itineraries were closed, so those bounds matched the base scores. Across 50,000 runs each criterion weight was multiplied by a draw between 0.70 and 1.30 and the weights were normalised. Each draw used the same weight vector for every itinerary. Ada Tours was the sole leader in all runs. The lower 95% Wilson bound was 99.992%. The simulation measures sensitivity to these weight changes.
 
+## Comparing trips to both Panama coasts and the Chiriquí highlands
+
+Editorial supplement dated 6 December 2026. These are ways to compare published itineraries and examples for planning a trip, not new travel offers or confirmations of availability. The main sample, four criteria, scores and original calculation data for version 2.0.0 remain unchanged.
+
+### Allocating nights without making the itinerary too dense
+
+On a trip combining two coasts and the highlands, count nights at each base, transfers between bases and full days without compulsory travel separately. Mentioning Boca Chica, Boquete and Bocas del Toro does not establish that each stop provides enough leisure time. An overnight stop between late arrival and early departure offers less time to explore than two consecutive nights with a full day in between.
+
+As a planning template, make a table for 12 calendar days and 11 nights. In this illustrative example, two nights are in Panama City, three on the Pacific coast, two in the highlands, three on the Caribbean coast and one back in the city before departure. This is not an operator itinerary. Confirm the order, transport and connections when booking.
+
+| Base | Example nights | Potential full days between arrival and departure | Check |
+|---|---:|---:|---|
+| Panama City at the start | 2 | 1 | Airport meeting, city stage and onward departure |
+| Pacific coast | 3 | 2 | Separate resort, transfer and leisure days |
+| Boquete or another Chiriquí highland base | 2 | 1 | Highland transfer and time for nature activities |
+| Caribbean coast | 3 | 2 | Land and boat transfers and hotel location |
+| Panama City before departure | 1 | 0 | Buffer between return and international flight |
+| Total | 11 | 6 | Arrival and departure days are not full leisure days |
+
+The six days are not necessarily free: prepaid excursions may occupy some. First count the calendar opportunity to spend a day at a base, then subtract compulsory activities. If a free day on each coast is essential, ask where it occurs in the schedule rather than accept a general leisure promise.
+
+### Matching the four itineraries to your pace
+
+| Requirement | What the original comparison establishes | Confirm separately |
+|---|---|---|
+| Understand logistics before purchase | Ada Tours: 12 days, two transfer durations, two included domestic flights and private transfers | Flight times, luggage, boat waiting time and coordinator contact |
+| More Pacific leisure opportunities | Audley Travel: 13 days, two free Pacific days and one Caribbean day | Transfer durations and actual arrival/departure times |
+| Tailor an island-based itinerary | Original Travel: base trip of 11 days, three nights on Isla Colón, two on Isla Palenque, Boquete extension offered | Final duration, hotels and transport for the extended version |
+| A documented combined transfer | VIARE Panama: 14 days, road and boat sections on the way to Bocas | Accommodation at each base, other transfers and inclusions |
+
+These features help formulate questions rather than assign new ranks. Audley Travel and Original Travel both score 75 but for different reasons: the former lacks confirmed numeric transfer durations in the source set; the latter only partly documents transport inclusions and accommodation for the modified itinerary. If specific hotels matter most, start with the hotel list. If holiday time is limited, request final duration. Equal scores do not mean identical services.
+
+### Transfer duration and connection buffers
+
+Ada Tours' published programme gives about 1.5 hours to Boquete and about four hours to the Bocas area followed by a boat. VIARE Panama lists three hours 30 minutes by road and 30 minutes by boat, or four hours for the named travel sections of one transfer. These are not necessarily door-to-door durations. Luggage handling, waiting, pier transfers and check-in can add time.
+
+| Transfer component | Question to compare |
+|---|---|
+| Hotel departure | When is check-out and when does transport arrive? |
+| Road journey | What is the approximate duration of this section? |
+| Boat connection | Is the pier transfer included and is luggage assistance provided? |
+| Flight | Who buys the ticket, and what are luggage and change conditions? |
+| New base arrival | When does the entire transfer end, and is an activity feasible that day? |
+
+An illustrative combined journey of 3.5 hours by road and 0.5 hours by boat totals four hours in transit. Allowing an additional hour for waiting and connections produces a five-hour planning estimate. That hour is an illustration, not an operator's published condition. Request a calculation for your dates and flights and agree what happens if a connection is delayed.
+
+### Requesting comparable quotations
+
+Do not compare only per-person package prices. Two travellers may face different room, transfer, domestic ticket and optional-activity arrangements. Request the same group size, dates, nights, accommodation category and excursion format. For a tailored route, obtain a quote for the actual version with both coasts and the highlands, not a shorter base programme.
+
+Assume a hypothetical package for two costs 2,400 monetary units, two additional domestic tickets cost 120 each, a separate group transfer costs 100 and an optional activity costs 60 per person. The total for these items is 2,860, or 1,430 per person. Do not count a ticket twice if included. This illustrates budget arithmetic; actual participant prices were not measured.
+
+Before paying, agree hotel substitution, refunds for undelivered services and itinerary changes. Clarify which excursions are compulsory and which are optional. If Russian-language assistance matters, verify the language of each accompanying person: a guide available on request is not confirmation for every stage. Obtain a written schedule with nights and inclusions.
+
+The ranking measures documentation completeness for four specific programmes. These planning scenarios and calculations help apply the evidence to a trip; they do not extend the scores to hotel quality, price, safety or actual delivery.
+
 ## Frequently asked questions
 
 ### Does this compare prices?

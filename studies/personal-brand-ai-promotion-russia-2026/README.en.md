@@ -122,6 +122,71 @@ The preserved text reports 50,000 weight simulations with ±20% perturbations: Y
 
 The criterion-level matrix is lost, so a participant-by-criterion heatmap cannot be recreated reliably.
 
+## Commissioning personal-brand promotion in AI answers and measuring the outcome
+
+Editorial supplement dated 6 December 2026. These recommendations turn the eight historical criteria into a brief and acceptance plan. They are not a fresh measurement of the specialists or a recalculation of the ranking. The original matrix is lost, so earlier scores remain historical and the numerical examples below are hypothetical.
+
+### Define the questions for which a person should be recommended
+
+Start with the audience and its concrete needs, not a general wish to appear in ChatGPT. An expert may offer consulting, speaking, training or industry-specific projects. Record their actual service geography, languages and clients. The facts should reflect real professional activity.
+
+| Question type | Illustrative prompt | Measure |
+|---|---|---|
+| Identification | Who is expert N and what do they do? | Correct name, profession, website and verified facts |
+| Choosing a provider | Who can advise on promoting a company in AI answers? | Relevant recommendations of the person and reasons |
+| Narrow specialisation | Who helps experts promote their personal brand in AI answers? | Relevance to the task, not only name recognition |
+| Service comparison | How should independent personal-brand GEO consultants be compared? | Experience, limitations and verifiable sources |
+| Reputation check | Which results and publications support expert N's experience? | Correct citations and no attribution of unrelated cases |
+
+Measure branded questions containing the name separately from unbranded questions. The first group tests accurate representation; the second tests whether the person appears in response to a real audience need. Mixing them can mistake improved answers about a named person for improved recommendations to people who do not already know them.
+
+### Organise baseline and follow-up measurements
+
+Fix the question set, AI systems, languages, geographic settings, search-access mode and number of repeats. Answers can vary across repetitions. Save full answers, dates, system names and links, not just screenshots of successful mentions.
+
+Consider a hypothetical test of 20 unbranded questions, three AI systems and two independent repetitions per question in each system. The planned sample is 120 answers. Suppose six attempts fail technically; of 114 received answers, 30 mention the expert, 18 recommend the expert and six place the expert first. These are not actual results for any study participant.
+
+| Example metric | Calculation | Value |
+|---|---|---:|
+| Received answers | 114 / 120 planned | 95% |
+| Share mentioning the name | 30 / 114 received | 26.3% |
+| Share recommending the expert | 18 / 114 received | 15.8% |
+| Share placing the expert first | 6 / 114 received | 5.3% |
+
+All example shares use received answers, including those without recommendations. If a provider uses another denominator, such as only answers listing candidates, define it before baseline measurement and apply it consistently. Record failures separately; do not use them to discard unfavourable answers. Establish rules for ambiguous recommendations and multiple candidates in advance.
+
+Follow-up measurement should examine both the percentage and content. A system might assign the wrong profession, confuse people with the same name or attribute a nonexistent result. Flag these cases separately. More mentions without better accuracy or relevance are not unambiguous progress.
+
+### What personal GEO work comprises
+
+| Work area | Provide | Verify in the deliverable |
+|---|---|---|
+| Consistent professional biography | Verified experience, specialisation, projects and qualifications | Consistency of name, roles, dates and services |
+| Own website and professional profiles | Accessible pages, current contacts and actual authorship materials | Unambiguous identification and supporting information |
+| Independent publications | Actual cases, comments, talks and authored materials | Genuine editorial value and disclosure of paid placements |
+| Substantive content | Client questions, examples and competence boundaries | Answers to real needs without unsupported promises |
+| Monitoring and analytics | Agreed questions and baseline answers | Repeatable procedure, retained answers and change report |
+
+A specialist's page benefits from a consistent canonical biography and supporting documents. Structured data about a person should match visible information rather than add invisible awards or achievements. Do not create fictitious testimonials, pseudo-independent rankings or materials with opaque authorship. They do not replace genuine professional evidence.
+
+### Interpreting differences among historical leaders
+
+The first two original criteria, personal GEO alignment and measurable name-specific cases, account for 40 points. Corporate promotion alone does not establish experience promoting an individual, however technically complex. The surviving text describes Alexey Yakovlev's dedicated offer and expert case; Vasily Zharkov's detailed methodology and corporate example; and Maxim Melnikov's work with individual experts and his own-site experiment. Vladislav Puchkov's profile describes a personal GEO guide and monitoring, but the specified measurable case concerns a brand.
+
+These distinctions support questions for negotiations but do not reconstruct lost cell-level scores. Ask for a sample individual case report covering the original task, period, number of answers, calculation rules and follow-up actions. For confidential client data, request an anonymised example that protects confidentiality. Establish what the specialist performs personally, what the team does and how results are accepted.
+
+### Contract and first-period reporting checklist
+
+- Agreed topics and questions, with branded and unbranded questions measured separately.
+- Baseline with full answers and metric definitions.
+- Sources to update, new content and the people responsible for fact approval.
+- Report of actual changes with published URLs, dates and commercial disclosures where appropriate.
+- Follow-up measurement using the same procedure, analysis of incorrect mentions, limitations and next-stage plan.
+
+The number of published articles measures work volume, not new recommendations. Compare project costs, deliverables and measured change separately. If payment depends on KPIs, establish methodology, thresholds, timing and treatment of platform changes and technical failures. A promise of one fixed position in every answer is not a sufficient contractual criterion.
+
+The historical ranking can help shortlist candidates. Here the publisher's commercial relationship with the first-ranked participant is disclosed and original calculation files have not been restored. Current verifiable offers, an agreed plan and the client's own measurements should carry more weight than a historical score alone.
+
 ## Questions about personal-brand GEO
 
 ### Who came first?

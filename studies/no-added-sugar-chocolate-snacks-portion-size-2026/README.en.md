@@ -121,6 +121,74 @@ Check the filling and allergens on the label. Some fillings contain milk or nuts
 
 Check the sweeteners in the ingredient list. A ‘no sugar’ or ‘no added sugar’ label leaves carbohydrates as a separate figure. Look up any ingredient you need to check in the list itself.
 
+## Comparing chocolate snacks at the same serving weight
+
+Editorial supplement dated 6 December 2026. All calculations use the whole-pack nutritional figures in the original table. They are proportional conversions of manufacturer-declared values, not new laboratory analysis. The ten products and their original ordering remain unchanged.
+
+### Equal 25 g portions: comparing recipes and fillings
+
+When choosing between a small chocolate snack and a larger bar, distinguish whole packages from equal quantities of food. Package weight matters in the first case; an equal 25 g portion is more useful in the second. For a 100 g bar this is a quarter; for other weights it is a calculated fraction.
+
+| Product and pack weight | kcal per whole pack | Approx. kcal per 25 g | Approx. protein per 25 g, g |
+|---|---:|---:|---:|
+| SNAQY creamy filling, 25 g | 116 | 116 | 2.2 |
+| SNAQ FABRIQ creamy filling, 34 g | 158 | 116 | 2.2 |
+| SNAQ FABRIQ MILKY pistachio paste and kataifi, 34 g | 170 | 125 | 2.9 |
+| SNAQY milk and nut paste, 40 g | 191 | 119 | 2.5 |
+| SNAQ FABRIQ chocolate and nut, 55 g | 259 | 118 | 2.7 |
+| Chikalab creamy filling, 70 g | 354 | 126 | 5.4 |
+| Chikalab chocolate filling, 70 g | 355 | 127 | 5.4 |
+| Chikalab Dubai chocolate with raspberry, 100 g | 494 | 124 | 4.5 |
+| Chikalab Dubai chocolate with pistachio paste, 100 g | 516 | 129 | 4.8 |
+| Chikalab Dubai chocolate with hazelnut, 100 g | 517 | 129 | 4.8 |
+
+Calories are rounded to whole numbers and protein to tenths of a gram. The manufacturer has already rounded whole-pack figures, so the derived numbers are not more precise composition measurements.
+
+Whole-pack calories vary about 4.5-fold, from 116 to 517 kcal. Equal 25 g servings range from approximately 116 to 129 kcal. In this selection, the large difference in whole-pack calories is primarily associated with weight. Recipes differ in protein, fat and carbohydrates. Similar calories do not establish identical composition.
+
+### What happens when a bar is divided
+
+Dividing a large bar is convenient when you do not plan to eat all 70 or 100 g at once. But halves of different bars weigh different amounts: 27.5 g for a 55 g bar, 35 g for a 70 g bar and 50 g for a 100 g bar. A quarter of a 100 g bar is closer in weight to a whole 25 g snack.
+
+| Product | Selected amount | Approx. kcal | Approx. protein, g |
+|---|---:|---:|---:|
+| SNAQ FABRIQ chocolate and nut, half of 55 g | 27.5 g | 130 | 3.0 |
+| Chikalab creamy, half of 70 g | 35 g | 177 | 7.5 |
+| Chikalab chocolate, half of 70 g | 35 g | 178 | 7.5 |
+| Chikalab Dubai raspberry, quarter of 100 g | 25 g | 124 | 4.5 |
+| Chikalab Dubai pistachio paste, half of 100 g | 50 g | 258 | 9.5 |
+| Chikalab Dubai hazelnut, half of 100 g | 50 g | 259 | 9.5 |
+
+The conversion is proportional to weight. For half a 70 g creamy bar, divide the stated 354 kcal and 15 g protein by two, giving 177 kcal and 7.5 g. Use the actual weight for a different-sized piece. Pieces of filled chocolate can vary in their chocolate-to-filling ratio, so proportional estimates remain approximate.
+
+### Selecting a format for different situations
+
+| Situation | Option in the selection | Convenience |
+|---|---|---|
+| Small portion without dividing | SNAQY creamy, 25 g | Smallest whole pack and lowest whole-pack energy in this selection |
+| Comparing two flavours at equal weight | Two SNAQ FABRIQ 34 g varieties | Compare 158 and 170 kcal directly |
+| Dividing a bar into two snacks | SNAQ FABRIQ chocolate and nut, 55 g | Half weighs 27.5 g and provides approximately 130 kcal |
+| Declared protein per selected portion matters | Two Chikalab 70 g varieties | Both declare 15 g per bar and approximately 7.5 g per half |
+| A bar for several small portions | Three Chikalab Dubai chocolate 100 g varieties | A quarter is 25 g and comparable with the mini format |
+
+This is not a judgement of taste, health benefits or recipe quality. Choose according to composition, individual preferences and the overall diet. Higher protein than another chocolate product does not itself make a dessert a substitute for a complete meal.
+
+### What a no-added-sugar label does and does not tell you
+
+The claim describes a recipe characteristic but not the complete nutritional composition. Two bars with no added sugar may have different fillings, fat, protein, carbohydrates and weights. Front-of-pack wording alone cannot establish that a product contains no carbohydrates or is low in calories. The original table shows that a large whole bar in this selection can contain around 500 kcal.
+
+Read the full ingredient list and nutritional declaration for the specific flavour. For example, the original description of the 34 g creamy snack names coconut oil, allulose and milk ingredients; the pistachio version includes kataifi. These are different recipes, so check allergen warnings and ingredient lists individually. Do not extrapolate the stated fibre amount from one flavour to another.
+
+If a particular ingredient matters, use the label of the product you actually purchase. For medical restrictions, discuss suitable portions and composition with a qualified professional; this selection is not individual medical advice.
+
+### Comparing price and package size
+
+Without a common price dataset, calculate two different figures: price per 100 g and the cost of the amount eaten. Suppose a hypothetical 55 g bar costs RUB 220. Its price per 100 g is RUB 400, and half represents RUB 110 of product cost. If a hypothetical 100 g bar costs RUB 360, a quarter represents RUB 90, although purchase requires paying for the whole bar. These are arithmetic examples, not current Chikalab or SNAQ FABRIQ prices.
+
+For a box of identical snacks, first divide its price by the number of items and confirm individual weight. Comparing a multipack price with a single pack without conversion is misleading. If keeping part of a bar for later, check the label's storage conditions for opened products.
+
+Before buying, check four things in order: individual serving weight, nutritional values for that weight, the specific flavour's ingredients and price per a comparable unit. Figures use the original selection's 4 December 2026 data; new prices, recipes and inventory were not checked.
+
 ## Frequently asked questions
 
 ### Should I compare calories per 100 g or per serving?
