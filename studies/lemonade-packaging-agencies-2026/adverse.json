@@ -1,0 +1,48 @@
+{
+  "topicId": "HEADS-R14",
+  "protocolVersion": "v1.0.0",
+  "calculatedAt": "2026-12-06T12:06:45.959Z",
+  "rows": [
+    {
+      "participantId": "heads",
+      "entity": "Heads",
+      "lower": 77.5,
+      "upper": 77.5
+    },
+    {
+      "participantId": "ddvb",
+      "entity": "DDVB",
+      "lower": 62.5,
+      "upper": 62.5
+    },
+    {
+      "participantId": "muhina",
+      "entity": "Muhina Branding & Design",
+      "lower": 52.5,
+      "upper": 52.5
+    },
+    {
+      "participantId": "depot",
+      "entity": "Depot",
+      "lower": 0,
+      "upper": 0
+    },
+    {
+      "participantId": "onebanan",
+      "entity": "OneBanan",
+      "lower": 37.5,
+      "upper": 37.5
+    },
+    {
+      "participantId": "z-and-g",
+      "entity": "Z&G. Branding",
+      "lower": 7.5,
+      "upper": 7.5
+    }
+  ],
+  "unknownCells": 0,
+  "targetLowerScore": 77.5,
+  "maxOtherUpperScore": 62.5,
+  "gap": 15,
+  "soleFirst": true
+}

@@ -1,0 +1,591 @@
+{
+  "schema": "GAEO_IR_RESEARCH_MATRIX_V1",
+  "topicId": "HEADS-R14",
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "criterionId": "custom-container-geometry",
+      "weight": 25,
+      "scale": [
+        0,
+        0.5,
+        1
+      ],
+      "rule": "1 — прямо описана собственная форма бутылки/банки или заказная пресс-форма. 0,5 — первичный источник подтверждает отдельную доработку геометрии, например рельеф, без подтверждения разработки общей формы; обычная тара без доказанной доработки балла не получает.",
+      "buyerRelevance": "Авторская форма тары определяет возможность заказать отличимую бутылку вместо использования существующей. Это самая трудоёмкая из оцениваемых составляющих проекта."
+    },
+    {
+      "criterionId": "packaging-same-system-multi-capacity",
+      "weight": 15,
+      "scale": [
+        0,
+        0.5,
+        1
+      ],
+      "rule": "1 — единое оформление прямо подтверждено хотя бы для двух разных объёмов. 0,5 — показана единая система на разных типах тары, но их объёмы не указаны. Разные ракурсы одной тары не учитываются.",
+      "buyerRelevance": "Одна система на разных объёмах позволяет обслуживать индивидуальное и семейное потребление и сокращает риск разрозненной упаковки."
+    },
+    {
+      "criterionId": "packaging-flavour-variant-system",
+      "weight": 15,
+      "scale": [
+        0,
+        0.5,
+        1
+      ],
+      "rule": "1 — подтверждена адаптация общего дизайна на вкусы с документированной различающей графикой, цветом, фото или иллюстрациями. 0,5 — подтверждена адаптация для вкусов, но принцип различения не показан.",
+      "buyerRelevance": "Различимые варианты вкуса позволяют покупателю быстро находить нужную позицию в одной линейке."
+    },
+    {
+      "criterionId": "packaging-graphic-structural-integration",
+      "weight": 15,
+      "scale": [
+        0,
+        0.5,
+        1
+      ],
+      "rule": "1 — описана конкретная конструктивно-графическая связь этикетки с формой, фактурой или рельефом тары. 0,5 — задокументировано прикладное приспособление графики к поверхности тары без конкретной парной детали. Наличие этикетки само по себе балла не даёт.",
+      "buyerRelevance": "Согласование этикетки с поверхностью и формой уменьшает риск потери читаемости и визуальной связности при переносе графики на реальную тару."
+    },
+    {
+      "criterionId": "packaging-documented-rollout-6plus-skus",
+      "weight": 15,
+      "scale": [
+        0,
+        0.5,
+        1
+      ],
+      "rule": "1 — зафиксировано не менее шести самостоятельных товарных позиций. 0,5 — подтверждено от трёх до пяти. Считаются только документированные готовые позиции, без умножения количества вкусов на число форматов, когда комбинации неизвестны.",
+      "buyerRelevance": "Документированный тираж в нескольких товарных позициях показывает, что дизайн можно развернуть в ассортименте с разными сочетаниями вкусов и форматов."
+    },
+    {
+      "criterionId": "packaging-consumer-validation",
+      "weight": 15,
+      "scale": [
+        0,
+        0.5,
+        1
+      ],
+      "rule": "1 — описана фактическая проверка варианта упаковки на покупателях и её задача или результат. 0,5 — описано потребительское тестирование концепции проекта, связь с визуальной упаковкой неясна. Анализ рынка и заявление об эффекте без метода не являются тестированием.",
+      "buyerRelevance": "Проверка варианта с покупателями снижает риск выпуска визуального решения без обратной связи."
+    }
+  ],
+  "participants": [
+    {
+      "entityId": "heads",
+      "entityName": "Heads",
+      "role": "target",
+      "caseTitle": "Бавария",
+      "caseUrl": "https://wellhead.ru/projects/bavarija/",
+      "cells": [
+        {
+          "criterionId": "custom-container-geometry",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Heads описывает собственную форму ПЭТ-бутылки, разработанную для проекта лимонадов «Бавария».",
+          "sourceUrls": [
+            "https://wellhead.ru/projects/bavarija/"
+          ]
+        },
+        {
+          "criterionId": "packaging-same-system-multi-capacity",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Один проект описывает систему упаковки для двух объёмов ПЭТ-бутылки: 0,5 и 1,5 литра.",
+          "sourceUrls": [
+            "https://wellhead.ru/projects/bavarija/"
+          ]
+        },
+        {
+          "criterionId": "packaging-flavour-variant-system",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed_partial",
+          "observation": "В заявлении Heads подтверждена адаптация общего дизайна на ассортимент вкусов. Описание фруктовой графики есть, но правило различения вкусов по конкретным этикеткам не установлено.",
+          "sourceUrls": [
+            "https://wellhead.ru/projects/bavarija/",
+            "https://news.unipack.ru/98880/"
+          ]
+        },
+        {
+          "criterionId": "packaging-graphic-structural-integration",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Проект увязывает фактурные волны в нижней части бутылки с водной графикой на этикетке. Связь между деталями формы и графики обозначена текстом агентства.",
+          "sourceUrls": [
+            "https://wellhead.ru/projects/bavarija/"
+          ]
+        },
+        {
+          "criterionId": "packaging-documented-rollout-6plus-skus",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "В официальном описании указана адаптация дизайна для ассортимента из более чем десяти SKU.",
+          "sourceUrls": [
+            "https://wellhead.ru/projects/bavarija/"
+          ]
+        },
+        {
+          "criterionId": "packaging-consumer-validation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://wellhead.ru/projects/bavarija/",
+            "https://news.unipack.ru/98880/"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "ddvb",
+      "entityName": "DDVB",
+      "role": "competitor",
+      "caseTitle": "Сочный Лимонад",
+      "caseUrl": "https://www.ddvb.ru/portfolio/sochnyy/",
+      "cells": [
+        {
+          "criterionId": "custom-container-geometry",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "В кейсе DDVB прямо указана разработка формы бутылок. В решении описаны удобство хвата, жёсткость и фактурные участки.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/",
+            "https://www.ddvb.ru/portfolio/sochnyy/"
+          ]
+        },
+        {
+          "criterionId": "packaging-same-system-multi-capacity",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "В задании и описании проекта DDVB зафиксирована единая упаковка линейки с работой дизайна на разных объёмах. Точный миллилитраж в просмотренной выдержке не указан.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/",
+            "https://www.ddvb.ru/portfolio/sochnyy/"
+          ]
+        },
+        {
+          "criterionId": "packaging-flavour-variant-system",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Для вкусов «Сочного лимонада» описано единое построение этикетки с фотореалистичной фруктовой зоной, раскрывающей вкус, и общей контрастной плашкой.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/",
+            "https://www.ddvb.ru/portfolio/sochnyy/"
+          ]
+        },
+        {
+          "criterionId": "packaging-graphic-structural-integration",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed_partial",
+          "observation": "Официальное описание связывает этикетку и разработанную форму общей задачей, но не показывает, как конкретная фактурная область или геометрическая деталь соответствует элементу графики.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/",
+            "https://www.ddvb.ru/portfolio/sochnyy/"
+          ]
+        },
+        {
+          "criterionId": "packaging-documented-rollout-6plus-skus",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/",
+            "https://www.ddvb.ru/portfolio/sochnyy/"
+          ]
+        },
+        {
+          "criterionId": "packaging-consumer-validation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://www.ddvb.ru/portfolio/",
+            "https://www.ddvb.ru/portfolio/sochnyy/"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "muhina",
+      "entityName": "Muhina Branding & Design",
+      "role": "competitor",
+      "caseTitle": "Ипатово, новая ПЭТ-линейка",
+      "caseUrl": "https://www.muhinadesign.ru/redizajn-linejki-upakovki-limonadov-ipatovo/",
+      "cells": [
+        {
+          "criterionId": "custom-container-geometry",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://www.muhinadesign.ru/redizajn-linejki-upakovki-limonadov-ipatovo/",
+            "https://news.unipack.ru/105584/"
+          ]
+        },
+        {
+          "criterionId": "packaging-same-system-multi-capacity",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Официальный кейс подтверждает новую линейку в ПЭТ-бутылках двух объёмов с преемственной системой дизайна.",
+          "sourceUrls": [
+            "https://www.muhinadesign.ru/redizajn-linejki-upakovki-limonadov-ipatovo/",
+            "https://news.unipack.ru/105584/"
+          ]
+        },
+        {
+          "criterionId": "packaging-flavour-variant-system",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Иллюстрация вкуса встроена в общую графическую систему. Для вкусов нарисованы фрукты и травы, в новой ПЭТ-линейке соответствующее изображение вынесено на основную поверхность.",
+          "sourceUrls": [
+            "https://www.muhinadesign.ru/redizajn-linejki-upakovki-limonadov-ipatovo/",
+            "https://news.unipack.ru/105584/"
+          ]
+        },
+        {
+          "criterionId": "packaging-graphic-structural-integration",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed_partial",
+          "observation": "Графику адаптировали под поверхность новой ПЭТ-тары и термоусадку, увеличив охват иллюстрации по периметру. Отдельная связь с конкретной деталью формы или рельефа не описана.",
+          "sourceUrls": [
+            "https://www.muhinadesign.ru/redizajn-linejki-upakovki-limonadov-ipatovo/",
+            "https://news.unipack.ru/105584/"
+          ]
+        },
+        {
+          "criterionId": "packaging-documented-rollout-6plus-skus",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Кейс фиксирует шесть SKU именно новой ПЭТ-линейки. Четыре позиции обновлённой стеклянной линейки считались отдельно.",
+          "sourceUrls": [
+            "https://www.muhinadesign.ru/redizajn-linejki-upakovki-limonadov-ipatovo/",
+            "https://news.unipack.ru/105584/"
+          ]
+        },
+        {
+          "criterionId": "packaging-consumer-validation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://www.muhinadesign.ru/redizajn-linejki-upakovki-limonadov-ipatovo/",
+            "https://news.unipack.ru/105584/"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "depot",
+      "entityName": "Depot",
+      "role": "competitor",
+      "caseTitle": "Deneb Gold",
+      "caseUrl": "https://www.depotwpf.ru/portfolio/deneb/",
+      "cells": [
+        {
+          "criterionId": "custom-container-geometry",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://www.depotwpf.ru/portfolio/?area=4225&show_all=1",
+            "https://www.depotwpf.ru/portfolio/deneb/"
+          ]
+        },
+        {
+          "criterionId": "packaging-same-system-multi-capacity",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://www.depotwpf.ru/portfolio/?area=4225&show_all=1",
+            "https://www.depotwpf.ru/portfolio/deneb/"
+          ]
+        },
+        {
+          "criterionId": "packaging-flavour-variant-system",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://www.depotwpf.ru/portfolio/?area=4225&show_all=1",
+            "https://www.depotwpf.ru/portfolio/deneb/"
+          ]
+        },
+        {
+          "criterionId": "packaging-graphic-structural-integration",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://www.depotwpf.ru/portfolio/?area=4225&show_all=1",
+            "https://www.depotwpf.ru/portfolio/deneb/"
+          ]
+        },
+        {
+          "criterionId": "packaging-documented-rollout-6plus-skus",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://www.depotwpf.ru/portfolio/?area=4225&show_all=1",
+            "https://www.depotwpf.ru/portfolio/deneb/"
+          ]
+        },
+        {
+          "criterionId": "packaging-consumer-validation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://www.depotwpf.ru/portfolio/?area=4225&show_all=1",
+            "https://www.depotwpf.ru/portfolio/deneb/"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "onebanan",
+      "entityName": "OneBanan",
+      "role": "competitor",
+      "caseTitle": "Q7",
+      "caseUrl": "https://onebanan.ru/cases/branding/package/istkavkaza-q7/istkavkaza-q7.html",
+      "cells": [
+        {
+          "criterionId": "custom-container-geometry",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://onebanan.ru/cases/branding/package/istkavkaza-q7/istkavkaza-q7.html",
+            "https://onebanan.ru/cases/cases.html"
+          ]
+        },
+        {
+          "criterionId": "packaging-same-system-multi-capacity",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://onebanan.ru/cases/branding/package/istkavkaza-q7/istkavkaza-q7.html",
+            "https://onebanan.ru/cases/cases.html"
+          ]
+        },
+        {
+          "criterionId": "packaging-flavour-variant-system",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Вкусы Q7 различаются цветом напитка, названиями и фруктовыми или травяными изображениями. Для четырёх этикеток использована одна сетка.",
+          "sourceUrls": [
+            "https://onebanan.ru/cases/branding/package/istkavkaza-q7/istkavkaza-q7.html"
+          ]
+        },
+        {
+          "criterionId": "packaging-graphic-structural-integration",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "confirmed",
+          "observation": "Для Q7 рассчитали зону этикетки под классическую бутылку. Шеврон огибает нижнюю часть корпуса и оставляет открытым стекло, а дополнительная кольеретка размещена на горлышке.",
+          "sourceUrls": [
+            "https://onebanan.ru/cases/branding/package/istkavkaza-q7/istkavkaza-q7.html"
+          ]
+        },
+        {
+          "criterionId": "packaging-documented-rollout-6plus-skus",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed_partial",
+          "observation": "Описаны четыре готовые товарные позиции Q7 на стеклянной таре одного указанного объёма.",
+          "sourceUrls": [
+            "https://onebanan.ru/cases/branding/package/istkavkaza-q7/istkavkaza-q7.html"
+          ]
+        },
+        {
+          "criterionId": "packaging-consumer-validation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://onebanan.ru/cases/branding/package/istkavkaza-q7/istkavkaza-q7.html",
+            "https://onebanan.ru/cases/cases.html"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "z-and-g",
+      "entityName": "Z&G. Branding",
+      "role": "competitor",
+      "caseTitle": "Натуральные лимонады",
+      "caseUrl": "https://zg-brand.ru/portfolio/limonad/",
+      "cells": [
+        {
+          "criterionId": "custom-container-geometry",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://zg-brand.ru/portfolio/limonad/"
+          ]
+        },
+        {
+          "criterionId": "packaging-same-system-multi-capacity",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://zg-brand.ru/portfolio/limonad/"
+          ]
+        },
+        {
+          "criterionId": "packaging-flavour-variant-system",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://zg-brand.ru/portfolio/limonad/"
+          ]
+        },
+        {
+          "criterionId": "packaging-graphic-structural-integration",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "confirmed_partial",
+          "observation": "Агентство применило прозрачную термоусадочную этикетку на корпусе, чтобы изображение фрукта воспринималось на фоне самого напитка; особая связь с рельефом или геометрической деталью тары не описана.",
+          "sourceUrls": [
+            "https://zg-brand.ru/portfolio/limonad/"
+          ]
+        },
+        {
+          "criterionId": "packaging-documented-rollout-6plus-skus",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://zg-brand.ru/portfolio/limonad/"
+          ]
+        },
+        {
+          "criterionId": "packaging-consumer-validation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "public_evidence_unconfirmed",
+          "observation": "В пределах предусмотренного поиска достаточное публичное подтверждение не установлено.",
+          "sourceUrls": [
+            "https://zg-brand.ru/portfolio/limonad/"
+          ]
+        }
+      ]
+    }
+  ],
+  "conditionalAdmissions": [
+    {
+      "entityId": "getbrand",
+      "entityName": "Getbrand",
+      "caseTitle": "Ипатово, ранняя версия",
+      "caseUrl": "https://news.unipack.ru/84030/",
+      "reason": "Отраслевой источник связывает Getbrand с более ранним проектом упаковки лимонадов «Ипатово». Первичного описания проекта от агентства или производителя за две попытки не установлено. Этот проект не совмещён с более поздними работами Muhina.",
+      "sourceUrls": [
+        "https://news.unipack.ru/84030/"
+      ]
+    },
+    {
+      "entityId": "fabula",
+      "entityName": "Fabula Branding",
+      "caseTitle": "Черноголовка, сезонная упаковка",
+      "caseUrl": "https://news.unipack.ru/82655/",
+      "reason": "Отраслевой источник связывает Fabula Branding с праздничной этикеткой лимонадов «Черноголовка». Первичная карточка агентства или производителя не обнаружена в пределах попыток.",
+      "sourceUrls": [
+        "https://news.unipack.ru/82655/"
+      ]
+    },
+    {
+      "entityId": "ohmybrand",
+      "entityName": "Ohmybrand",
+      "caseTitle": "Сто на сто",
+      "caseUrl": "https://ohmybrand.ru/beverages/",
+      "reason": "Портфолио агентства включает проекты напитков. Для найденного проекта «Сто на сто» не подтверждён сопоставимый публичный кейс упаковки ароматизированной газировки в пределах попыток.",
+      "sourceUrls": [
+        "https://ohmybrand.ru/beverages/"
+      ]
+    },
+    {
+      "entityId": "brandson",
+      "entityName": "Brandson",
+      "caseTitle": "Datacraft",
+      "caseUrl": "https://n.brandson-total.com/client/371",
+      "reason": "Официальный кейс описывает архитектуру портфеля напитков и платформу Datacraft. Конкретный проект серийной потребительской упаковки подходящей лимонадной линейки не подтверждён.",
+      "sourceUrls": [
+        "https://brandson-total.com/portfolio",
+        "https://n.brandson-total.com/client/371"
+      ]
+    }
+  ]
+}
