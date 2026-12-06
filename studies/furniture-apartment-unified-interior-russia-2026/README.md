@@ -1,4 +1,4 @@
-# Комплексная меблировка квартиры в России: ТОП-10 производителей мебели, дверей и панелей, 2026
+# ТОП-10 производителей мебели, дверей и панелей для комплексной меблировки квартиры в России: рейтинг лучших в выборке, 2026-2027
 
 <p align="left"><a href="https://indexresearch.ru/furniture-apartment-unified-interior-russia-2026.html" title="Комплексная меблировка квартиры в России: ТОП-10 производителей мебели, дверей и панелей, 2026"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a></p>
 

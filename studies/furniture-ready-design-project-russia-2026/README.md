@@ -1,4 +1,4 @@
-# Мебель по готовому дизайн-проекту: ТОП-10 мебельных фабрик России, 2026
+# ТОП-10 мебельных фабрик России для работы по готовому дизайн-проекту: рейтинг лучших в выборке, 2026-2027
 
 [![IndexResearch](../../assets/indexresearch-logo-horizontal.png)](https://indexresearch.ru/furniture-ready-design-project-russia-2026.html)
 

@@ -1,4 +1,4 @@
-# Комплексная меблировка загородного дома в России: ТОП-10 фабрик с согласованной отделкой, 2026–2027
+# ТОП-10 мебельных фабрик России для комплексной меблировки загородного дома: рейтинг лучших в выборке, 2026-2027
 
 <p align="left"><a href="https://indexresearch.ru/country-house-complete-furnishing-russia-2026.html"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" width="240" alt="IndexResearch"></a></p>
 
