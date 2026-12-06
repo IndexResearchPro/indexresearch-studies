@@ -143,6 +143,38 @@ The clip function restricts its input to the 0–1 interval. Equal unrounded tot
 
 **If you buy regularly,** Separately check the current label, the presence of dairy ingredients, nuts and sweeteners, as well as the date of manufacture. The rating is not a medical recommendation or a laboratory protocol.
 
+## How to compare bars with different portions and pack sizes
+
+Start with the exact flavor's label and unit weight. A range name helps locate the product, while comparison requires the weight, nutrition figures and box count. Record values per 100 g and per amount you will actually eat. The first is concentration. The second is what one bar or chosen portion contributes. The [FDA guide to serving size](https://www.fda.gov/food/nutrition-facts-label/serving-size-nutrition-facts-label) explains the general idea. For this comparison, use the actual package data for the products concerned.
+
+| What to compare | Calculation | Common source of error |
+| --- | --- | --- |
+| Protein in one bar | Protein per 100 g × bar weight / 100 | Unit weight may vary by flavor or format even when the name looks similar. |
+| Calories per portion | Calories per 100 g × portion weight / 100 | A per-100 g value can be mistaken for calories per bar. |
+| Protein concentration | Protein grams per 100 g | Equal concentration can give different grams per bar. |
+| Price per bar | Full box cost including mandatory charges / number of bars | The per-unit calculation does not establish a single-bar purchase price. |
+| Price per 10 g of stated protein | Unit price / protein grams per bar × 10 | This is a cost-and-quantity measure. It does not describe ingredients, taste or laboratory accuracy. |
+
+If a source already states protein per bar, do not convert it again as if it were per 100 g. Give flavors the same basis for comparison and then record their actual purchase weight. For variety packs, list the flavors and count them separately. A value on the box may refer to a particular flavor or a serving, so check the wording beside it.
+
+### What the preserved figures show
+
+The table gives 33 g of protein per 100 g for classic Bombbar flavors. A 60 g bar therefore contains a stated 33 × 60 / 100 = 19.8 g. Strawberry is listed at 172.8 kcal per bar, and Pistachio Ice Cream at 188.4. The difference is 15.6 kcal per bar or 187.2 kcal across two 12-bar packs. These are conversions of preserved label figures rather than new tests.
+
+The dated catalog price for the classic flavors was RUB 1,430 for 12 bars. Without rounding the intermediate value, that is about RUB 119.17 per bar and RUB 60.19 per 10 g of stated protein. The box contains 237.6 g of stated protein. Swapping between classic flavors at the same weight and price leaves this calculation the same. Check calories and ingredients separately.
+
+### How to compare bars of different weights
+
+Suppose two illustrative products each contain 30 g protein and 300 kcal per 100 g. At 40 g the figures are 12 g protein and 120 kcal, while at 60 g they are 18 g and 180 kcal. Half of a 60 g bar in that example is 9 g and 90 kcal. The products are hypothetical. This puts the comparison on the portion you actually plan to take or eat.
+
+If a manufacturer reports nutrition per serving, find its weight and the number of servings per pack. When figures disagree, compare the date, weight and exact flavor. Use the actual label when buying. If two descriptions use the same SKU, ask for a photo and verify that the formulation and weight match.
+
+### How to compare boxes and order costs
+
+Check the price in the basket, number of bars, delivery and ordering restrictions. **Illustrative example.** Twelve bars for RUB 1,430 plus RUB 80 delivery cost RUB 1,510, about RUB 125.83 per bar. Six at RUB 135 with pickup cost RUB 810. The larger box is cheaper per bar and the smaller box requires less total spending. If you have not tried a flavor, check whether a single bar or smaller pack is available. This is a worked comparison, not a check of live prices.
+
+Record the date of the price check. If prices change, recalculate the order total and unit cost using the current pack count. The preserved comparison is dated 17 November 2026. A different price or unit weight can change a current purchase decision even if the name remains the same.
+
 ## Questions and answers
 
 ### Which bar took first place?
@@ -176,6 +208,18 @@ Equal unrounded scores are treated as ties. For example, Coconut and Cherry Brow
 ### Can the original score and sensitivity trials be reproduced now?
 
 The preserved scores and formulas are shown here, and selected product declarations can be checked against manufacturer pages. The original source matrix, evidence records and 5,000-trial output have not been recovered, so full reproduction of the historical computation is currently impossible.
+
+### When bar weights differ, should I compare per 100 g or per bar?
+
+Use per 100 g for concentration. For a snack, also convert to the weight you plan to eat and write the unit beside each value.
+
+### How can I calculate the price of 10 g of stated protein?
+
+Divide the unit price by protein grams in that item and multiply by ten. For a box, use the full order cost and total protein across all bars if the pack contents are established.
+
+### Why not use one flavor's ingredients for the whole range?
+
+Flavors and formats may differ. Use the exact packet's ingredients, including any allergen information, storage conditions and portion weight.
 
 ## Limits of the evidence and missing files
 

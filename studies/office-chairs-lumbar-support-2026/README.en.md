@@ -147,6 +147,39 @@ Set the height so your feet have stable support. Check the clearance between the
 
 Change posture and take breaks: no chair is intended for uninterrupted motionless sitting. If pain is severe, persistent or accompanied by other symptoms, choosing a chair is not a substitute for medical advice.
 
+## How to compare lumbar support at your own workstation
+
+List the positions you actually use. You might type with the backrest nearly upright and recline a little to read. For each, notice where your back meets the chair and whether contact changes when you recline. A store test is more informative if it matches your desk height and keyboard distance. Check the headrest, arms and any seat pad separately so you can identify what changed your position.
+
+The [OSHA workstation chair guide](https://www.osha.gov/etools/computer-workstations/components/chairs/) discusses backrest height, lower-back support and seat dimensions together. During a trial, check how those features work in combination for you. If the entire backrest moves, note how adjusting it also moves its upper edge and the lumbar pad. If the lumbar element adjusts independently, hold the other settings constant and test its actual travel.
+
+| What to check | How to test it | What to record |
+| --- | --- | --- |
+| Where the backrest makes contact | Sit in your working position and change lumbar height if it is adjustable | Where contact starts and whether you can return to the useful position. |
+| How pronounced the support is | Try neighboring depth or pressure settings without changing height or recline | Which setting distributes contact and maintains support. |
+| The seat slider | Adjust seat depth and repeat the same check | Whether the lumbar setting still works or the backrest needs moving. |
+| Changes during recline | Type, recline to read and then return to the keyboard | The contact point in both positions and whether the first setting is easy to recover. |
+| Access to the controls | Change one setting while seated, then return to the chair and try again | Whether you can find the right control and reproduce the setting. |
+
+### A fitting sequence to use on both chairs
+
+1. **Start with seat height and depth.** Check stable footing and that you can work at the keyboard in your usual position. Check the front edge relative to your legs and whether the backrest is comfortably within reach. If you have to perch, recheck seat depth.
+2. **Keep the recline unchanged and try the lumbar support.** Test a few heights if possible. Once one works, test support depth or pressure separately if adjustable. Record the two settings independently.
+3. **Change the task.** Type a paragraph, use the mouse, then recline as you would for reading. At each change, note whether you have to sit down again or alter depth. Check contact in the recline you actually use.
+4. **Repeat on the next model.** Use the same keyboard layout and spend similar time on each task. If you tried one at a desk and another in the open, repeat in comparable setups.
+
+### Example notes for two different mechanisms
+
+Suppose one chair adjusts whole-backrest height and the other adjusts lumbar height separately. On the first, position three gives useful lumbar contact but puts the upper edge higher than desired. On the second, lumbar position two leaves the rest of the backrest at its original height and lets you keep the same arm position. Reclining changes contact on both, in different ways. These observations are more informative than the number of adjustments listed.
+
+Record which positions are repeatable. Steps may be marked, or a photo can capture a reference point. If two people share the chair, have them go through the sequence separately. That shows whether a user can restore their setup after someone else has used it.
+
+### What to confirm before ordering
+
+Ask to see the exact SKU. Confirm the position of the lumbar element, its adjustment directions and what moves together with the backrest. If you have to get up to adjust it, record that as a feature of everyday use. For a remote purchase, ask for a single video showing the model label, the mechanism and the position you want to test.
+
+Before paying, ask how an assembled chair is accepted or returned if it feels different at home. Keep the link, model and SKU. On arrival, check the configuration, then repeat the same short test. If the chair differs, your photo and notes help identify which adjustment you expected.
+
 ## Frequently asked questions
 
 ### Is independent lumbar depth adjustment essential?
@@ -180,6 +213,18 @@ Such a promise is unsupported. Chair selection and adjustment can help organize 
 ### Why is the first product not necessarily best for me?
 
 The order reflects commercial popularity within the selected assortment. Comfort, reliability and personal fit were not measured.
+
+### Why does lumbar contact change when I slide the seat?
+
+The slider changes where you sit relative to the backrest. Check depth again and note where the support makes contact. Keep separate notes for the two settings.
+
+### How do I test lumbar support while reclining slightly to read?
+
+Set your usual recline and then return to a typing position. Note contact in both and whether you have to readjust the lumbar height.
+
+### What should a seller show in a video before I order remotely?
+
+Ask for the exact model label, the backrest position and the lumbar element in motion. Ask them to show whether the support can move while the rest of the backrest stays at the same height.
 
 ## Conclusion
 

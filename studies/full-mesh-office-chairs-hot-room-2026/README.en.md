@@ -133,6 +133,41 @@ Compare it with Ultra ST Flex for mesh resilience, lumbar behaviour and armrest 
 
 Measure your desk height and adjust seat height so feet are supported, shoulders relaxed and a small gap remains behind the knees. Try the chairs in normal work clothing; sit upright, recline slightly and check for pressure on legs, lower back or shoulders. Set lumbar support after seat height and depth. For remote purchases verify dimensions, exact SKU, materials, trial and return conditions. Mesh does not prevent overheating in a stuffy room: ventilate, avoid direct sunlight and take regular movement breaks. Adjustable supports do not make a chair a medical device.
 
+## How to inspect a full-mesh chair before buying
+
+Inspect the seat and back separately. Ask for side and underside views. Open mesh is tensioned over a frame. In some variants, a similar-looking surface can cover padding. A product family description or backrest photo does not establish how the exact seat is made. If the seller shows another color or configuration, check whether it has the same material and adjustments.
+
+The [OSHA workstation purchasing guide](https://www.osha.gov/etools/computer-workstations/checklists/purchasing-guide) considers breathability alongside resilience and fit. Test these separately. Open construction can let more air through, while a trial in a cool room mainly tells you about mechanical comfort rather than how it will feel in your office in summer.
+
+| Situation | What to inspect | How to compare chairs |
+| --- | --- | --- |
+| The office warms over the day | Is the seat and back open on the frame side? | Inspect both surfaces and note where another panel or support blocks the opening. |
+| You shift positions often | How the mesh and front edge behave as you move | Sit upright, recline, then move toward the desk. |
+| A long day at the keyboard | The position of the front rim under load | Notice whether the rim presses under the thighs or at the sides, and what changing depth does. |
+| Two people share the chair | Whether tension adjusts and what seat range is available | Let each person adjust it separately and recreate their own position. |
+| Pets use the room | Care instructions and whether a mesh component can be replaced | Ask for the guide and the process for replacing a seat or back. |
+
+### Compare the mesh and frame with your weight on them
+
+Sit in the middle and locate the edges. Return to your usual position and see whether the rim feels different. If there is a seat slider, try two adjacent settings and note where the thigh contact is more even. Fit can change with seat depth, height and foot position on the same chair. An adjustable tension feature matters when the seller can demonstrate it on the chosen variant and you notice a useful difference for your task.
+
+**Example notes on two chairs.** The first has a softer center but a more noticeable rim when you move toward the desk. The second feels firmer in the middle and its rim is less noticeable in that position. Record the settings that produced each result. Also compare returning to normal posture. If you frequently move up to your desk, this matters more than the first static impression. These are sample notes, not measured results for ranked chairs.
+
+### Check the fit during regular tasks
+
+1. **Working at the desk.** Put your hands on the keyboard, then use the mouse. Check thigh support and whether the arms interfere with moving close to the desk.
+2. **Slight recline.** Lean back as you would for reading or a video call. Note contact with the back and the seat rim and how much effort it takes to return.
+3. **Changing position.** Stand up and sit again. Check whether you can return to work without finding settings again. Record any need to adjust depth or move a sliding support.
+4. **A short repeat.** Spend similar time in both chairs in comparable clothing. If one stood by a fan, try both under the same conditions where possible. That helps distinguish the seat construction from airflow around it.
+
+### How to check the exact configuration when ordering remotely
+
+Ask the seller to provide an underside photo and SKU label together. Confirm where seat and back materials, the model's load rating and mesh replacement terms are stated. If adjustable seat tension is advertised, ask for a demonstration of the movement and control. If photos do not show the construction, ask for the description in the SKU's documentation.
+
+Record return and inspection terms. One family can include several pad, headrest and upholstery variants. At home, check the SKU and construction first, then run a short work trial. Try it in your typical room and when it warms up. If moving the desk or changing airflow affects comfort, record that separately from seating fit.
+
+Also check that care instructions are available for the material. Find out if the mesh can be removed or replaced, what cleaning methods are allowed and who handles damage claims for the exact SKU and country of purchase.
+
 ## Frequently asked questions
 
 ### What makes a chair fully mesh?
@@ -166,6 +201,18 @@ Follow the manufacturer's instructions. Remove dust with a soft brush or suitabl
 ### Why check the SKU?
 
 Chairs sharing a model name may differ in colour, headrest, armrests, configuration and load limit. Links refer to exact variants.
+
+### What can I learn from a mesh-chair trial in a cool showroom?
+
+You can compare fit, tension, controls and rim contact. For warm-room comfort, a home trial under normal conditions or clear return terms is more informative.
+
+### What if the seller only sends a photo of the backrest?
+
+Request side and underside views of the seat and the exact SKU. Ask whether the mesh is tensioned over a frame and whether there is padding underneath.
+
+### Does clothing matter when comparing two chairs?
+
+Wear the same clothing and repeat similar tasks. This makes differences in mesh or rim contact easier to attribute to the chair and its settings.
 
 ## Conclusion
 
