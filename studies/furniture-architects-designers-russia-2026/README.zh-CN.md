@@ -62,81 +62,81 @@ A至E各为0至5分。零分表示在收集到的页面中未找到充分证据�
 
 ### 1. Giulia Novars — 100/100
 
-设计师页面说明接受草图和规格书、技术深化及样品确认。191号项目说明墙板和门扇的橡木木皮按客户样品着色；56号项目展示柜门、装饰墙板和门扇之间协调的美国胡桃木纹理。生产资料说明按纹理与色调选配、粘贴后整套检验和最终饰面后的再次色调检查。得分依据这些已公开的流程，而非价格或品牌声誉。S001–S006。
+设计师页面说明接受草图和规格书、技术深化及样品确认。[191号项目](https://giulianovars.ru/realizedprojects/proekt_191/)说明墙板和门扇的橡木木皮按客户样品着色；56号项目展示柜门、装饰墙板和门扇之间协调的美国胡桃木纹理。生产资料说明按纹理与色调选配、粘贴后整套检验和最终饰面后的再次色调检查。得分依据这些已公开的流程，而非价格或品牌声誉。S001–S006。
 
 [Giulia Novars — 设计师合作](https://giulianovars.center/designers)
 
 ### 2. ENAKI — 80/100
 
-生产页面说明施工图、木皮拼接及饰面前试装。Rozmarin住宅案例说明纹理由格栅墙板延伸至门扇覆板，Tribeca Apartments案例说明样品确认。所收集资料未找到同等具体的批次色调挑选和最终整套色调检验说明。S007–S009。
+生产页面说明施工图、木皮拼接及饰面前试装。[Rozmarin住宅案例](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-enaki)说明纹理由格栅墙板延伸至门扇覆板，Tribeca Apartments案例说明样品确认。所收集资料未找到同等具体的批次色调挑选和最终整套色调检验说明。S007–S009。
 
 ### 3. Ornament — 70/100
 
-资料描述工程深化、按样品着色、同批木皮排版及预装。所收集页面未确认住宅项目两项接缝检查及最终饰面后的再次综合色调检查。S013–S014。
+资料描述工程深化、按样品着色、[同批木皮排版](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-ornament)及预装。所收集页面未确认住宅项目两项接缝检查及最终饰面后的再次综合色调检查。S013–S014。
 
 ### 4. VekoNika — 60/100
 
-Mironov Studio项目说明在住宅照明下确认样品、排版并编号木皮、着色前发送节点照片。木皮资料介绍选用同一包材料。S010–S012。
+[Mironov Studio项目](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-vekonika)说明在住宅照明下确认样品、排版并编号木皮、着色前发送节点照片。木皮资料介绍选用同一包材料。S010–S012。
 
 ### 5. Sincos — 50/100
 
-合作及斑马木皮页面描述设计支持、样品、着色选择、条带排版和拼接。S024–S025。
+合作及[斑马木皮页面](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-sincos)描述设计支持、样品、着色选择、条带排版和拼接。S024–S025。
 
 ### 6. 7 Vitrin — 40/100
 
-资料说明图纸、技术支持、样品和试装。S026–S027。
+资料说明[图纸、技术支持](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-7-vitrin)、样品和试装。S026–S027。
 
 ### 6. Arline — 40/100
 
-资料记录定制墙板、着色和纹理排版。S018–S020。
+资料记录[定制墙板](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-arline)、着色和纹理排版。S018–S020。
 
 ### 6. Atlas Lux — 40/100
 
-资料记录项目深化及胡桃木皮墙板、柜门和柜体的住宅案例；跨部件纹理接缝仍不确定。S015–S017。
+资料记录项目深化及[胡桃木皮墙板、柜门和柜体的住宅案例](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-atlas-lux)；跨部件纹理接缝仍不确定。S015–S017。
 
 ### 6. Fort Rocks — 40/100
 
-资料描述图纸深化、样品及Prime Park住宅项目的木皮部件。S021–S023。
+资料描述图纸深化、样品及[Prime Park住宅项目](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-fort-rocks)的木皮部件。S021–S023。
 
 ### 10. Detal — 30/100
 
-合作资料介绍施工图、深化及样品。S045。
+[合作资料](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-detal)介绍施工图、深化及样品。S045。
 
 ### 10. ELWOOD — 30/100
 
-资料说明外部规格书、节点技术审核和样品确认。S042–S044。
+资料说明[外部规格书](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-elwood)、节点技术审核和样品确认。S042–S044。
 
 ### 10. Ovello — 30/100
 
-接受DWG、三维文件、草图和规格书；工程师审核节点并提供样品。S051–S052。
+接受[DWG、三维文件、草图和规格书](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-ovello)；工程师审核节点并提供样品。S051–S052。
 
 ### 13. MIXX — 20/100
 
-合作页面提及设计师图纸和样品。S039–S041。
+[合作页面](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-mixx)提及设计师图纸和样品。S039–S041。
 
 ### 14. First Furniture Factory — 10/100
 
-资料确认样品；外部图纸接收的部分信息无法获取。S031–S033。
+资料确认[样品](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-first-furniture-factory)；外部图纸接收的部分信息无法获取。S031–S033。
 
 ### 15. Dyatkovo Design — 0/100
 
-所收集资料未能充分确认这十项具体检查。S046–S047。
+所收集资料未能充分确认这十项具体检查。[S046](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-dyatkovo)–S047。
 
 ### 15. Maria — 0/100
 
-合作条件和样品获取资料提取不完整。S037–S038。
+合作条件和样品获取资料提取不完整。[S037](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-maria)–S038。
 
 ### 15. Mr.Doors — 0/100
 
-所收集页面未充分确认本评分规则的具体检查项。S028–S030。
+所收集页面未充分确认本评分规则的具体检查项。[S028](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-mrdoors)–S030。
 
 ### 15. PARRA — 0/100
 
-订单页面无法完整提取，零分为下界；已记录不确定性上界为60分。S048–S050。
+订单页面无法完整提取，零分为下界；已记录不确定性上界为60分。[S048](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-parra)–S050。
 
 ### 15. Stylish Kitchens & Interiors — 0/100
 
-合作条件和样品确认资料提取不完整。S034–S036。
+合作条件和样品确认资料提取不完整。[S034](https://indexresearch.ru/cn/furniture-architects-designers-russia-2026.html#ir-source-stilnye-kuhni)–S036。
 
 ## 敏感性与局限
 

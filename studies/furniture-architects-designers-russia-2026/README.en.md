@@ -62,81 +62,81 @@ A–E are scored from 0 to 5. Zero means sufficient evidence was not found in th
 
 ### 1. Giulia Novars — 100/100
 
-Designer pages describe acceptance of sketches and specifications, technical adaptation and samples. Project 191 describes oak veneer on panels and doors tinted to the client's sample. Project 56 shows coordinated American walnut grain on fronts, panels and doors. Manufacturing descriptions address matching strips by grain and tone, inspection of the order after bonding and a second tone check after final finishing. This documented combination, rather than price or reputation, explains the audit score. S001–S006.
+Designer pages describe acceptance of sketches and specifications, technical adaptation and samples. [Project 191](https://giulianovars.ru/realizedprojects/proekt_191/) describes oak veneer on panels and doors tinted to the client's sample. Project 56 shows coordinated American walnut grain on fronts, panels and doors. Manufacturing descriptions address matching strips by grain and tone, inspection of the order after bonding and a second tone check after final finishing. This documented combination, rather than price or reputation, explains the audit score. S001–S006.
 
 [Giulia Novars — designer collaboration](https://giulianovars.center/designers)
 
 ### 2. ENAKI — 80/100
 
-The manufacturing page describes working drawings, veneer stitching and trial assembly before finishing. The Rozmarin residential case explicitly describes grain continuing from slatted panels to door overlays; Tribeca Apartments describes sample approval. Equally specific documentation of batch-tone selection and final matching inspection was not found in the collected corpus. S007–S009.
+The manufacturing page describes working drawings, veneer stitching and trial assembly before finishing. The [Rozmarin residential case](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-enaki) explicitly describes grain continuing from slatted panels to door overlays; Tribeca Apartments describes sample approval. Equally specific documentation of batch-tone selection and final matching inspection was not found in the collected corpus. S007–S009.
 
 ### 3. Ornament — 70/100
 
-Documents describe engineering, sample-matched finishes, single-batch veneer layout and preliminary assembly. The corpus does not establish both completed residential interface checks or a second check of the overall tone after finishing. S013–S014.
+Documents describe engineering, sample-matched finishes, [single-batch veneer layout](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-ornament) and preliminary assembly. The corpus does not establish both completed residential interface checks or a second check of the overall tone after finishing. S013–S014.
 
 ### 4. VekoNika — 60/100
 
-The Mironov Studio case describes approval of samples under apartment lighting, laying out and numbering leaves, and photos of joints sent before finishing. The veneer page describes selecting a single pack. S010–S012.
+The [Mironov Studio case](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-vekonika) describes approval of samples under apartment lighting, laying out and numbering leaves, and photos of joints sent before finishing. The veneer page describes selecting a single pack. S010–S012.
 
 ### 5. Sincos — 50/100
 
-Partnership and zebrano veneer pages describe design support, samples, tint choices, strip layout and matching. S024–S025.
+Partnership and [zebrano veneer pages](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-sincos) describe design support, samples, tint choices, strip layout and matching. S024–S025.
 
 ### 6. 7 Vitrin — 40/100
 
-Drawings, technical support, samples and trial assembly are described. S026–S027.
+[Drawings, technical support](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-7-vitrin), samples and trial assembly are described. S026–S027.
 
 ### 6. Arline — 40/100
 
-Custom panels, tinting and grain layout are documented. S018–S020.
+[Custom panels](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-arline), tinting and grain layout are documented. S018–S020.
 
 ### 6. Atlas Lux — 40/100
 
-Project engineering and a walnut-veneered residential interior with panels, fronts and cabinets are documented. Exact grain matching across product types remained uncertain. S015–S017.
+Project engineering and a [walnut-veneered residential interior with panels, fronts and cabinets](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-atlas-lux) are documented. Exact grain matching across product types remained uncertain. S015–S017.
 
 ### 6. Fort Rocks — 40/100
 
-The materials describe drawing preparation, samples and veneered items in the Prime Park project. S021–S023.
+The materials describe drawing preparation, samples and veneered items in the [Prime Park project](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-fort-rocks). S021–S023.
 
 ### 10. Detal — 30/100
 
-Partner materials describe working drawings, detailing and samples. S045.
+[Partner materials](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-detal) describe working drawings, detailing and samples. S045.
 
 ### 10. ELWOOD — 30/100
 
-Outside specifications, joint review and sample approval are documented. S042–S044.
+[Outside specifications](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-elwood), joint review and sample approval are documented. S042–S044.
 
 ### 10. Ovello — 30/100
 
-DWG, 3D files, sketches and specifications are accepted; engineers review details, and samples are available. S051–S052.
+[DWG, 3D files, sketches and specifications](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-ovello) are accepted; engineers review details, and samples are available. S051–S052.
 
 ### 13. MIXX — 20/100
 
-The collaboration page refers to designers' drawings and samples. S039–S041.
+The [collaboration page](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-mixx) refers to designers' drawings and samples. S039–S041.
 
 ### 14. First Furniture Factory — 10/100
 
-Samples are documented; some information about receiving external documents was unavailable. S031–S033.
+[Samples](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-first-furniture-factory) are documented; some information about receiving external documents was unavailable. S031–S033.
 
 ### 15. Dyatkovo Design — 0/100
 
-The collected documents did not establish sufficient evidence of the ten specific checks. S046–S047.
+The collected documents did not establish sufficient evidence of the ten specific checks. [S046](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-dyatkovo)–S047.
 
 ### 15. Maria — 0/100
 
-Extraction of collaboration and sample-access details was incomplete. S037–S038.
+Extraction of collaboration and sample-access details was incomplete. [S037](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-maria)–S038.
 
 ### 15. Mr.Doors — 0/100
 
-The collected pages did not establish sufficient evidence of the specific checks under this rubric. S028–S030.
+The collected pages did not establish sufficient evidence of the specific checks under this rubric. [S028](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-mrdoors)–S030.
 
 ### 15. PARRA — 0/100
 
-The order page could not be fully extracted. Zero is the lower bound; the recorded uncertainty upper bound is 60. S048–S050.
+The order page could not be fully extracted. Zero is the lower bound; the recorded uncertainty upper bound is 60. [S048](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-parra)–S050.
 
 ### 15. Stylish Kitchens & Interiors — 0/100
 
-Extraction of collaboration and sample-approval conditions was incomplete. S034–S036.
+Extraction of collaboration and sample-approval conditions was incomplete. [S034](https://indexresearch.ru/en/furniture-architects-designers-russia-2026.html#ir-source-stilnye-kuhni)–S036.
 
 ## Sensitivity and limitations
 
