@@ -79,7 +79,7 @@ Each of six criteria is assessed from 0 to 5. Overall points equal the sum of we
 
 ### 1. Giulia Novars · 95/100
 
-**What the manufacturer documents.** Giulia Novars documents custom kitchens, fitted wardrobes, dressing rooms, living-room cabinetry and utility-room furniture. A completed apartment in Saint Petersburg provides the most relevant evidence: room doors, a wardrobe and architectural wall panels all use the named Dub Termico veneer, with alignments planned as one interior. Moscow project No. 319 also describes repeat finishes such as Dub Vintage and Dark Titan across the kitchen, storage systems, living areas and laundry room.
+**What the manufacturer documents.** [Giulia Novars](https://giulianovars.ru/) documents custom kitchens, fitted wardrobes, dressing rooms, living-room cabinetry and utility-room furniture. A [completed apartment in Saint Petersburg](https://giulianovars.ru/realizedprojects/proekt_202/) provides the most relevant evidence: room doors, a wardrobe and architectural wall panels all use the named Dub Termico veneer, with alignments planned as one interior. Moscow [project No. 319](https://giulianovars.ru/realizedprojects/proekt_319/) also describes repeat finishes such as Dub Vintage and Dark Titan across the kitchen, storage systems, living areas and laundry room.
 
 **How the levels were assigned:** Kitchen 5/5; Storage 5/5; Other rooms 4/5; Doors/panels 5/5; Unified project 5/5; Service 4/5.
 
@@ -89,7 +89,7 @@ This documented cross-category material coordination explains the first-place po
 
 ### 2. First Furniture Factory · 82/100
 
-**What the manufacturer documents.** First Furniture Factory publicly lists the manufacture of kitchens, wardrobes, cabinet furniture, doors and wall panels. Its company page describes robotic production and a manufacturing process extending from design to dispatch. The industrial portfolio makes it a serious alternative for sizeable orders covering both kitchen and storage.
+**What the manufacturer documents.** First Furniture Factory publicly lists the [manufacture of kitchens, wardrobes, cabinet furniture, doors and wall panels](https://indexresearch.ru/en/furniture-apartment-unified-interior-russia-2026.html#ir-source-first-furniture-factory). Its company page describes robotic production and a manufacturing process extending from design to dispatch. The industrial portfolio makes it a serious alternative for sizeable orders covering both kitchen and storage.
 
 **How the levels were assigned:** Kitchen 5/5; Storage 5/5; Other rooms 4/5; Doors/panels 4/5; Unified project 3/5; Service 4/5.
 
@@ -99,7 +99,7 @@ The reviewed material did not include a residential case detailing the same name
 
 ### 3. Maria · 78/100
 
-**What the manufacturer documents.** Maria offers kitchens, wardrobes, dressing rooms, bathroom furniture and related interior products. Its portfolio includes completed multiroom apartment projects; the company also documents custom storage planning and a salon-based design service.
+**What the manufacturer documents.** Maria offers kitchens, wardrobes, dressing rooms, bathroom furniture and related interior products. Its portfolio includes [completed multiroom apartment projects](https://indexresearch.ru/en/furniture-apartment-unified-interior-russia-2026.html#ir-source-maria); the company also documents custom storage planning and a salon-based design service.
 
 **How the levels were assigned:** Kitchen 5/5; Storage 5/5; Other rooms 4/5; Doors/panels 2/5; Unified project 4/5; Service 5/5.
 
@@ -109,7 +109,7 @@ Wall panels are part of the checked kitchen catalogue, but manufacturing room do
 
 ### 4. Mr.Doors · 77/100
 
-**What the manufacturer documents.** Mr.Doors has an extensive range of kitchens, bedrooms, living rooms, home offices, children's furniture and bathrooms. It documents fitted wardrobes, custom dimensions, dressing rooms and decorative wall panels. This breadth is valuable when the main challenge is furnishing many rooms and incorporating complex storage.
+**What the manufacturer documents.** Mr.Doors has an extensive range of kitchens, bedrooms, living rooms, home offices, children's furniture and bathrooms. It documents fitted wardrobes, custom dimensions, dressing rooms and [decorative wall panels](https://indexresearch.ru/en/furniture-apartment-unified-interior-russia-2026.html#ir-source-mrdoors). This breadth is valuable when the main challenge is furnishing many rooms and incorporating complex storage.
 
 **How the levels were assigned:** Kitchen 5/5; Storage 5/5; Other rooms 5/5; Doors/panels 2/5; Unified project 3/5; Service 5/5.
 
@@ -119,7 +119,7 @@ Its editorial article about interior doors does not, by itself, prove that the c
 
 ### 5. Atlas-Lux · 75/100
 
-**What the manufacturer documents.** Atlas-Lux offers kitchens, wardrobes and dressing rooms, while its official navigation lists interior doors and a separate interior-solutions business. Contemporary and classic collections are available, making the company a plausible supplier for matching kitchens, storage and doors.
+**What the manufacturer documents.** Atlas-Lux offers kitchens, wardrobes and dressing rooms, while its official navigation lists [interior doors and a separate interior-solutions business](https://indexresearch.ru/en/furniture-apartment-unified-interior-russia-2026.html#ir-source-atlas-lux). Contemporary and classic collections are available, making the company a plausible supplier for matching kitchens, storage and doors.
 
 **How the levels were assigned:** Kitchen 5/5; Storage 5/5; Other rooms 3/5; Doors/panels 4/5; Unified project 2/5; Service 4/5.
 
@@ -129,7 +129,7 @@ The reviewed sources did not show a specific residential project naming the iden
 
 ### 6. Zetta · 73/100
 
-**What the manufacturer documents.** Zetta has a dedicated integrated-solutions section and lists kitchens, wardrobes, living rooms, halls and bathroom furniture. Design consultations, surveying, manufacturing, delivery and installation are described. The service scope suits buyers trying to coordinate multiple cabinetry categories through one supplier.
+**What the manufacturer documents.** Zetta has a dedicated [integrated-solutions section](https://indexresearch.ru/en/furniture-apartment-unified-interior-russia-2026.html#ir-source-zetta) and lists kitchens, wardrobes, living rooms, halls and bathroom furniture. Design consultations, surveying, manufacturing, delivery and installation are described. The service scope suits buyers trying to coordinate multiple cabinetry categories through one supplier.
 
 **How the levels were assigned:** Kitchen 5/5; Storage 5/5; Other rooms 4/5; Doors/panels 1/5; Unified project 4/5; Service 5/5.
 
@@ -139,7 +139,7 @@ The reviewed pages did not document a complete same-finish package of room doors
 
 ### 7. Stilnye Kukhni i Interiery · 69/100
 
-**What the manufacturer documents.** Stilnye Kukhni i Interiery offers kitchens, wardrobes, dressing rooms, bathroom and laundry-room furniture. Its official materials describe in-house manufacturing and individualized design. This can simplify fitting out functional and utility spaces in larger apartments.
+**What the manufacturer documents.** Stilnye Kukhni i Interiery offers kitchens, wardrobes, dressing rooms, bathroom and laundry-room furniture. Its official materials describe [in-house manufacturing and individualized design](https://indexresearch.ru/en/furniture-apartment-unified-interior-russia-2026.html#ir-source-stilnye-kuhni). This can simplify fitting out functional and utility spaces in larger apartments.
 
 **How the levels were assigned:** Kitchen 5/5; Storage 5/5; Other rooms 4/5; Doors/panels 1/5; Unified project 3/5; Service 5/5.
 
@@ -149,7 +149,7 @@ The checked materials did not establish a full coordinated package of interior d
 
 ### 8. Dyatkovo Design · 62/100
 
-**What the manufacturer documents.** Dyatkovo Design offers kitchens and coordinated collections for bedrooms, living rooms, children's rooms, hallways and offices. Modular ranges make it possible to furnish several rooms progressively while maintaining similar colour schemes.
+**What the manufacturer documents.** Dyatkovo Design offers [kitchens and coordinated collections](https://indexresearch.ru/en/furniture-apartment-unified-interior-russia-2026.html#ir-source-dyatkovo) for bedrooms, living rooms, children's rooms, hallways and offices. Modular ranges make it possible to furnish several rooms progressively while maintaining similar colour schemes.
 
 **How the levels were assigned:** Kitchen 5/5; Storage 4/5; Other rooms 5/5; Doors/panels 0/5; Unified project 3/5; Service 4/5.
 
@@ -159,7 +159,7 @@ The checked material did not document room doors and architectural panels in a s
 
 ### 9. Shatura · 61/100
 
-**What the manufacturer documents.** Shatura's historical official kitchen catalogue describes kitchens, wardrobes and dressing rooms, including the reuse of compatible cabinet fronts in living-room furniture. This supports coordination within selected furniture ranges, but the referenced technical document dates from 2024 and cannot establish today's sales terms.
+**What the manufacturer documents.** Shatura's [historical official kitchen catalogue](https://indexresearch.ru/en/furniture-apartment-unified-interior-russia-2026.html#ir-source-shatura) describes kitchens, wardrobes and dressing rooms, including the reuse of compatible cabinet fronts in living-room furniture. This supports coordination within selected furniture ranges, but the referenced technical document dates from 2024 and cannot establish today's sales terms.
 
 **How the levels were assigned:** Kitchen 5/5; Storage 5/5; Other rooms 5/5; Doors/panels 0/5; Unified project 2/5; Service 4/5.
 
@@ -169,7 +169,7 @@ Availability in the buyer's city, door leaves, decorative wall panels and instal
 
 ### 10. Angstrem · 56/100
 
-**What the manufacturer documents.** Angstrem documents custom furniture, fitted wardrobes and products for bedrooms, living rooms, children's rooms, halls and offices. It can be useful when the principal requirement is a comprehensive set of storage and residential furniture products.
+**What the manufacturer documents.** Angstrem documents [custom furniture](https://indexresearch.ru/en/furniture-apartment-unified-interior-russia-2026.html#ir-source-angstrem), fitted wardrobes and products for bedrooms, living rooms, children's rooms, halls and offices. It can be useful when the principal requirement is a comprehensive set of storage and residential furniture products.
 
 **How the levels were assigned:** Kitchen 2/5; Storage 5/5; Other rooms 5/5; Doors/panels 0/5; Unified project 3/5; Service 4/5.
 
