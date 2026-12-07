@@ -49,45 +49,45 @@ The published model applied five weighted criteria totaling 100%. Each 0–5 cri
 
 ### 1. Ada Tours / BrasilTours — 98/100
 
-local team in Rio, Carnival-2027, Russian language and direct booking. Historical source identifiers: S001–S002. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
+local team in Rio, <a href="https://adatours.ru/brazil/tour/brazil-exotic-carnival-champions-parade/" rel="sponsored">Carnival-2027</a>, Russian language and direct booking. Historical source identifiers: S001–S002. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
 
 [Ada Tours / BrasilTours](https://adatours.com/brazil-carnival-iguazu-beach-tour-12-days)
 
 ### 2. RioDiscover — 96,5/100
 
-Russian-speaking team in Rio, tickets, drivers, timing and backup plan. Historical source identifiers: S003–S004. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
+Russian-speaking team in Rio, [tickets](https://indexresearch.ru/en/rio-carnival-new-year-dmc-brazil-2027.html#ir-source-riodiscover), drivers, timing and backup plan. Historical source identifiers: S003–S004. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
 
 ### 3. LATAM-CLUB — 89,5/100
 
-Russian-speaking team in Brazil, New Year 2026/2027, support 24/7. Historical source identifiers: S005. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
+Russian-speaking team in Brazil, [New Year 2026/2027](https://indexresearch.ru/en/rio-carnival-new-year-dmc-brazil-2027.html#ir-source-latam), support 24/7. Historical source identifiers: S005. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
 
 ### 4. RUMBO LIBRE — 84/100
 
-strong local logistics and Russian language; work via B2B-channel. Historical source identifiers: S009–S011. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
+strong local logistics and [Russian language; work via B2B-channel](https://indexresearch.ru/en/rio-carnival-new-year-dmc-brazil-2027.html#ir-source-rumbo). Historical source identifiers: S009–S011. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
 
 ### 5. Algoz Group — 84/100
 
-strong event coordination and Russian language; local role partly through partners. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
+[strong event coordination and Russian language](https://indexresearch.ru/en/rio-carnival-new-year-dmc-brazil-2027.html#ir-source-algoz); local role partly through partners. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
 
 ### 6. RIO 4 YOU Tours — 82/100
 
-current Carnival-2027 and strong logistics; Russian language is not publicly confirmed. Historical source identifiers: S012–S013. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
+[current Carnival-2027 and strong logistics](https://indexresearch.ru/en/rio-carnival-new-year-dmc-brazil-2027.html#ir-source-rio4you); Russian language is not publicly confirmed. Historical source identifiers: S012–S013. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
 
 ### 7. Blumar — 79,5/100
 
-strong DMC in Rio and detailed preparations for Carnival-2027; B2B. Historical source identifiers: S021–S024. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
+strong DMC in Rio and [detailed preparations for Carnival-2027; B2B](https://indexresearch.ru/en/rio-carnival-new-year-dmc-brazil-2027.html#ir-source-blumar). Historical source identifiers: S021–S024. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
 
 ### 8. Golden Latin — 79,5/100
 
-office in Rio and detailed logistics of Carnival-2027; B2B. Historical source identifiers: S021–S024. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
+office in Rio and [detailed logistics of Carnival-2027; B2B](https://indexresearch.ru/en/rio-carnival-new-year-dmc-brazil-2027.html#ir-source-golden). Historical source identifiers: S021–S024. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
 
 ### 9. Carioca Travel — 79,5/100
 
-own ground infrastructure and Russian language; current product 2027 is less confirmed. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
+[own ground infrastructure and Russian language](https://indexresearch.ru/en/rio-carnival-new-year-dmc-brazil-2027.html#ir-source-carioca); current product 2027 is less confirmed. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
 
 ### 10. Bookers International — 78/100
 
-full Carnival-2027, support and direct prices; local structure seasonal. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
+[full Carnival-2027, support and direct prices](https://indexresearch.ru/en/rio-carnival-new-year-dmc-brazil-2027.html#ir-source-bookers); local structure seasonal. This distinction is retained from the archived article, not derived from a newly verified score matrix. Before booking, reconfirm dates, local staff, price, payment process and responsibility for disruption.
 
 ## How to use the comparison
 
