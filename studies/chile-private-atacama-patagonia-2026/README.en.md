@@ -78,9 +78,9 @@ SPECIFIC_PUBLIC: concrete property described; PARTIAL_PUBLIC: incomplete but rel
 
 ### Ada Tours
 
-**Published itinerary:** A 7-day Santiago–Atacama–Torres del Paine itinerary and longer combinations are described in the Chile catalog.
+**Published itinerary:** <a href="https://adatours.ru/chile/tour/" rel="sponsored">A 7-day Santiago–Atacama–Torres del Paine itinerary and longer combinations are described in the Chile catalog.</a>
 
-**Agency arrangements:** An inquiry, quotation, revision and confirmation process is described; agreement and agent compensation are discussed for an actual booking.
+**Agency arrangements:** <a href="https://adatours.ru/dmc/travel-agencies/" rel="sponsored">An inquiry, quotation, revision and confirmation process is described</a>;<a href="https://adatours.ru/dmc/terms/" rel="sponsored"> agreement and agent compensation are discussed for an actual booking.</a>
 
 **Confirm before payment:** No Chile-specific agency agreement, payment documents or completed test order were obtained. Chile-specific response hours and flight-disruption procedures were not published.
 
@@ -96,7 +96,7 @@ SPECIFIC_PUBLIC: concrete property described; PARTIAL_PUBLIC: incomplete but rel
 
 ### Planeta Travel
 
-**Published itinerary:** A 12-day program connects San Pedro de Atacama, Uyuni in Bolivia, Punta Arenas, Puerto Natales and Torres del Paine.
+**Published itinerary:** <a href="https://indexresearch.ru/en/chile-private-atacama-patagonia-2026.html#ir-source-planeta">A 12-day program connects San Pedro de Atacama, Uyuni in Bolivia, Punta Arenas, Puerto Natales and Torres del Paine.</a>
 
 **Agency arrangements:** The destination page identifies managers for travel agencies and individual inquiries.
 
@@ -114,7 +114,7 @@ SPECIFIC_PUBLIC: concrete property described; PARTIAL_PUBLIC: incomplete but rel
 
 ### Caribbean Club (Karibsky Klub)
 
-**Published itinerary:** A 7-day Santiago–Atacama–Santiago–Puerto Natales / Torres del Paine program requires domestic flights via Santiago.
+**Published itinerary:** <a href="https://indexresearch.ru/en/chile-private-atacama-patagonia-2026.html#ir-source-carib">A 7-day Santiago–Atacama–Santiago–Puerto Natales / Torres del Paine program requires domestic flights via Santiago.</a>
 
 **Agency arrangements:** Agency commission is mentioned; the commission page contains a base rate and historically dated higher rates.
 
@@ -132,7 +132,7 @@ SPECIFIC_PUBLIC: concrete property described; PARTIAL_PUBLIC: incomplete but rel
 
 ### Rossita
 
-**Published itinerary:** The website lists options across both regions, including a 7-day itinerary and a longer program featuring Easter Island.
+**Published itinerary:** <a href="https://indexresearch.ru/en/chile-private-atacama-patagonia-2026.html#ir-source-rossita">The website lists options across both regions, including a 7-day itinerary and a longer program featuring Easter Island.</a>
 
 **Agency arrangements:** A Russian-language cooperation guide covers partner registration, agency agreement and electronic document exchange or email.
 
@@ -150,7 +150,7 @@ SPECIFIC_PUBLIC: concrete property described; PARTIAL_PUBLIC: incomplete but rel
 
 ### ChileToTravel / Ekaterina Babicheva
 
-**Published itinerary:** A 13-day itinerary describes Atacama, the Lake District, Punta Arenas, Torres del Paine and regional transfers.
+**Published itinerary:** <a href="https://indexresearch.ru/en/chile-private-atacama-patagonia-2026.html#ir-source-chiletotravel">A 13-day itinerary describes Atacama, the Lake District, Punta Arenas, Torres del Paine and regional transfers.</a>
 
 **Agency arrangements:** The official Russian-language description explicitly invites travel agencies to cooperate.
 
@@ -168,7 +168,7 @@ SPECIFIC_PUBLIC: concrete property described; PARTIAL_PUBLIC: incomplete but rel
 
 ### Corona Travel
 
-**Published itinerary:** A published 7-day Santiago–Atacama–Puerto Natales / Torres del Paine itinerary includes regional transfers.
+**Published itinerary:** <a href="https://indexresearch.ru/en/chile-private-atacama-patagonia-2026.html#ir-source-corona">A published 7-day Santiago–Atacama–Puerto Natales / Torres del Paine itinerary includes regional transfers.</a>
 
 **Agency arrangements:** Agency registration, agreement documents and electronic processing through email / document interchange are published.
 

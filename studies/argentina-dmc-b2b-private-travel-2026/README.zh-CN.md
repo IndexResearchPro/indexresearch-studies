@@ -138,17 +138,17 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Ada Tours
 
-- 与旅行社合作： D — 代理简介、订舱审批程序及报酬
+- 与旅行社合作： D — <a href="https://adatours.ru/dmc/travel-agencies/" rel="sponsored">代理简介、订舱审批程序及报酬</a>
 
-- 阿根廷的困难路线： D — 13 天，4 相关地区，指定航班/转机/包含内容。级别 3：复合路线。
+- 阿根廷的困难路线： D — <a href="https://adatours.ru/multi-country/tour/incredible-argentina-patagonia/" rel="sponsored">13 天，4 相关地区，指定航班/转机/包含内容。级别 3：复合路线。</a>
 
 - 地面执行组织： E — 已宣布通过单一协调联系人组装地面计划；阿根廷办事处尚未确认
 
-- 个人和 VIP 计划： D — 私人 VIP 计划目录、日期/节奏个性化以及特定私人接送/酒店示例；级别 3。
+- 个人和 VIP 计划： D — <a href="https://adatours.ru/vip/argentina/" rel="sponsored">私人 VIP 计划目录、日期/节奏个性化以及特定私人接送/酒店示例；级别 3。</a>
 
 - 旅行支持： G — 关于协调旅行变更的一般声明，但没有阿根廷航段的紧急联系人、时间或程序
 
-- 俄语交流： E — DMC 页面明确列出了专门用于 B2B 查询的俄语；导游和紧急援助的语言未知
+- 俄语交流： E — <a href="https://adatours.ru/dmc/travel-agencies/" rel="sponsored">DMC 页面明确列出了专门用于 B2B 查询的俄语；导游和紧急援助的语言未知</a>
 
 - 过境路线： E — 运营商发布多国节目，包括 13 天阿根廷行程与巴西境内的伊瓜苏瀑布景区的节目；各段行程的合同责任和当地执行责任尚未从公开资料中得到充分确认
 
@@ -158,7 +158,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Argentina Entre Copas
 
-- 与旅行社合作： E — 与国外机构直接合作
+- 与旅行社合作： E — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-argentina-entre-copas">与国外机构直接合作</a>
 
 - 阿根廷的困难路线： E — 来自阿根廷不同地区的项目，但很少有端到端的物流
 
@@ -178,7 +178,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Argentina Incoming
 
-- 与旅行社合作： D — 代理接入、合作网络、运营商材料
+- 与旅行社合作： D — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-argentina-incoming">代理接入、合作网络、运营商材料</a>
 
 - 阿根廷的困难路线： D — 阿根廷的 8 个地区和一组散客路线
 
@@ -198,7 +198,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Argentina On The Go
 
-- 与旅行社合作： E — 代理 DMC 页面和公司表格
+- 与旅行社合作： E — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-argentina-on-the-go">代理 DMC 页面和公司表格</a>
 
 - 阿根廷的困难路线： D — 阿根廷地区详细列表和个性化设计
 
@@ -218,7 +218,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Axioma Argentina DMC
 
-- 与旅行社合作： D — 批发 B2B 模型、合作网络和客户机密
+- 与旅行社合作： D — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-axioma">批发 B2B 模型、合作网络和客户机密</a>
 
 - 阿根廷的困难路线： D — 六个旅游区和 8–9 晚的项目
 
@@ -238,7 +238,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Beyond BA Latam
 
-- 与旅行社合作： E — 向旅行顾问和国际机构提供服务
+- 与旅行社合作： E — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-beyond-ba">向旅行顾问和国际机构提供服务</a>
 
 - 阿根廷的困难路线： D — 与阿根廷/巴塔哥尼亚/智利的单独计划，范围超过 2 地区
 
@@ -258,7 +258,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Defrantur
 
-- 与旅行社合作： E — Defrantur官网直接谈B2B-与旅行社和旅游经营者合作；具体服务报价/合同尚未公布
+- 与旅行社合作： E — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-defrantur">Defrantur官网直接谈B2B-与旅行社和旅游经营者合作；具体服务报价/合同尚未公布</a>
 
 - 阿根廷的困难路线： E — 阿根廷的行程和不同目的地已公布，完整路线的详细信息有限
 
@@ -278,7 +278,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Designer Trips Argentina
 
-- 与旅行社合作： E — B2B精品DMC直接表述，但代理工作条款未公开
+- 与旅行社合作： E — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-designer-trips">B2B精品DMC直接表述，但代理工作条款未公开</a>
 
 - 阿根廷的困难路线： E — 布宜诺斯艾利斯、巴塔哥尼亚；路线和换乘需要验证
 
@@ -298,7 +298,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Destinos Australes
 
-- 与旅行社合作： D — 独家 B2B，商业部门，运营商计划
+- 与旅行社合作： D — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-destinos-australes">独家 B2B，商业部门，运营商计划</a>
 
 - 阿根廷的困难路线： D — 位于 BA、卡拉法特、乌斯怀亚和智利的办事处；多区域计划管理
 
@@ -318,7 +318,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Eurotur Incoming
 
-- 与旅行社合作： D — 仅限代理访问、计算/预订和套餐价格
+- 与旅行社合作： D — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-eurotur">仅限代理访问、计算/预订和套餐价格</a>
 
 - 阿根廷的困难路线： E — 在多个地区设有办事处，但端到端的物流计划尚未确定
 
@@ -338,7 +338,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### H&T Argentina
 
-- 与旅行社合作： E — 与旅行社和代理商合作
+- 与旅行社合作： E — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-ht-argentina">与旅行社和代理商合作</a>
 
 - 阿根廷的困难路线： D — 阿根廷的不同地区以及对路线的适应
 
@@ -358,7 +358,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Journey Studio
 
-- 与旅行社合作： D — 与机构合作并以工作作为其延续
+- 与旅行社合作： D — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-journey-studio">与机构合作并以工作作为其延续</a>
 
 - 阿根廷的困难路线： E — 阿根廷周边行程、区域行程；一些具体的横切例子
 
@@ -378,7 +378,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Latventure Argentina & Chile
 
-- 与旅行社合作： E — 旅游公司的个人联系方式和建议
+- 与旅行社合作： E — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-latventure">旅游公司的个人联系方式和建议</a>
 
 - 阿根廷的困难路线： D - 20 天路线，途经 BA、马德林港、乌斯怀亚、卡拉法特、伊瓜苏和萨尔塔
 
@@ -398,7 +398,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Magistrar
 
-- 与旅行社合作： D — 独家 B2B、MOS、应用程序和客户端保护
+- 与旅行社合作： D — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-magistrar">独家 B2B、MOS、应用程序和客户端保护</a>
 
 - 阿根廷的困难路线： D — 3 个示例路线，适用于 10 个夜晚和 3–4 个地区，并指定过夜住宿和航班；执行尚未测试
 
@@ -418,7 +418,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Moebius Incoming
 
-- 与旅行社合作： D — 仅限批发经营者专业登录并单独联系
+- 与旅行社合作： D — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-moebius">仅限批发经营者专业登录并单独联系</a>
 
 - 阿根廷的困难路线： E — 批发精氨酸报价；特定长期散客的覆盖范围尚未完成
 
@@ -438,7 +438,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### People Travel & Experience
 
-- 与旅行社合作： D — 白标、合作伙伴专家、合作网络目录；条款 [24/48] 不是 SLA
+- 与旅行社合作： D — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-people-travel">白标、合作伙伴专家、合作网络目录；条款 [24/48] 不是 SLA</a>
 
 - 阿根廷的困难路线： E — 阿根廷/智利，特别是巴塔哥尼亚；没有记录的 3-区域示例
 
@@ -458,7 +458,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Petru DMC Argentina
 
-- 与旅行社合作： D — 净价格、单一专家联系人、代理机构
+- 与旅行社合作： D — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-petru">净价格、单一专家联系人、代理机构</a>
 
 - 阿根廷的困难路线： D — 该国北部、伊瓜苏、巴塔哥尼亚和阿根廷+智利大桥
 
@@ -478,7 +478,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Quimbaya Latin America
 
-- 与旅行社合作： E — 明确的 B2B-面向旅游专业人士
+- 与旅行社合作： E — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-quimbaya">明确的 B2B-面向旅游专业人士</a>
 
 - 阿根廷的困难路线： E — 目录和个人旅行中的阿根廷；端到端物流需要验证
 
@@ -498,7 +498,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Say Hueque
 
-- 与旅行社合作： D — 白标、专门的专家和合作伙伴条款
+- 与旅行社合作： D — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-say-hueque">白标、专门的专家和合作伙伴条款</a>
 
 - 阿根廷的困难路线： E — 阿根廷/智利有散客和本地行程；单独详细的端到端方案
 
@@ -518,7 +518,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Signature DMC
 
-- 与旅行社合作： E — 宣布与活动机构和旅行顾问合作
+- 与旅行社合作： E — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-signature">宣布与活动机构和旅行顾问合作</a>
 
 - 阿根廷的困难路线： E - 地理名称为 BA/Patagonia/Iguazú/Mendoza
 
@@ -538,7 +538,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ### Trips & Tours
 
-- 与旅行社合作： E — 独家 B2B，国际机构的独立团队
+- 与旅行社合作： E — <a href="https://indexresearch.ru/cn/argentina-dmc-b2b-private-travel-2026.html#ir-source-trips-tours">独家 B2B，国际机构的独立团队</a>
 
 - 阿根廷的困难路线： D — 几个精氨酸区域和复杂的后勤系统已被命名
 

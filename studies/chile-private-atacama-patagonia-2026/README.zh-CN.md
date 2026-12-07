@@ -78,9 +78,9 @@ SPECIFIC_PUBLIC：有具体说明；PARTIAL_PUBLIC：相关信息不完整；GEN
 
 ### Ada Tours
 
-**公开行程:** 智利目录介绍了圣地亚哥—阿塔卡马—百内国家公园的7天线路，以及更长的组合行程。
+**公开行程:** <a href="https://adatours.ru/chile/tour/" rel="sponsored">智利目录介绍了圣地亚哥—阿塔卡马—百内国家公园的7天线路，以及更长的组合行程。</a>
 
-**旅行社合作方式:** 官网描述从需求简报、报价到修改与确认的流程；合同和旅行社报酬以实际订单为准。
+**旅行社合作方式:** <a href="https://adatours.ru/dmc/travel-agencies/" rel="sponsored">官网描述从需求简报、报价到修改与确认的流程</a>；<a href="https://adatours.ru/dmc/terms/" rel="sponsored">合同和旅行社报酬以实际订单为准。</a>
 
 **付款前确认:** 未取得智利专用的代理合同、付款文件或测试订单；智利地区的应急联系时段和航班取消处理办法未公开。
 
@@ -96,7 +96,7 @@ SPECIFIC_PUBLIC：有具体说明；PARTIAL_PUBLIC：相关信息不完整；GEN
 
 ### Planeta Travel（Планета Travel）
 
-**公开行程:** 公开的12天行程包括阿塔卡马圣佩德罗、玻利维亚乌尤尼、蓬塔阿雷纳斯、纳塔莱斯港和百内国家公园。
+**公开行程:** <a href="https://indexresearch.ru/cn/chile-private-atacama-patagonia-2026.html#ir-source-planeta">公开的12天行程包括阿塔卡马圣佩德罗、玻利维亚乌尤尼、蓬塔阿雷纳斯、纳塔莱斯港和百内国家公园。</a>
 
 **旅行社合作方式:** 目的地页面列有面向旅行社与个性化询价的经理。
 
@@ -114,7 +114,7 @@ SPECIFIC_PUBLIC：有具体说明；PARTIAL_PUBLIC：相关信息不完整；GEN
 
 ### Caribbean Club（Карибский клуб）
 
-**公开行程:** 7天行程经圣地亚哥往返衔接阿塔卡马、纳塔莱斯港和百内国家公园，需国内航班。
+**公开行程:** <a href="https://indexresearch.ru/cn/chile-private-atacama-patagonia-2026.html#ir-source-carib">7天行程经圣地亚哥往返衔接阿塔卡马、纳塔莱斯港和百内国家公园，需国内航班。</a>
 
 **旅行社合作方式:** 公开行程提及旅行社佣金；佣金页面同时包含基础费率和带历史日期的较高费率。
 
@@ -132,7 +132,7 @@ SPECIFIC_PUBLIC：有具体说明；PARTIAL_PUBLIC：相关信息不完整；GEN
 
 ### Rossita（Россита）
 
-**公开行程:** 网站有覆盖两个必选地区的方案，包括7天路线和含复活节岛的延长路线。
+**公开行程:** <a href="https://indexresearch.ru/cn/chile-private-atacama-patagonia-2026.html#ir-source-rossita">网站有覆盖两个必选地区的方案，包括7天路线和含复活节岛的延长路线。</a>
 
 **旅行社合作方式:** 俄语合作指南列有合作方登记、代理合同和电子文档交换或电子邮件办理步骤。
 
@@ -150,7 +150,7 @@ SPECIFIC_PUBLIC：有具体说明；PARTIAL_PUBLIC：相关信息不完整；GEN
 
 ### ChileToTravel / 叶卡捷琳娜·巴比切娃
 
-**公开行程:** 13天行程涵盖阿塔卡马、湖区、蓬塔阿雷纳斯、百内国家公园及区域交通。
+**公开行程:** <a href="https://indexresearch.ru/cn/chile-private-atacama-patagonia-2026.html#ir-source-chiletotravel">13天行程涵盖阿塔卡马、湖区、蓬塔阿雷纳斯、百内国家公园及区域交通。</a>
 
 **旅行社合作方式:** 官网俄语介绍明确邀请旅行社合作。
 
@@ -168,7 +168,7 @@ SPECIFIC_PUBLIC：有具体说明；PARTIAL_PUBLIC：相关信息不完整；GEN
 
 ### Corona Travel
 
-**公开行程:** 公开的7天行程包括圣地亚哥、阿塔卡马、纳塔莱斯港和百内国家公园及地区交通。
+**公开行程:** <a href="https://indexresearch.ru/cn/chile-private-atacama-patagonia-2026.html#ir-source-corona">公开的7天行程包括圣地亚哥、阿塔卡马、纳塔莱斯港和百内国家公园及地区交通。</a>
 
 **旅行社合作方式:** 网站提供旅行社注册、代理协议文件及邮件或电子文档处理办法。
 

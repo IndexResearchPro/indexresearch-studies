@@ -138,17 +138,17 @@ Scenario inclusion follows fixed logical filters: (1) an agency-facing Russian-l
 
 ### Ada Tours
 
-- Working with travel agencies: D — Agent brief, approval procedure and remuneration for booking
+- Working with travel agencies: D — <a href="https://adatours.ru/dmc/travel-agencies/" rel="sponsored">Agent brief, approval procedure and remuneration for booking</a>
 
-- Multi-region routes in Argentina: D — 13 days, 4 related regions, named flights/transfers/inclusions. Level 3: composite route.
+- Multi-region routes in Argentina: D — <a href="https://adatours.ru/multi-country/tour/incredible-argentina-patagonia/" rel="sponsored">13 days, 4 related regions, named flights/transfers/inclusions. Level 3: composite route.</a>
 
 - Organization of ground execution: E — Coordination of the ground program through a single coordination contact has been announced; office in Argentina not confirmed
 
-- Individual and VIP programs: D — Catalog of private VIP programs, personalization of dates/rhythm and specific private transfers/examples of hotels; level 3.
+- Individual and VIP programs: D — <a href="https://adatours.ru/vip/argentina/" rel="sponsored">Catalog of private VIP programs, personalization of dates/rhythm and specific private transfers/examples of hotels; level 3.</a>
 
 - Travel support: G — General statement about coordinating travel changes, but no emergency contact, hours or procedure for the Argentine leg
 
-- Russian-language communication: E — The DMC page explicitly lists the Russian language specifically for B2B queries; language of guides and emergency assistance is unknown
+- Russian-language communication: E — <a href="https://adatours.ru/dmc/travel-agencies/" rel="sponsored">The DMC page explicitly lists the Russian language specifically for B2B queries; language of guides and emergency assistance is unknown</a>
 
 - Routes across the border: E — The operator publishes multi-country programs, including 13-day Argentina with the Brazilian side Iguazu; contracting and local operating responsibilities for each itinerary leg were not established from the reviewed sources
 
@@ -158,7 +158,7 @@ Primary source IDs: `S001`, `S002`, `S003`, `S060`, `S004`, `S061`. [SOURCE_REGI
 
 ### Argentina Entre Copas
 
-- Working with travel agencies: E — Direct partnership with foreign agencies
+- Working with travel agencies: E — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-argentina-entre-copas">Direct partnership with foreign agencies</a>
 
 - Multi-region routes in Argentina: E — Programs from different regions of Argentina, but little end-to-end logistics
 
@@ -178,7 +178,7 @@ Primary source IDs: `S027`, `S047`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) �
 
 ### Argentina Incoming
 
-- Working with travel agencies: D — Agent access, net, operator materials
+- Working with travel agencies: D — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-argentina-incoming">Agent access, net, operator materials</a>
 
 - Multi-region routes in Argentina: D — 8 regions and a set of FIT routes in Argentina
 
@@ -198,7 +198,7 @@ Primary source IDs: `S019`, `S062`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) �
 
 ### Argentina On The Go
 
-- Working with travel agencies: E — Agent DMC page and company form
+- Working with travel agencies: E — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-argentina-on-the-go">Agent DMC page and company form</a>
 
 - Multi-region routes in Argentina: D — Detailed list of regions of Argentina and individual design
 
@@ -218,7 +218,7 @@ Primary source IDs: `S016`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) · [FACT_
 
 ### Axioma Argentina DMC
 
-- Working with travel agencies: D — Wholesale B2B-model, net and client confidentiality
+- Working with travel agencies: D — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-axioma">Wholesale B2B-model, net and client confidentiality</a>
 
 - Multi-region routes in Argentina: D — Six tourist regions and programs for 8–9 nights
 
@@ -238,7 +238,7 @@ Primary source IDs: `S048`, `S049`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) �
 
 ### Beyond BA Latam
 
-- Working with travel agencies: E — Offer to travel advisors and international agencies
+- Working with travel agencies: E — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-beyond-ba">Offer to travel advisors and international agencies</a>
 
 - Multi-region routes in Argentina: D — Individual programs with Argentina/Patagonia/Chile, wider than 2 regions
 
@@ -258,7 +258,7 @@ Primary source IDs: `S026`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) · [FACT_
 
 ### Defrantur
 
-- Working with travel agencies: E — The official website of Defrantur directly talks about B2B-work with travel agencies and tour operators; specific tariffs/contract have not been published
+- Working with travel agencies: E — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-defrantur">The official website of Defrantur directly talks about B2B-work with travel agencies and tour operators; specific tariffs/contract have not been published</a>
 
 - Multi-region routes in Argentina: E — Trips and different destinations in Argentina are announced, details of the full route are limited
 
@@ -278,7 +278,7 @@ Primary source IDs: `S024`, `S056`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) �
 
 ### Designer Trips Argentina
 
-- Working with travel agencies: E — B2B boutique DMC is directly stated, but the terms of the agency work are not disclosed
+- Working with travel agencies: E — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-designer-trips">B2B boutique DMC is directly stated, but the terms of the agency work are not disclosed</a>
 
 - Multi-region routes in Argentina: E — Buenos Aires, Patagonia; routes and transfers require verification
 
@@ -298,7 +298,7 @@ Primary source IDs: `S025`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) · [FACT_
 
 ### Destinos Australes
 
-- Working with travel agencies: D — Exclusively B2B, commercial department, operator program
+- Working with travel agencies: D — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-destinos-australes">Exclusively B2B, commercial department, operator program</a>
 
 - Multi-region routes in Argentina: D — Offices in BA, Calafate, Ushuaia and Chile; multi-regional program management
 
@@ -318,7 +318,7 @@ Primary source IDs: `S015`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) · [FACT_
 
 ### Eurotur Incoming
 
-- Working with travel agencies: D — Agent access, calculation/booking and package rates only
+- Working with travel agencies: D — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-eurotur">Agent access, calculation/booking and package rates only</a>
 
 - Multi-region routes in Argentina: E — Offices in several regions, but an end-to-end program with logistics has not been confirmed
 
@@ -338,7 +338,7 @@ Primary source IDs: `S009`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) · [FACT_
 
 ### H&T Argentina
 
-- Working with travel agencies: E — Work with tour operators and agent access
+- Working with travel agencies: E — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-ht-argentina">Work with tour operators and agent access</a>
 
 - Multi-region routes in Argentina: D — Different regions of Argentina and adaptation to the route
 
@@ -358,7 +358,7 @@ Primary source IDs: `S022`, `S046`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) �
 
 ### Journey Studio
 
-- Working with travel agencies: D — Partnership with agencies and work as their continuation
+- Working with travel agencies: D — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-journey-studio">Partnership with agencies and work as their continuation</a>
 
 - Multi-region routes in Argentina: E — Routes around Argentina, regional connections; few concrete cross-cutting examples
 
@@ -378,7 +378,7 @@ Primary source IDs: `S021`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) · [FACT_
 
 ### Latventure Argentina & Chile
 
-- Working with travel agencies: E — Personal contact and proposals for the travel company
+- Working with travel agencies: E — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-latventure">Personal contact and proposals for the travel company</a>
 
 - Multi-region routes in Argentina: D - 20-day route via BA, Puerto Madryn, Ushuaia, Calafate, Iguazú and Salta
 
@@ -398,7 +398,7 @@ Primary source IDs: `S017`, `S058`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) �
 
 ### Magistrar
 
-- Working with travel agencies: D — Exclusively B2B, MOS, application procedure and client protection
+- Working with travel agencies: D — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-magistrar">Exclusively B2B, MOS, application procedure and client protection</a>
 
 - Multi-region routes in Argentina: D — 3 sample route for 10 nights and 3–4 regions with named overnight stays and flights; execution has not been tested
 
@@ -418,7 +418,7 @@ Primary source IDs: `S008`, `S059`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) �
 
 ### Moebius Incoming
 
-- Working with travel agencies: D — Professional login only for wholesale operators and separate contact
+- Working with travel agencies: D — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-moebius">Professional login only for wholesale operators and separate contact</a>
 
 - Multi-region routes in Argentina: E — Wholesale Arg-offers; coverage of a specific long FIT is not yet complete
 
@@ -438,7 +438,7 @@ Primary source IDs: `S013`, `S053`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) �
 
 ### People Travel & Experience
 
-- Working with travel agencies: D — White-label, partner specialist, net catalogue; terms [24/48] are not SLA
+- Working with travel agencies: D — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-people-travel">White-label, partner specialist, net catalogue; terms [24/48] are not SLA</a>
 
 - Multi-region routes in Argentina: E — Argentina/Chile, especially Patagonia; no documented 3-regional example
 
@@ -458,7 +458,7 @@ Primary source IDs: `S014`, `S051`, `S063`. [SOURCE_REGISTER.csv](SOURCE_REGISTE
 
 ### Petru DMC Argentina
 
-- Working with travel agencies: D — Net prices, single expert contact, agencies
+- Working with travel agencies: D — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-petru">Net prices, single expert contact, agencies</a>
 
 - Multi-region routes in Argentina: D — North of the country, Iguazu, Patagonia and the Argentina+Chile bridge
 
@@ -478,7 +478,7 @@ Primary source IDs: `S023`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) · [FACT_
 
 ### Quimbaya Latin America
 
-- Working with travel agencies: E — Explicit B2B-orientation towards travel professionals
+- Working with travel agencies: E — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-quimbaya">Explicit B2B-orientation towards travel professionals</a>
 
 - Multi-region routes in Argentina: E — Argentina in the catalog and individual trips; end-to-end logistics requires verification
 
@@ -498,7 +498,7 @@ Primary source IDs: `S011`, `S057`, `S065`. [SOURCE_REGISTER.csv](SOURCE_REGISTE
 
 ### Say Hueque
 
-- Working with travel agencies: D — White-label, dedicated specialist and partnership terms
+- Working with travel agencies: D — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-say-hueque">White-label, dedicated specialist and partnership terms</a>
 
 - Multi-region routes in Argentina: E — Argentina/Chile with FIT and local routes; detailed end-to-end program separately
 
@@ -518,7 +518,7 @@ Primary source IDs: `S007`, `S064`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) �
 
 ### Signature DMC
 
-- Working with travel agencies: E — Announced work with event agencies and travel advisors
+- Working with travel agencies: E — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-signature">Announced work with event agencies and travel advisors</a>
 
 - Multi-region routes in Argentina: E - Named BA/Patagonia/Iguazú/Mendoza as geography
 
@@ -538,7 +538,7 @@ Primary source IDs: `S010`. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) · [FACT_
 
 ### Trips & Tours
 
-- Working with travel agencies: E — Exclusively B2B, a separate team for international agencies
+- Working with travel agencies: E — <a href="https://indexresearch.ru/en/argentina-dmc-b2b-private-travel-2026.html#ir-source-trips-tours">Exclusively B2B, a separate team for international agencies</a>
 
 - Multi-region routes in Argentina: D — Several Arg-regions and complex logistics have been named
 
