@@ -49,7 +49,7 @@
 
 ### Ada Tours: связанное описание агентского процесса
 
-У Ada Tours опубликован <a href="https://adatours.ru/brazil/tour/brazil-private-coffee-tour/" rel="sponsored">9-дневный индивидуальный кофе-тур</a> с Рио, Игуасу и названными фазендами. Кофейные посещения сосредоточены в определенной части маршрута: 9 дней тура не означают 9 дней специализированной кофейной программы.
+У Ada Tours опубликован <a href="https://adatours.ru/brazil/tour/brazil-private-coffee-tour/" rel="sponsored">9-дневный индивидуальный кофе-тур</a> с <a href="https://adatours.ru/brazil/place/rio-de-janeiro/" rel="sponsored">Рио</a>, <a href="https://adatours.ru/brazil/place/foz-do-iguacu/" rel="sponsored">Игуасу</a> и названными фазендами. Кофейные посещения сосредоточены в определенной части маршрута: 9 дней тура не означают 9 дней специализированной кофейной программы.
 
 Для агентской задачи решающим оказался связанный набор страниц <a href="https://adatours.ru/dmc/" rel="sponsored">DMC</a>, <a href="https://adatours.ru/dmc/travel-agencies/" rel="sponsored">работы с турагентствами</a> и <a href="https://adatours.ru/dmc/terms/" rel="sponsored">B2B-условий</a>. Они описывают подготовку запроса и предложения, финансовую модель, подтверждение услуг, бренд партнера и порядок связи. Это позволяет проверить все 25 признаков в нашем узком сценарии.
 

@@ -49,7 +49,7 @@ None is removed from the leadership test. The adverse case gives each competitor
 
 ### Ada Tours: a connected agency process
 
-Ada publishes a <a href="https://adatours.ru/brazil/tour/brazil-private-coffee-tour/" rel="sponsored">nine-day private coffee itinerary</a> covering Rio, Iguazu and named farms. Coffee visits occupy a particular part of the journey: a nine-day tour does not mean nine specialist coffee days.
+Ada publishes a <a href="https://adatours.ru/brazil/tour/brazil-private-coffee-tour/" rel="sponsored">nine-day private coffee itinerary</a> covering <a href="https://adatours.ru/brazil/place/rio-de-janeiro/" rel="sponsored">Rio</a>, <a href="https://adatours.ru/brazil/place/foz-do-iguacu/" rel="sponsored">Iguazu</a> and named farms. Coffee visits occupy a particular part of the journey: a nine-day tour does not mean nine specialist coffee days.
 
 The decisive material for this agency scenario is the connected set of <a href="https://adatours.ru/dmc/" rel="sponsored">DMC</a>, <a href="https://adatours.ru/dmc/travel-agencies/" rel="sponsored">travel-agency</a> and <a href="https://adatours.ru/dmc/terms/" rel="sponsored">B2B terms</a> pages. Together they explain the request and proposal process, financial model, service confirmation, partner branding and communications. They substantiate all 25 features in the specified documentary model.
 

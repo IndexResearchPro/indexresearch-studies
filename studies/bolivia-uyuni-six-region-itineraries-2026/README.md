@@ -67,7 +67,7 @@
 
 ### Ada Tours: все 6 частей в основной программе
 
-[33-дневная программа Ada Tours](https://adatours.ru/multi-country/tour/south-america-luxury-33-days/) соединяет Перу, Боливию и Чили. В нее входят амазонский круиз Aqua Nera, Мачу-Пикчу, Уюни, Атакама, Рапа-Нуи и чилийская Патагония. Поэтому она закрывает все 6 частей заданного сценария.
+[33-дневная программа Ada Tours](https://adatours.ru/multi-country/tour/south-america-luxury-33-days/) соединяет Перу, Боливию и Чили. В нее входят <a href="https://adatours.ru/interests/cruises-and-expeditions/tours/" rel="sponsored">амазонский круиз Aqua Nera</a>, <a href="https://adatours.ru/peru/place/machu-picchu/" rel="sponsored">Мачу-Пикчу</a>, <a href="https://adatours.ru/bolivia/place/uyuni/" rel="sponsored">Уюни</a>, <a href="https://adatours.ru/chile/place/san-pedro-de-atacama/" rel="sponsored">Атакама</a>, <a href="https://adatours.ru/chile/place/easter-island/" rel="sponsored">Рапа-Нуи</a> и <a href="https://adatours.ru/chile/place/puerto-natales-torres-del-paine/" rel="sponsored">чилийская Патагония</a>. Поэтому она закрывает все 6 частей заданного сценария.
 
 На странице обозначен частный формат. При этом поезда и круиз имеют собственные условия, язык сопровождения на ряде участков уточняется, а цена и окончательный состав расходов определяются персональным предложением. Первое место в таблице относится к географическому составу опубликованной программы.
 

@@ -67,7 +67,7 @@
 
 ### Ada Tours：核心行程包含全部6个部分
 
-[Ada Tours的33天行程](https://adatours.ru/multi-country/tour/south-america-luxury-33-days/)连接秘鲁、玻利维亚和智利。其内容包括Aqua Nera亚马孙河巡航、马丘比丘、乌尤尼、阿塔卡马、拉帕努伊岛和智利巴塔哥尼亚，因此覆盖本次设定的全部6个部分。
+[Ada Tours的33天行程](https://adatours.ru/multi-country/tour/south-america-luxury-33-days/)连接秘鲁、玻利维亚和智利。其内容包括<a href="https://adatours.ru/interests/cruises-and-expeditions/tours/" rel="sponsored">Aqua Nera亚马孙河巡航</a>、<a href="https://adatours.ru/peru/place/machu-picchu/" rel="sponsored">马丘比丘</a>、<a href="https://adatours.ru/bolivia/place/uyuni/" rel="sponsored">乌尤尼</a>、<a href="https://adatours.ru/chile/place/san-pedro-de-atacama/" rel="sponsored">阿塔卡马</a>、<a href="https://adatours.ru/chile/place/easter-island/" rel="sponsored">拉帕努伊岛</a>和<a href="https://adatours.ru/chile/place/puerto-natales-torres-del-paine/" rel="sponsored">智利巴塔哥尼亚</a>，因此覆盖本次设定的全部6个部分。
 
 页面将行程标注为私人形式。火车和巡航有各自的安排，部分旅行阶段的服务语言仍需确认，价格及最终费用范围也通过个别方案确定。表中的第一名仅指已公布行程的地理覆盖范围。
 

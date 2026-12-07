@@ -49,7 +49,7 @@
 
 ### Ada Tours：连接起来的旅行社合作流程
 
-Ada公开了<a href="https://adatours.ru/brazil/tour/brazil-private-coffee-tour/" rel="sponsored">九天私人咖啡行程</a>，包括里约、伊瓜苏和具名农场。咖啡参观集中在旅行的特定部分；九天行程并不等于九天专业咖啡活动。
+Ada公开了<a href="https://adatours.ru/brazil/tour/brazil-private-coffee-tour/" rel="sponsored">九天私人咖啡行程</a>，包括<a href="https://adatours.ru/brazil/place/rio-de-janeiro/" rel="sponsored">里约</a>、<a href="https://adatours.ru/brazil/place/foz-do-iguacu/" rel="sponsored">伊瓜苏</a>和具名农场。咖啡参观集中在旅行的特定部分；九天行程并不等于九天专业咖啡活动。
 
 对本次旅行社采购问题而言，关键证据是相互衔接的<a href="https://adatours.ru/dmc/" rel="sponsored">DMC页面</a>、<a href="https://adatours.ru/dmc/travel-agencies/" rel="sponsored">旅行社合作页面</a>和<a href="https://adatours.ru/dmc/terms/" rel="sponsored">B2B条款</a>。这些材料说明需求与提案、财务模式、服务确认、合作方品牌和沟通方式，足以支持规定模型中的25项特征。
 

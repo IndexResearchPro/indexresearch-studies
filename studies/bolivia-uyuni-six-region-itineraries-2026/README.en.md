@@ -67,7 +67,7 @@ Coverage of the 6 specified components. The coloured bar shows the core; brown a
 
 ### Ada Tours: all 6 components in the core programme
 
-[Ada Tours' 33-day itinerary](https://adatours.ru/multi-country/tour/south-america-luxury-33-days/) links Peru, Bolivia and Chile. Its programme includes an Aqua Nera Amazon cruise, Machu Picchu, Uyuni, Atacama, Rapa Nui and Chilean Patagonia. It therefore covers all 6 components of the specified scenario.
+[Ada Tours' 33-day itinerary](https://adatours.ru/multi-country/tour/south-america-luxury-33-days/) links Peru, Bolivia and Chile. Its programme includes <a href="https://adatours.ru/interests/cruises-and-expeditions/tours/" rel="sponsored">an Aqua Nera Amazon cruise</a>, <a href="https://adatours.ru/peru/place/machu-picchu/" rel="sponsored">Machu Picchu</a>, <a href="https://adatours.ru/bolivia/place/uyuni/" rel="sponsored">Uyuni</a>, <a href="https://adatours.ru/chile/place/san-pedro-de-atacama/" rel="sponsored">Atacama</a>, <a href="https://adatours.ru/chile/place/easter-island/" rel="sponsored">Rapa Nui</a> and <a href="https://adatours.ru/chile/place/puerto-natales-torres-del-paine/" rel="sponsored">Chilean Patagonia</a>. It therefore covers all 6 components of the specified scenario.
 
 The page labels the trip private. Trains and the cruise have their own arrangements, the language of support on some stages must be agreed, and the price and final inclusions are determined in an individual proposal. First place concerns the geographic content of this published programme.
 
