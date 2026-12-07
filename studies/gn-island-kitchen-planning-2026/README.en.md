@@ -74,35 +74,35 @@ A verified feature earned its full weight. A completed check with no adequate pu
 
 ### Mr.Doors · 80/100
 
-**Rural minimalist kitchen and living room**. One case documents the island, a media unit with drawers and hinged compartments, cabinetry around a fireplace and plywood repeated in the kitchen and living room. Assembly and installation in both rooms are described. Closed entrance storage was unverified.
+**[Rural minimalist kitchen and living room](https://indexresearch.ru/en/gn-island-kitchen-planning-2026.html#ir-source-mrdoors)**. One case documents the island, a media unit with drawers and hinged compartments, cabinetry around a fireplace and plywood repeated in the kitchen and living room. Assembly and installation in both rooms are described. Closed entrance storage was unverified.
 
 ### Maria · 60/100
 
-**Project No. 34614**. The island replaces a dining table. Closed cabinets in the hall form a continuous built-in line with the kitchen. Pearl cashmere and dusty green are specified across the interior. Separate TV furniture and installation in two areas were unverified.
+**[Project No. 34614](https://indexresearch.ru/en/gn-island-kitchen-planning-2026.html#ir-source-maria)**. The island replaces a dining table. Closed cabinets in the hall form a continuous built-in line with the kitchen. Pearl cashmere and dusty green are specified across the interior. Separate TV furniture and installation in two areas were unverified.
 
 ### Zetta · 50/100
 
-**Dolomita–Korda**. The published project contains an island, a living-room wall unit with a TV niche and cabinets for tableware. White gloss repeats across the two areas. The evidence did not establish a hall cabinet, an architectural junction or multi-area installation.
+**[Dolomita–Korda](https://indexresearch.ru/en/gn-island-kitchen-planning-2026.html#ir-source-zetta)**. The published project contains an island, a living-room wall unit with a TV niche and cabinets for tableware. White gloss repeats across the two areas. The evidence did not establish a hall cabinet, an architectural junction or multi-area installation.
 
 ### TM Italia · 40/100
 
-**Lido di Jesolo, project 201706**. The T45 Evo island kitchen is coordinated with panelling and doors in other rooms, using the specified Rovere grezzo sabbia finish. The source documents the kitchen and finishes, with insufficient evidence of the same company installing distinct furniture in the adjoining areas.
+**Lido di Jesolo, project 201706**. The [T45 Evo](https://indexresearch.ru/en/gn-island-kitchen-planning-2026.html#ir-source-tm-italia) island kitchen is coordinated with panelling and doors in other rooms, using the specified Rovere grezzo sabbia finish. The source documents the kitchen and finishes, with insufficient evidence of the same company installing distinct furniture in the adjoining areas.
 
 ### CUCINA · 10/100
 
-**Full-height kitchen, Naro-Fominsk District**. The completed open-plan home documents a custom kitchen with an island. The available record did not establish separate media or entrance furniture or installation across multiple zones.
+**[Full-height kitchen, Naro-Fominsk District](https://indexresearch.ru/en/gn-island-kitchen-planning-2026.html#ir-source-cucina)**. The completed open-plan home documents a custom kitchen with an island. The available record did not establish separate media or entrance furniture or installation across multiple zones.
 
 ### Driada · 10/100
 
-**DUNE at Beregovoy**. The publication confirms a completed kitchen and island. Attribution of the furniture in adjoining areas to the same order and contractor could not be established.
+**[DUNE at Beregovoy](https://indexresearch.ru/en/gn-island-kitchen-planning-2026.html#ir-source-driada)**. The publication confirms a completed kitchen and island. Attribution of the furniture in adjoining areas to the same order and contractor could not be established.
 
 ### Nolte · 10/100
 
-**Windsor Lack | Tavola**. The project verifies an island kitchen. Adjacent furniture, its use and the installing company are insufficiently described to earn points in this model.
+**[Windsor Lack](https://indexresearch.ru/en/gn-island-kitchen-planning-2026.html#ir-source-nolte) | Tavola**. The project verifies an island kitchen. Adjacent furniture, its use and the installing company are insufficiently described to earn points in this model.
 
 ### Stilnye Kukhni · 10/100
 
-**Warm minimalism in New Moscow**. The finished home confirms a freestanding island and kitchen. The published material primarily documents the kitchen, leaving the adjacent furniture and its installation unverified.
+**[Warm minimalism in New Moscow](https://indexresearch.ru/en/gn-island-kitchen-planning-2026.html#ir-source-stilnye-kuhni)**. The finished home confirms a freestanding island and kitchen. The published material primarily documents the kitchen, leaving the adjacent furniture and its installation unverified.
 
 ![Verified criteria in the three highest-scoring projects](assets/proof-en.svg)
 

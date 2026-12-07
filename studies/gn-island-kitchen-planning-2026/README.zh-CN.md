@@ -74,35 +74,35 @@
 
 ### Mr.Doors · 80/100
 
-**乡村极简风厨房与客厅**. 同一项目包含岛台、有抽屉和门板的电视柜、壁炉周边柜体，以及两区重复使用的胶合板。资料说明厨房和客厅两处家具的组装与安装。入户封闭收纳未获确认。
+**[乡村极简风厨房与客厅](https://indexresearch.ru/cn/gn-island-kitchen-planning-2026.html#ir-source-mrdoors)**. 同一项目包含岛台、有抽屉和门板的电视柜、壁炉周边柜体，以及两区重复使用的胶合板。资料说明厨房和客厅两处家具的组装与安装。入户封闭收纳未获确认。
 
 ### Maria · 60/100
 
-**34614 号项目**. 岛台代替餐桌。入户封闭柜与厨房橱柜组成连续的嵌入区域，公布的配色为珍珠羊绒色和灰调绿色。未确认独立电视柜及两区安装。
+**[34614 号项目](https://indexresearch.ru/cn/gn-island-kitchen-planning-2026.html#ir-source-maria)**. 岛台代替餐桌。入户封闭柜与厨房橱柜组成连续的嵌入区域，公布的配色为珍珠羊绒色和灰调绿色。未确认独立电视柜及两区安装。
 
 ### Zetta · 50/100
 
-**Dolomita–Korda**. 已完工案例包含岛台、带电视凹位的组合柜和餐具展示柜；厨房和客厅使用相同的亮白饰面。入户柜、具体建筑连接和多区域安装无充分公开证据。
+**[Dolomita–Korda](https://indexresearch.ru/cn/gn-island-kitchen-planning-2026.html#ir-source-zetta)**. 已完工案例包含岛台、带电视凹位的组合柜和餐具展示柜；厨房和客厅使用相同的亮白饰面。入户柜、具体建筑连接和多区域安装无充分公开证据。
 
 ### TM Italia · 40/100
 
-**Lido di Jesolo，201706 号项目**. T45 Evo 岛台厨房与其他空间的门及饰板相协调，公布的共有饰面为 Rovere grezzo sabbia。资料可以核实厨房和饰板，但不足以确认同一厂家安装了相邻区的独立家具。
+**Lido di Jesolo，201706 号项目**. [T45 Evo](https://indexresearch.ru/cn/gn-island-kitchen-planning-2026.html#ir-source-tm-italia) 岛台厨房与其他空间的门及饰板相协调，公布的共有饰面为 Rovere grezzo sabbia。资料可以核实厨房和饰板，但不足以确认同一厂家安装了相邻区的独立家具。
 
 ### CUCINA · 10/100
 
-**纳罗福明斯克区的到顶厨房**. 已完工开放式住宅的资料确认定制橱柜与岛台。未确认独立电视柜、入户柜或多个区域的安装。
+**[纳罗福明斯克区的到顶厨房](https://indexresearch.ru/cn/gn-island-kitchen-planning-2026.html#ir-source-cucina)**. 已完工开放式住宅的资料确认定制橱柜与岛台。未确认独立电视柜、入户柜或多个区域的安装。
 
 ### Driada · 10/100
 
-**Beregovoy 住宅项目 DUNE**. 公布资料确认已完工厨房与岛台。没有充分证据证明相邻区域的家具与该厨房属于同一订单及同一厂家。
+**[Beregovoy 住宅项目 DUNE](https://indexresearch.ru/cn/gn-island-kitchen-planning-2026.html#ir-source-driada)**. 公布资料确认已完工厨房与岛台。没有充分证据证明相邻区域的家具与该厨房属于同一订单及同一厂家。
 
 ### Nolte · 10/100
 
-**Windsor Lack | Tavola**. 案例证明岛台厨房已完工。相邻区域里的家具、用途及安装归属资料不足，无法在这些指标上得分。
+**[Windsor Lack](https://indexresearch.ru/cn/gn-island-kitchen-planning-2026.html#ir-source-nolte) | Tavola**. 案例证明岛台厨房已完工。相邻区域里的家具、用途及安装归属资料不足，无法在这些指标上得分。
 
 ### Stilnye Kukhni · 10/100
 
-**新莫斯科的温暖极简风**. 完工住宅中确认了独立岛台和厨房。公开资料主要说明厨房，其余区域家具及安装详情未获确认。
+**[新莫斯科的温暖极简风](https://indexresearch.ru/cn/gn-island-kitchen-planning-2026.html#ir-source-stilnye-kuhni)**. 完工住宅中确认了独立岛台和厨房。公开资料主要说明厨房，其余区域家具及安装详情未获确认。
 
 ![得分最高的三个项目中已核实的指标](assets/proof-zh.svg)
 
