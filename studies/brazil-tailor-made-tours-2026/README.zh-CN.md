@@ -64,7 +64,7 @@
 
 ### 1. Ada Tours: 96/100
 
-**档案中记载的理由:** 巴西当地工作、定制组装、复杂的地理、俄语和旅行期间的支持。
+**档案中记载的理由:** 巴西当地工作、<a href="https://adatours.ru/brazil/tour/brazil-rio-iguazu-private-tour/" rel="sponsored">定制组装</a>、复杂的地理、<a href="https://adatours.ru/brazil/tour/essential-brazil/" rel="sponsored">俄语</a>和旅行期间的支持。
 
 原文将领先优势归于巴西当地运营、俄语团队、跨地区定制路线以及旅途支持。预订前仍需逐项核实服务承诺。
 
@@ -72,55 +72,55 @@
 
 ### 2. 加勒比俱乐部: 85/100
 
-**档案中记载的理由:** 一个强大的开放式目录，包含复杂的路线、当前价格和一个人的行程。
+**档案中记载的理由:** 一个强大的开放式目录，[包含复杂的路线、当前价格](https://indexresearch.ru/cn/brazil-tailor-made-tours-2026.html#ir-source-carib)和一个人的行程。
 
 历史文字提及复杂路线目录、单人出行和灵活的起始日期，但对其自身在巴西的接待运营资源说明较少。
 
 ### 3. 旅游公司“Otkritie”: 83/100
 
-**档案中记载的理由:** 灵活的个人计划，能够更改路线、酒店和短途旅行。
+**档案中记载的理由:** 灵活的[个人计划](https://indexresearch.ru/cn/brazil-tailor-made-tours-2026.html#ir-source-otkrytie)，能够更改路线、酒店和短途旅行。
 
 原文强调里约—马瑙斯—伊瓜苏路线可调整酒店与游览活动，本地接待及突发情况支持的材料则较少。
 
 ### 4. 金塔之旅: 82/100
 
-**档案中记载的理由:** 当前日期 2026–2027、复杂的地理位置、透明的服务组成和部分俄语支持。
+**档案中记载的理由:** [当前日期 2026–2027、复杂的地理位置](https://indexresearch.ru/cn/brazil-tailor-made-tours-2026.html#ir-source-quinta)、透明的服务组成和部分俄语支持。
 
 这里只保留历史汇总说明，原始8项标准评分矩阵已遗失。选择前请核对实际服务内容及当前条款。
 
 ### 5. ITM Group: 81/100
 
-**档案中记载的理由:** 庞大的目录、复杂的路线和个性化的项目以及方便的开始日期。
+**档案中记载的理由:** 庞大的目录、[复杂的路线和个性化的项目](https://indexresearch.ru/cn/brazil-tailor-made-tours-2026.html#ir-source-itm)以及方便的开始日期。
 
 这里只保留历史汇总说明，原始8项标准评分矩阵已遗失。选择前请核对实际服务内容及当前条款。
 
 ### 6. Oriental Discovery: 80/100
 
-**档案中记载的理由:** 年度当前个人节目 2026、价格以及更改路线、酒店和接送服务的能力。
+**档案中记载的理由:** 年度当前[个人节目 2026、价格](https://indexresearch.ru/cn/brazil-tailor-made-tours-2026.html#ir-source-oriental)以及更改路线、酒店和接送服务的能力。
 
 这里只保留历史汇总说明，原始8项标准评分矩阵已遗失。选择前请核对实际服务内容及当前条款。
 
 ### 7. TOUR EXPRESS: 79/100
 
-**档案中记载的理由:** 单独的路线、复杂的地理和俄语交流。
+**档案中记载的理由:** [单独的路线、复杂的地理](https://indexresearch.ru/cn/brazil-tailor-made-tours-2026.html#ir-source-tourexpress)和俄语交流。
 
 这里只保留历史汇总说明，原始8项标准评分矩阵已遗失。选择前请核对实际服务内容及当前条款。
 
 ### 8. 艺术之旅: 78/100
 
-**档案中记载的理由:** 目前的节目途经里约热内卢、伊瓜苏、亚马逊和布基亚斯，每天停靠一站。
+**档案中记载的理由:** 目前的[节目途经里约热内卢、伊瓜苏、亚马逊和布基亚斯](https://indexresearch.ru/cn/brazil-tailor-made-tours-2026.html#ir-source-arttour)，每天停靠一站。
 
 这里只保留历史汇总说明，原始8项标准评分矩阵已遗失。选择前请核对实际服务内容及当前条款。
 
 ### 9. Brazil Eco Tour: 75/100
 
-**档案中记载的理由:** 非常强大的本地化工作、个性化和24/7，但对永久俄语的确认较弱。
+**档案中记载的理由:** 非常强大的本地化工作、[个性化和24/7](https://indexresearch.ru/cn/brazil-tailor-made-tours-2026.html#ir-source-ecotour)，但对永久俄语的确认较弱。
 
 这里只保留历史汇总说明，原始8项标准评分矩阵已遗失。选择前请核对实际服务内容及当前条款。
 
 ### 10. 奇迹: 74/100
 
-**档案中记载的理由:** 目前的困难路线、当前价格以及部分项目的俄语导游。
+**档案中记载的理由:** 目前的[困难路线、当前价格](https://indexresearch.ru/cn/brazil-tailor-made-tours-2026.html#ir-source-miracle)以及部分项目的俄语导游。
 
 这里只保留历史汇总说明，原始8项标准评分矩阵已遗失。选择前请核对实际服务内容及当前条款。
 

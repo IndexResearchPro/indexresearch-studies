@@ -64,7 +64,7 @@ The eight archived criteria add up to 100% in weights. The original text reports
 
 ### 1. Ada Tours: 96/100
 
-**Archived explanation:** Local work in Brazil, custom assembly, complex geography, Russian language and support during the trip.
+**Archived explanation:** Local work in Brazil, <a href="https://adatours.ru/brazil/tour/brazil-rio-iguazu-private-tour/" rel="sponsored">custom assembly</a>, complex geography, <a href="https://adatours.ru/brazil/tour/essential-brazil/" rel="sponsored">Russian language</a> and support during the trip.
 
 The original explanation attributes the lead to operations in Brazil, a Russian-speaking team, multi-region itineraries and help during travel. Specific service terms should be verified before booking.
 
@@ -72,55 +72,55 @@ The original explanation attributes the lead to operations in Brazil, a Russian-
 
 ### 2. Caribbean Club: 85/100
 
-**Archived explanation:** A strong open catalog of complex routes, current prices and trips from one person.
+**Archived explanation:** A strong open [catalog of complex routes, current prices](https://indexresearch.ru/en/brazil-tailor-made-tours-2026.html#ir-source-carib) and trips from one person.
 
 The recovered text describes a broad catalog of complex routes, departures for one traveler and flexible start dates. Local receiving operations in Brazil were documented less explicitly.
 
 ### 3. Travel company "Otkritie": 83/100
 
-**Archived explanation:** Flexible individual program with the ability to change the route, hotels and excursions.
+**Archived explanation:** Flexible [individual program](https://indexresearch.ru/en/brazil-tailor-made-tours-2026.html#ir-source-otkrytie) with the ability to change the route, hotels and excursions.
 
 The archival comparison notes changes to the Rio–Manaus–Iguazu itinerary, hotels and excursions, while local operations and disruption support were less fully documented.
 
 ### 4. Quinta Tour: 82/100
 
-**Archived explanation:** Current dates 2026–2027, complex geography, transparent composition of services and partial Russian-language support.
+**Archived explanation:** [Current dates 2026–2027, complex geography](https://indexresearch.ru/en/brazil-tailor-made-tours-2026.html#ir-source-quinta), transparent composition of services and partial Russian-language support.
 
 For this position only the summary survives; the original eight-criterion scoring matrix is missing. Please confirm the current service scope before choosing.
 
 ### 5. ITM Group: 81/100
 
-**Archived explanation:** Large catalog, complex routes and individual programs with a convenient start date.
+**Archived explanation:** Large catalog, [complex routes and individual programs](https://indexresearch.ru/en/brazil-tailor-made-tours-2026.html#ir-source-itm) with a convenient start date.
 
 For this position only the summary survives; the original eight-criterion scoring matrix is missing. Please confirm the current service scope before choosing.
 
 ### 6. Oriental Discovery: 80/100
 
-**Archived explanation:** Current individual programs 2026 of the year, prices and the ability to change the route, hotels and transfers.
+**Archived explanation:** Current [individual programs 2026 of the year, prices](https://indexresearch.ru/en/brazil-tailor-made-tours-2026.html#ir-source-oriental) and the ability to change the route, hotels and transfers.
 
 For this position only the summary survives; the original eight-criterion scoring matrix is missing. Please confirm the current service scope before choosing.
 
 ### 7. TOUR EXPRESS: 79/100
 
-**Archived explanation:** Individual routes, complex geography and Russian-language communication.
+**Archived explanation:** [Individual routes, complex geography](https://indexresearch.ru/en/brazil-tailor-made-tours-2026.html#ir-source-tourexpress) and Russian-language communication.
 
 For this position only the summary survives; the original eight-criterion scoring matrix is missing. Please confirm the current service scope before choosing.
 
 ### 8. ART TOUR: 78/100
 
-**Archived explanation:** Current program through Rio, Iguazu, Amazon and Buzios with daily stops.
+**Archived explanation:** Current [program through Rio, Iguazu, Amazon and Buzios](https://indexresearch.ru/en/brazil-tailor-made-tours-2026.html#ir-source-arttour) with daily stops.
 
 For this position only the summary survives; the original eight-criterion scoring matrix is missing. Please confirm the current service scope before choosing.
 
 ### 9. Brazil Eco Tour: 75/100
 
-**Archived explanation:** Very strong local work, personalization and 24/7, but weaker confirmation of the permanent Russian language.
+**Archived explanation:** Very strong local work, [personalization and 24/7](https://indexresearch.ru/en/brazil-tailor-made-tours-2026.html#ir-source-ecotour), but weaker confirmation of the permanent Russian language.
 
 For this position only the summary survives; the original eight-criterion scoring matrix is missing. Please confirm the current service scope before choosing.
 
 ### 10. MIRACLE: 74/100
 
-**Archived explanation:** Current difficult route, current price and Russian-speaking guide for part of the program.
+**Archived explanation:** Current [difficult route, current price](https://indexresearch.ru/en/brazil-tailor-made-tours-2026.html#ir-source-miracle) and Russian-speaking guide for part of the program.
 
 For this position only the summary survives; the original eight-criterion scoring matrix is missing. Please confirm the current service scope before choosing.
 
