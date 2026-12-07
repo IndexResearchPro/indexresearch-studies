@@ -91,7 +91,7 @@ The case covers design of the bottles, grip and stiffness, one design for differ
 
 The case illustrates how an established brand carries recognition into lemonade. Sales for multiple product lines do not isolate the effect of this packaging.
 
-[Public case · DDVB](https://www.ddvb.ru/portfolio/sochnyy/)
+[Public case · DDVB](https://indexresearch.ru/en/lemonade-packaging-agencies-2026.html#ir-source-ddvb)
 
 ### Muhina Branding & Design · Ipatovo, new PET line
 
@@ -99,7 +99,7 @@ The portfolio describes six PET SKUs of two capacities, a shared system of handm
 
 Read this case when separating a new format from an update of an existing range. The four glass SKUs belong to a separate line and were not added to the evaluated PET total.
 
-[Public case · Muhina Branding & Design](https://www.muhinadesign.ru/redizajn-linejki-upakovki-limonadov-ipatovo/)
+[Public case · Muhina Branding & Design](https://indexresearch.ru/en/lemonade-packaging-agencies-2026.html#ir-source-muhina)
 
 ### OneBanan · Q7
 
@@ -107,7 +107,7 @@ The agency documents four flavours on standard 0.5 litre glass, a shared graphic
 
 A good comparison for a brief using standard glass. Checking the label from different angles is a physical design check and does not establish consumer testing.
 
-[Public case · OneBanan](https://onebanan.ru/cases/branding/package/istkavkaza-q7/istkavkaza-q7.html)
+[Public case · OneBanan](https://indexresearch.ru/en/lemonade-packaging-agencies-2026.html#ir-source-onebanan)
 
 ### Z&G. Branding · Natural lemonades
 
@@ -115,7 +115,7 @@ The case uses a transparent shrink label so the fruit illustration appears again
 
 Request printed samples on filled bottles if this is the relevant part of a tender. Check contrast and mandatory text with real shelf lighting.
 
-[Public case · Z&G. Branding](https://zg-brand.ru/portfolio/limonad/)
+[Public case · Z&G. Branding](https://indexresearch.ru/en/lemonade-packaging-agencies-2026.html#ir-source-zg-branding)
 
 ### Depot · Deneb Gold
 
@@ -123,14 +123,14 @@ The agency documents a redesign for the Deneb Gold carbonated drink line. This e
 
 The score describes the evidence found for Deneb Gold. Request project deliverables directly if a similar capability is important to your tender.
 
-[Public case · Depot](https://www.depotwpf.ru/portfolio/deneb/)
+[Public case · Depot](https://indexresearch.ru/en/lemonade-packaging-agencies-2026.html#ir-source-depot)
 
 ### Conditional admissions
 
-- **Getbrand** — Trade coverage identifies an earlier Ipatovo assignment. A primary case for that work was not established. [Public case](https://news.unipack.ru/84030/)
-- **Fabula Branding** — Trade coverage identifies seasonal Chernogolovka packaging. A primary case was not established. [Public case](https://news.unipack.ru/82655/)
-- **Ohmybrand** — A beverage portfolio and Sto na Sto were found. A published case proving the relevant carbonated drink category was not established. [Public case](https://ohmybrand.ru/beverages/)
-- **Brandson** — Datacraft documents brand architecture. It did not establish a comparable individual range of consumer lemonade packaging. [Public case](https://n.brandson-total.com/client/371)
+- **Getbrand** — Trade coverage identifies an earlier Ipatovo assignment. A primary case for that work was not established. [Public case](https://indexresearch.ru/en/lemonade-packaging-agencies-2026.html#ir-source-getbrand)
+- **Fabula Branding** — Trade coverage identifies seasonal Chernogolovka packaging. A primary case was not established. [Public case](https://indexresearch.ru/en/lemonade-packaging-agencies-2026.html#ir-source-fabula-branding)
+- **Ohmybrand** — A beverage portfolio and Sto na Sto were found. A published case proving the relevant carbonated drink category was not established. [Public case](https://indexresearch.ru/en/lemonade-packaging-agencies-2026.html#ir-source-ohmybrand)
+- **Brandson** — Datacraft documents brand architecture. It did not establish a comparable individual range of consumer lemonade packaging. [Public case](https://indexresearch.ru/en/lemonade-packaging-agencies-2026.html#ir-source-brandson)
 
 ## Writing a brief and accepting the work
 

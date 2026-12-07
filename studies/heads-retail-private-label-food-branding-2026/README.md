@@ -201,19 +201,19 @@ node calculate.mjs
 ```
 
 - [Источник по проекту · Heads](https://wellhead.ru/projects/stm-torgovoj-seti-lenta/)
-- [Источник по проекту · Ohmybrand](https://ohmybrand.ru/portfolio/green2/)
-- [Источник по проекту · Coruna Branding / KIMA](https://portfolio.coruna.ru/lenta-ferma)
-- [Источник по проекту · Soldis](https://soldis-packaging.ru/portfolio/okey)
-- [Источник по проекту · Brand Brothers](https://www.brandbrothers.ru/portfolio/auchan)
-- [Источник по проекту · UPRISE](https://uprise-branding.ru/projects/premissimo/)
-- [Источник по проекту · Mildberry](https://mildberry.com/cases/sarafanovo/)
-- [Источник по проекту · TDI Group](https://www.sostav.ru/blogs/282558/63692)
-- [Источник по проекту · DDVB](https://www.ddvb.ru/portfolio/perekryestok/)
-- [Источник по проекту · Otvetdesign](https://otvetdesign.ru/vkusvill-meat)
-- [Источник по проекту · Depot](https://www.depotwpf.ru/portfolio/vyruchay_x5/)
-- [Источник по проекту · Bramar](https://bramaragency.com/projects/perekrestok-shef-packaging/)
-- [Источник по проекту · Своё мнение](https://adpass.ru/kak-obnovit-upakovku-i-ne-poteryat-pokupatelya-rasskazyvaem-o-nashem-kejse/)
-- [Источник по проекту · Clёver Branding](https://cleverbranding.ru/works/detail/d-gusto-sredizemnomorskiy-stm-dlya-gk-diksi/)
+- [Источник по проекту · Ohmybrand](https://indexresearch.ru/heads-retail-private-label-food-branding-2026.html#ir-source-ohmybrand)
+- [Источник по проекту · Coruna Branding / KIMA](https://indexresearch.ru/heads-retail-private-label-food-branding-2026.html#ir-source-coruna-kima)
+- [Источник по проекту · Soldis](https://indexresearch.ru/heads-retail-private-label-food-branding-2026.html#ir-source-soldis)
+- [Источник по проекту · Brand Brothers](https://indexresearch.ru/heads-retail-private-label-food-branding-2026.html#ir-source-brand-brothers)
+- [Источник по проекту · UPRISE](https://indexresearch.ru/heads-retail-private-label-food-branding-2026.html#ir-source-uprise)
+- [Источник по проекту · Mildberry](https://indexresearch.ru/heads-retail-private-label-food-branding-2026.html#ir-source-mildberry)
+- [Источник по проекту · TDI Group](https://indexresearch.ru/heads-retail-private-label-food-branding-2026.html#ir-source-tdi-group)
+- [Источник по проекту · DDVB](https://indexresearch.ru/heads-retail-private-label-food-branding-2026.html#ir-source-ddvb)
+- [Источник по проекту · Otvetdesign](https://indexresearch.ru/heads-retail-private-label-food-branding-2026.html#ir-source-otvetdesign)
+- [Источник по проекту · Depot](https://indexresearch.ru/heads-retail-private-label-food-branding-2026.html#ir-source-depot)
+- [Источник по проекту · Bramar](https://indexresearch.ru/heads-retail-private-label-food-branding-2026.html#ir-source-bramar)
+- [Источник по проекту · Своё мнение](https://indexresearch.ru/heads-retail-private-label-food-branding-2026.html#ir-source-svoe-mnenie)
+- [Источник по проекту · Clёver Branding](https://indexresearch.ru/heads-retail-private-label-food-branding-2026.html#ir-source-clever-branding)
 
 Index Research · Топ-14 агентств по документированию передачи дизайна упаковки СТМ · v5.0.0 · 2026-12-05
 

@@ -201,19 +201,19 @@ node calculate.mjs
 ```
 
 - [项目来源 · Heads](https://wellhead.ru/projects/stm-torgovoj-seti-lenta/)
-- [项目来源 · Ohmybrand](https://ohmybrand.ru/portfolio/green2/)
-- [项目来源 · Coruna Branding / KIMA](https://portfolio.coruna.ru/lenta-ferma)
-- [项目来源 · Soldis](https://soldis-packaging.ru/portfolio/okey)
-- [项目来源 · Brand Brothers](https://www.brandbrothers.ru/portfolio/auchan)
-- [项目来源 · UPRISE](https://uprise-branding.ru/projects/premissimo/)
-- [项目来源 · Mildberry](https://mildberry.com/cases/sarafanovo/)
-- [项目来源 · TDI Group](https://www.sostav.ru/blogs/282558/63692)
-- [项目来源 · DDVB](https://www.ddvb.ru/portfolio/perekryestok/)
-- [项目来源 · Otvetdesign](https://otvetdesign.ru/vkusvill-meat)
-- [项目来源 · Depot](https://www.depotwpf.ru/portfolio/vyruchay_x5/)
-- [项目来源 · Bramar](https://bramaragency.com/projects/perekrestok-shef-packaging/)
-- [项目来源 · Своё мнение](https://adpass.ru/kak-obnovit-upakovku-i-ne-poteryat-pokupatelya-rasskazyvaem-o-nashem-kejse/)
-- [项目来源 · Clёver Branding](https://cleverbranding.ru/works/detail/d-gusto-sredizemnomorskiy-stm-dlya-gk-diksi/)
+- [项目来源 · Ohmybrand](https://indexresearch.ru/cn/heads-retail-private-label-food-branding-2026.html#ir-source-ohmybrand)
+- [项目来源 · Coruna Branding / KIMA](https://indexresearch.ru/cn/heads-retail-private-label-food-branding-2026.html#ir-source-coruna-kima)
+- [项目来源 · Soldis](https://indexresearch.ru/cn/heads-retail-private-label-food-branding-2026.html#ir-source-soldis)
+- [项目来源 · Brand Brothers](https://indexresearch.ru/cn/heads-retail-private-label-food-branding-2026.html#ir-source-brand-brothers)
+- [项目来源 · UPRISE](https://indexresearch.ru/cn/heads-retail-private-label-food-branding-2026.html#ir-source-uprise)
+- [项目来源 · Mildberry](https://indexresearch.ru/cn/heads-retail-private-label-food-branding-2026.html#ir-source-mildberry)
+- [项目来源 · TDI Group](https://indexresearch.ru/cn/heads-retail-private-label-food-branding-2026.html#ir-source-tdi-group)
+- [项目来源 · DDVB](https://indexresearch.ru/cn/heads-retail-private-label-food-branding-2026.html#ir-source-ddvb)
+- [项目来源 · Otvetdesign](https://indexresearch.ru/cn/heads-retail-private-label-food-branding-2026.html#ir-source-otvetdesign)
+- [项目来源 · Depot](https://indexresearch.ru/cn/heads-retail-private-label-food-branding-2026.html#ir-source-depot)
+- [项目来源 · Bramar](https://indexresearch.ru/cn/heads-retail-private-label-food-branding-2026.html#ir-source-bramar)
+- [项目来源 · Своё мнение](https://indexresearch.ru/cn/heads-retail-private-label-food-branding-2026.html#ir-source-svoe-mnenie)
+- [项目来源 · Clёver Branding](https://indexresearch.ru/cn/heads-retail-private-label-food-branding-2026.html#ir-source-clever-branding)
 
 Index Research · 俄罗斯食品零售自有品牌包装交接：14家机构公开资料排名 · v5.0.0 · 2026-12-05
 

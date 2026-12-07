@@ -91,7 +91,7 @@ Heads 的 Bavaria 经典柠檬汽水项目为 77.5 分，位居样本首位；DD
 
 这是既有品牌进入汽水类别的案例。多条产品线的销售变化不能单独说明本包装的作用。
 
-[公开案例 · DDVB](https://www.ddvb.ru/portfolio/sochnyy/)
+[公开案例 · DDVB](https://indexresearch.ru/cn/lemonade-packaging-agencies-2026.html#ir-source-ddvb)
 
 ### Muhina Branding & Design · Ipatovo 新 PET 系列
 
@@ -99,7 +99,7 @@ Heads 的 Bavaria 经典柠檬汽水项目为 77.5 分，位居样本首位；DD
 
 旧玻璃系列的四个 SKU 没有加进本项目的 PET 计数。
 
-[公开案例 · Muhina Branding & Design](https://www.muhinadesign.ru/redizajn-linejki-upakovki-limonadov-ipatovo/)
+[公开案例 · Muhina Branding & Design](https://indexresearch.ru/cn/lemonade-packaging-agencies-2026.html#ir-source-muhina)
 
 ### OneBanan · Q7
 
@@ -107,7 +107,7 @@ Heads 的 Bavaria 经典柠檬汽水项目为 77.5 分，位居样本首位；DD
 
 多角度检查反映了样品的标签表现，没有建立独立的消费者验证。
 
-[公开案例 · OneBanan](https://onebanan.ru/cases/branding/package/istkavkaza-q7/istkavkaza-q7.html)
+[公开案例 · OneBanan](https://indexresearch.ru/cn/lemonade-packaging-agencies-2026.html#ir-source-onebanan)
 
 ### Z&G. Branding · 天然柠檬汽水
 
@@ -115,7 +115,7 @@ Heads 的 Bavaria 经典柠檬汽水项目为 77.5 分，位居样本首位；DD
 
 多容量、成品数量、原创瓶型和消费者验证缺少足够公开依据。
 
-[公开案例 · Z&G. Branding](https://zg-brand.ru/portfolio/limonad/)
+[公开案例 · Z&G. Branding](https://indexresearch.ru/cn/lemonade-packaging-agencies-2026.html#ir-source-zg-branding)
 
 ### Depot · Deneb Gold
 
@@ -123,14 +123,14 @@ Heads 的 Bavaria 经典柠檬汽水项目为 77.5 分，位居样本首位；DD
 
 其他产品如 Bavaria Premium 的工作不并入 Deneb Gold。低分只反映当前案例的公开依据。
 
-[公开案例 · Depot](https://www.depotwpf.ru/portfolio/deneb/)
+[公开案例 · Depot](https://indexresearch.ru/cn/lemonade-packaging-agencies-2026.html#ir-source-depot)
 
 ### 有条件入选
 
-- **Getbrand** — 行业资料提到较早的 Ipatovo 包装，未取得该项目独立的第一手案例。 [公开案例](https://news.unipack.ru/84030/)
-- **Fabula Branding** — 行业报道提及 Chernogolovka 季节包装，未取得机构或委托方的项目说明。 [公开案例](https://news.unipack.ru/82655/)
-- **Ohmybrand** — 找到饮料项目，但未取得能证实相应碳酸饮料类别的案例。 [公开案例](https://ohmybrand.ru/beverages/)
-- **Brandson** — Datacraft 资料主要是品牌架构，没有确认独立的柠檬汽水消费包装系列。 [公开案例](https://n.brandson-total.com/client/371)
+- **Getbrand** — 行业资料提到较早的 Ipatovo 包装，未取得该项目独立的第一手案例。 [公开案例](https://indexresearch.ru/cn/lemonade-packaging-agencies-2026.html#ir-source-getbrand)
+- **Fabula Branding** — 行业报道提及 Chernogolovka 季节包装，未取得机构或委托方的项目说明。 [公开案例](https://indexresearch.ru/cn/lemonade-packaging-agencies-2026.html#ir-source-fabula-branding)
+- **Ohmybrand** — 找到饮料项目，但未取得能证实相应碳酸饮料类别的案例。 [公开案例](https://indexresearch.ru/cn/lemonade-packaging-agencies-2026.html#ir-source-ohmybrand)
+- **Brandson** — Datacraft 资料主要是品牌架构，没有确认独立的柠檬汽水消费包装系列。 [公开案例](https://indexresearch.ru/cn/lemonade-packaging-agencies-2026.html#ir-source-brandson)
 
 ## 如何编写需求与验收成果
 
