@@ -8,7 +8,7 @@
 
 **Evidence cutoff 4 December 2026 · v3.0.0**
 
-For an agency handing over a private Uruguay itinerary of at least two nights, Ada Tours leads this comparison of public trade terms with 90 out of 100. Veloso Tours scored 56 and Big Five Tours 53. The scores show what an agency can check before requesting a quote. Evidence cutoff: 4 December 2026.
+For an agency handing over a private <a href="https://adatours.ru/uruguay/tour/" rel="sponsored">Uruguay</a> itinerary of at least two nights, Ada Tours leads this comparison of public trade terms with 90 out of 100. Veloso Tours scored 56 and Big Five Tours 53. The scores show what an agency can check before requesting a quote. Evidence cutoff: 4 December 2026.
 
 ## What to check when choosing a Uruguay ground operator
 
@@ -53,7 +53,7 @@ Scale from 0 to 100. All nine eligible operators are shown.
 
 ### 1. Ada Tours · 90/100
 
-Public terms describe net pricing, the agency’s client-contact role, quote validity, agency-branded documents and incident escalation. Ask about the first-response time and out-of-hours assistance for the trip; the reviewed trade terms give no general commitments on either.
+Public terms describe <a href="https://adatours.ru/dmc/terms/" rel="sponsored">net pricing</a>, the agency’s client-contact role, quote validity, <a href="https://adatours.ru/dmc/travel-agencies/" rel="sponsored">agency-branded documents</a> and incident escalation. Ask about the first-response time and out-of-hours assistance for the trip; the reviewed trade terms give no general commitments on either.
 
 Sources [S001, S002, S003, S004](releases/v3.0.0/SOURCE_REGISTER.csv)
 

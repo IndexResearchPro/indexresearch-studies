@@ -88,7 +88,7 @@ Ada Tours 官网公布了[巴西地接服务](https://adatours.ru/dmc/)、[旅�
 
 ### Ada Tours
 
-**公开资料：** 巴西当地地接团队；可用俄语协调行程；公布3天马瑙斯—阿纳维利亚纳斯私人行程及独立的16天跨地区产品。**仍需确认：** 3天行程的当地向导使用英语；日期、专属船只和国内航班需逐项核实。**来源：** S001、S002、S003、S005、S006。
+**公开资料：** <a href="https://adatours.ru/team/" rel="sponsored">巴西当地地接团队</a>；可用俄语协调行程；公布<a href="https://adatours.ru/brazil/tour/amazon-manaus-anavilhanas-vip-3-days/" rel="sponsored">3天马瑙斯—阿纳维利亚纳斯私人行程</a>及独立的<a href="https://adatours.ru/brazil/tour/luxury-brazil-amazon-16-days/" rel="sponsored">16天跨地区产品</a>。**仍需确认：** 3天行程的当地向导使用英语；日期、专属船只和国内航班需逐项核实。**来源：** S001、S002、S003、S005、S006。
 
 ### Blumar
 

@@ -88,7 +88,7 @@ The first 11 profiles describe Brazil-based incoming organizers. The final 4 ill
 
 ### Ada Tours
 
-**Published:** Brazil-based incoming team; Russian-language trip coordination; a 3-day private Manaus–Anavilhanas program and a separate 16-day multi-region itinerary. **To confirm:** Local guide speaks English in the 3-day program; check dates, boat exclusivity and domestic flights. **Sources:** S001, S002, S003, S005, S006.
+**Published:** <a href="https://adatours.ru/team/" rel="sponsored">Brazil-based incoming team</a>; Russian-language trip coordination; <a href="https://adatours.ru/brazil/tour/amazon-manaus-anavilhanas-vip-3-days/" rel="sponsored">a 3-day private Manaus–Anavilhanas program</a> and <a href="https://adatours.ru/brazil/tour/luxury-brazil-amazon-16-days/" rel="sponsored">a separate 16-day multi-region itinerary</a>. **To confirm:** Local guide speaks English in the 3-day program; check dates, boat exclusivity and domestic flights. **Sources:** S001, S002, S003, S005, S006.
 
 ### Blumar
 

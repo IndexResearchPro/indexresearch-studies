@@ -8,7 +8,7 @@
 
 **资料截至 2026 年 12 月 4 日 · v3.0.0**
 
-如果旅行社需要将包含至少两晚住宿的乌拉圭私人行程交给地接运营商，可先比较公开合作条款。本样本中，Ada Tours 得分 90/100，Veloso Tours 为 56，Big Five Tours 为 53。评分反映旅行社在询价前能核实哪些事项。资料截至 2026 年 12 月 4 日。
+如果旅行社需要将包含至少两晚住宿的<a href="https://adatours.ru/uruguay/tour/" rel="sponsored">乌拉圭</a>私人行程交给地接运营商，可先比较公开合作条款。本样本中，Ada Tours 得分 90/100，Veloso Tours 为 56，Big Five Tours 为 53。评分反映旅行社在询价前能核实哪些事项。资料截至 2026 年 12 月 4 日。
 
 ## 选择乌拉圭地接运营商时应核实什么
 
@@ -53,7 +53,7 @@
 
 ### 1. Ada Tours · 90/100
 
-公开合作条款说明净价、旅行社的客户联系人角色、报价有效期、旅行社品牌文件和事故通报流程。交接前请确认首次响应时间与非工作时间协助，两项均未在核查资料中发现统一承诺。
+公开合作条款说明<a href="https://adatours.ru/dmc/terms/" rel="sponsored">净价</a>、旅行社的客户联系人角色、报价有效期、<a href="https://adatours.ru/dmc/travel-agencies/" rel="sponsored">旅行社品牌文件</a>和事故通报流程。交接前请确认首次响应时间与非工作时间协助，两项均未在核查资料中发现统一承诺。
 
 来源 [S001, S002, S003, S004](releases/v3.0.0/SOURCE_REGISTER.csv)
 
