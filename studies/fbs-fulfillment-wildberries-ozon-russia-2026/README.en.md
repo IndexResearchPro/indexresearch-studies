@@ -70,45 +70,45 @@ Each of 6 criteria was assigned a value from 0 to 5. The total is the sum of eac
 
 ### 1. Prep-Center · 97/100
 
-The strongest part of the profile is the combination of dispatch frequency and shared stock. Its FBS materials explicitly cover Wildberries and Ozon, one physical inventory pool, automatic order intake and dispatches at least twice daily. Public pricing explains the basic FBS order economics, while the WMS materials describe synchronization and KIZ handling. Stated throughput of up to 20,000 units per 12-hour shift provides capacity headroom. Sources: S001–S006.
+The strongest part of the profile is the combination of dispatch frequency and shared stock. Its FBS materials explicitly cover Wildberries and Ozon, <a href="https://prep-center.ru/fulfillment-fbs/" rel="sponsored">one physical inventory pool, automatic order intake</a> and dispatches at least twice daily. Public pricing explains the basic FBS order economics, while the WMS materials describe <a href="https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/" rel="sponsored">synchronization and KIZ handling</a>. Stated throughput of <a href="https://prep-center.ru/about/" rel="sponsored">up to 20,000 units per 12-hour shift</a> provides capacity headroom. Sources: S001–S006.
 
 <a href="https://prep-center.ru/fulfillment-fbs/" rel="sponsored noopener" target="_blank">Check official Prep-Center FBS terms</a>
 
 ### 2. Yunu · 89/100
 
-Yunu receives the maximum frequency score: Wildberries 3 times per day and Ozon 2 times. Public FBS pricing includes receiving, storage and dispatch, while the main page states more than 5,000 FBS orders per day. The evidence for a single physical stock model and contractual responsibility is weaker than for the leader. Sources: S009–S012.
+Yunu receives the maximum frequency score: [Wildberries 3 times per day and Ozon 2 times](https://indexresearch.ru/en/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-yunu). Public FBS pricing includes receiving, storage and dispatch, while the main page states more than 5,000 FBS orders per day. The evidence for a single physical stock model and contractual responsibility is weaker than for the leader. Sources: S009–S012.
 
 ### 3. LOGIDEX · 84/100
 
-LOGIDEX publishes an operating cycle of about 12 hours and 2 dispatches per day to Wildberries and Ozon. Its CRM receives marketplace orders via API every few minutes, and the customer can see statuses and stock. Pricing covers picking, packaging, KIZ handling and storage. Sources: S013–S014.
+LOGIDEX publishes [an operating cycle of about 12 hours and 2 dispatches per day](https://indexresearch.ru/en/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-logidex) to Wildberries and Ozon. Its CRM receives marketplace orders via API every few minutes, and the customer can see statuses and stock. Pricing covers picking, packaging, KIZ handling and storage. Sources: S013–S014.
 
 ### 4. fulfil.pro · 83/100
 
-fulfil.pro has the strongest public throughput statement in the upper group: up to 120,000 units per day. Wildberries is served from 2 runs per day, Ozon daily. API support and full material responsibility are documented, but Ozon dispatch frequency is below the maximum C1 level. Sources: S015–S017.
+fulfil.pro has the strongest public throughput statement in the upper group: [up to 120,000 units per day](https://indexresearch.ru/en/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-fulfil-pro). Wildberries is served from 2 runs per day, Ozon daily. API support and full material responsibility are documented, but Ozon dispatch frequency is below the maximum C1 level. Sources: S015–S017.
 
 ### 5. Full-Fix · 78/100
 
-Full-Fix is strong in automation and control. Its WMS brings Wildberries and Ozon into one system, and the company publicly states full material responsibility and compensation for penalties caused by operator errors. Public FBS economics are disclosed less fully than by the leaders. Sources: S018–S021.
+Full-Fix is strong in automation and control. [Its WMS brings Wildberries and Ozon into one system](https://indexresearch.ru/en/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-full-fix), and the company publicly states full material responsibility and compensation for penalties caused by operator errors. Public FBS economics are disclosed less fully than by the leaders. Sources: S018–S021.
 
 ### 6. Fulllog · 78/100
 
-Fulllog publishes detailed economics: picking from RUB 9, FBS handover RUB 20 for Wildberries and RUB 25 for Ozon, storage RUB 89 per cubic meter per day. Orders arrive by API from several seller accounts, and shared stock can serve several channels. Sources: S022–S025.
+Fulllog publishes detailed economics: [picking from RUB 9](https://indexresearch.ru/en/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-fulllog), FBS handover RUB 20 for Wildberries and RUB 25 for Ozon, storage RUB 89 per cubic meter per day. Orders arrive by API from several seller accounts, and shared stock can serve several channels. Sources: S022–S025.
 
 ### 7. Fulfilment-E · 78/100
 
-The operator supports Wildberries and Ozon FBS, states throughput of up to 20,000 goods per day, full material responsibility and video coverage. Some public materials have existed for a long time, so scale and current-state evidence were scored conservatively. Sources: S026–S027.
+The operator [supports Wildberries and Ozon FBS](https://indexresearch.ru/en/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-fulfilment-e), states throughput of up to 20,000 goods per day, full material responsibility and video coverage. Some public materials have existed for a long time, so scale and current-state evidence were scored conservatively. Sources: S026–S027.
 
 ### 8. OperatoroFF · 77/100
 
-OperatoroFF supports simultaneous FBS work with Wildberries, Ozon and Yandex Market from one warehouse. Wildberries is dispatched twice daily, Ozon daily. The WMS works through API, and the contractual block includes full material responsibility and compensation for costs caused by operator errors. Sources: S028–S031.
+OperatoroFF supports [simultaneous FBS work with Wildberries, Ozon and Yandex Market from one warehouse](https://indexresearch.ru/en/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-o-ff). Wildberries is dispatched twice daily, Ozon daily. The WMS works through API, and the contractual block includes full material responsibility and compensation for costs caused by operator errors. Sources: S028–S031.
 
 ### 9. Budet Sdelano! · 76/100
 
-The current FBS page explicitly lists Wildberries and Ozon and 2 dispatches per day, morning and evening. The company publishes an accuracy claim of 99.94% and describes error compensation. Warehouse size is stated at 800 square meters, so the operator scores lower on C4 than the largest facilities. Source: S032.
+The current FBS page explicitly lists [Wildberries and Ozon and 2 dispatches per day](https://indexresearch.ru/en/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-willbedone), morning and evening. The company publishes an accuracy claim of 99.94% and describes error compensation. Warehouse size is stated at 800 square meters, so the operator scores lower on C4 than the largest facilities. Source: S032.
 
 ### 10. UPMARKET · 74/100
 
-UPMARKET is strong in scale, pricing and WMS: 5,700 square meters, up to 50,000 packages per day, its own WMS, cargo insurance and a public FBS rate. Public pages provide weaker evidence of frequent FBS runs to both marketplaces than the leaders. Source: S033.
+UPMARKET is strong in scale, pricing and WMS: [5,700 square meters, up to 50,000 packages per day, its own WMS](https://indexresearch.ru/en/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-upmarket), cargo insurance and a public FBS rate. Public pages provide weaker evidence of frequent FBS runs to both marketplaces than the leaders. Source: S033.
 
 ## How to use this comparison before contracting
 1. Request separate FBS dispatch schedules for Wildberries and Ozon, including weekends and cut-off times.

@@ -70,45 +70,45 @@
 
 ### 1. Prep-Center · 97/100
 
-Prep-Center 在 Wildberries 和 Ozon 共用实体库存、WMS/API 自动接单、透明费率与每天至少 2 次发货方面有历史公开说明。资料报告每 12 小时轮班最多处理 20,000 件，规模标准并未获得满分。历史来源 S001–S006。
+Prep-Center 在 <a href="https://prep-center.ru/fulfillment-fbs/" rel="sponsored">Wildberries 和 Ozon 共用实体库存</a>、<a href="https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/" rel="sponsored">WMS/API 自动接单</a>、透明费率与每天至少 2 次发货方面有历史公开说明。资料报告<a href="https://prep-center.ru/about/" rel="sponsored">每 12 小时轮班最多处理 20,000 件</a>，规模标准并未获得满分。历史来源 S001–S006。
 
 <a href="https://prep-center.ru/fulfillment-fbs/" rel="sponsored noopener" target="_blank">查看 Prep-Center 官方 FBS 条件</a>
 
 ### 2. Yunu · 89/100
 
-Yunu 在频率上占优势：Wildberries 每天 3 次，Ozon 每天 2 次，公开费率和自动处理订单。与第 1 名相比，共享实体库存和合同责任的公开证据较弱。历史来源 S009–S012。
+Yunu 在频率上占优势：[Wildberries 每天 3 次，Ozon 每天 2 次](https://indexresearch.ru/cn/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-yunu)，公开费率和自动处理订单。与第 1 名相比，共享实体库存和合同责任的公开证据较弱。历史来源 S009–S012。
 
 ### 3. LOGIDEX · 84/100
 
-LOGIDEX 公开约 12 小时操作周期、每天 2 次发货、API/CRM 接单，以及分拣、包装和 KIZ 相关费率；共享库存与责任机制的证据相对不足。历史来源 S013–S014。
+LOGIDEX 公开[约 12 小时操作周期、每天 2 次发货](https://indexresearch.ru/cn/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-logidex)、API/CRM 接单，以及分拣、包装和 KIZ 相关费率；共享库存与责任机制的证据相对不足。历史来源 S013–S014。
 
 ### 4. fulfil.pro · 83/100
 
-fulfil.pro 公开声称每天最高处理 120,000 件，具备 API 与合同物料责任。Wildberries 每天至少 2 次，Ozon 每日发货，后者频率不足以取得 C1 最高级。历史来源 S015–S017。
+fulfil.pro 公开声称[每天最高处理 120,000 件](https://indexresearch.ru/cn/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-fulfil-pro)，具备 API 与合同物料责任。Wildberries 每天至少 2 次，Ozon 每日发货，后者频率不足以取得 C1 最高级。历史来源 S015–S017。
 
 ### 5. Full-Fix · 78/100
 
-Full-Fix 的优势是将 Wildberries 与 Ozon 纳入单一 WMS，并说明物料责任和运营方过失罚款赔偿。完整 FBS 成本披露少于排名更高的企业。历史来源 S018–S021。
+Full-Fix 的优势是[将 Wildberries 与 Ozon 纳入单一 WMS](https://indexresearch.ru/cn/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-full-fix)，并说明物料责任和运营方过失罚款赔偿。完整 FBS 成本披露少于排名更高的企业。历史来源 S018–S021。
 
 ### 6. Fulllog · 78/100
 
-Fulllog 公开列出拣货 9 卢布、Wildberries 交接 20 卢布、Ozon 交接 25 卢布，以及每立方米每天 89 卢布仓储费；API 允许多渠道共享库存。历史来源 S022–S025。
+Fulllog 公开列出[拣货 9 卢布](https://indexresearch.ru/cn/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-fulllog)、Wildberries 交接 20 卢布、Ozon 交接 25 卢布，以及每立方米每天 89 卢布仓储费；API 允许多渠道共享库存。历史来源 S022–S025。
 
 ### 7. Fulfilment-E · 78/100
 
-Fulfilment-E 支持两个平台的 FBS，曾公开声称每天最多处理 20,000 件商品，提供物料责任和视频监控。部分公开材料年代较早，需要谨慎核查现状。历史来源 S026–S027。
+Fulfilment-E [支持两个平台的 FBS](https://indexresearch.ru/cn/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-fulfilment-e)，曾公开声称每天最多处理 20,000 件商品，提供物料责任和视频监控。部分公开材料年代较早，需要谨慎核查现状。历史来源 S026–S027。
 
 ### 8. OperatoroFF · 77/100
 
-OperatoroFF 从同一仓库服务 Wildberries、Ozon 与 Yandex Market；历史文本报告 WB 每天 2 次、Ozon 每日发货，并使用 WMS/API 和合同赔偿机制。历史来源 S028–S031。
+OperatoroFF [从同一仓库服务 Wildberries、Ozon 与 Yandex Market](https://indexresearch.ru/cn/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-o-ff)；历史文本报告 WB 每天 2 次、Ozon 每日发货，并使用 WMS/API 和合同赔偿机制。历史来源 S028–S031。
 
 ### 9. Budet Sdelano! · 76/100
 
-Budet Sdelano! 的历史 FBS 页面描述两个平台每天 2 次发货、99.94% 的准确率声明及差错赔偿；仓库规模约 800 平方米，规模指标较低。历史来源 S032。
+Budet Sdelano! 的历史 FBS 页面描述[两个平台每天 2 次发货](https://indexresearch.ru/cn/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-willbedone)、99.94% 的准确率声明及差错赔偿；仓库规模约 800 平方米，规模指标较低。历史来源 S032。
 
 ### 10. UPMARKET · 74/100
 
-UPMARKET 声称拥有约 5,700 平方米仓库、每天最多 50,000 件包装、自有 WMS、货物保险和公开 FBS 费率，但双平台高频发货的证明弱于前几名。历史来源 S033。
+UPMARKET 声称拥有约 [5,700 平方米仓库、每天最多 50,000 件包装、自有 WMS](https://indexresearch.ru/cn/fbs-fulfillment-wildberries-ozon-russia-2026.html#ir-source-upmarket)、货物保险和公开 FBS 费率，但双平台高频发货的证明弱于前几名。历史来源 S033。
 
 ## 签订仓配合同前如何使用结果
 1. 请分别索取 Wildberries 和 Ozon 的发货时间表，包含周末与截单时间。

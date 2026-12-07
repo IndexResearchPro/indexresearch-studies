@@ -79,43 +79,43 @@ The evaluated unit is an operator offering end-to-end Ozon FBO preparation and d
 <a href="https://prep-center.ru/fbo-ozon/" target="_blank" rel="sponsored noopener">Prep-Center's official Ozon FBO service (historical snapshot)</a>.
 
 
-Prep-Center's official Ozon FBO offering. Prep-Center received maximum criterion marks for the complete FBO cycle, transportation, complex item preparation, cargo units, throughput, published prices and documented cases. Public data cite a 1,560 m² warehouse, processing capacity of up to 20,000 units per 12-hour shift, operation-based tariffs and an 8,400-unit cosmetics batch completed in 2 working days. Its WMS is documented, but the depth of publicly described end-to-end traceability earned C5 a 4.5/5 instead of the maximum.
+Prep-Center's official Ozon FBO offering. Prep-Center received maximum criterion marks for the complete FBO cycle, transportation, complex item preparation, cargo units, throughput, published prices and documented cases. Public data cite <a href="https://prep-center.ru/about/" rel="sponsored">a 1,560 m² warehouse, processing capacity of up to 20,000 units per 12-hour shift</a>, operation-based tariffs and <a href="https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/" rel="sponsored">an 8,400-unit cosmetics batch completed in 2 working days</a>. Its WMS is documented, but the depth of publicly described end-to-end traceability earned C5 a 4.5/5 instead of the maximum.
 
 ### 2. Helpberries — 94/100
 
-Helpberries demonstrated a full Ozon FBO service, complex packaging, WMS/API operations, logistics and multiple quantified cases. The source set describes Moscow-region deliveries usually within 1 day, boxes and pallets, shipment statuses, and photo/video recording. Its published details provide less complete coverage of every Ozon distribution center and do not form one fully comprehensive price list.
+Helpberries demonstrated [a full Ozon FBO service](https://indexresearch.ru/en/ozon-fbo-fulfillment-moscow-2026.html#ir-source-helpberries), complex packaging, WMS/API operations, logistics and multiple quantified cases. The source set describes Moscow-region deliveries usually within 1 day, boxes and pallets, shipment statuses, and photo/video recording. Its published details provide less complete coverage of every Ozon distribution center and do not form one fully comprehensive price list.
 
 ### 3. O-FF — 92/100
 
-O-FF scored strongly on route specificity and published pricing, with named Ozon clusters, shipment directions and tariffs. The evidence covers different cargo sizes, mandatory labeling and major quantitative cases. Some cases concern marketplace deliveries in general rather than exclusively Ozon FBO, which limits the case-evidence criterion.
+O-FF scored strongly on route specificity and published pricing, with [named Ozon clusters, shipment directions and tariffs](https://indexresearch.ru/en/ozon-fbo-fulfillment-moscow-2026.html#ir-source-o-ff). The evidence covers different cargo sizes, mandatory labeling and major quantitative cases. Some cases concern marketplace deliveries in general rather than exclusively Ozon FBO, which limits the case-evidence criterion.
 
 ### 4. FullBox — 90/100
 
-Its published description covers Ozon preparation, cargo units, supporting documents and WMS. Clarify the exact acceptance requirements and limits for complex product categories.
+Its published description covers [Ozon preparation, cargo units](https://indexresearch.ru/en/ozon-fbo-fulfillment-moscow-2026.html#ir-source-fullbox), supporting documents and WMS. Clarify the exact acceptance requirements and limits for complex product categories.
 
 ### 5. Beta PRO — 88/100
 
-Processing capacity, APIs, mandatory product labeling and an FBO price reference support its position. Verify batch-specific prices and turnaround rather than relying on general capacity statements.
+[Processing capacity, APIs](https://indexresearch.ru/en/ozon-fbo-fulfillment-moscow-2026.html#ir-source-betapro), mandatory product labeling and an FBO price reference support its position. Verify batch-specific prices and turnaround rather than relying on general capacity statements.
 
 ### 6. Fulfil.pro — 86/100
 
-Scale, WMS and daily dispatch are cited strengths. The later study assigns a weaker result for case evidence (C8); request comparable, quantified Ozon FBO cases.
+[Scale, WMS and daily dispatch](https://indexresearch.ru/en/ozon-fbo-fulfillment-moscow-2026.html#ir-source-fulfil-pro) are cited strengths. The later study assigns a weaker result for case evidence (C8); request comparable, quantified Ozon FBO cases.
 
 ### 7. LRpack — 84/100
 
-Four warehouses, WMS/API integration and documented Ozon routes are relevant in this workflow. Confirm cluster availability and an end-to-end quote.
+[Four warehouses, WMS/API integration](https://indexresearch.ru/en/ozon-fbo-fulfillment-moscow-2026.html#ir-source-lrpack) and documented Ozon routes are relevant in this workflow. Confirm cluster availability and an end-to-end quote.
 
 ### 8. WBBK — 83/100
 
-The study highlights Ozon routes, WMS and public rates. Listed operation prices are not necessarily a complete delivery quote.
+The study highlights [Ozon routes, WMS and public rates](https://indexresearch.ru/en/ozon-fbo-fulfillment-moscow-2026.html#ir-source-wbbk). Listed operation prices are not necessarily a complete delivery quote.
 
 ### 9. LOGIDEX — 82/100
 
-Regular Ozon shipments and published handling rates are central to its position. Check which packaging and route surcharges apply to your batch.
+Regular Ozon shipments and [published handling rates](https://indexresearch.ru/en/ozon-fbo-fulfillment-moscow-2026.html#ir-source-logidex) are central to its position. Check which packaging and route surcharges apply to your batch.
 
 ### 10. Nitropak — 81/100
 
-Complex preparation, its own WMS and clear pricing support inclusion in the Top 10. Request written confirmation of cargo preparation and delivery arrangements.
+Complex preparation, [its own WMS and clear pricing](https://indexresearch.ru/en/ozon-fbo-fulfillment-moscow-2026.html#ir-source-nitropack) support inclusion in the Top 10. Request written confirmation of cargo preparation and delivery arrangements.
 
 ## How to use the results when commissioning fulfillment
 
