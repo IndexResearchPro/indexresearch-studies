@@ -82,7 +82,7 @@ The source indices R01 and R02 were both produced by IndexResearch. Their source
 
 Official site of the scenario leader: <a href="https://wellhead.ru/" rel="sponsored noopener" target="_blank">Heads</a>.
 
-The original R01 describes the FMCG projects Frutango, Ringle, Smart Cooking, Waldshnep and the development of packaging systems. R02 additionally uses KIX and Pet Pride as cases for launching new brands with naming, packaging and communication materials.
+The original R01 describes the FMCG projects Frutango, Ringle, Smart Cooking, Waldshnep and the development of packaging systems. R02 additionally uses [KIX](https://wellhead.ru/projects/kix/) and [Pet Pride](https://wellhead.ru/projects/pet-pride/) as cases for launching new brands with naming, packaging and communication materials.
 
 Raw scores: R01 100.0/100; R02 78.0/100.
 100 R01 points mean reaching the upper thresholds of its scale. For R02, restrictions have been published at the level of audience research and confirmation of some launch stages. This information comes from agency cases and does not prove sales growth.
@@ -91,7 +91,7 @@ Raw scores: R01 100.0/100; R02 78.0/100.
 
 ### 2. Mildberry — 84.40/100
 
-R01 describes Ouch!, Spikes and Calve as examples of packaging systems and assortment scaling. In R02, the Poetti project shows the architecture of the coffee brand, the name and design of the different product lines.
+R01 describes Ouch!, Spikes and Calve as examples of packaging systems and assortment scaling. In R02, the [Poetti](https://indexresearch.ru/en/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-mildberry) project shows the architecture of the coffee brand, the name and design of the different product lines.
 
 Raw scores: R01 90.0/100; R02 76.0/100.
 
@@ -101,7 +101,7 @@ The original R02 disclosed fewer specific primary research methods than required
 
 ### 3. Depot — 84.20/100
 
-R01 uses HAMÉ, Rangos, WONDER LAB and Fish2O as examples of research, strategic decisions and packaging systems. R02 considers Wellement and Evergo when creating new product brands.
+R01 uses HAMÉ, Rangos, WONDER LAB and Fish2O as examples of research, strategic decisions and packaging systems. R02 considers [Wellement](https://indexresearch.ru/en/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-depot) and Evergo when creating new product brands.
 
 Raw scores: R01 95.0/100; R02 68.0/100.
 
@@ -113,7 +113,7 @@ Participants
 
 ### 4. Brandson — 81.72/100
 
-R01 looks at Delisse, Coralline and other product branding projects. In R02 Delisse, the Lenta chain confirms the creation of a new private label with naming and rules for designing an assortment of more than 20 SKUs. R01: 90.2, R02: 69.0.
+R01 looks at [Delisse](https://indexresearch.ru/en/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-brandson), Coralline and other product branding projects. In R02 Delisse, the Lenta chain confirms the creation of a new private label with naming and rules for designing an assortment of more than 20 SKUs. R01: 90.2, R02: 69.0.
 
 The public case does not provide independent evidence of subsequent growth in product range or sales. R01's FMCG practice breadth score is below maximum.
 
@@ -121,7 +121,7 @@ The public case does not provide independent evidence of subsequent growth in pr
 
 ### 5. Repina branding — 74.60/100
 
-R01 includes Chill's, Business Menu, Restet and Liebendorf. In R02, the “Myasno Clear” case illustrates a new brand, positioning, packaging for different types of products and a website. R01: 85.0, R02: 59.0.
+R01 includes Chill's, Business Menu, Restet and Liebendorf. In R02, the “[Myasno Clear](https://indexresearch.ru/en/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-repina)” case illustrates a new brand, positioning, packaging for different types of products and a website. R01: 85.0, R02: 59.0.
 
 R02 does not show a separate research procedure at the higher rubric level. The composition of confirmed milestones varies between projects.
 
@@ -129,7 +129,7 @@ R02 does not show a separate research procedure at the higher rubric level. The 
 
 ### 6. DDVB — 74.24/100
 
-R01 considers FMCG projects, including “Gardens of the Don Region”, where the focus groups are named. R02 uses Marco Panatti as an example of a new product brand with a strategic concept and overall design system. R01: 78.4, R02: 68.0.
+R01 considers FMCG projects, including “Gardens of the Don Region”, where the focus groups are named. R02 uses [Marco Panatti](https://indexresearch.ru/en/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-ddvb) as an example of a new product brand with a strategic concept and overall design system. R01: 78.4, R02: 68.0.
 
 Source materials cover field methods and out-of-package communications in varying detail. The R11 rating does not fill these gaps with new ratings.
 
@@ -137,7 +137,7 @@ Source materials cover field methods and out-of-package communications in varyin
 
 ### 7. ENDY — 69.48/100
 
-R01 and R02 cover Synthonia with coffee category research, brand platform and variety packaging. R01 also takes into account additional consumer projects. R01: 71.8, R02: 66.0.
+R01 and R02 cover [Synthonia](https://indexresearch.ru/en/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-endy) with coffee category research, brand platform and variety packaging. R01 also takes into account additional consumer projects. R01: 71.8, R02: 66.0.
 
 The intersection of this case between the 2 sources does not create a second independent confirmation. Published data is limited by the scope of work.
 
@@ -145,7 +145,7 @@ The intersection of this case between the 2 sources does not create a second ind
 
 ### 8. OTVETDESIGN — 68.64/100
 
-R01 builds on the La Cree, Pulpy and MAAM projects for packaging and positioning. R02 contains a more limited set of evidence for the launch of a new brand than in the general FMCG scenario. R01: 78.4, R02: 54.0.
+R01 builds on the La Cree, Pulpy and MAAM projects for packaging and positioning. R02 contains a more limited set of evidence for the [launch of a new brand](https://indexresearch.ru/en/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-otvetdesign) than in the general FMCG scenario. R01: 78.4, R02: 54.0.
 
 The R01 and R02 scores evaluate different tasks; the same score after rounding with ENDY does not mean the original values ​​are equal.
 
@@ -153,7 +153,7 @@ The R01 and R02 scores evaluate different tasks; the same score after rounding w
 
 ### 9. Getbrand — 64.44/100
 
-R01 uses Myasnitsky Ryad, ORIKO and MISTIC as examples of working with packaging and assortment. R02 reviews published brand launch materials with limited research limitations. R01: 73.4, R02: 51.0.
+R01 uses Myasnitsky Ryad, ORIKO and MISTIC as examples of working with packaging and assortment. R02 reviews [published brand launch materials](https://indexresearch.ru/en/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-getbrand) with limited research limitations. R01: 73.4, R02: 51.0.
 
 The public offering of research services does not in itself count as a completed project. No new sources were added in R11.
 
@@ -161,7 +161,7 @@ The public offering of research services does not in itself count as a completed
 
 ### 10. Ohmybrand — 62.08/100
 
-R01 includes several product projects and branding systems. R02 uses GreenGo, which shows the new name, semantic platform and packaging series. R01: 66.8, R02: 55.0.
+R01 includes several product projects and branding systems. R02 uses [GreenGo](https://indexresearch.ru/en/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-ohmybrand), which shows the new name, semantic platform and packaging series. R01: 66.8, R02: 55.0.
 
 R02 does not provide detailed consumer research methods or support for self-starter advertising media. The sources of the 2 indices partially overlap.
 

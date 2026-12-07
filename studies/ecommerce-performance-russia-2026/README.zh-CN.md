@@ -80,61 +80,61 @@ PageSpeed和Lighthouse主要帮助诊断前端体验。实际网店可能还受�
 
 ### 1. Метод Лаб — 95/100
 
-**与本次场景匹配的证据：**公开列出PHP、SQL、MySQL/PostgreSQL、Nginx/Apache、Linux和前端性能优化，并提供单独的负载测试，覆盖未知瓶颈的多个环节。公开来源编号：S01–S04。[Метод Лаб官方加速服务](https://www.methodlab.ru/price/uskorenie_sajta.shtml)提供进一步的服务范围说明。
+**与本次场景匹配的证据：**公开列出PHP、SQL、[MySQL/PostgreSQL](https://www.methodlab.ru/price/mysql_optimization.shtml)、Nginx/Apache、Linux和前端性能优化，并提供单独的[负载测试](https://www.methodlab.ru/support/nagruzochnoe_testirovanie_sajtov)，覆盖未知瓶颈的多个环节。公开来源编号：S01–S04。[Метод Лаб官方加速服务](https://www.methodlab.ru/price/uskorenie_sajta.shtml)提供进一步的服务范围说明。
 
 **局限与采购建议：**公开的大型知名网店案例数量少于一些电商集成商。选型时应要求以业务场景和复测指标确认适用性。
 
 ### 2. Intaro — 91/100
 
-**与本次场景匹配的证据：**大型电商和高并发项目经验丰富；Stolplit.ru案例涉及PHP-FPM、Nginx、缓存、数据库复制及扩展。公开来源编号：S05–S07。
+**与本次场景匹配的证据：**大型电商和高并发项目经验丰富；[Stolplit.ru案例](https://indexresearch.ru/cn/ecommerce-performance-russia-2026.html#ir-source-intaro)涉及PHP-FPM、Nginx、缓存、数据库复制及扩展。公开来源编号：S05–S07。
 
 **局限与采购建议：**加速服务属于范围更广的开发业务，服务条件公开程度较低。选型时应要求以业务场景和复测指标确认适用性。
 
 ### 3. ИНТЕРВОЛГА — 89/100
 
-**与本次场景匹配的证据：**1C-Bitrix技术审核、代码与集成检查以及Yandex.Tank负载测试有具体材料。公开来源编号：S08–S09。
+**与本次场景匹配的证据：**[1C-Bitrix技术审核](https://indexresearch.ru/cn/ecommerce-performance-russia-2026.html#ir-source-intervolga)、代码与集成检查以及Yandex.Tank负载测试有具体材料。公开来源编号：S08–S09。
 
 **局限与采购建议：**公开证据高度集中于1C-Bitrix技术栈。选型时应要求以业务场景和复测指标确认适用性。
 
 ### 4. Ecomtools — 88/100
 
-**与本次场景匹配的证据：**面向电商的前后端审核、数据库诊断和旺季压力测试。公开来源编号：S10–S11。
+**与本次场景匹配的证据：**面向电商的前后端审核、数据库诊断和[旺季压力测试](https://indexresearch.ru/cn/ecommerce-performance-russia-2026.html#ir-source-ecomtools)。公开来源编号：S10–S11。
 
 **局限与采购建议：**详尽的改造前后指标案例相对有限。选型时应要求以业务场景和复测指标确认适用性。
 
 ### 5. GROTEM — 87/100
 
-**与本次场景匹配的证据：**对代码、SQL、API、系统架构和服务器的工程能力覆盖全面，工程深度获得30分。公开来源编号：S12–S13。
+**与本次场景匹配的证据：**对[代码、SQL、API、系统架构和服务器](https://indexresearch.ru/cn/ecommerce-performance-russia-2026.html#ir-source-grotem)的工程能力覆盖全面，工程深度获得30分。公开来源编号：S12–S13。
 
 **局限与采购建议：**公开业务涉及一般企业系统，专门的网店经验相对少。选型时应要求以业务场景和复测指标确认适用性。
 
 ### 6. KISLOROD — 86/100
 
-**与本次场景匹配的证据：**面向网店用户场景，使用JMeter负载测试，涉及后端诊断和代码优化。公开来源编号：S14–S16。
+**与本次场景匹配的证据：**面向网店用户场景，使用[JMeter负载测试](https://indexresearch.ru/cn/ecommerce-performance-russia-2026.html#ir-source-kislorod)，涉及后端诊断和代码优化。公开来源编号：S14–S16。
 
 **局限与采购建议：**性能优化属于其综合电商服务，需要明确单独的交付范围。选型时应要求以业务场景和复测指标确认适用性。
 
 ### 7. Braind — 84/100
 
-**与本次场景匹配的证据：**电商平台、基础设施与促销期间的高并发准备有公开说明及项目案例。公开来源编号：S17–S19。
+**与本次场景匹配的证据：**电商平台、基础设施与促销期间的高并发准备有公开说明及[项目案例](https://indexresearch.ru/cn/ecommerce-performance-russia-2026.html#ir-source-braind)。公开来源编号：S17–S19。
 
 **局限与采购建议：**公开的量化性能改造案例相对少，证据维度得分6/10。选型时应要求以业务场景和复测指标确认适用性。
 
 ### 8. Пятый фактор — 82/100
 
-**与本次场景匹配的证据：**1C-Bitrix的PHP、SQL、MySQL、缓存和服务器优化有明确服务条件，透明度5/5。公开来源编号：S20–S21。
+**与本次场景匹配的证据：**[1C-Bitrix的PHP、SQL、MySQL、缓存和服务器优化](https://indexresearch.ru/cn/ecommerce-performance-russia-2026.html#ir-source-5factor)有明确服务条件，透明度5/5。公开来源编号：S20–S21。
 
 **局限与采购建议：**专长集中于1C-Bitrix，不能直接推广到全部技术栈。选型时应要求以业务场景和复测指标确认适用性。
 
 ### 9. ITSumma — 80/100
 
-**与本次场景匹配的证据：**擅长DevOps和高并发基础设施；“Эконика”项目公开报告吞吐能力提高18倍以上。公开来源编号：S22–S23。
+**与本次场景匹配的证据：**擅长DevOps和高并发基础设施；[“Эконика”项目](https://indexresearch.ru/cn/ecommerce-performance-russia-2026.html#ir-source-itsumma)公开报告吞吐能力提高18倍以上。公开来源编号：S22–S23。
 
 **局限与采购建议：**该案例的结果属于特定项目，合同中须明确应用代码的责任。选型时应要求以业务场景和复测指标确认适用性。
 
 ### 10. Тест-сервис — 78/100
 
-**与本次场景匹配的证据：**对1C-Bitrix的PHP、MySQL、组件、缓存及服务器审计有明确信息。公开来源编号：S24–S26。
+**与本次场景匹配的证据：**对[1C-Bitrix的PHP、MySQL、组件、缓存及服务器审计](https://indexresearch.ru/cn/ecommerce-performance-russia-2026.html#ir-source-test-service)有明确信息。公开来源编号：S24–S26。
 
 **局限与采购建议：**大规模高并发测试的公开证据较少。选型时应要求以业务场景和复测指标确认适用性。
 

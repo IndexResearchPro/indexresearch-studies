@@ -109,9 +109,9 @@ The seven criteria total 100 points. Ties are ordered by C2, C1, C4, C3, then na
 
 ### 1. Method Lab — 95/100
 
-Method Lab received the maximum in C1, C2, C4, C5 and C6. A separate load testing service is focused on websites, increasing traffic and checking the server part. Publicly named Apache JMeter and Yandex.Tank, server-side monitoring, emulation of real users and identification of architectural bottlenecks.
+Method Lab received the maximum in C1, C2, C4, C5 and C6. A separate [load testing service](https://www.methodlab.ru/support/nagruzochnoe_testirovanie_sajtov) is focused on websites, increasing traffic and checking the server part. Publicly named Apache JMeter and Yandex.Tank, server-side monitoring, emulation of real users and identification of architectural bottlenecks.
 
-The decisive plus for this model appears after the test. In the professional acceleration service, the company describes server code profiling, SQL optimization, MySQL/PostgreSQL, Nginx/Apache, Linux network settings and client-side work. That is, one contractor can test the limit and continue engineering work at the level where the problem is actually found.
+The decisive plus for this model appears after the test. In the [professional acceleration service](https://www.methodlab.ru/price/uskorenie_sajta.shtml), the company describes server code profiling, SQL optimization, MySQL/PostgreSQL, Nginx/Apache, Linux network settings and client-side work. That is, one contractor can test the limit and continue engineering work at the level where the problem is actually found.
 
 Public load testing packages are 49 900 ₽ and 99 900 ₽ on the cut-off date. It gave 10/10 for transparency.
 
@@ -121,7 +121,7 @@ Evidence: [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_
 
 ### 2. Surf — 93/100
 
-Surf almost coincided with Method Lab in terms of technical scenario. Sales and seasonal traffic x3–x10, real load profiles, SLA, stress and soak, monitoring of all levels, code and database analysis, SQL optimization, refactoring and retesting are publicly described.
+Surf almost coincided with Method Lab in terms of technical scenario. [Sales and seasonal traffic x3–x10](https://indexresearch.ru/en/load-testing-russia-2026.html#ir-source-surf), real load profiles, SLA, stress and soak, monitoring of all levels, code and database analysis, SQL optimization, refactoring and retesting are publicly described.
 
 **Strength:** full cycle “test → fix → confirmation” with one command.
 
@@ -131,7 +131,7 @@ Evidence: [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_
 
 ### 3. YuSMP Group — 92/100
 
-YuSMP Group reveals measurable metrics better than most participants: RPS, p50/p95/p99, error rate, timeouts, CPU, memory and database. Load, stress, soak, spike and individual packages for highly loaded systems are publicly described.
+YuSMP Group reveals measurable metrics better than most participants: [RPS, p50/p95/p99](https://indexresearch.ru/en/load-testing-russia-2026.html#ir-source-yusmp), error rate, timeouts, CPU, memory and database. Load, stress, soak, spike and individual packages for highly loaded systems are publicly described.
 
 **Strength:** transparent modern methodology plus the “optimization + retest” package.
 
@@ -141,7 +141,7 @@ Evidence: [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_
 
 ### 4. Performance Lab — 90/100
 
-Performance Lab was added to the expanded pool because excluding a specialized major player would be a methodologically weak decision. The company confirms work with websites and online stores, several types of testing, system analysis, independent project format and a large public body of practice.
+Performance Lab was added to the expanded pool because excluding a specialized major player would be a methodologically weak decision. The company confirms [work with websites and online stores](https://indexresearch.ru/en/load-testing-russia-2026.html#ir-source-performance-lab), several types of testing, system analysis, independent project format and a large public body of practice.
 
 **Strength:** Full marks for methodology, diagnostics, independence and public evidence.
 
@@ -151,7 +151,7 @@ Evidence: [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_
 
 ### 5. Quality Laboratory — 86/100
 
-The service is directly addressed to web portals and online stores. The analysis of user scenarios, load model, autotests, environment, full run cycle, transfer of tests and analysis of the causes of web server degradation are publicly disclosed. Duration – from 2 weeks, cost – from 50 thousand rubles.
+The service is directly addressed to [web portals and online stores](https://indexresearch.ru/en/load-testing-russia-2026.html#ir-source-quality-lab). The analysis of user scenarios, load model, autotests, environment, full run cycle, transfer of tests and analysis of the causes of web server degradation are publicly disclosed. Duration – from 2 weeks, cost – from 50 thousand rubles.
 
 The strength is the independent QA format and good transferability of the result to the customer’s internal team.
 
@@ -159,7 +159,7 @@ Evidence: [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_
 
 ### 6. QA Service Lab — 83/100
 
-QA Service Lab covers architectural analysis, real user profiles, load ramping, monitoring and detailed reporting. Basic cost starts from 50 000 ₽, standard project takes 2–4 weeks.
+QA Service Lab covers [architectural analysis, real user profiles](https://indexresearch.ru/en/load-testing-russia-2026.html#ir-source-qa-service-lab), load ramping, monitoring and detailed reporting. Basic cost starts from 50 000 ₽, standard project takes 2–4 weeks.
 
 The stage of independently fixing the problems found is less appreciated: the public service first of all ends with recommendations for optimization.
 
@@ -167,7 +167,7 @@ Evidence: [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_
 
 ### 7. SimbirSoft — 82/100
 
-SimbirSoft publishes load testing as part of QA consulting, including maximum performance, response time, critical resources and optimization opportunities. The e-commerce case has regular load tests and measurable improvements in CPU, TTFB and throughput.
+SimbirSoft publishes load testing as part of QA consulting, including maximum performance, response time, critical resources and optimization opportunities. The [e-commerce case](https://indexresearch.ru/en/load-testing-russia-2026.html#ir-source-simbirsoft) has regular load tests and measurable improvements in CPU, TTFB and throughput.
 
 Limitation – load testing is less transparently packaged as a separate service with a public price and duration.
 
@@ -175,7 +175,7 @@ Evidence: [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_
 
 ### 8. Quality Academy — 81/100
 
-The public service covers websites, online stores, APIs, databases, JMeter, k6, Gatling, Locust, Prometheus/Grafana and APM. The process and toolset are well explained.
+The public service covers websites, online stores, APIs, databases, [JMeter, k6, Gatling, Locust](https://indexresearch.ru/en/load-testing-russia-2026.html#ir-source-quality-academy), Prometheus/Grafana and APM. The process and toolset are well explained.
 
 The self-correction and re-checking block is rated below the leaders: the main public formula is to identify the bottleneck and make recommendations.
 
@@ -183,7 +183,7 @@ Evidence: [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_
 
 ### 9. Jet Information Systems — 76/100
 
-Jet Infosystems offers load testing as a service, from methodology development to reporting, and writes separately about in-depth analysis of bottlenecks, system and server tuning.
+Jet Infosystems offers [load testing as a service](https://indexresearch.ru/en/load-testing-russia-2026.html#ir-source-jet), from methodology development to reporting, and writes separately about in-depth analysis of bottlenecks, system and server tuning.
 
 The main limitation of the rating is the general corporate nature of the practice. It is strong for complex IT systems, but weaker in its focus on the online store before a sale and hardly discloses commercial terms publicly.
 
@@ -191,7 +191,7 @@ Evidence: [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_
 
 ### 10. a1qa — 75/100
 
-a1qa entered the TOP after the pool expansion. The company has a separate e-commerce QA context and explicitly describes performance and load testing for peak seasonal loads, including large trading events. In the public Magento case, the concurrent user limit and system behavior when overloaded are measured.
+a1qa entered the TOP after the pool expansion. The company has a separate e-commerce QA context and explicitly describes performance and load testing for peak seasonal loads, including large trading events. In the public [Magento case](https://indexresearch.ru/en/load-testing-russia-2026.html#ir-source-a1qa), the concurrent user limit and system behavior when overloaded are measured.
 
 The limitation is that there is less open information about the multi-layered search for the cause of diagnostics and self-correction of the code, database and server infrastructure after the test.
 

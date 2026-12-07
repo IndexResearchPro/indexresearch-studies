@@ -112,7 +112,7 @@
 
 ### 1. HEADS (Wellhead) — 82/100
 
-EvoKom 公司的 Libretta 是本组案例中对大型女性卫生用品系列描述最详细的项目。HEADS 介绍了品牌更新、标识设计、颜色及图形区分、信息层级和独立包装的适配。项目覆盖超过20个SKU，并将规则写入品牌手册。历史案例 Ola! 于2009年开始更新，涉及超过70个商品规格；GfK Russia 负责测试竞标方案，Wellhead 赢得竞标，该测试并非 HEADS 自行开展。为 Syassky 纸浆造纸厂开展的 Kleo 项目中，机构报告了定量名称测试及在线货架包装测试。三个案例分别体现新品牌、现有品牌更新及大型产品系列设计。
+EvoKom 公司的 [Libretta](https://wellhead.ru/projects/libretta/) 是本组案例中对大型女性卫生用品系列描述最详细的项目。HEADS 介绍了品牌更新、标识设计、颜色及图形区分、信息层级和独立包装的适配。项目覆盖超过20个SKU，并将规则写入品牌手册。历史案例 [Ola!](https://wellhead.ru/projects/ola/) 于2009年开始更新，涉及超过70个商品规格；GfK Russia 负责测试竞标方案，Wellhead 赢得竞标，该测试并非 HEADS 自行开展。为 Syassky 纸浆造纸厂开展的 [Kleo](https://wellhead.ru/projects/kleo/) 项目中，机构报告了定量名称测试及在线货架包装测试。三个案例分别体现新品牌、现有品牌更新及大型产品系列设计。
 
 可将 HEADS 纳入大型包装体系招标。应询问当前团队、不同包装规格的样稿、消费者测试原始报告、包含的适配数量和生产限制。历史项目不能证明团队始终相同或未来销售效果。
 
@@ -122,83 +122,83 @@ EvoKom 公司的 Libretta 是本组案例中对大型女性卫生用品系列描
 
 ### 2. Mildberry — 62/100
 
-Little Times 是 Ontex 与零售商 Lenta 合作推出的纸尿裤自有品牌。Mildberry 公开说明了市场与消费者研究、品牌平台、命名、包装、功能信息、品牌手册及数字内容。核心任务是建立家长对自有品牌的信任。本模型中，其研究和传播交付得分高于 HEADS；所读案例未明确尺码系列与SKU数量。
+[Little Times](https://indexresearch.ru/cn/personal-hygiene-branding-russia-2026.html#ir-source-mildberry) 是 Ontex 与零售商 Lenta 合作推出的纸尿裤自有品牌。Mildberry 公开说明了市场与消费者研究、品牌平台、命名、包装、功能信息、品牌手册及数字内容。核心任务是建立家长对自有品牌的信任。本模型中，其研究和传播交付得分高于 HEADS；所读案例未明确尺码系列与SKU数量。
 
 适合评估纸尿裤自有品牌的创建及传播方案。应索取尺码体系、技术稿范围及测试资料。牙膏与除臭剂项目不属于最终研究类别。
 
-[M1: Little Times](https://mildberry.com/work/little-times/)
+M1: Little Times
 
 ### 3. Getbrand — 53/100
 
-Silk Sense 是 Ola! 后续阶段的项目，与 Wellhead 2009年的更新不同。Getbrand 描述了包装审查、系列之间及内部的产品区分、香味和功能信息区、标识更新及销售团队反馈。SANSUMI 则是亚洲纸尿裤品牌进入俄罗斯市场的另一个项目，体现新品牌与更新两类任务。
+[Silk Sense](https://indexresearch.ru/cn/personal-hygiene-branding-russia-2026.html#ir-source-getbrand) 是 Ola! 后续阶段的项目，与 Wellhead 2009年的更新不同。Getbrand 描述了包装审查、系列之间及内部的产品区分、香味和功能信息区、标识更新及销售团队反馈。SANSUMI 则是亚洲纸尿裤品牌进入俄罗斯市场的另一个项目，体现新品牌与更新两类任务。
 
 适合评估现有品牌更新或国际品牌本地化。应索取消费者研究、品牌规范及实际适配SKU数，这些在所读材料中尚未确认。
 
-[G1: Silk Sense](https://www.getbrand.ru/portfolio/silk-sense/), [G2: SANSUMI](https://www.getbrand.ru/portfolio/sansumi-podguzniki-dlya-detey/)
+G1: Silk Sense, G2: SANSUMI
 
 ### 4. BRANDEXPERT / Ostrov Svobody — 52/100
 
-PINKISS 通过命名、角色和包装联系纸尿裤、拉拉裤与湿巾。BASIC、PREMIUM、ECO 系列有不同角色，包装标示适用年龄。案例说明了定位、命名、品牌标识与印刷设计。
+[PINKISS](https://indexresearch.ru/cn/personal-hygiene-branding-russia-2026.html#ir-source-brandexpert) 通过命名、角色和包装联系纸尿裤、拉拉裤与湿巾。BASIC、PREMIUM、ECO 系列有不同角色，包装标示适用年龄。案例说明了定位、命名、品牌标识与印刷设计。
 
 适合需要明显区分多个系列的制造商。应核实实际发布SKU数量、尺码编码、印刷支持及消费者测试。
 
-[B1: PINKISS](https://www.os-design.ru/portfolio/item/pinkiss)
+B1: PINKISS
 
 ### 5. SABO branding — 49/100
 
-Nipi-Dipi 为新纸尿裤与拉拉裤品牌。SABO 介绍了命名、品牌平台、标识、角色与使用指南。不同动物姿势区分产品款式，颜色和角色区分尺码。日本风格是视觉表达，不证明商品原产地或质量。
+[Nipi-Dipi](https://indexresearch.ru/cn/personal-hygiene-branding-russia-2026.html#ir-source-sabo) 为新纸尿裤与拉拉裤品牌。SABO 介绍了命名、品牌平台、标识、角色与使用指南。不同动物姿势区分产品款式，颜色和角色区分尺码。日本风格是视觉表达，不证明商品原产地或质量。
 
 适合需要清楚尺码区分和亲和视觉的品牌。应核实上市实施情况、SKU规模、印刷稿及货架和缩略图测试。
 
-[S1: Nipi-Dipi](https://sabo.studio/nipi-dipi)
+S1: Nipi-Dipi
 
 ### 6. CANOE — 45/100
 
-CANOE 在 Siyatelstvo（Сиятельство）案例中描述了市场规模及竞争分析、命名、品牌平台、品牌手册、护垫和香皂包装、网站及社交媒体设计。香皂不产生额外的一次性用品系列得分。案例体现新品牌的连续开发流程，但没有说明护垫款式数量及编码规则。
+CANOE 在 [Siyatelstvo](https://indexresearch.ru/cn/personal-hygiene-branding-russia-2026.html#ir-source-canoe)（Сиятельство）案例中描述了市场规模及竞争分析、命名、品牌平台、品牌手册、护垫和香皂包装、网站及社交媒体设计。香皂不产生额外的一次性用品系列得分。案例体现新品牌的连续开发流程，但没有说明护垫款式数量及编码规则。
 
 适合创建规模较小且需要统一传播的新品牌。应索取不同规格的设计稿、扩展计划、研究结果和实施文件。
 
-[C1: Сиятельство](https://canoeone.com/siyatelstvo)
+C1: Сиятельство
 
 ### 7. DDVB — 43/100
 
-Somfort 为 EvoKom 的卫生用品品牌，强调舒适与防护。DDVB 描述了研究（未说明方法）、定位、命名、标识及包装设计，重点突出吸收能力、尺码与产品属性。
+[Somfort](https://indexresearch.ru/cn/personal-hygiene-branding-russia-2026.html#ir-source-ddvb) 为 EvoKom 的卫生用品品牌，强调舒适与防护。DDVB 描述了研究（未说明方法）、定位、命名、标识及包装设计，重点突出吸收能力、尺码与产品属性。
 
 适合需要清晰功能信息的新品牌。应索取确切SKU范围、编码规则、研究报告和生产文件。
 
-[DD1: Somfort](https://www.ddvb.ru/portfolio/somfort/)
+DD1: Somfort
 
 ### 8. OTVETDESIGN — 41/100
 
-BRAND FOR MY SON 是包含婴儿纸尿裤和拉拉裤的家庭品牌。案例介绍树形标识、家庭照片、品牌手册和视频。宽泛商品类别的颜色并不能证明纸尿裤尺码编码体系，因此未对该项加分。
+[BRAND FOR MY SON](https://indexresearch.ru/cn/personal-hygiene-branding-russia-2026.html#ir-source-otvetdesign) 是包含婴儿纸尿裤和拉拉裤的家庭品牌。案例介绍树形标识、家庭照片、品牌手册和视频。宽泛商品类别的颜色并不能证明纸尿裤尺码编码体系，因此未对该项加分。
 
 适合多个家庭护理产品共用品牌的企业。应询问具体尺码系列如何扩展及如何引入新款式。
 
-[O1: BRAND FOR MY SON](https://otvetdesign.ru/brand-for-my-son)
+O1: BRAND FOR MY SON
 
 ### 9. Brandiziac — 39/100
 
-Milana（Милана）项目更新现有女性卫生用品品牌的标识及包装，同时保持辨识度。制造商在案例描述的任务中计划更新30个SKU，这属于计划范围，不是确认生产30个SKU的证据。颜色变化及区分体系用于产品导航。
+[Milana](https://indexresearch.ru/cn/personal-hygiene-branding-russia-2026.html#ir-source-brandiziac)（Милана）项目更新现有女性卫生用品品牌的标识及包装，同时保持辨识度。制造商在案例描述的任务中计划更新30个SKU，这属于计划范围，不是确认生产30个SKU的证据。颜色变化及区分体系用于产品导航。
 
 适合需要保持熟悉视觉逻辑的更新项目。应核实实际生产SKU、功能差异标记及后续新品规则。
 
-[BI1: Милана](https://brandiziac.ru/branding_milana)
+BI1: Милана
 
 ### 10. Brand Hub — 37/100
 
-Little Art 是高端婴儿纸尿裤和拉拉裤案例。Brand Hub 描述命名、标识及包装，报告的项目周期为3周。所读文本没有详细尺码导航体系或实际发布数量。
+[Little Art](https://indexresearch.ru/cn/personal-hygiene-branding-russia-2026.html#ir-source-brand-hub) 是高端婴儿纸尿裤和拉拉裤案例。Brand Hub 描述命名、标识及包装，报告的项目周期为3周。所读文本没有详细尺码导航体系或实际发布数量。
 
 适合评估新品牌创意概念。应索取包装规格、设计稿数量及适配计划；单个项目的3周不构成未来交付承诺。
 
-[BH1: Little Art](https://brand-hub.ru/projects/little-art)
+BH1: Little Art
 
 ### 11. Grotesk — 27/100
 
-Panda Loo 是 Grotesk（Гротеск）于2025年7月3日在 RUWARD 发布的机构自述案例。团队介绍了面向俄语消费者的角色、标识、包装、广告及产品样板。所读文字未证明具体尺码编码或SKU数量。
+[Panda Loo](https://indexresearch.ru/cn/personal-hygiene-branding-russia-2026.html#ir-source-grotesk) 是 Grotesk（Гротеск）于2025年7月3日在 RUWARD 发布的机构自述案例。团队介绍了面向俄语消费者的角色、标识、包装、广告及产品样板。所读文字未证明具体尺码编码或SKU数量。
 
 该机构符合入选条件并保留于完整矩阵，但未进入前10名。若是小规模婴儿用品品牌项目，也可要求其提供多尺码和多款式的案例。
 
-[GR1: Panda Loo](https://ruward.ru/cases/8952/)
+GR1: Panda Loo
 
 ## 如何在招标中使用排名
 

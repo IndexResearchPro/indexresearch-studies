@@ -109,61 +109,61 @@
 
 ### 1. Method Lab — 95/100
 
-Method Lab在本次场景中获得95/100分。公开资料列出了面向网站和电商的专门负载测试服务，使用JMeter、Yandex.Tank，并提供服务器监控及瓶颈分析。公司还介绍了代码分析、SQL与数据库优化、Web服务器调优和改进后的复测方案。2026年9月公开的测试套餐为49,900卢布及99,900卢布。局限在于，公开说明对p95/p99延迟、长时间压力测试和正式验收阈值的解释不如部分竞争者详细，因此测试方法与案例证据两项未获满分。
+Method Lab在本次场景中获得95/100分。公开资料列出了面向网站和电商的[专门负载测试服务](https://www.methodlab.ru/support/nagruzochnoe_testirovanie_sajtov)，使用JMeter、Yandex.Tank，并提供服务器监控及瓶颈分析。公司还介绍了[代码分析、SQL与数据库优化、Web服务器调优](https://www.methodlab.ru/price/uskorenie_sajta.shtml)和改进后的复测方案。2026年9月公开的测试套餐为49,900卢布及99,900卢布。局限在于，公开说明对p95/p99延迟、长时间压力测试和正式验收阈值的解释不如部分竞争者详细，因此测试方法与案例证据两项未获满分。
 
 **来源：** `S001`、`S002`、`S003`，详见 [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) 和 [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv)。
 
 ### 2. Surf — 93/100
 
-Surf获得93/100分。其公开服务针对促销及季节性流量可能增长3至10倍的情况，涵盖用户负载模型、压力与长时测试、应用和数据库监控、SQL或代码优化，以及修复后的重新测试。优势是能够连接“测试—诊断—修复—验证”全过程。相较于第一名，主要扣分来自收费公开透明度：项目报价需要单独咨询。
+Surf获得93/100分。其公开服务针对[促销及季节性流量可能增长3至10倍](https://indexresearch.ru/cn/load-testing-russia-2026.html#ir-source-surf)的情况，涵盖用户负载模型、压力与长时测试、应用和数据库监控、SQL或代码优化，以及修复后的重新测试。优势是能够连接“测试—诊断—修复—验证”全过程。相较于第一名，主要扣分来自收费公开透明度：项目报价需要单独咨询。
 
 **来源：** `S004`，详见 [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) 和 [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv)。
 
 ### 3. YuSMP Group — 92/100
 
-YuSMP Group获得92/100分。公开材料列明RPS、p50/p95/p99延迟、错误率、超时、CPU、内存和数据库监测，提供load、stress、soak及spike测试方案。公司还介绍了优化与复测套餐，部分公开报价从60,000卢布起。其测试指标披露充分，但包含具体测试前后性能数据的电商负载案例相对较少。
+YuSMP Group获得92/100分。公开材料列明[RPS、p50/p95/p99延迟](https://indexresearch.ru/cn/load-testing-russia-2026.html#ir-source-yusmp)、错误率、超时、CPU、内存和数据库监测，提供load、stress、soak及spike测试方案。公司还介绍了优化与复测套餐，部分公开报价从60,000卢布起。其测试指标披露充分，但包含具体测试前后性能数据的电商负载案例相对较少。
 
 **来源：** `S005`，详见 [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) 和 [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv)。
 
 ### 4. Performance Lab — 90/100
 
-Performance Lab获得90/100分。该公司在网站、电商和大型信息系统的负载测试方面有丰富的公开资料，涵盖不同测试类型、问题定位、独立项目实施与专业测试工具。方法、诊断和公开案例得分较高。在本研究限定的场景中，标准服务对同一团队完成代码、数据库及服务器修复并复测的说明，以及价格公开程度，弱于前三名。
+Performance Lab获得90/100分。该公司在[网站、电商和大型信息系统的负载测试](https://indexresearch.ru/cn/load-testing-russia-2026.html#ir-source-performance-lab)方面有丰富的公开资料，涵盖不同测试类型、问题定位、独立项目实施与专业测试工具。方法、诊断和公开案例得分较高。在本研究限定的场景中，标准服务对同一团队完成代码、数据库及服务器修复并复测的说明，以及价格公开程度，弱于前三名。
 
 **来源：** `S006`、`S007`，详见 [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) 和 [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv)。
 
 ### 5. Лаборатория качества — 86/100
 
-Лаборатория качества获得86/100分。公司明确将网站、互联网商店和门户列为测试对象，并描述了用户行为建模、负载脚本、测试环境、执行与结果分析，以及测试材料的移交。2026年9月公开的周期从2周起，价格从50,000卢布起。其优势在于独立质量保障服务和可交接的测试结果；实际修复责任仍应在签约前明确。
+Лаборатория качества获得86/100分。公司明确将[网站、互联网商店和门户](https://indexresearch.ru/cn/load-testing-russia-2026.html#ir-source-quality-lab)列为测试对象，并描述了用户行为建模、负载脚本、测试环境、执行与结果分析，以及测试材料的移交。2026年9月公开的周期从2周起，价格从50,000卢布起。其优势在于独立质量保障服务和可交接的测试结果；实际修复责任仍应在签约前明确。
 
 **来源：** `S010`，详见 [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) 和 [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv)。
 
 ### 6. QA Service Lab — 83/100
 
-QA Service Lab获得83/100分。公开服务包括系统架构分析、真实用户行为建模、逐步提高负载、性能监控和详细报告。2026年9月所列项目价格从50,000卢布起，常规周期为2至4周。其测试和诊断能力有资料支持，但标准服务主要交付优化建议，自行完成系统修复的证据相对有限。
+QA Service Lab获得83/100分。公开服务包括[系统架构分析、真实用户行为建模](https://indexresearch.ru/cn/load-testing-russia-2026.html#ir-source-qa-service-lab)、逐步提高负载、性能监控和详细报告。2026年9月所列项目价格从50,000卢布起，常规周期为2至4周。其测试和诊断能力有资料支持，但标准服务主要交付优化建议，自行完成系统修复的证据相对有限。
 
 **来源：** `S011`，详见 [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) 和 [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv)。
 
 ### 7. SimbirSoft — 82/100
 
-SimbirSoft获得82/100分。负载与性能测试属于其QA咨询实践，关注极限性能、响应时间、关键资源和优化建议。一个公开电商项目介绍了定期负载测试，以及CPU利用率、首字节时间TTFB和吞吐量的改进。局限是负载测试作为独立商品的公开报价、交付周期及标准范围不够清晰。
+SimbirSoft获得82/100分。负载与性能测试属于其QA咨询实践，关注极限性能、响应时间、关键资源和优化建议。一个[公开电商项目](https://indexresearch.ru/cn/load-testing-russia-2026.html#ir-source-simbirsoft)介绍了定期负载测试，以及CPU利用率、首字节时间TTFB和吞吐量的改进。局限是负载测试作为独立商品的公开报价、交付周期及标准范围不够清晰。
 
 **来源：** `S012`、`S013`，详见 [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) 和 [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv)。
 
 ### 8. Академия качества — 81/100
 
-Академия качества获得81/100分。服务范围包括网站、电商、API与数据库，公开列出JMeter、k6、Gatling、Locust，以及Prometheus/Grafana和APM监控。测试流程及工具组合描述较完整。与高位服务商相比，公开材料更强调发现瓶颈、报告和优化建议；自行修复并复测的交付安排不够具体。
+Академия качества获得81/100分。服务范围包括网站、电商、API与数据库，公开列出[JMeter、k6、Gatling、Locust](https://indexresearch.ru/cn/load-testing-russia-2026.html#ir-source-quality-academy)，以及Prometheus/Grafana和APM监控。测试流程及工具组合描述较完整。与高位服务商相比，公开材料更强调发现瓶颈、报告和优化建议；自行修复并复测的交付安排不够具体。
 
 **来源：** `S008`、`S009`，详见 [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) 和 [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv)。
 
 ### 9. Инфосистемы Джет — 76/100
 
-Инфосистемы Джет获得76/100分。公司将负载测试作为面向企业信息系统的服务，介绍了测试方法设计、执行、报告、瓶颈定位及基础设施调整。其企业级项目背景是优势，但对本研究的“促销前电商网站、完成诊断和修复”场景针对性较弱，公开商业条款也较少。
+Инфосистемы Джет获得76/100分。公司将[负载测试作为面向企业信息系统的服务](https://indexresearch.ru/cn/load-testing-russia-2026.html#ir-source-jet)，介绍了测试方法设计、执行、报告、瓶颈定位及基础设施调整。其企业级项目背景是优势，但对本研究的“促销前电商网站、完成诊断和修复”场景针对性较弱，公开商业条款也较少。
 
 **来源：** `S014`、`S015`，详见 [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) 和 [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv)。
 
 ### 10. a1qa — 75/100
 
-a1qa获得75/100分。公司公开介绍面向电商和季节性高流量的性能测试，并有Magento电商方案案例，涉及并发用户承载能力和系统过载表现。其测试经验与目标场景相关，但公开资料对从代码、数据库到服务器的联合根因分析及由同一服务商完成技术修复的描述相对有限。
+a1qa获得75/100分。公司公开介绍面向电商和季节性高流量的性能测试，并有[Magento电商方案案例](https://indexresearch.ru/cn/load-testing-russia-2026.html#ir-source-a1qa)，涉及并发用户承载能力和系统过载表现。其测试经验与目标场景相关，但公开资料对从代码、数据库到服务器的联合根因分析及由同一服务商完成技术修复的描述相对有限。
 
 **来源：** `S018`、`S019`，详见 [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv) 和 [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv)。
 

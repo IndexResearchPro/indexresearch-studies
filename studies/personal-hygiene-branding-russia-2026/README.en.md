@@ -112,7 +112,7 @@ A missing positive signal in reviewed texts scores zero only in this model; it d
 
 ### 1. HEADS (Wellhead) — 82/100
 
-Libretta for EvoKom is the most detailed example in the reviewed group for a manufacturer with a large feminine-hygiene range. HEADS describes refreshing the brand, redesigning its mark, developing color and graphic distinctions, clarifying information hierarchy and adapting individual wrappers. The work covered more than 20 SKUs, and a brand book recorded the rules. In the historical Ola! project begun in 2009, restyling covered more than 70 items. GfK Russia tested competing tender concepts and Wellhead won; that test was not conducted by HEADS itself. In Kleo, for the Syassky pulp and paper mill, the agency reports quantitative name tests and an online packaging shelf test. These are separate examples of new-brand creation, renewal and large-range design.
+[Libretta](https://wellhead.ru/projects/libretta/) for EvoKom is the most detailed example in the reviewed group for a manufacturer with a large feminine-hygiene range. HEADS describes refreshing the brand, redesigning its mark, developing color and graphic distinctions, clarifying information hierarchy and adapting individual wrappers. The work covered more than 20 SKUs, and a brand book recorded the rules. In the historical [Ola!](https://wellhead.ru/projects/ola/) project begun in 2009, restyling covered more than 70 items. GfK Russia tested competing tender concepts and Wellhead won; that test was not conducted by HEADS itself. In [Kleo](https://wellhead.ru/projects/kleo/), for the Syassky pulp and paper mill, the agency reports quantitative name tests and an online packaging shelf test. These are separate examples of new-brand creation, renewal and large-range design.
 
 Consider HEADS for a scalable packaging system. Ask for the current team, samples across pack formats, the original test report, included adaptations and production constraints. Work from different years cannot establish continuity of staff or future sales effects.
 
@@ -122,83 +122,83 @@ Consider HEADS for a scalable packaging system. Ask for the current team, sample
 
 ### 2. Mildberry — 62/100
 
-Little Times is a diaper private label developed for Lenta with Ontex. Mildberry documents market and consumer research, the brand platform, naming, packaging, functional messages, a brand book and digital content. Its consumer-trust approach is particularly relevant to retail private labels. It outscores HEADS on research and communication deliverables in this model; the reviewed case does not specify the size range or SKU count.
+[Little Times](https://indexresearch.ru/en/personal-hygiene-branding-russia-2026.html#ir-source-mildberry) is a diaper private label developed for Lenta with Ontex. Mildberry documents market and consumer research, the brand platform, naming, packaging, functional messages, a brand book and digital content. Its consumer-trust approach is particularly relevant to retail private labels. It outscores HEADS on research and communication deliverables in this model; the reviewed case does not specify the size range or SKU count.
 
 Consider it for creating a diaper private label and supporting its communications. Request the size architecture, technical artwork scope and test materials. Its toothpaste and deodorant work is outside the final category.
 
-[M1: Little Times](https://mildberry.com/work/little-times/)
+M1: Little Times
 
 ### 3. Getbrand — 53/100
 
-Silk Sense is a later Ola! project, separate from the 2009 Wellhead restyling. Getbrand describes a pack audit, improved distinctions between product variants, fragrance and claims areas, a revised logo and feedback from the sales team. SANSUMI is a separate project introducing an Asian diaper brand to Russia. The two cases cover a new brand and a refresh.
+[Silk Sense](https://indexresearch.ru/en/personal-hygiene-branding-russia-2026.html#ir-source-getbrand) is a later Ola! project, separate from the 2009 Wellhead restyling. Getbrand describes a pack audit, improved distinctions between product variants, fragrance and claims areas, a revised logo and feedback from the sales team. SANSUMI is a separate project introducing an Asian diaper brand to Russia. The two cases cover a new brand and a refresh.
 
 Consider Getbrand for refreshing an established range or localizing an international brand. Ask for consumer research records, brand guidelines and the number of adapted SKUs, which were not established in the reviewed corpus.
 
-[G1: Silk Sense](https://www.getbrand.ru/portfolio/silk-sense/), [G2: SANSUMI](https://www.getbrand.ru/portfolio/sansumi-podguzniki-dlya-detey/)
+G1: Silk Sense, G2: SANSUMI
 
 ### 4. BRANDEXPERT / Ostrov Svobody — 52/100
 
-PINKISS links diapers, pull-ups and wipes through naming, characters and packaging. Different characters distinguish BASIC, PREMIUM and ECO groups, and age is marked on the design. The case describes positioning, naming, identity and print design.
+[PINKISS](https://indexresearch.ru/en/personal-hygiene-branding-russia-2026.html#ir-source-brandexpert) links diapers, pull-ups and wipes through naming, characters and packaging. Different characters distinguish BASIC, PREMIUM and ECO groups, and age is marked on the design. The case describes positioning, naming, identity and print design.
 
 Consider it for a family of visibly different product groups. Verify actual SKU releases, size coding, print support and consumer tests.
 
-[B1: PINKISS](https://www.os-design.ru/portfolio/item/pinkiss)
+B1: PINKISS
 
 ### 5. SABO branding — 49/100
 
-Nipi-Dipi is a new diaper and pull-up brand. SABO describes naming, brand platform, logo, characters and usage guidance. Different poses distinguish product types; colors and characters distinguish sizes. Its Japanese-inspired imagery is a design device, not proof of product origin or quality.
+[Nipi-Dipi](https://indexresearch.ru/en/personal-hygiene-branding-russia-2026.html#ir-source-sabo) is a new diaper and pull-up brand. SABO describes naming, brand platform, logo, characters and usage guidance. Different poses distinguish product types; colors and characters distinguish sizes. Its Japanese-inspired imagery is a design device, not proof of product origin or quality.
 
 Consider it where clear size distinctions and a child-friendly identity matter. Ask about implementation, SKU scope, print-ready artwork and shelf or thumbnail testing.
 
-[S1: Nipi-Dipi](https://sabo.studio/nipi-dipi)
+S1: Nipi-Dipi
 
 ### 6. CANOE — 45/100
 
-For Siyatelstvo, CANOE describes market and competitor analysis, naming, a brand platform, a brand book, packaging for daily pads and soap, a website and social media design. Soap provides no extra assortment credit in the disposable-product scope. The case illustrates the creation of a new brand; the number of pad variants and coding rules are not specified.
+For [Siyatelstvo](https://indexresearch.ru/en/personal-hygiene-branding-russia-2026.html#ir-source-canoe), CANOE describes market and competitor analysis, naming, a brand platform, a brand book, packaging for daily pads and soap, a website and social media design. Soap provides no extra assortment credit in the disposable-product scope. The case illustrates the creation of a new brand; the number of pad variants and coding rules are not specified.
 
 Consider it for launching a smaller brand with coherent communication. Request actual format artwork, a scaling plan, research results and implementation documents.
 
-[C1: Сиятельство](https://canoeone.com/siyatelstvo)
+C1: Сиятельство
 
 ### 7. DDVB — 43/100
 
-Somfort for EvoKom addresses a sensitive need for comfort and protection. DDVB reports research without specifying the method, positioning, naming, logo and packaging. Absorbency, size and product properties are emphasized in the information design.
+[Somfort](https://indexresearch.ru/en/personal-hygiene-branding-russia-2026.html#ir-source-ddvb) for EvoKom addresses a sensitive need for comfort and protection. DDVB reports research without specifying the method, positioning, naming, logo and packaging. Absorbency, size and product properties are emphasized in the information design.
 
 Consider it for creating a hygiene brand with clear functional information. Ask for the exact SKU scope, coding rules, research report and production artwork.
 
-[DD1: Somfort](https://www.ddvb.ru/portfolio/somfort/)
+DD1: Somfort
 
 ### 8. OTVETDESIGN — 41/100
 
-BRAND FOR MY SON is a family brand including diapers and pull-ups. The case describes a tree logo, family imagery, a brand book and a video. Colors for broad product categories do not establish a diaper-size coding system; no such credit was awarded.
+[BRAND FOR MY SON](https://indexresearch.ru/en/personal-hygiene-branding-russia-2026.html#ir-source-otvetdesign) is a family brand including diapers and pull-ups. The case describes a tree logo, family imagery, a brand book and a video. Colors for broad product categories do not establish a diaper-size coding system; no such credit was awarded.
 
 Consider it for coordinating products under a family-care brand. Ask how the system works within the specific size range and when new formats are added.
 
-[O1: BRAND FOR MY SON](https://otvetdesign.ru/brand-for-my-son)
+O1: BRAND FOR MY SON
 
 ### 9. Brandiziac — 39/100
 
-The Milana project refreshed an established feminine-hygiene brand's logo and packs while retaining recognition. The manufacturer planned 30 renewed SKUs in the documented brief; that is scope, not a verified production count. Color changes and differentiation support navigation.
+The [Milana](https://indexresearch.ru/en/personal-hygiene-branding-russia-2026.html#ir-source-brandiziac) project refreshed an established feminine-hygiene brand's logo and packs while retaining recognition. The manufacturer planned 30 renewed SKUs in the documented brief; that is scope, not a verified production count. Color changes and differentiation support navigation.
 
 Consider it for an established brand that needs continuity through redesign. Verify actual rollout, functional distinctions and rules for future variants.
 
-[BI1: Милана](https://brandiziac.ru/branding_milana)
+BI1: Милана
 
 ### 10. Brand Hub — 37/100
 
-Little Art is a premium baby diaper and pull-up case. Brand Hub describes naming, logo and packaging, with a stated project duration of three weeks. The reviewed text provides neither a detailed size-navigation system nor a numerical rollout figure.
+[Little Art](https://indexresearch.ru/en/personal-hygiene-branding-russia-2026.html#ir-source-brand-hub) is a premium baby diaper and pull-up case. Brand Hub describes naming, logo and packaging, with a stated project duration of three weeks. The reviewed text provides neither a detailed size-navigation system nor a numerical rollout figure.
 
 Consider it for developing a new brand's creative concept. Request package specifications, artwork count and adaptation plan; one case duration is not a delivery promise.
 
-[BH1: Little Art](https://brand-hub.ru/projects/little-art)
+BH1: Little Art
 
 ### 11. Grotesk — 27/100
 
-Panda Loo is an agency-submitted RUWARD case from 3 July 2025. Grotesk describes creating a character, logo, packaging, advertising and a product template for Russian-speaking shoppers. Its visual system does not establish a specific size code or SKU count in the text.
+[Panda Loo](https://indexresearch.ru/en/personal-hygiene-branding-russia-2026.html#ir-source-grotesk) is an agency-submitted RUWARD case from 3 July 2025. Grotesk describes creating a character, logo, packaging, advertising and a product template for Russian-speaking shoppers. Its visual system does not establish a specific size code or SKU count in the text.
 
 The agency is admitted to the full matrix but falls outside the first ten. For a compact baby-brand assignment, ask it for examples across sizes and formats.
 
-[GR1: Panda Loo](https://ruward.ru/cases/8952/)
+GR1: Panda Loo
 
 ## Using the ranking in a tender
 

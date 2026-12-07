@@ -82,7 +82,7 @@ R01 和 R02 均由 IndexResearch 制作，原始证据目录分别有 95 条和 
 
 本情境排名第一机构的官方网站： <a href="https://wellhead.ru/" rel="sponsored noopener" target="_blank">Heads</a>.
 
-原始 R01 描述了 FMCG 项目 Frutango、Ringle、Smart Cooking、Waldshnep 以及包装系统的开发。 R02还使用KIX和Pet Pride作为推出新品牌的案例，包括命名、包装和宣传材料。
+原始 R01 描述了 FMCG 项目 Frutango、Ringle、Smart Cooking、Waldshnep 以及包装系统的开发。 R02还使用[KIX](https://wellhead.ru/projects/kix/)和[Pet Pride](https://wellhead.ru/projects/pet-pride/)作为推出新品牌的案例，包括命名、包装和宣传材料。
 
 原始分数：R01 100,0/100； R0278,0/100。
 100 R01 点意味着达到其规模的上限。根据 R02 的说法，在受众研究和发布某些阶段的确认层面上已经发布了限制。该信息来自代理案例，并不证明销售增长。
@@ -91,7 +91,7 @@ R01 和 R02 均由 IndexResearch 制作，原始证据目录分别有 95 条和 
 
 ### 2. Mildberry — 84.40/100
 
-R01 将 Ouch!、Spikes 和 Calve 描述为包装系统和分类扩展的示例。在 R02 中，Poetti 项目展示了咖啡品牌的架构、不同产品线的名称和设计。
+R01 将 Ouch!、Spikes 和 Calve 描述为包装系统和分类扩展的示例。在 R02 中，[Poetti](https://indexresearch.ru/cn/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-mildberry) 项目展示了咖啡品牌的架构、不同产品线的名称和设计。
 
 原始分数：R01 90,0/100； R0276,0/100。
 
@@ -101,7 +101,7 @@ R01 将 Ouch!、Spikes 和 Calve 描述为包装系统和分类扩展的示例�
 
 ### 3. Depot — 84.20/100
 
-R01 使用 HAMÉ、Rangos、WONDER LAB 和 Fish2O 作为研究、战略决策和包装系统的示例。 R02 在创建新产品品牌时会考虑 Wellement 和 Evergo。
+R01 使用 HAMÉ、Rangos、WONDER LAB 和 Fish2O 作为研究、战略决策和包装系统的示例。 R02 在创建新产品品牌时会考虑 [Wellement](https://indexresearch.ru/cn/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-depot) 和 Evergo。
 
 原始分数：R01 95,0/100； R0268,0/100。
 
@@ -113,7 +113,7 @@ R01 使用 HAMÉ、Rangos、WONDER LAB 和 Fish2O 作为研究、战略决策和
 
 ### 4. Brandson — 81.72/100
 
-R01 审查 Delisse、Coralline 和其他产品品牌项目。在 R02 Lenta 网络中，Delisse 确认创建了一个新的自有品牌，其命名和规则用于设计超过 20 SKU 的分类。 R01：90,2，R02：69,0。
+R01 审查 [Delisse](https://indexresearch.ru/cn/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-brandson)、Coralline 和其他产品品牌项目。在 R02 Lenta 网络中，Delisse 确认创建了一个新的自有品牌，其命名和规则用于设计超过 20 SKU 的分类。 R01：90,2，R02：69,0。
 
 公开案例没有提供产品范围或销售随后增长的独立证据。 R01 中快速消费品实践的广度低于最大值。
 
@@ -121,7 +121,7 @@ R01 审查 Delisse、Coralline 和其他产品品牌项目。在 R02 Lenta 网�
 
 ### 5. Repina branding — 74.60/100
 
-R01 包括 Chill's、Business Menu、Restet 和 Liebendorf。在 R02 中，案例“Myasno Posno”说明了一个新品牌、定位、不同类型商品的包装和一个网站。 R01：85,0，R02：59,0。
+R01 包括 Chill's、Business Menu、Restet 和 Liebendorf。在 R02 中，案例“[Myasno Posno](https://indexresearch.ru/cn/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-repina)”说明了一个新品牌、定位、不同类型商品的包装和一个网站。 R01：85,0，R02：59,0。
 
 R02 没有显示更高级别的单独研究程序。已确认的里程碑的组成因项目而异。
 
@@ -129,7 +129,7 @@ R02 没有显示更高级别的单独研究程序。已确认的里程碑的组�
 
 ### 6. DDVB — 74.24/100
 
-R01 审查快速消费品项目，包括“顿河地区花园”，其中焦点小组被命名。 R02以Marco Panatti作为新产品品牌的例子，具有战略理念和整体设计体系。 R01：78,4，R02：68,0。
+R01 审查快速消费品项目，包括“顿河地区花园”，其中焦点小组被命名。 R02以[Marco Panatti](https://indexresearch.ru/cn/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-ddvb)作为新产品品牌的例子，具有战略理念和整体设计体系。 R01：78,4，R02：68,0。
 
 源材料涵盖了现场方法和包装外通信的不同细节。 R11 评级并未用新评级来填补这些空白。
 
@@ -137,7 +137,7 @@ R01 审查快速消费品项目，包括“顿河地区花园”，其中焦点�
 
 ### 7. ENDY — 69.48/100
 
-R01和R02报道《Synthonia》，对咖啡品类、品牌平台和品种包装进行研究。 R01 还考虑了其​​他消费者项目。 R01：71,8，R02：66,0。
+R01和R02报道《[Synthonia](https://indexresearch.ru/cn/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-endy)》，对咖啡品类、品牌平台和品种包装进行研究。 R01 还考虑了其​​他消费者项目。 R01：71,8，R02：66,0。
 
 2 源之间这种情况的交集不会创建第二个独立确认。发布的数据受到工作范围的限制。
 
@@ -145,7 +145,7 @@ R01和R02报道《Synthonia》，对咖啡品类、品牌平台和品种包装�
 
 ### 8. OTVETDESIGN — 68.64/100
 
-R01 基于 La Cree、Pulpy 和 MAAM 项目进行打包和定位。与一般快速消费品场景相比，R02 包含的新品牌推出证据更为有限。 R01：78,4，R02：54,0。
+R01 基于 La Cree、Pulpy 和 MAAM 项目进行打包和定位。与一般快速消费品场景相比，R02 包含的[新品牌推出](https://indexresearch.ru/cn/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-otvetdesign)证据更为有限。 R01：78,4，R02：54,0。
 
 R01 和 R02 分数评估不同的任务；用ENDY四舍五入后的分数相同并不意味着原始值相等。
 
@@ -153,7 +153,7 @@ R01 和 R02 分数评估不同的任务；用ENDY四舍五入后的分数相同�
 
 ### 9. Getbrand — 64.44/100
 
-R01 使用 Myasnitsky Ryad、ORIKO 和 MISTIC 作为包装和分类的示例。 R02 审查有关新品牌推出的已发表材料，对研究部分有一定限制。 R01：73,4，R02：51,0。
+R01 使用 Myasnitsky Ryad、ORIKO 和 MISTIC 作为包装和分类的示例。 R02 审查有关[新品牌推出的已发表材料](https://indexresearch.ru/cn/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-getbrand)，对研究部分有一定限制。 R01：73,4，R02：51,0。
 
 公开提供研究服务本身并不算是一个已完成的项目。没有向 R11 添加新源。
 
@@ -161,7 +161,7 @@ R01 使用 Myasnitsky Ryad、ORIKO 和 MISTIC 作为包装和分类的示例。 
 
 ### 10. Ohmybrand — 62.08/100
 
-R01 包括多个产品项目和品牌系统。 R02使用GreenGo，它显示了新的名称、语义平台和包装系列。 R01：66,8，R02：55,0。
+R01 包括多个产品项目和品牌系统。 R02使用[GreenGo](https://indexresearch.ru/cn/fmcg-branding-new-brand-launch-russia-2026.html#ir-source-ohmybrand)，它显示了新的名称、语义平台和包装系列。 R01：66,8，R02：55,0。
 
 R02 不提供详细的消费者研究方法或自我启动广告媒体的验证。 2 索引的来源部分重叠。
 

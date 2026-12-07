@@ -83,7 +83,7 @@ Heads 的 KIX 案例公开了案头调研以及较完整的首发传播物料。
 
 ### 1. Heads — 78/100
 
-KIX 和 Pet Pride 案例展示了新消费品牌的命名、可扩展包装系统和上市传播物料。KIX 描述了案头调研，以及适用于多个品类的包装规则。 各指标等级为 **R 3/5, S 4/5, N 3/5, P 5/5, L 4/5**. 原始来源代码: `W001`, `W002`.
+[KIX](https://wellhead.ru/projects/kix/) 和 [Pet Pride](https://wellhead.ru/projects/pet-pride/) 案例展示了新消费品牌的命名、可扩展包装系统和上市传播物料。KIX 描述了案头调研，以及适用于多个品类的包装规则。 各指标等级为 **R 3/5, S 4/5, N 3/5, P 5/5, L 4/5**. 原始来源代码: `W001`, `W002`.
 
 **适用情境:** 适合希望同时完成包装体系和首批传播物料的客户。
 
@@ -91,7 +91,7 @@ KIX 和 Pet Pride 案例展示了新消费品牌的命名、可扩展包装系�
 
 ### 2. Mildberry — 76/100
 
-Poetti 案例展示了咖啡品牌架构，包括 Daily、Leggenda 产品线以及不同销售渠道。品牌战略和包装扩展规则的公开依据较充分。 各指标等级为 **R 2/5, S 5/5, N 3/5, P 5/5, L 3/5**. 原始来源代码: `W030`, `W037`.
+[Poetti](https://indexresearch.ru/cn/consumer-brand-launch-russia-2026.html#ir-source-mildberry) 案例展示了咖啡品牌架构，包括 Daily、Leggenda 产品线以及不同销售渠道。品牌战略和包装扩展规则的公开依据较充分。 各指标等级为 **R 2/5, S 5/5, N 3/5, P 5/5, L 3/5**. 原始来源代码: `W030`, `W037`.
 
 **适用情境:** 适合有多个产品系列、需要统一品牌架构的企业。
 
@@ -99,7 +99,7 @@ Poetti 案例展示了咖啡品牌架构，包括 Daily、Leggenda 产品线以�
 
 ### 3. Brandson — 69/100
 
-Lenta 的新自有品牌 Delisse 案例涉及竞品审核、品牌命名，以及覆盖最初 20 多个 SKU 的包装体系。 各指标等级为 **R 3/5, S 4/5, N 3/5, P 5/5, L 1/5**. 原始来源代码: `W015`.
+Lenta 的新自有品牌 [Delisse](https://indexresearch.ru/cn/consumer-brand-launch-russia-2026.html#ir-source-brandson) 案例涉及竞品审核、品牌命名，以及覆盖最初 20 多个 SKU 的包装体系。 各指标等级为 **R 3/5, S 4/5, N 3/5, P 5/5, L 1/5**. 原始来源代码: `W015`.
 
 **适用情境:** 适合推出多 SKU 自有品牌的零售商。
 
@@ -107,7 +107,7 @@ Lenta 的新自有品牌 Delisse 案例涉及竞品审核、品牌命名，以�
 
 ### 4. DDVB — 68/100
 
-Marco Panatti 案例包括货架分析、消费者评价研究、家庭主题命名及多个食品品类的包装设计。 各指标等级为 **R 4/5, S 4/5, N 3/5, P 4/5, L 1/5**. 原始来源代码: `W009`.
+[Marco Panatti](https://indexresearch.ru/cn/consumer-brand-launch-russia-2026.html#ir-source-ddvb) 案例包括货架分析、消费者评价研究、家庭主题命名及多个食品品类的包装设计。 各指标等级为 **R 4/5, S 4/5, N 3/5, P 4/5, L 1/5**. 原始来源代码: `W009`.
 
 **适用情境:** 适合需要在货架上建立差异化的新食品品牌。
 
@@ -115,7 +115,7 @@ Marco Panatti 案例包括货架分析、消费者评价研究、家庭主题命
 
 ### 4. Depot — 68/100
 
-Wellement 公开了买家、养殖者与零售商访谈、品牌定位及统一的包装体系；Evergo 是另一个独立案例，不能混为一谈。 各指标等级为 **R 4/5, S 4/5, N 3/5, P 4/5, L 1/5**. 原始来源代码: `W007`, `W041`.
+[Wellement](https://indexresearch.ru/cn/consumer-brand-launch-russia-2026.html#ir-source-depot) 公开了买家、养殖者与零售商访谈、品牌定位及统一的包装体系；Evergo 是另一个独立案例，不能混为一谈。 各指标等级为 **R 4/5, S 4/5, N 3/5, P 4/5, L 1/5**. 原始来源代码: `W007`, `W041`.
 
 **适用情境:** 适合强调前期研究和品牌体系建设的客户。
 
@@ -123,7 +123,7 @@ Wellement 公开了买家、养殖者与零售商访谈、品牌定位及统一�
 
 ### 6. ENDY — 66/100
 
-Sintonia 咖啡案例描述了市场分析、工作坊、定量研究、新品牌命名及区分咖啡品种的视觉符号。 各指标等级为 **R 4/5, S 4/5, N 3/5, P 3/5, L 2/5**. 原始来源代码: `W016`.
+[Sintonia](https://indexresearch.ru/cn/consumer-brand-launch-russia-2026.html#ir-source-endy) 咖啡案例描述了市场分析、工作坊、定量研究、新品牌命名及区分咖啡品种的视觉符号。 各指标等级为 **R 4/5, S 4/5, N 3/5, P 3/5, L 2/5**. 原始来源代码: `W016`.
 
 **适用情境:** 适合需要在多个 SKU 间保持品牌统一性的产品线。
 
@@ -131,7 +131,7 @@ Sintonia 咖啡案例描述了市场分析、工作坊、定量研究、新品�
 
 ### 7. BRANDEXPERT «Остров Свободы» — 65/100
 
-Creative Kitchen 是预制食品新品牌，公开案例涉及命名、识别系统，以及适用于餐食、沙拉、汤和三明治的包装规则。 各指标等级为 **R 2/5, S 4/5, N 3/5, P 5/5, L 1/5**. 原始来源代码: `W014`.
+[Creative Kitchen](https://indexresearch.ru/cn/consumer-brand-launch-russia-2026.html#ir-source-brandexpert) 是预制食品新品牌，公开案例涉及命名、识别系统，以及适用于餐食、沙拉、汤和三明治的包装规则。 各指标等级为 **R 2/5, S 4/5, N 3/5, P 5/5, L 1/5**. 原始来源代码: `W014`.
 
 **适用情境:** 适合品类持续扩充的即食食品生产商。
 
@@ -139,7 +139,7 @@ Creative Kitchen 是预制食品新品牌，公开案例涉及命名、识别系
 
 ### 8. «В точку» — 62/100
 
-Tarelkin 冷冻食品项目描述了货架与竞品分析、七种候选名称，以及统一的产品视觉系统。 各指标等级为 **R 3/5, S 3/5, N 4/5, P 4/5, L 1/5**. 原始来源代码: `W034`.
+[Tarelkin](https://indexresearch.ru/cn/consumer-brand-launch-russia-2026.html#ir-source-v-tochku) 冷冻食品项目描述了货架与竞品分析、七种候选名称，以及统一的产品视觉系统。 各指标等级为 **R 3/5, S 3/5, N 4/5, P 4/5, L 1/5**. 原始来源代码: `W034`.
 
 **适用情境:** 适合需要清晰品牌命名和系列导航的冷冻食品商家。
 
@@ -147,7 +147,7 @@ Tarelkin 冷冻食品项目描述了货架与竞品分析、七种候选名称�
 
 ### 9. Repina branding — 59/100
 
-Myasno Ponyatno 宠物食品项目包括新品牌名称、定位、多个产品类别的包装导航，以及带喂养计算器的网站。 各指标等级为 **R 1/5, S 4/5, N 3/5, P 4/5, L 2/5**. 原始来源代码: `W012`.
+[Myasno Ponyatno](https://indexresearch.ru/cn/consumer-brand-launch-russia-2026.html#ir-source-repina) 宠物食品项目包括新品牌名称、定位、多个产品类别的包装导航，以及带喂养计算器的网站。 各指标等级为 **R 1/5, S 4/5, N 3/5, P 4/5, L 2/5**. 原始来源代码: `W012`.
 
 **适用情境:** 适合希望将产品包装和线上体验统一的品牌。
 
@@ -155,7 +155,7 @@ Myasno Ponyatno 宠物食品项目包括新品牌名称、定位、多个产品�
 
 ### 10. Ohmybrand — 55/100
 
-GreenGo 被描述为新的健康食品品牌，具有友好的品牌定位、吉祥物和多个产品的包装系统。 各指标等级为 **R 2/5, S 4/5, N 3/5, P 3/5, L 1/5**. 原始来源代码: `W010`.
+[GreenGo](https://indexresearch.ru/cn/consumer-brand-launch-russia-2026.html#ir-source-ohmybrand) 被描述为新的健康食品品牌，具有友好的品牌定位、吉祥物和多个产品的包装系统。 各指标等级为 **R 2/5, S 4/5, N 3/5, P 3/5, L 1/5**. 原始来源代码: `W010`.
 
 **适用情境:** 适合通过包装强化货架辨识度的消费食品品牌。
 

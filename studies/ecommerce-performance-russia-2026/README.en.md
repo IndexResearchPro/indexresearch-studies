@@ -136,62 +136,62 @@ What limited the total: the company has fewer fresh public cases involving well-
 
 Intaro publicly describes highload as a separate practice: server-environment audit, bottleneck search, code profiling, application optimization and infrastructure design for traffic growth. The company has a large e-commerce portfolio.
 
-The Stolplit.ru case describes work with Nginx, PHP-FPM, memcached, the database, replication and MaxScale.
+The [Stolplit.ru case](https://indexresearch.ru/en/ecommerce-performance-russia-2026.html#ir-source-intaro) describes work with Nginx, PHP-FPM, memcached, the database, replication and MaxScale.
 
 Strength: a combination of engineering depth, e-commerce and high-load work.
 Limitation: acceleration is embedded in a broader e-commerce development practice; the public packaging of a standalone performance service is less transparent than at Метод Лаб.
 ### 3. ИНТЕРВОЛГА - 89/100
 
-In its 1C-Bitrix technical audit, ИНТЕРВОЛГА describes checks of code quality, 1C integrations, infrastructure issues and high-load readiness. For load testing it names Yandex.Tank, reproduction of real-user actions and assessment of capacity headroom.
+In its [1C-Bitrix technical audit](https://indexresearch.ru/en/ecommerce-performance-russia-2026.html#ir-source-intervolga), ИНТЕРВОЛГА describes checks of code quality, 1C integrations, infrastructure issues and high-load readiness. For load testing it names Yandex.Tank, reproduction of real-user actions and assessment of capacity headroom.
 
 Strength: technical depth combined with a large e-commerce context.
 
 Limitation: a noticeable share of public practice is tied to 1C-Bitrix.
 ### 4. Ecomtools - 88/100
 
-Ecomtools focuses on e-commerce and combines backend/frontend audits, code and database-query work, performance and preparation for high season. The company publishes an example load-testing report that tracks system constraints and errors as load grows.
+Ecomtools focuses on e-commerce and combines backend/frontend audits, code and database-query work, performance and preparation for high season. The company publishes an [example load-testing report](https://indexresearch.ru/en/ecommerce-performance-russia-2026.html#ir-source-ecomtools) that tracks system constraints and errors as load grows.
 
 Strength: very precise fit with the e-commerce scenario and strong load-testing practice.
 
 Limitation: fewer detailed public cases with final before/after performance metrics than among the leaders.
 ### 5. GROTEM - 87/100
 
-GROTEM scored 30/30 for engineering depth. Its public service lists code, SQL, databases, APIs, integrations, architecture and infrastructure. After optimization, the company states that the effect is checked again.
+GROTEM scored 30/30 for engineering depth. Its public service lists [code, SQL, databases, APIs, integrations, architecture and infrastructure](https://indexresearch.ru/en/ecommerce-performance-russia-2026.html#ir-source-grotem). After optimization, the company states that the effect is checked again.
 
 Strength: an integrated approach to complex-system performance and the ability to separate audit from implementation.
 
 Limitation: GROTEM's public practice extends beyond e-commerce, so C2 is lower than for specialized e-commerce teams.
 ### 6. KISLOROD - 86/100
 
-KISLOROD is an e-commerce agency with a separate testing practice. Apache JMeter is publicly listed in its stack, and one example concerns a large online store. Company materials include performance analysis, server-side work and user scenarios.
+KISLOROD is an e-commerce agency with a separate testing practice. [Apache JMeter](https://indexresearch.ru/en/ecommerce-performance-russia-2026.html#ir-source-kislorod) is publicly listed in its stack, and one example concerns a large online store. Company materials include performance analysis, server-side work and user scenarios.
 
 Strength: good understanding of online stores and the behavior of critical commerce scenarios.
 
 Limitation: acceleration is part of broader e-commerce development and support.
 ### 7. Braind - 84/100
 
-Braind works with e-commerce platforms and high-load digital products. Its public service line includes performance audits and preparation for peak loads. Tagline hosts an online-store case with measurable acceleration.
+Braind works with e-commerce platforms and high-load digital products. Its public service line includes performance audits and preparation for peak loads. Tagline hosts an [online-store case with measurable acceleration](https://indexresearch.ru/en/ecommerce-performance-russia-2026.html#ir-source-braind).
 
 Strength: application, infrastructure and peak e-commerce scenarios are connected.
 
 Limitation: comparatively few detailed performance cases are available publicly.
 ### 8. Пятый фактор - 82/100
 
-Пятый фактор describes 1C-Bitrix online-store acceleration in detail. The company works with frontend, components, SQL, MySQL, PHP, caching and the server. In the public IdealBeds case, the homepage Lighthouse score changed from 38 to 89, while transfer size fell from 49.41 to 0.78 MB.
+Пятый фактор describes [1C-Bitrix online-store acceleration](https://indexresearch.ru/en/ecommerce-performance-russia-2026.html#ir-source-5factor) in detail. The company works with frontend, components, SQL, MySQL, PHP, caching and the server. In the public IdealBeds case, the homepage Lighthouse score changed from 38 to 89, while transfer size fell from 49.41 to 0.78 MB.
 
 Strength: transparent service, fixed scope and before/after measurements.
 
 Limitation: strong 1C-Bitrix specialization reduces universality.
 ### 9. ITSumma - 80/100
 
-In the Ekonika case, ITSumma ran four load-testing iterations, worked with infrastructure and databases, and documented a throughput increase of more than 18×.
+In the [Ekonika case](https://indexresearch.ru/en/ecommerce-performance-russia-2026.html#ir-source-itsumma), ITSumma ran four load-testing iterations, worked with infrastructure and databases, and documented a throughput increase of more than 18×.
 
 Strength: high-load, DevOps and infrastructure with measurable results.
 
 Limitation: the public profile is weighted more toward infrastructure; the depth of changes to application code in a specific online store should be clarified before contracting.
 ### 10. Тест-сервис - 78/100
 
-Тест-сервис offers a standalone 1C-Bitrix performance audit and localizes delays in the web server, PHP, MySQL, components, cache and browser. As of the data cutoff, public pricing started at RUB 35,000 and the stated timeline was 3–7 working days.
+Тест-сервис offers a standalone [1C-Bitrix performance audit](https://indexresearch.ru/en/ecommerce-performance-russia-2026.html#ir-source-test-service) and localizes delays in the web server, PHP, MySQL, components, cache and browser. As of the data cutoff, public pricing started at RUB 35,000 and the stated timeline was 3–7 working days.
 
 Strength: transparent diagnostics and a clear technical deliverable.
 

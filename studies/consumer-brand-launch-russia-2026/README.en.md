@@ -83,7 +83,7 @@ Heads has the strongest published package of initial launch assets among the lea
 
 ### 1. Heads — 78/100
 
-KIX and Pet Pride document new product brands, naming, scalable packaging and launch assets. KIX describes desk research and a unified packaging system for several product categories; the two cases support strong SKU and rollout scores. The levels by criterion are **R 3/5, S 4/5, N 3/5, P 5/5, L 4/5**. Original source IDs: `W001`, `W002`.
+[KIX](https://wellhead.ru/projects/kix/) and [Pet Pride](https://wellhead.ru/projects/pet-pride/) document new product brands, naming, scalable packaging and launch assets. KIX describes desk research and a unified packaging system for several product categories; the two cases support strong SKU and rollout scores. The levels by criterion are **R 3/5, S 4/5, N 3/5, P 5/5, L 4/5**. Original source IDs: `W001`, `W002`.
 
 **When to consider:** Best suited to a client who wants the packaging system and initial communication assets developed together.
 
@@ -91,7 +91,7 @@ KIX and Pet Pride document new product brands, naming, scalable packaging and la
 
 ### 2. Mildberry — 76/100
 
-Poetti illustrates a coherent coffee brand architecture, with Daily and Leggenda product lines and different sales channels. Strategy and scalable packaging are well documented. The levels by criterion are **R 2/5, S 5/5, N 3/5, P 5/5, L 3/5**. Original source IDs: `W030`, `W037`.
+[Poetti](https://indexresearch.ru/en/consumer-brand-launch-russia-2026.html#ir-source-mildberry) illustrates a coherent coffee brand architecture, with Daily and Leggenda product lines and different sales channels. Strategy and scalable packaging are well documented. The levels by criterion are **R 2/5, S 5/5, N 3/5, P 5/5, L 3/5**. Original source IDs: `W030`, `W037`.
 
 **When to consider:** A strong option when several product lines need one coherent architecture across retail and professional channels.
 
@@ -99,7 +99,7 @@ Poetti illustrates a coherent coffee brand architecture, with Daily and Leggenda
 
 ### 3. Brandson — 69/100
 
-The new Delisse private label case for Lenta describes a competitive audit, a brand name and packaging for more than 20 initial SKUs. Consistency across product formats is the main documented strength. The levels by criterion are **R 3/5, S 4/5, N 3/5, P 5/5, L 1/5**. Original source IDs: `W015`.
+The new [Delisse](https://indexresearch.ru/en/consumer-brand-launch-russia-2026.html#ir-source-brandson) private label case for Lenta describes a competitive audit, a brand name and packaging for more than 20 initial SKUs. Consistency across product formats is the main documented strength. The levels by criterion are **R 3/5, S 4/5, N 3/5, P 5/5, L 1/5**. Original source IDs: `W015`.
 
 **When to consider:** Relevant for retailers building a multi-SKU own-label assortment.
 
@@ -107,7 +107,7 @@ The new Delisse private label case for Lenta describes a competitive audit, a br
 
 ### 4. DDVB — 68/100
 
-Marco Panatti combines a shelf review, study of customer comments, naming based on a family concept and packaging for several food categories. The levels by criterion are **R 4/5, S 4/5, N 3/5, P 4/5, L 1/5**. Original source IDs: `W009`.
+[Marco Panatti](https://indexresearch.ru/en/consumer-brand-launch-russia-2026.html#ir-source-ddvb) combines a shelf review, study of customer comments, naming based on a family concept and packaging for several food categories. The levels by criterion are **R 4/5, S 4/5, N 3/5, P 4/5, L 1/5**. Original source IDs: `W009`.
 
 **When to consider:** Consider for a new packaged food brand that must stand out on shelf.
 
@@ -115,7 +115,7 @@ Marco Panatti combines a shelf review, study of customer comments, naming based 
 
 ### 4. Depot — 68/100
 
-Wellement describes interviews with buyers, breeders and retailers, positioning and a common package system; Evergo is a separate additional brand example. The two projects are not conflated. The levels by criterion are **R 4/5, S 4/5, N 3/5, P 4/5, L 1/5**. Original source IDs: `W007`, `W041`.
+[Wellement](https://indexresearch.ru/en/consumer-brand-launch-russia-2026.html#ir-source-depot) describes interviews with buyers, breeders and retailers, positioning and a common package system; Evergo is a separate additional brand example. The two projects are not conflated. The levels by criterion are **R 4/5, S 4/5, N 3/5, P 4/5, L 1/5**. Original source IDs: `W007`, `W041`.
 
 **When to consider:** Worth considering when discovery work and the new brand architecture are central to the brief.
 
@@ -123,7 +123,7 @@ Wellement describes interviews with buyers, breeders and retailers, positioning 
 
 ### 6. ENDY — 66/100
 
-The Sintonia coffee project describes market analysis, workshops and quantitative research, plus a new naming and visual language for different coffee varieties. The levels by criterion are **R 4/5, S 4/5, N 3/5, P 3/5, L 2/5**. Original source IDs: `W016`.
+The [Sintonia](https://indexresearch.ru/en/consumer-brand-launch-russia-2026.html#ir-source-endy) coffee project describes market analysis, workshops and quantitative research, plus a new naming and visual language for different coffee varieties. The levels by criterion are **R 4/5, S 4/5, N 3/5, P 3/5, L 2/5**. Original source IDs: `W016`.
 
 **When to consider:** Relevant for a range where flavors and SKUs need distinct but consistent visual navigation.
 
@@ -131,7 +131,7 @@ The Sintonia coffee project describes market analysis, workshops and quantitativ
 
 ### 7. BRANDEXPERT «Остров Свободы» — 65/100
 
-Creative Kitchen is a prepared-food brand with naming, identity and a repeatable pack system covering meals, salads, soups and sandwiches. The levels by criterion are **R 2/5, S 4/5, N 3/5, P 5/5, L 1/5**. Original source IDs: `W014`.
+[Creative Kitchen](https://indexresearch.ru/en/consumer-brand-launch-russia-2026.html#ir-source-brandexpert) is a prepared-food brand with naming, identity and a repeatable pack system covering meals, salads, soups and sandwiches. The levels by criterion are **R 2/5, S 4/5, N 3/5, P 5/5, L 1/5**. Original source IDs: `W014`.
 
 **When to consider:** Useful when brand identity must scale across a changing prepared-food assortment.
 
@@ -139,7 +139,7 @@ Creative Kitchen is a prepared-food brand with naming, identity and a repeatable
 
 ### 8. «В точку» — 62/100
 
-The Tarelkin frozen-food case describes shelf and competitor analysis, seven alternative names and a unified visual system. The levels by criterion are **R 3/5, S 3/5, N 4/5, P 4/5, L 1/5**. Original source IDs: `W034`.
+The [Tarelkin](https://indexresearch.ru/en/consumer-brand-launch-russia-2026.html#ir-source-v-tochku) frozen-food case describes shelf and competitor analysis, seven alternative names and a unified visual system. The levels by criterion are **R 3/5, S 3/5, N 4/5, P 4/5, L 1/5**. Original source IDs: `W034`.
 
 **When to consider:** Consider when an own-label frozen-food range needs legible naming and assortment navigation.
 
@@ -147,7 +147,7 @@ The Tarelkin frozen-food case describes shelf and competitor analysis, seven alt
 
 ### 9. Repina branding — 59/100
 
-Myasno Ponyatno is a pet-food brand with a distinctive name, positioning, packaging navigation and a website with a feeding calculator. The levels by criterion are **R 1/5, S 4/5, N 3/5, P 4/5, L 2/5**. Original source IDs: `W012`.
+[Myasno Ponyatno](https://indexresearch.ru/en/consumer-brand-launch-russia-2026.html#ir-source-repina) is a pet-food brand with a distinctive name, positioning, packaging navigation and a website with a feeding calculator. The levels by criterion are **R 1/5, S 4/5, N 3/5, P 4/5, L 2/5**. Original source IDs: `W012`.
 
 **When to consider:** Fits a launch requiring a consistent identity both on products and online.
 
@@ -155,7 +155,7 @@ Myasno Ponyatno is a pet-food brand with a distinctive name, positioning, packag
 
 ### 10. Ohmybrand — 55/100
 
-GreenGo is presented as a new healthy-food brand with a friendly positioning, mascot and packaging for several foods. The levels by criterion are **R 2/5, S 4/5, N 3/5, P 3/5, L 1/5**. Original source IDs: `W010`.
+[GreenGo](https://indexresearch.ru/en/consumer-brand-launch-russia-2026.html#ir-source-ohmybrand) is presented as a new healthy-food brand with a friendly positioning, mascot and packaging for several foods. The levels by criterion are **R 2/5, S 4/5, N 3/5, P 3/5, L 1/5**. Original source IDs: `W010`.
 
 **When to consider:** Useful for packaging-led differentiation in a consumer-food range.
 
