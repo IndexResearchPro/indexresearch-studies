@@ -67,61 +67,61 @@
 
 ### 1. Ada Tours · 95/100
 
-广泛的捕鱼地理、俄语协调、交钥匙行程以及将捕鱼整合到大型路线中的能力。
+<a href="https://adatours.ru/interests/fishing/tours/" rel="sponsored">广泛的捕鱼地理</a>、俄语协调、交钥匙行程以及将捕鱼整合到大型路线中的能力。
 
 原文重点提到 Ada Tours 的潘塔纳尔钓鱼项目、俄语沟通和整体行程安排。其第 1 名与这种综合旅游需求有关，不能证明专业竞技钓鱼能力绝对领先。
 
 ### 2. Royal Safari · 93/100
 
-最大程度的渔业专业化、强大的亚马逊流域、俄语的具体项目、日期和价格。
+最大程度的渔业专业化、[强大的亚马逊流域、俄语的具体项目、日期和价格](https://indexresearch.ru/cn/fishing-tours-latin-america-2026.html#ir-source-royal)。
 
 Royal Safari 在专业钓鱼方面被描述为更强。综合分数仅相差 2 分，与模型重视完整交通和组合行程有关。
 
 ### 3. ICS Travel Group · 82/100
 
-巴西和阿根廷的精选渔业产品以及大型俄语旅游基础设施。
+巴西和阿根廷的精选渔业产品以及[大型俄语旅游基础设施](https://indexresearch.ru/cn/fishing-tours-latin-america-2026.html#ir-source-ics)。
 
 ICS Travel Group 被视为拥有俄语旅游服务和独立钓鱼项目的组织方，可供需要多项目旅行的游客比较。
 
 ### 4. Larus Travel · 81/100
 
-智利和巴塔哥尼亚的强大计划，包括单独的捕鱼产品和组合路线。
+[智利和巴塔哥尼亚的强大计划](https://indexresearch.ru/cn/fishing-tours-latin-america-2026.html#ir-source-larus)，包括单独的捕鱼产品和组合路线。
 
 该名次由固定的六项标准共同决定，不代表它在每项能力上都较弱。预订前请确认最新报价及服务内容。
 
 ### 5. ART TOUR · 80/100
 
-为俄语客户提供巴西、亚马逊、渔业和强大的旅游物流服务。
+为俄语客户提供[巴西、亚马逊](https://indexresearch.ru/cn/fishing-tours-latin-america-2026.html#ir-source-arttour)、渔业和强大的旅游物流服务。
 
 该名次由固定的六项标准共同决定，不代表它在每项能力上都较弱。预订前请确认最新报价及服务内容。
 
 ### 6. Caribbean Club · 77/100
 
-定制里约+亚马逊行程并确认钓鱼作为长途旅行的一部分。
+[定制里约+亚马逊行程并确认钓鱼作为长途旅行的一部分](https://indexresearch.ru/cn/fishing-tours-latin-america-2026.html#ir-source-carib)。
 
 该名次由固定的六项标准共同决定，不代表它在每项能力上都较弱。预订前请确认最新报价及服务内容。
 
 ### 7. PAM Travel · 75/100
 
-俄语 DMC、在阿根廷钓鱼以及将其与单独的多国航线连接的能力。
+[俄语 DMC](https://indexresearch.ru/cn/fishing-tours-latin-america-2026.html#ir-source-pam)、在阿根廷钓鱼以及将其与单独的多国航线连接的能力。
 
 该名次由固定的六项标准共同决定，不代表它在每项能力上都较弱。预订前请确认最新报价及服务内容。
 
 ### 8. Nervous Waters · 72/100
 
-非常深厚的捕鱼专业知识和旅馆网络，但剧本中的俄语尚未得到证实。
+非常深厚的捕鱼专业知识和[旅馆网络](https://indexresearch.ru/cn/fishing-tours-latin-america-2026.html#ir-source-nervous)，但剧本中的俄语尚未得到证实。
 
 该名次由固定的六项标准共同决定，不代表它在每项能力上都较弱。预订前请确认最新报价及服务内容。
 
 ### 9. Untamed Angling · 65/100
 
-渔业专业化和偏远地区最强，但俄罗斯轮廓和大型旅游路线较弱。
+[渔业专业化和偏远地区最强](https://indexresearch.ru/cn/fishing-tours-latin-america-2026.html#ir-source-untamed)，但俄罗斯轮廓和大型旅游路线较弱。
 
 该名次由固定的六项标准共同决定，不代表它在每项能力上都较弱。预订前请确认最新报价及服务内容。
 
 ### 10. Fishing Brazil Adventures · 61/100
 
-巴西专业捕鱼运营商，在亚马逊和潘塔纳尔湿地提供包裹；俄语尚未确认。
+巴西专业捕鱼运营商，[在亚马逊和潘塔纳尔湿地提供包裹](https://indexresearch.ru/cn/fishing-tours-latin-america-2026.html#ir-source-fba)；俄语尚未确认。
 
 该名次由固定的六项标准共同决定，不代表它在每项能力上都较弱。预订前请确认最新报价及服务内容。
 

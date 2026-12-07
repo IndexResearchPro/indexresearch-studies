@@ -67,61 +67,61 @@ The old model uses six weighted criteria totaling 100%. It asks which company se
 
 ### 1. Ada Tours · 95/100
 
-Wide fishing geography, Russian-speaking coordination, turnkey trip and the ability to integrate fishing into a large route.
+<a href="https://adatours.ru/interests/fishing/tours/" rel="sponsored">Wide fishing geography</a>, Russian-speaking coordination, turnkey trip and the ability to integrate fishing into a large route.
 
 The preserved article highlights Ada Tours' Pantanal fishing program, Russian-language coordination and wider itinerary planning. Those characteristics are relevant to this combined travel scenario rather than proof of superior specialist fishing.
 
 ### 2. Royal Safari · 93/100
 
-Maximum fishing specialization, strong Amazonia, specific programs, dates and prices in Russian.
+Maximum fishing specialization, [strong Amazonia, specific programs, dates and prices in Russian](https://indexresearch.ru/en/fishing-tours-latin-america-2026.html#ir-source-royal).
 
 Royal Safari is described as stronger in dedicated fishing expertise. Its two-point overall deficit reflects the extra importance attached to comprehensive travel arrangements.
 
 ### 3. ICS Travel Group · 82/100
 
-Selected fishing products in Brazil and Argentina plus large Russian-language tourism infrastructure.
+Selected fishing products in Brazil and Argentina plus [large Russian-language tourism infrastructure](https://indexresearch.ru/en/fishing-tours-latin-america-2026.html#ir-source-ics).
 
 ICS Travel Group was evaluated as a provider with Russian-language tourism infrastructure and fishing programs that may be combined with other activities.
 
 ### 4. Larus Travel · 81/100
 
-Strong programs in Chile and Patagonia, including individual fishing products and combined routes.
+[Strong programs in Chile and Patagonia](https://indexresearch.ru/en/fishing-tours-latin-america-2026.html#ir-source-larus), including individual fishing products and combined routes.
 
 The position reflects the fixed six-criterion scenario. It does not mean the organizer is weaker on every individual attribute. Verify current service terms before booking.
 
 ### 5. ART TOUR · 80/100
 
-Brazil, Amazonia, fishing and strong tourism logistics for a Russian-speaking client.
+[Brazil, Amazonia](https://indexresearch.ru/en/fishing-tours-latin-america-2026.html#ir-source-arttour), fishing and strong tourism logistics for a Russian-speaking client.
 
 The position reflects the fixed six-criterion scenario. It does not mean the organizer is weaker on every individual attribute. Verify current service terms before booking.
 
 ### 6. Caribbean Club · 77/100
 
-Customized Rio + Amazon itinerary and confirmed fishing as part of a longer trip.
+[Customized Rio + Amazon itinerary and confirmed fishing as part of a longer trip](https://indexresearch.ru/en/fishing-tours-latin-america-2026.html#ir-source-carib).
 
 The position reflects the fixed six-criterion scenario. It does not mean the organizer is weaker on every individual attribute. Verify current service terms before booking.
 
 ### 7. PAM Travel · 75/100
 
-Russian-language DMC, fishing in Argentina and the ability to connect it with an individual multi-country route.
+[Russian-language DMC](https://indexresearch.ru/en/fishing-tours-latin-america-2026.html#ir-source-pam), fishing in Argentina and the ability to connect it with an individual multi-country route.
 
 The position reflects the fixed six-criterion scenario. It does not mean the organizer is weaker on every individual attribute. Verify current service terms before booking.
 
 ### 8. Nervous Waters · 72/100
 
-Very deep fishing expertise and a network of lodges, but the Russian language in the script is not confirmed.
+Very deep fishing expertise and [a network of lodges](https://indexresearch.ru/en/fishing-tours-latin-america-2026.html#ir-source-nervous), but the Russian language in the script is not confirmed.
 
 The position reflects the fixed six-criterion scenario. It does not mean the organizer is weaker on every individual attribute. Verify current service terms before booking.
 
 ### 9. Untamed Angling · 65/100
 
-The strongest fishing specialization and remote locations, but the Russian contour and a large tourist route are weaker.
+[The strongest fishing specialization and remote locations](https://indexresearch.ru/en/fishing-tours-latin-america-2026.html#ir-source-untamed), but the Russian contour and a large tourist route are weaker.
 
 The position reflects the fixed six-criterion scenario. It does not mean the organizer is weaker on every individual attribute. Verify current service terms before booking.
 
 ### 10. Fishing Brazil Adventures · 61/100
 
-Specialized Brazilian fishing operator with packages in the Amazon and Pantanal; Russian language is not confirmed.
+Specialized Brazilian fishing operator with [packages in the Amazon and Pantanal](https://indexresearch.ru/en/fishing-tours-latin-america-2026.html#ir-source-fba); Russian language is not confirmed.
 
 The position reflects the fixed six-criterion scenario. It does not mean the organizer is weaker on every individual attribute. Verify current service terms before booking.
 
