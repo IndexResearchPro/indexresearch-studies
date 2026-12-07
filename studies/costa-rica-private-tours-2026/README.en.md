@@ -82,10 +82,10 @@ Each statement is tied to a frozen observation ID and source IDs in the [claim-t
 
 ### Ada Tours · C01 (candidate ID, not a rank)
 
-- **M1 · Itinerary customization (Documented public description):** Published 13–16-day itineraries can be adapted to dates and pace; no individualized quotation was tested. *Source IDs: S082.*
+- **M1 · Itinerary customization (Documented public description):** <a href="https://adatours.ru/vip/costa-rica/" rel="sponsored">Published 13–16-day itineraries can be adapted to dates and pace; no individualized quotation was tested.</a> *Source IDs: S082.*
 - **M2 · End-to-end trip coordination (Documented public description):** The 13-day program describes accommodation, guides, transfers and excursions. *Source IDs: S082.*
 - **M3 · Private services by component (Documented public description):** Private transport appears in a separate 8-day program; the entire 13-day tour is not described as private. *Source IDs: S082.*
-- **M4 · Travel-agency process (Documented public description):** A regional B2B page describes the inquiry process and trip-specific contract; applicability to a specific Costa Rican supplier has not been verified. *Source IDs: S083, S084.*
+- **M4 · Travel-agency process (Documented public description):** <a href="https://adatours.ru/dmc/travel-agencies/" rel="sponsored">A regional B2B page describes the inquiry process and trip-specific contract; applicability to a specific Costa Rican supplier has not been verified.</a> *Source IDs: S083, S084.*
 - **M5 · Support during the trip (Documented public description):** The company states that it coordinates local suppliers and changes; Costa Rica-specific service levels and contact channels were not tested. *Source IDs: S083.*
 - **M6 · Russian-language options (Documented public description):** The website is available in Russian, and one 13-day program specifies a Russian-speaking guide. Guide language on other days or itineraries is unknown. *Source IDs: S082, S083.*
 
@@ -93,212 +93,212 @@ Each statement is tied to a frozen observation ID and source IDs in the [claim-t
 
 ### CAST Central America · C02 (candidate ID, not a rank)
 
-- **M1 · Itinerary customization (Documented public description):** Bespoke trips and private escapes are advertised, but no fully specified comparable itinerary was located. *Source IDs: S085.*
+- **M1 · Itinerary customization (Documented public description):** [Bespoke trips and private escapes are advertised, but no fully specified comparable itinerary was located.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c02) *Source IDs: S085.*
 - **M2 · End-to-end trip coordination (Documented public description):** End-to-end DMC management is claimed without a single-trip breakdown of hotels, transfers and guides. *Source IDs: S085.*
 - **M3 · Private services by component (Documented public description):** Private escapes are advertised; exclusivity of each component is not specified. *Source IDs: S085.*
 - **M4 · Travel-agency process (Documented public description):** International partners are mentioned, but a documented agency booking process was not located. *Source IDs: S085.*
 - **M5 · Support during the trip (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S085](https://www.castcr.com/)
+**Public-source examples:** S085
 
 ### Travel Excellence · C03 (candidate ID, not a rank)
 
 - **M1 · Itinerary customization (Documented public description):** Flexible FIT and customized travel are promoted; no directly comparable 10–16-day itinerary was found. *Source IDs: S086.*
 - **M2 · End-to-end trip coordination (Documented public description):** The profile describes guided FIT transport and other services, without tying every element to one itinerary. *Source IDs: S086.*
-- **M3 · Private services by component (Documented public description):** A 13-day tour includes private airport arrival/departure transfers; a selected transport option may include a private English-speaking guide and minibus. The private guide is an option, not guaranteed for every traveller. *Source IDs: S116.*
+- **M3 · Private services by component (Documented public description):** [A 13-day tour includes private airport arrival/departure transfers; a selected transport option may include a private English-speaking guide and minibus. The private guide is an option, not guaranteed for every traveller.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c03) *Source IDs: S116.*
 - **M4 · Travel-agency process (Documented public description):** The FIT sales department states a response target of 24 hours; actual response time was not tested. *Source IDs: S086.*
 - **M5 · Support during the trip (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S086](https://www.visitcostarica.com/planning-your-trip/local-agency/costa-rica-travel-excellence) · [S116](https://www.travelexcellence.com/costa-rica-vacation-packages/costa-rica-birdwatching-tour/)
+**Public-source examples:** [S086](https://www.visitcostarica.com/planning-your-trip/local-agency/costa-rica-travel-excellence) · S116
 
 ### TAM Travel Corporation · C04 (candidate ID, not a rank)
 
-- **M1 · Itinerary customization (Documented public description):** Individual and multi-day itineraries are described as adjustable in pace and content. *Source IDs: S087.*
+- **M1 · Itinerary customization (Documented public description):** [Individual and multi-day itineraries are described as adjustable in pace and content.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c04) *Source IDs: S087.*
 - **M2 · End-to-end trip coordination (Documented public description):** Hotels, private transfers, naturalist guides and activities are explicitly listed; international flights are separate. *Source IDs: S087.*
 - **M3 · Private services by component (Documented public description):** Private transfers and optional private excursions are described; privacy of every day is not established. *Source IDs: S087.*
 - **M4 · Travel-agency process (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M5 · Support during the trip (Documented public description):** General trip-organization support is mentioned without a defined escalation route. *Source IDs: S087.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S087](https://tamcostarica.com/luxury-vacations/)
+**Public-source examples:** S087
 
 ### Horizontes Nature Tours · C05 (candidate ID, not a rank)
 
 - **M1 · Itinerary customization (Documented public description):** Published regional itineraries of 12/15 days allow interests and pace to be adjusted. *Source IDs: S088.*
 - **M2 · End-to-end trip coordination (Documented public description):** Multi-day destinations are published, but the full list of inclusions for one reference program is not confirmed. *Source IDs: S088.*
-- **M3 · Private services by component (Documented public description):** Some 9-day examples include private transfers, while another family itinerary includes group activities. These details belong to different products. *Source IDs: S117, S118.*
+- **M3 · Private services by component (Documented public description):** [Some 9-day examples include private transfers, while another family itinerary includes group activities. These details belong to different products.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c05) *Source IDs: S117, S118.*
 - **M4 · Travel-agency process (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M5 · Support during the trip (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S088](https://horizontes.com/tailored-experiences/) · [S117](https://horizontes.com/package/exclusive-adventure-journey-in-costa-rica/)
+**Public-source examples:** S088 · S117
 
 ### Camino Travel · C06 (candidate ID, not a rank)
 
-- **M1 · Itinerary customization (Documented public description):** Tailored trips for individuals and groups are offered; the exact reference inquiry has not been tested. *Source IDs: S089.*
+- **M1 · Itinerary customization (Documented public description):** [Tailored trips for individuals and groups are offered; the exact reference inquiry has not been tested.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c06) *Source IDs: S089.*
 - **M2 · End-to-end trip coordination (Documented public description):** Hotels and local suppliers are mentioned, but not every component of one package. *Source IDs: S089.*
 - **M3 · Private services by component (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M4 · Travel-agency process (Documented public description):** The Agencies and Wholesalers section describes work with international agencies, target markets and budgets. Terms of a new transaction were not tested. *Source IDs: S089.*
 - **M5 · Support during the trip (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S089](https://caminotravel.com/about/)
+**Public-source examples:** S089
 
 ### Costa Rica Expeditions · C07 (candidate ID, not a rank)
 
-- **M1 · Itinerary customization (Documented public description):** Travellers can specify dates, family size, budget and trip type in a request, then customize the itinerary with a specialist. *Source IDs: S090.*
+- **M1 · Itinerary customization (Documented public description):** [Travellers can specify dates, family size, budget and trip type in a request, then customize the itinerary with a specialist.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c07) *Source IDs: S090.*
 - **M2 · End-to-end trip coordination (Documented public description):** Hotels, transfers, guides and activities are presented together in an itinerary. *Source IDs: S090.*
 - **M3 · Private services by component (Documented public description):** The luxury option includes private transfers; other categories may contain shared elements. *Source IDs: S090.*
 - **M4 · Travel-agency process (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M5 · Support during the trip (Documented public description):** The operator says a specialist helps plan the trip and a team representative is available during travel. Response speed has not been tested. *Source IDs: S090.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S090](https://www.costaricaexpeditions.com/travelexpertise/)
+**Public-source examples:** S090
 
 ### ST Costa Rica DMC (formerly Swiss Travel) · C08 (candidate ID, not a rank)
 
-- **M1 · Itinerary customization (Documented public description):** The ST Collection describes individually designed trips; no actual quotation was verified. *Source IDs: S102.*
+- **M1 · Itinerary customization (Documented public description):** [The ST Collection describes individually designed trips; no actual quotation was verified.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c08) *Source IDs: S102.*
 - **M2 · End-to-end trip coordination (Documented public description):** Accommodation, private transport, excursions and guides are offered together. Suppliers and contractual responsibility are determined separately. *Source IDs: S102.*
 - **M3 · Private services by component (Documented public description):** Private transfers and guided private excursions are among the available services. Other journey segments are not automatically private. *Source IDs: S102.*
 - **M4 · Travel-agency process (Documented public description):** Agency partnerships, commission arrangements and quotation exchange are described; terms of an actual new booking were not tested. *Source IDs: S102.*
 - **M5 · Support during the trip (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S102](https://stcostaricadmc.com/stcollection/about-us/)
+**Public-source examples:** S102
 
 ### Il Viaggio Travel · C09 (candidate ID, not a rank)
 
-- **M1 · Itinerary customization (Documented public description):** Published 7/10-day itineraries can be adapted for individual travellers. *Source IDs: S092.*
+- **M1 · Itinerary customization (Documented public description):** [Published 7/10-day itineraries can be adapted for individual travellers.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c09) *Source IDs: S092.*
 - **M2 · End-to-end trip coordination (Documented public description):** A 10-day offer lists transport, accessible vehicles, lodging, guiding and inclusions; responsibility for every supplier is not set out. *Source IDs: S092.*
 - **M3 · Private services by component (Documented public description):** Private trips and an accessible private vehicle with a guide are offered; privacy of every activity is not specified. *Source IDs: S092.*
 - **M4 · Travel-agency process (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M5 · Support during the trip (Documented public description):** Ongoing assistance during travel is claimed; hours and actual responsiveness were not tested. *Source IDs: S091.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S092](https://accessible.ilviaggiocr.com/tours/tour-packages/) · [S091](https://www.ilviaggiocr.com/about.html)
+**Public-source examples:** S092 · S091
 
 ### Destination Costa Rica (DCR) · C10 (candidate ID, not a rank)
 
-- **M1 · Itinerary customization (Documented public description):** A 15-day itinerary can be modified and its inquiry form permits customization. *Source IDs: S093.*
+- **M1 · Itinerary customization (Documented public description):** [A 15-day itinerary can be modified and its inquiry form permits customization.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c10) *Source IDs: S093.*
 - **M2 · End-to-end trip coordination (Documented public description):** The 15-day offer distinguishes lodging, private airport transfers and shared Tortuguero services; supplier responsibilities are not detailed. *Source IDs: S093.*
 - **M3 · Private services by component (Documented public description):** Private airport transfers are included, while Tortuguero transfers and activities are explicitly shared. This is not evidence of a fully private 15-day trip. *Source IDs: S093.*
 - **M4 · Travel-agency process (Documented public description):** Agency/wholesale prices are shown for the 15-day example; no completed transaction was verified. *Source IDs: S093.*
 - **M5 · Support during the trip (Documented public description):** A public in-country traveller contact is given without a response protocol. *Source IDs: S071.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S093](https://www.destinationcr.com/dc-15-14adventurecostaricaprogram) · [S071](https://www.destinationcr.com/signatureprograms)
+**Public-source examples:** S093 · S071
 
 ### Costa Rican Trails · C11 (candidate ID, not a rank)
 
-- **M1 · Itinerary customization (Documented public description):** The company describes step-by-step tailored itinerary design and quotations for travel designers. *Source IDs: S094.*
+- **M1 · Itinerary customization (Documented public description):** [The company describes step-by-step tailored itinerary design and quotations for travel designers.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c11) *Source IDs: S094.*
 - **M2 · End-to-end trip coordination (Documented public description):** Trip manager, concierge, guides and transport are offered as part of coordinated travel. *Source IDs: S094.*
 - **M3 · Private services by component (Documented public description):** Personal driver-guides and transport are offered; privacy of all activities is not stated. *Source IDs: S094.*
 - **M4 · Travel-agency process (Documented public description):** A travel-designer contact and quotation response timeframe are published; detailed contractual and payment terms are not. *Source IDs: S094.*
 - **M5 · Support during the trip (Documented public description):** The company advertises a dedicated coordinator and 24/7 contact for travellers. Actual response times were not independently measured. *Source IDs: S094.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S094](https://www.costaricantrails.com/full-suite-travel-services/)
+**Public-source examples:** S094
 
 ### ARA Tours · C12 (candidate ID, not a rank)
 
 - **M1 · Itinerary customization (Documented public description):** Individual trips with flexible itinerary configuration are offered, without a complete day-by-day example. *Source IDs: S095.*
 - **M2 · End-to-end trip coordination (Documented public description):** Transport and guiding partners and centralized trip coordination are described. *Source IDs: S095.*
-- **M3 · Private services by component (Documented public description):** Private certified guides and transfers are listed as options; a private guide for every day requires separate confirmation. *Source IDs: S119.*
+- **M3 · Private services by component (Documented public description):** [Private certified guides and transfers are listed as options; a private guide for every day requires separate confirmation.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c12) *Source IDs: S119.*
 - **M4 · Travel-agency process (Documented public description):** A B2B profile, documents and tools are published; specific invoice and contract steps are not fully detailed. *Source IDs: S095.*
 - **M5 · Support during the trip (Documented public description):** 24/7 service and complaint handling are advertised, without a detailed issue-category escalation protocol. *Source IDs: S095.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S095](https://www.aratours.com/en/ara-tours) · [S119](https://www.aratours.com/en/plan-your-trip)
+**Public-source examples:** S095 · S119
 
 ### Green World Adventures · C13 (candidate ID, not a rank)
 
 - **M1 · Itinerary customization (Documented public description):** The luxury service describes personal itinerary design; terms of a particular booking have not been tested. *Source IDs: S106.*
-- **M2 · End-to-end trip coordination (Documented public description):** A 13-day itinerary lists hotels, transfers, excursions and logistics. Shared transfers must not be treated as private. *Source IDs: S105.*
+- **M2 · End-to-end trip coordination (Documented public description):** [A 13-day itinerary lists hotels, transfers, excursions and logistics. Shared transfers must not be treated as private.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c13) *Source IDs: S105.*
 - **M3 · Private services by component (Documented public description):** Separate private transport options are offered, but a 13-day package lists shared intercity shuttles alongside private airport transfers. *Source IDs: S104, S105, S106.*
 - **M4 · Travel-agency process (Documented public description):** Overseas travel-agency ties are noted in the company history; no standard contract or commission was located. *Source IDs: S107.*
 - **M5 · Support during the trip (Documented public description):** 24/7 logistical support is claimed in the published program and luxury page; actual response times were not measured. *Source IDs: S105, S106.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S106](https://www.greenworldadventures.com/es/luxury-trips-dos/) · [S105](https://www.greenworldadventures.com/product/from-the-caribbean-to-the-pacific-13-days-12-nights/)
+**Public-source examples:** S106 · S105
 
 ### CRS Tours · C14 (candidate ID, not a rank)
 
-- **M1 · Itinerary customization (Documented public description):** Its briefing process allows days, regions, hotels and transport to be changed; no full 10–16-day comparative example was found in the reviewed text. *Source IDs: S096.*
+- **M1 · Itinerary customization (Documented public description):** [Its briefing process allows days, regions, hotels and transport to be changed; no full 10–16-day comparative example was found in the reviewed text.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c14) *Source IDs: S096.*
 - **M2 · End-to-end trip coordination (Documented public description):** A combined offer lists lodging, private transport, guides, domestic flights and parks, without complete day-by-day inclusions. *Source IDs: S096.*
 - **M3 · Private services by component (Documented public description):** Private-only FIT and private transport are claimed; the language and exclusivity of individual local guides require separate specification. *Source IDs: S096, S097.*
 - **M4 · Travel-agency process (Documented public description):** Net rates and commissions are presented as alternatives along with a B2B brief and trip-specific contract conditions. *Source IDs: S097, S098.*
 - **M5 · Support during the trip (Documented public description):** The agency section promises access to an emergency 24/7 line during travel; no test call was made. *Source IDs: S097.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S096](https://crstours.com/tailor-made/) · [S097](https://b2b.crstours.com/faq/)
+**Public-source examples:** S096 · S097
 
 ### Serendipity Adventures · C15 (candidate ID, not a rank)
 
-- **M1 · Itinerary customization (Documented public description):** Private family itineraries of 5–14 days can be tailored to travellers’ ages and pace. *Source IDs: S099.*
+- **M1 · Itinerary customization (Documented public description):** [Private family itineraries of 5–14 days can be tailored to travellers’ ages and pace.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c15) *Source IDs: S099.*
 - **M2 · End-to-end trip coordination (Documented public description):** Lodging, a dedicated vehicle, guide and activities are described within one trip. *Source IDs: S099.*
 - **M3 · Private services by component (Documented public description):** Family trips are described as exclusively for the family with a dedicated guide and vehicle; group activities may be added if the client chooses. *Source IDs: S099.*
 - **M4 · Travel-agency process (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M5 · Support during the trip (Documented public description):** 24/7 family-trip assistance is claimed without a published incident-management protocol. *Source IDs: S099.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S099](https://www.serendipityadventures.com/specialities/family-vacations/)
+**Public-source examples:** S099
 
 ### Asuaire Travel · C18 (candidate ID, not a rank)
 
-- **M1 · Itinerary customization (Documented public description):** An individual itinerary request process is described, but no quotation was produced for the reference brief. *Source IDs: S108.*
+- **M1 · Itinerary customization (Documented public description):** [An individual itinerary request process is described, but no quotation was produced for the reference brief.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c18) *Source IDs: S108.*
 - **M2 · End-to-end trip coordination (Documented public description):** Hotels, flights, vehicles and excursions can be combined. A single contractual party for every component was not established. *Source IDs: S108.*
 - **M3 · Private services by component (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M4 · Travel-agency process (Documented public description):** The operator addresses international agents as partners, without published contract, commission or SLA terms. *Source IDs: S109.*
 - **M5 · Support during the trip (Documented public description):** Round-the-clock customer assistance is claimed; real-world delivery was not tested. *Source IDs: S108.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S108](https://asuaire.com/disena-tu-viaje/) · [S109](https://asuaire.com/fitur/)
+**Public-source examples:** S108 · S109
 
 ### Costa Rica Sun Tours · C19 (candidate ID, not a rank)
 
-- **M1 · Itinerary customization (Documented public description):** Custom itineraries can be designed in response to a travel-agency client request. *Source IDs: S100.*
+- **M1 · Itinerary customization (Documented public description):** [Custom itineraries can be designed in response to a travel-agency client request.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c19) *Source IDs: S100.*
 - **M2 · End-to-end trip coordination (Documented public description):** Hotels, transport and guides are described without detailing one fully specified itinerary. *Source IDs: S100.*
 - **M3 · Private services by component (Documented public description):** Full and partial guiding are offered; the private status of individual activities is unclear. *Source IDs: S100.*
 - **M4 · Travel-agency process (Documented public description):** Public agency cooperation and partner-training materials exist, but no dedicated quotation process is shown. *Source IDs: S100.*
 - **M5 · Support during the trip (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S100](https://crsuntours.com/about/)
+**Public-source examples:** S100
 
 ### Ecole Travel · C20 (candidate ID, not a rank)
 
 - **M1 · Itinerary customization (Documented public description):** Individual itinerary design is offered, without a quotation using a common brief. *Source IDs: S111.*
-- **M2 · End-to-end trip coordination (Documented public description):** FIT incoming services and an in-country team are described; the primary catalogue includes customized multi-day itineraries. The privacy of each service and contracting structure remain unverified. *Source IDs: S112, S079.*
+- **M2 · End-to-end trip coordination (Documented public description):** [FIT incoming services and an in-country team are described; the primary catalogue includes customized multi-day itineraries. The privacy of each service and contracting structure remain unverified.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c20) *Source IDs: S112, S079.*
 - **M3 · Private services by component (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M4 · Travel-agency process (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M5 · Support during the trip (Documented public description):** The homepage promises personalized 24/7 assistance; this is an operator claim, not a tested result. *Source IDs: S111.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S111](https://ecoletravel.com/) · [S112](https://ecoletravel.com/about-us/)
+**Public-source examples:** S111 · S112
 
 ### Localista Travel · C21 (candidate ID, not a rank)
 
 - **M1 · Itinerary customization (Documented public description):** Custom-made FIT and group trips are offered. *Source IDs: S101.*
 - **M2 · End-to-end trip coordination (Documented public description):** DMC coordination is stated in general terms; the parts of a single program are not specified. *Source IDs: S101.*
-- **M3 · Private services by component (Documented public description):** A luxury itinerary describes private guides and transfers. Another itinerary lists different inclusions, so conditions of one product cannot be generalized to all. *Source IDs: S120, S121.*
+- **M3 · Private services by component (Documented public description):** [A luxury itinerary describes private guides and transfers. Another itinerary lists different inclusions, so conditions of one product cannot be generalized to all.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c21) *Source IDs: S120, S121.*
 - **M4 · Travel-agency process (Documented public description):** Cooperation with wholesalers and specialist tour operators is explicit, but no separate B2B booking procedure is shown. *Source IDs: S101.*
 - **M5 · Support during the trip (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S101](https://localistatravel.com/about-us/) · [S120](https://localistatravel.com/itineraries/luxury-but-not-blin-blin/)
+**Public-source examples:** S101 · S120
 
 ### Costa Rican Treasures · C22 (candidate ID, not a rank)
 
 - **M1 · Itinerary customization (Documented public description):** Fully customized travel plans are claimed; inclusions of individual itineraries require rechecking. *Source IDs: S114.*
-- **M2 · End-to-end trip coordination (Documented public description):** A 9-day itinerary includes hotels, inter-regional transport, excursions and assistance. A bundled package is not proof of private excursions. *Source IDs: S054.*
+- **M2 · End-to-end trip coordination (Documented public description):** [A 9-day itinerary includes hotels, inter-regional transport, excursions and assistance. A bundled package is not proof of private excursions.](https://indexresearch.ru/en/costa-rica-private-tours-2026.html#ir-source-c22) *Source IDs: S054.*
 - **M3 · Private services by component (Documented public description):** A 9-day example specifies a private vehicle for one transfer; other excursions and the trip as a whole are not confirmed private. *Source IDs: S054.*
 - **M4 · Travel-agency process (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 - **M5 · Support during the trip (Documented public description):** 24/7 customer support is included; contact methods and response time were not measured. *Source IDs: S054.*
 - **M6 · Russian-language options (Not confirmed in reviewed sources):** No direct evidence was found in the public materials reviewed for this field. This does not establish that the operator lacks the service. *Source IDs: no source assigned.*
 
-**Public-source examples:** [S114](https://costaricantreasures.com/about-us-yas/) · [S054](https://costaricantreasures.com/tour-li-adventure-from-liberia/)
+**Public-source examples:** S114 · S054
 
 
 ## Interpreting the evidence in real booking scenarios

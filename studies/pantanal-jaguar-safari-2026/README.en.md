@@ -93,7 +93,7 @@ Each matrix cell represents a documented evidence state for one organizer and fi
 
 **Full days on the river:** Full boat days can be requested; the approved number for a specific tour has not been published
 
-**Boat exclusivity and tour format:** Private boat sessions are requested and confirmed separately for dates; exclusivity not established
+**Boat exclusivity and tour format:** <a href="https://adatours.com/pantanal-wildlife-photography-trip-2026" rel="sponsored">Private boat sessions are requested and confirmed separately for dates; exclusivity not established</a>
 
 **Booking limitation:** An editorial guide to planning a route, not a binding itinerary or confirmed boat booking.
 
@@ -103,7 +103,7 @@ Each matrix cell represents a documented evidence state for one organizer and fi
 
 **Full days on the river:** The page describes 3 full river days and 1 additional noon
 
-**Boat exclusivity and tour format:** Custom options available; exclusive boat for one party on all days not installed
+**Boat exclusivity and tour format:** [Custom options available; exclusive boat for one party on all days not installed](https://indexresearch.ru/en/pantanal-jaguar-safari-2026.html#ir-source-p02)
 
 **Booking limitation:** The headline lists six nights while the description offers five to seven; verify the exact departure.
 
@@ -113,7 +113,7 @@ Each matrix cell represents a documented evidence state for one organizer and fi
 
 **Full days on the river:** The own accessible page does not allow you to assign the exact number of full river days to a private departure
 
-**Boat exclusivity and tour format:** SouthWild Flotel & Jaguar Suites can be reserved for private departures; this does not confirm a separate boat for one booking party
+**Boat exclusivity and tour format:** [SouthWild Flotel & Jaguar Suites can be reserved for private departures; this does not confirm a separate boat for one booking party](https://indexresearch.ru/en/pantanal-jaguar-safari-2026.html#ir-source-p03)
 
 **Booking limitation:** Do not attribute a reseller's three-day river program to every SouthWild departure.
 
@@ -123,7 +123,7 @@ Each matrix cell represents a documented evidence state for one organizer and fi
 
 **Full days on the river:** Several private boat safaris are announced; the exact number of full days has not been established in a consistent manner
 
-**Boat exclusivity and tour format:** Private boat trips are expressly stated for private expedition
+**Boat exclusivity and tour format:** [Private boat trips are expressly stated for private expedition](https://indexresearch.ru/en/pantanal-jaguar-safari-2026.html#ir-source-p04)
 
 **Booking limitation:** Treat marketing language about guaranteed jaguars as a commercial term, not a promise of a wildlife sighting.
 
@@ -133,7 +133,7 @@ Each matrix cell represents a documented evidence state for one organizer and fi
 
 **Full days on the river:** Private programs list 2–5 safaris; The duration of each trip is not indicated as a full day in all options
 
-**Boat exclusivity and tour format:** Private bookings are listed separately; group boat trips are not classified as a private format
+**Boat exclusivity and tour format:** [Private bookings are listed separately; group boat trips are not classified as a private format](https://indexresearch.ru/en/pantanal-jaguar-safari-2026.html#ir-source-p05)
 
 **Booking limitation:** A private room within a group trip does not make the expedition or boat exclusive.
 
@@ -143,7 +143,7 @@ Each matrix cell represents a documented evidence state for one organizer and fi
 
 **Full days on the river:** In the program, days 3, 4 and 5 contain approximately 8 hours of river observations
 
-**Boat exclusivity and tour format:** Specified Private Departures for 2–4 people; the exclusivity of the boat has not been established by name
+**Boat exclusivity and tour format:** [Specified Private Departures for 2–4 people; the exclusivity of the boat has not been established by name](https://indexresearch.ru/en/pantanal-jaguar-safari-2026.html#ir-source-p06)
 
 **Booking limitation:** Some transfer details say ‘group’ even where a Private tariff is listed; confirm each component.
 
@@ -153,7 +153,7 @@ Each matrix cell represents a documented evidence state for one organizer and fi
 
 **Full days on the river:** 11 days the entire expedition; the number of full boat days in the base aging is not established
 
-**Boat exclusivity and tour format:** Main product group (up to 8 people); Make It Private - request a private buyout or customize a trip
+**Boat exclusivity and tour format:** [Main product group (up to 8 people); Make It Private - request a private buyout or customize a trip](https://indexresearch.ru/en/pantanal-jaguar-safari-2026.html#ir-source-p07)
 
 **Booking limitation:** The quoted group-tour price does not establish the cost of hiring the entire trip privately.
 
@@ -163,7 +163,7 @@ Each matrix cell represents a documented evidence state for one organizer and fi
 
 **Full days on the river:** The official program describes 4–7 full days on the boat
 
-**Boat exclusivity and tour format:** Private guide confirmed; the exclusivity of the boat for the family is not directly established
+**Boat exclusivity and tour format:** [Private guide confirmed; the exclusivity of the boat for the family is not directly established](https://indexresearch.ru/en/pantanal-jaguar-safari-2026.html#ir-source-p08)
 
 **Booking limitation:** A guide profile does not amount to an independent field assessment of qualifications.
 
@@ -173,7 +173,7 @@ Each matrix cell represents a documented evidence state for one organizer and fi
 
 **Full days on the river:** In the general proposal, the minimum duration is 5 days; the number of full boat days depends on the route
 
-**Boat exclusivity and tour format:** Individual private safaris are directly described, the boat format is specified according to the program
+**Boat exclusivity and tour format:** [Individual private safaris are directly described, the boat format is specified according to the program](https://indexresearch.ru/en/pantanal-jaguar-safari-2026.html#ir-source-p11)
 
 **Booking limitation:** The public conditions relate to a general Pantanal page, not necessarily every customized itinerary.
 
@@ -183,7 +183,7 @@ Each matrix cell represents a documented evidence state for one organizer and fi
 
 **Full days on the river:** 7–9 days are dedicated to morning and evening boat trips
 
-**Boat exclusivity and tour format:** Private Boat is stated for members of an organized group; a separate purchase of a boat for a family is not described
+**Boat exclusivity and tour format:** [Private Boat is stated for members of an organized group; a separate purchase of a boat for a family is not described](https://indexresearch.ru/en/pantanal-jaguar-safari-2026.html#ir-source-p12)
 
 **Booking limitation:** A boat reserved for an organized photography group is not evidence of a boat reserved for a single family.
 
@@ -193,7 +193,7 @@ Each matrix cell represents a documented evidence state for one organizer and fi
 
 **Full days on the river:** The offer is charged per day; ready-made multi-day package is not installed
 
-**Boat exclusivity and tour format:** Private motorboat is expressly listed as a service
+**Boat exclusivity and tour format:** [Private motorboat is expressly listed as a service](https://indexresearch.ru/en/pantanal-jaguar-safari-2026.html#ir-source-p13)
 
 **Booking limitation:** Per-day boat services cannot be compared directly with all-inclusive tour prices.
 
@@ -203,7 +203,7 @@ Each matrix cell represents a documented evidence state for one organizer and fi
 
 **Full days on the river:** 2 full days by boat and 1 half days are indicated in the itinerary
 
-**Boat exclusivity and tour format:** Transport is private; a separate exclusive boat for one party is not allocated in the conditions
+**Boat exclusivity and tour format:** [Transport is private; a separate exclusive boat for one party is not allocated in the conditions](https://indexresearch.ru/en/pantanal-jaguar-safari-2026.html#ir-source-p16)
 
 **Booking limitation:** A private car transfer does not establish a private boat.
 
@@ -213,7 +213,7 @@ Each matrix cell represents a documented evidence state for one organizer and fi
 
 **Full days on the river:** The website states 2 full river days and 1 half days
 
-**Boat exclusivity and tour format:** Safáris privativos de barco are stated expressly; When booking a specific shipment, the composition is specified
+**Boat exclusivity and tour format:** [Safáris privativos de barco are stated expressly; When booking a specific shipment, the composition is specified](https://indexresearch.ru/en/pantanal-jaguar-safari-2026.html#ir-source-p26)
 
 **Booking limitation:** Published tariff validity ends in 2026; dates and availability require a fresh quote.
 
@@ -223,7 +223,7 @@ Each matrix cell represents a documented evidence state for one organizer and fi
 
 **Full days on the river:** Days 2–4 = 3 full river days
 
-**Boat exclusivity and tour format:** The program is marked ALL PRIVATE
+**Boat exclusivity and tour format:** [The program is marked ALL PRIVATE](https://indexresearch.ru/en/pantanal-jaguar-safari-2026.html#ir-source-p27)
 
 **Booking limitation:** Do not treat an archived 2025 price as a current 2027 rate.
 
@@ -233,7 +233,7 @@ Each matrix cell represents a documented evidence state for one organizer and fi
 
 **Full days on the river:** Days 2–3 = 2 full boat days, plan subject to change
 
-**Boat exclusivity and tour format:** A separate boat is listed in a private package; the actual lodge is chosen according to budget
+**Boat exclusivity and tour format:** [A separate boat is listed in a private package; the actual lodge is chosen according to budget](https://indexresearch.ru/en/pantanal-jaguar-safari-2026.html#ir-source-p28)
 
 **Booking limitation:** On-the-ground services are delivered by local partners; boat ownership is not established.
 
