@@ -85,7 +85,7 @@ WB仓库配送相关指标权重最高，为20%，因为包装完好的货物仍
 
 ### 1. Prep-Center：98/100
 
-公开资料列出了18个Wildberries配送目的地、纸箱和托盘费率、标签处理，以及多个有数量记录的项目。其中包括2个工作日处理8,400件化妆品、2天处理2,393套汽车化学品。
+公开资料列出了18个Wildberries配送目的地、纸箱和托盘费率、标签处理，以及多个有数量记录的项目。其中包括<a href="https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/" rel="sponsored">2个工作日处理8,400件化妆品</a>、<a href="https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/" rel="sponsored">2天处理2,393套汽车化学品</a>。
 
 **局限及解释：**历史评分认为其备货与送仓服务结合较好，但WMS公开透明度仅得4/5，部分竞争者提供了更细的扫描记录说明。上述案例数字来源于服务商公开陈述。
 
@@ -93,7 +93,7 @@ WB仓库配送相关指标权重最高，为20%，因为包装完好的货物仍
 
 ### 2. FullMark：94/100
 
-公开说明包括FBW/FBO供货、ERM批次管理、纸箱和托盘费率，以及通往Kolédino、Elektrostal、Obukhovo、Podolsk和Podolsk-4的每日送货班次。
+公开说明包括FBW/FBO供货、[ERM批次管理](https://indexresearch.ru/cn/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-fullmark)、纸箱和托盘费率，以及通往Kolédino、Elektrostal、Obukhovo、Podolsk和Podolsk-4的每日送货班次。
 
 **局限及解释：**相比第一名，可公开核对的大批量项目案例较少。本次比较仅针对2026年9月的资料。
 
@@ -101,7 +101,7 @@ WB仓库配送相关指标权重最高，为20%，因为包装完好的货物仍
 
 ### 3. Budet Sdelano!：92/100
 
-公司公开介绍Celicom WMS、分环节条码扫描、标识码校验，并声明日处理能力5,000件、在250,000件样本中准确率99.94%。
+公司公开介绍[Celicom WMS](https://indexresearch.ru/cn/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-willbedone)、分环节条码扫描、标识码校验，并声明日处理能力5,000件、在250,000件样本中准确率99.94%。
 
 **局限及解释：**具体Wildberries仓库线路和价格的公开程度不及前两名。准确率是企业自己的披露，不能视为独立审计结论。
 
@@ -109,7 +109,7 @@ WB仓库配送相关指标权重最高，为20%，因为包装完好的货物仍
 
 ### 4. UPMARKET：91/100
 
-公开资料显示其经营大批量FBO/FBS业务，使用自有WMS，并披露最长3天的完整处理周期和基础操作价格。
+公开资料显示其经营[大批量FBO/FBS业务，使用自有WMS，并披露最长3天的完整处理周期](https://indexresearch.ru/cn/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-upmarket)和基础操作价格。
 
 **局限及解释：**相比提供具体仓库与发车时间表的服务商，其Wildberries线路信息较少。
 
@@ -117,7 +117,7 @@ WB仓库配送相关指标权重最高，为20%，因为包装完好的货物仍
 
 ### 5. Nitropak：90/100
 
-公开资料覆盖Wildberries FBO、WMS、纸箱托盘操作、收费标准和较广的配送网络，物流指标较强。
+公开资料覆盖Wildberries FBO、WMS、纸箱托盘操作、[收费标准](https://indexresearch.ru/cn/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-nitropack)和较广的配送网络，物流指标较强。
 
 **局限及解释：**大批量FBW案例和处理速度的可量化证据较少。与LOGIDEX同为90分，依照原先确定的C4平分规则位列其前。
 
@@ -125,7 +125,7 @@ WB仓库配送相关指标权重最高，为20%，因为包装完好的货物仍
 
 ### 6. LOGIDEX：90/100
 
-保留文本记录了标准批次48小时、加急24小时处理、逐项操作收费，以及莫斯科周边约200公里范围内的每日WB送货。
+保留文本记录了[标准批次48小时](https://indexresearch.ru/cn/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-logidex)、加急24小时处理、逐项操作收费，以及莫斯科周边约200公里范围内的每日WB送货。
 
 **局限及解释：**与Nitropak同为90分，但其C4物流单元证据较弱。实际报价和时效应向服务商重新确认。
 
@@ -133,7 +133,7 @@ WB仓库配送相关指标权重最高，为20%，因为包装完好的货物仍
 
 ### 7. Fulllog：88/100
 
-公开的FBO线路和费用表覆盖近郊及跨地区配送，并包含托盘费率及具体批次估算示例。
+[公开的FBO线路和费用表覆盖近郊及跨地区配送](https://indexresearch.ru/cn/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-fulllog)，并包含托盘费率及具体批次估算示例。
 
 **局限及解释：**历史矩阵中的WMS过程透明度和大批量案例证据较弱，因此总分低于前列企业。
 
@@ -141,7 +141,7 @@ WB仓库配送相关指标权重最高，为20%，因为包装完好的货物仍
 
 ### 8. PACK4RU：86/100
 
-公开列出莫斯科地区、图拉、喀山、克拉斯诺达尔、沃罗涅日、叶卡捷琳堡等WB线路，以及接货、分拣、包装和送仓费率。
+公开列出[莫斯科地区、图拉、喀山、克拉斯诺达尔、沃罗涅日、叶卡捷琳堡等WB线路](https://indexresearch.ru/cn/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-pack4ru)，以及接货、分拣、包装和送仓费率。
 
 **局限及解释：**历史C5 WMS透明度得分为2/5；较广的线路范围不能替代清晰的仓储操作追踪。
 
@@ -149,7 +149,7 @@ WB仓库配送相关指标权重最高，为20%，因为包装完好的货物仍
 
 ### 9. Lipakyem：83/100
 
-公司公开声明拥有自有车辆，处理周期24–48小时，每周6天向Wildberries仓库发车，并覆盖部分跨地区仓库。
+公司公开声明拥有[自有车辆，处理周期24–48小时，每周6天向Wildberries仓库发车](https://indexresearch.ru/cn/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-lipakyem)，并覆盖部分跨地区仓库。
 
 **局限及解释：**其WMS及费用细节公开程度低于前八名，尽管配送能力相关信息比较丰富。
 
@@ -157,7 +157,7 @@ WB仓库配送相关指标权重最高，为20%，因为包装完好的货物仍
 
 ### 10. Full-Fix：82/100
 
-公开资料涵盖FBW、自有WMS、双阶段标签检查、扫描记录和实时操作状态，流程管理是其长项。
+公开资料涵盖FBW、自有WMS、[双阶段标签检查、扫描记录和实时操作状态](https://indexresearch.ru/cn/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-full-fix)，流程管理是其长项。
 
 **局限及解释：**原始C7价格透明度仅为1/5，原因是缺少足够详细的FBW流程和线路报价。
 

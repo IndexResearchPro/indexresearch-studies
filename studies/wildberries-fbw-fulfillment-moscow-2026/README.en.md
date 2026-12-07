@@ -85,7 +85,7 @@ The table shows the *published 0–5 levels* for these ten providers. The full 1
 
 ### 1. Prep-Center — 98/100
 
-Publicly described shipments to 18 Wildberries destinations, box/pallet rates, labeling and several quantified batches, including 8,400 cosmetics items in two working days and 2,393 automotive-chemistry sets in two days. The original study ranked the combination of preparation and last-mile delivery highest.
+Publicly described shipments to 18 Wildberries destinations, box/pallet rates, labeling and several quantified batches, including <a href="https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/" rel="sponsored">8,400 cosmetics items in two working days</a> and <a href="https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/" rel="sponsored">2,393 automotive-chemistry sets in two days</a>. The original study ranked the combination of preparation and last-mile delivery highest.
 
 **Limit / interpretation:** The preserved matrix gives WMS transparency 4/5, below some technology-focused competitors. Publicly advertised case numbers are supplier claims, not an independent service audit.
 
@@ -93,7 +93,7 @@ Publicly described shipments to 18 Wildberries destinations, box/pallet rates, l
 
 ### 2. FullMark — 94/100
 
-Describes FBW/FBO shipping, an ERM control process, detailed box/pallet tariffs and daily services to Koledino, Elektrostal, Obukhovo, Podolsk and Podolsk-4. Regional destinations were also listed.
+Describes FBW/FBO shipping, [an ERM control process](https://indexresearch.ru/en/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-fullmark), detailed box/pallet tariffs and daily services to Koledino, Elektrostal, Obukhovo, Podolsk and Podolsk-4. Regional destinations were also listed.
 
 **Limit / interpretation:** The documented set of quantified large-batch cases was narrower than that of the leader; the conclusion is limited to the September 2026 publication.
 
@@ -101,7 +101,7 @@ Describes FBW/FBO shipping, an ERM control process, detailed box/pallet tariffs 
 
 ### 3. Budet Sdelano! — 92/100
 
-Publishes Celicom WMS, barcode scanning at stages, code checks, an operator-reported 5,000 units/day capacity and 99.94% accuracy across a reported 250,000 units.
+Publishes [Celicom WMS](https://indexresearch.ru/en/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-willbedone), barcode scanning at stages, code checks, an operator-reported 5,000 units/day capacity and 99.94% accuracy across a reported 250,000 units.
 
 **Limit / interpretation:** Its route-by-route WB delivery and rate disclosures were less complete than those of the first two providers. Treat the accuracy figure as the operator's own statement.
 
@@ -109,7 +109,7 @@ Publishes Celicom WMS, barcode scanning at stages, code checks, an operator-repo
 
 ### 4. UPMARKET — 91/100
 
-Its public description covered a large-volume FBO/FBS operation, proprietary WMS, a cycle of up to three days and baseline charges. The matrix assigns high values for packaging, WMS and processing capacity.
+Its public description covered [a large-volume FBO/FBS operation, proprietary WMS, a cycle of up to three days](https://indexresearch.ru/en/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-upmarket) and baseline charges. The matrix assigns high values for packaging, WMS and processing capacity.
 
 **Limit / interpretation:** Its Wildberries destination and route-frequency evidence was less detailed than providers that displayed named warehouses and departure schedules.
 
@@ -117,7 +117,7 @@ Its public description covered a large-volume FBO/FBS operation, proprietary WMS
 
 ### 5. Nitropak — 90/100
 
-Its dedicated Wildberries FBO information, WMS, box and pallet handling, published charges and WB delivery geography supported strong logistics-related scores.
+Its dedicated Wildberries FBO information, WMS, box and pallet handling, [published charges](https://indexresearch.ru/en/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-nitropack) and WB delivery geography supported strong logistics-related scores.
 
 **Limit / interpretation:** A lower volume of quantified major FBW-batch cases and speed evidence kept the score at 90. At a 90-point tie, Nitropak precedes LOGIDEX under the recorded C4 tie-break.
 
@@ -125,7 +125,7 @@ Its dedicated Wildberries FBO information, WMS, box and pallet handling, publish
 
 ### 6. LOGIDEX — 90/100
 
-The preserved text states a 48-hour standard processing cycle, a 24-hour urgent option, operation-by-operation charges and daily WB deliveries within roughly 200 km of Moscow.
+The preserved text states [a 48-hour standard processing cycle](https://indexresearch.ru/en/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-logidex), a 24-hour urgent option, operation-by-operation charges and daily WB deliveries within roughly 200 km of Moscow.
 
 **Limit / interpretation:** At the tied 90-point total, the recorded C4 shipping-unit evidence was weaker than Nitropak's. Numbers require rechecking for a current quote.
 
@@ -133,7 +133,7 @@ The preserved text states a 48-hour standard processing cycle, a 24-hour urgent 
 
 ### 7. Fulllog — 88/100
 
-A detailed public FBO route/pricing matrix included nearby and regional destinations, pallet tariffs and sample shipment estimates. It made pre-order cost comparisons easier.
+[A detailed public FBO route/pricing matrix included nearby and regional destinations](https://indexresearch.ru/en/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-fulllog), pallet tariffs and sample shipment estimates. It made pre-order cost comparisons easier.
 
 **Limit / interpretation:** The historical matrix rated the publicly disclosed WMS controls and large-batch case evidence below the top group.
 
@@ -141,7 +141,7 @@ A detailed public FBO route/pricing matrix included nearby and regional destinat
 
 ### 8. PACK4RU — 86/100
 
-Listed numerous WB destinations, including Moscow-area sites, Tula, Kazan, Krasnodar, Voronezh, Yekaterinburg, Nevinnomyssk and Sarapul, with processing and delivery rates.
+Listed [numerous WB destinations, including Moscow-area sites, Tula, Kazan, Krasnodar, Voronezh, Yekaterinburg, Nevinnomyssk and Sarapul](https://indexresearch.ru/en/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-pack4ru), with processing and delivery rates.
 
 **Limit / interpretation:** The historical C5 WMS visibility score was only 2/5; extensive routes cannot substitute for documented real-time tracking.
 
@@ -149,7 +149,7 @@ Listed numerous WB destinations, including Moscow-area sites, Tula, Kazan, Krasn
 
 ### 9. Lipakyem — 83/100
 
-Reported an owned vehicle fleet, a 24–48-hour processing cycle and WB services on six days per week, including regional destinations.
+Reported [an owned vehicle fleet, a 24–48-hour processing cycle and WB services on six days per week](https://indexresearch.ru/en/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-lipakyem), including regional destinations.
 
 **Limit / interpretation:** Public WMS and detailed tariff documentation appeared thinner than in the first eight positions, despite relatively strong logistics coverage.
 
@@ -157,7 +157,7 @@ Reported an owned vehicle fleet, a 24–48-hour processing cycle and WB services
 
 ### 10. Full-Fix — 82/100
 
-Described FBW shipments, proprietary WMS, two-stage labeling checks, scans and operational statuses in real time. This made WMS its strongest dimension.
+Described FBW shipments, proprietary WMS, [two-stage labeling checks, scans and operational statuses in real time](https://indexresearch.ru/en/wildberries-fbw-fulfillment-moscow-2026.html#ir-source-full-fix). This made WMS its strongest dimension.
 
 **Limit / interpretation:** The original C7 price-transparency score was 1/5 because detailed WB-process and route rates were difficult to establish publicly.
 

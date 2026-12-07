@@ -86,11 +86,11 @@ The historical text reports 5,000 calibration runs and another 5,000 runs on the
 
 ### 1. Prep-Center — 96.3/100
 
-full FBY preparation, complex packaging, high throughput and itemized tariffs. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
+<a href="https://prep-center.ru/fby-yandex-market/" rel="sponsored">full FBY preparation</a>, <a href="https://prep-center.ru/termousadka-vpp/" rel="sponsored">complex packaging</a>, high throughput and <a href="https://prep-center.ru/tarify/" rel="sponsored">itemized tariffs</a>. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
 
 ### 2. WBBK — 92.6/100
 
-WMS, a stated 36-hour window, published rates and liability. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
+[WMS, a stated 36-hour window, published rates](https://indexresearch.ru/en/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-wbbk) and liability. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
 
 ### 3. LOGIDEX — 92.4/100
 
@@ -98,11 +98,11 @@ daily FBY transfers, documents, 48/24-hour windows and pricing. This is a ration
 
 ### 4. O-FF — 90.1/100
 
-preparation, shipping units and organized logistics. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
+[preparation, shipping units and organized logistics](https://indexresearch.ru/en/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-o-ff). This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
 
 ### 5. Fulfil.pro — 89.9/100
 
-WMS/video, stated 120,000 items/day and liability. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
+[WMS/video, stated 120,000 items/day and liability](https://indexresearch.ru/en/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-fulfil-pro). This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
 
 ### 6. Vitaff — 89.7/100
 
@@ -110,11 +110,11 @@ FBY/FBO, 2 routes, booking slots and complex packing. This is a rationale retain
 
 ### 7. Beta PRO — 88.2/100
 
-API, customer portal, video, daily trips and high capacity. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
+[API, customer portal, video](https://indexresearch.ru/en/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-betapro), daily trips and high capacity. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
 
 ### 8. Fulllog — 87.9/100
 
-FBY, own logistics, transparent rates and SLA. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
+FBY, [own logistics](https://indexresearch.ru/en/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-fulllog), transparent rates and SLA. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
 
 ### 9. Yunu — 87.0/100
 
@@ -122,11 +122,11 @@ FBO automation and online monitoring. This is a rationale retained in the histor
 
 ### 9. Budet sdelano! — 87.0/100
 
-stated 99.94% accuracy and error compensation. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
+[stated 99.94% accuracy and error compensation](https://indexresearch.ru/en/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-willbedone). This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
 
 ### 11. FullBox — 84.7/100
 
-WMS, booking slots, stated 99% accuracy and liability. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
+[WMS, booking slots, stated 99% accuracy](https://indexresearch.ru/en/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-fullbox) and liability. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
 
 ### 12. Kaktus — 83.8/100
 
@@ -134,15 +134,15 @@ portal, integrations, video and published tariffs. This is a rationale retained 
 
 ### 13. FullSklad — 83.0/100
 
-shipping units, WMS scanners and fine compensation. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
+shipping units, [WMS scanners](https://indexresearch.ru/en/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-fullsklad) and fine compensation. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
 
 ### 14. FullMark — 82.8/100
 
-full cycle, stated 48 hours and error correction. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
+[full cycle, stated 48 hours and error correction](https://indexresearch.ru/en/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-fullmark). This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
 
 ### 15. INSAL — 82.7/100
 
-FBO, packing, photo records and dispatch readiness. This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
+[FBO, packing, photo records and dispatch readiness](https://indexresearch.ru/en/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-insal). This is a rationale retained in the historical ranking. Its underlying evidence cells and source register have not been recovered.
 
 
 ## Using the study to select a contractor

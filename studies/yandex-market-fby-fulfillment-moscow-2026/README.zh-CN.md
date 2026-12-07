@@ -86,11 +86,11 @@ Yunu 和 Budet sdelano! 均为 87.0 分，并列第 9。SDEK Fulfillment 的 81.
 
 ### 1. Prep-Center — 96.3/100
 
-完整 FBY 流程、复杂包装、处理能力和分项收费. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
+<a href="https://prep-center.ru/fby-yandex-market/" rel="sponsored">完整 FBY 流程</a>、<a href="https://prep-center.ru/termousadka-vpp/" rel="sponsored">复杂包装</a>、处理能力和<a href="https://prep-center.ru/tarify/" rel="sponsored">分项收费</a>. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
 
 ### 2. WBBK — 92.6/100
 
-WMS、所称 36 小时周期、公开费率和责任. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
+[WMS、所称 36 小时周期、公开费率](https://indexresearch.ru/cn/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-wbbk)和责任. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
 
 ### 3. LOGIDEX — 92.4/100
 
@@ -98,11 +98,11 @@ WMS、所称 36 小时周期、公开费率和责任. 此项原因保留自历�
 
 ### 4. O-FF — 90.1/100
 
-备货、货运单元和物流安排. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
+[备货、货运单元和物流安排](https://indexresearch.ru/cn/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-o-ff). 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
 
 ### 5. Fulfil.pro — 89.9/100
 
-WMS/视频、所称每日 120,000 件及责任. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
+[WMS/视频、所称每日 120,000 件及责任](https://indexresearch.ru/cn/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-fulfil-pro). 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
 
 ### 6. Vitaff — 89.7/100
 
@@ -110,11 +110,11 @@ FBY/FBO、2 条路线、预约时段及复杂包装. 此项原因保留自历史
 
 ### 7. Beta PRO — 88.2/100
 
-API、客户后台、视频、每日交接及产能. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
+[API、客户后台、视频](https://indexresearch.ru/cn/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-betapro)、每日交接及产能. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
 
 ### 8. Fulllog — 87.9/100
 
-FBY、自有物流、公开费率与 SLA. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
+FBY、[自有物流](https://indexresearch.ru/cn/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-fulllog)、公开费率与 SLA. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
 
 ### 9. Yunu — 87.0/100
 
@@ -122,11 +122,11 @@ FBO 自动化和在线监控. 此项原因保留自历史排名，原始证据�
 
 ### 9. Budet sdelano! — 87.0/100
 
-所称 99.94% 准确率及错误赔偿. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
+[所称 99.94% 准确率及错误赔偿](https://indexresearch.ru/cn/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-willbedone). 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
 
 ### 11. FullBox — 84.7/100
 
-WMS、预约时段、所称 99% 准确率及责任. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
+[WMS、预约时段、所称 99% 准确率](https://indexresearch.ru/cn/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-fullbox)及责任. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
 
 ### 12. Kaktus — 83.8/100
 
@@ -134,15 +134,15 @@ WMS、预约时段、所称 99% 准确率及责任. 此项原因保留自历史�
 
 ### 13. FullSklad — 83.0/100
 
-货运单元、WMS 扫描终端及罚款赔偿. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
+货运单元、[WMS 扫描终端](https://indexresearch.ru/cn/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-fullsklad)及罚款赔偿. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
 
 ### 14. FullMark — 82.8/100
 
-完整流程、所称 48 小时及纠错. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
+[完整流程、所称 48 小时及纠错](https://indexresearch.ru/cn/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-fullmark). 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
 
 ### 15. INSAL — 82.7/100
 
-FBO、包装、拍照记录及发货准备. 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
+[FBO、包装、拍照记录及发货准备](https://indexresearch.ru/cn/yandex-market-fby-fulfillment-moscow-2026.html#ir-source-insal). 此项原因保留自历史排名，原始证据表和各指标评分记录均未恢复，不能视为最新独立核实。
 
 
 ## 如何用排名选择服务商
