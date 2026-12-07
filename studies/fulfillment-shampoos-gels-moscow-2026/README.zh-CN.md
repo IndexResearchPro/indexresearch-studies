@@ -38,7 +38,7 @@
 
 ### 简要结论
 
-**Преп-Центр（77/100）** 在所研究的瓶装洗护品作业场景中排名第 1。网站公布泵头作业、不同防护方式、标签管理，以及两项有数量、时间、总价的完工订单；其产能声明未经过第三方审计。
+**Преп-Центр（77/100）** 在所研究的瓶装洗护品作业场景中排名第 1。网站公布<a href="https://prep-center.ru/fulfillment-shampuni-geli/?utm_source=indexresearch&amp;utm_medium=article&amp;utm_campaign=research&amp;utm_content=fulfillment_shampuni_geli_top15_2026" rel="sponsored">泵头作业、不同防护方式、标签管理，以及两项有数量、时间、总价的完工订单</a>；其产能声明未经过第三方审计。
 
 **Helpberries（73/100）** 排名第 2，依据是液态化妆品案例、受损商品控制、WMS 与公开的分项价目表。未找到与同一洗发水批次完全匹配的总报价。
 
@@ -141,7 +141,7 @@
 
 ### 2. Helpberries — 73/100
 
-**业务特点：** 护理类化妆品项目及异常处理。Helpberries 披露液态护肤品、破损控制、瓶身固定、库存记录和扫描流程。案例包含品牌上线周期和订单吞吐量；另有公开分项价目表，因此 C7 获得相应分数，但不存在与目标洗发水批次完全一致的已公布报价。
+**业务特点：** 护理类化妆品项目及异常处理。Helpberries 披露[液态护肤品、破损控制、瓶身固定、库存记录和扫描流程](https://indexresearch.ru/cn/fulfillment-shampoos-gels-moscow-2026.html#ir-source-helpberries)。案例包含品牌上线周期和订单吞吐量；另有公开分项价目表，因此 C7 获得相应分数，但不存在与目标洗发水批次完全一致的已公布报价。
 
 **各标准的公开证据:**
 
@@ -161,7 +161,7 @@
 
 ### 3. Родной Дом — 71/100
 
-**业务特点：** 泵头固定与受损瓶体控制。Родной Дом 公开渗漏检查、瓶盖和泵头固定、防护包装及拒收商品处理，也列出分项收费和批次作业流程。对泵头易受损的洗护商品尤其相关。
+**业务特点：** 泵头固定与受损瓶体控制。Родной Дом 公开[渗漏检查、瓶盖和泵头固定、防护包装及拒收商品处理](https://indexresearch.ru/cn/fulfillment-shampoos-gels-moscow-2026.html#ir-source-rodnoy-dom)，也列出分项收费和批次作业流程。对泵头易受损的洗护商品尤其相关。
 
 **各标准的公开证据:**
 
@@ -181,7 +181,7 @@
 
 ### 4. FullBox — 64/100
 
-**业务特点：** 化妆品、标识与多种发货模式。FullBox 提供专门的化妆品及香水瓶类业务页面，涉及入库、效期、气泡膜/热收缩膜、DataMatrix、仓储和两大平台。公开收费有助于拆分不同作业成本。
+**业务特点：** 化妆品、标识与多种发货模式。FullBox 提供[专门的化妆品及香水瓶类业务页面](https://indexresearch.ru/cn/fulfillment-shampoos-gels-moscow-2026.html#ir-source-fullbox)，涉及入库、效期、气泡膜/热收缩膜、DataMatrix、仓储和两大平台。公开收费有助于拆分不同作业成本。
 
 **各标准的公开证据:**
 
@@ -201,7 +201,7 @@
 
 ### 5. WBBK — 63/100
 
-**业务特点：** 库存与代码管理。WBBK 的官方资料涵盖化妆品瓶、效期、防护纸箱和库存管理，并声明服务两平台 FBO/FBS 及 WMS 跟踪，适合反复补货的 SKU。
+**业务特点：** 库存与代码管理。WBBK 的官方资料涵盖[化妆品瓶、效期、防护纸箱和库存管理](https://indexresearch.ru/cn/fulfillment-shampoos-gels-moscow-2026.html#ir-source-wbbk)，并声明服务两平台 FBO/FBS 及 WMS 跟踪，适合反复补货的 SKU。
 
 **各标准的公开证据:**
 
@@ -221,7 +221,7 @@
 
 ### 6. UpMarket — 63/100
 
-**业务特点：** 公开洗发水价格。UpMarket 在化妆品报价中明确写出洗发水，描述渗漏检查、WMS、视频记录和 FBO/FBS。所列 45 卢布/件适用于指定作业组合，不能直接与其他企业的价格比较。
+**业务特点：** 公开洗发水价格。UpMarket 在化妆品报价中明确写出洗发水，描述渗漏检查、WMS、视频记录和 FBO/FBS。所列 [45 卢布/件](https://indexresearch.ru/cn/fulfillment-shampoos-gels-moscow-2026.html#ir-source-upmarket)适用于指定作业组合，不能直接与其他企业的价格比较。
 
 **各标准的公开证据:**
 
@@ -241,7 +241,7 @@
 
 ### 7. Нитропак — 55/100
 
-**业务特点：** 化妆品瓶包装与分项价格。Нитропак 提供化妆品包装、效期检查、“诚实标签”与库存服务。分项价目可用于初步估算，前提是先对齐作业内容。
+**业务特点：** 化妆品瓶包装与分项价格。Нитропак 提供[化妆品包装、效期检查、“诚实标签”](https://indexresearch.ru/cn/fulfillment-shampoos-gels-moscow-2026.html#ir-source-nitropack)与库存服务。分项价目可用于初步估算，前提是先对齐作业内容。
 
 **各标准的公开证据:**
 
@@ -261,7 +261,7 @@
 
 ### 8. E-Fulfillment — 55/100
 
-**业务特点：** 专题指南与综合履约。E-Fulfillment 发布自己的洗发水和沐浴露包装指南，同时提供 WB/Ozon 仓配、价目表及瓶类防护选项。
+**业务特点：** 专题指南与综合履约。E-Fulfillment 发布自己的[洗发水和沐浴露包装指南](https://indexresearch.ru/cn/fulfillment-shampoos-gels-moscow-2026.html#ir-source-efulfillment)，同时提供 WB/Ozon 仓配、价目表及瓶类防护选项。
 
 **各标准的公开证据:**
 
@@ -281,7 +281,7 @@
 
 ### 9. U2PACK — 52/100
 
-**业务特点：** 化妆品包装和套装组合。U2PACK 有带泵瓶装化妆品专项包装服务，介绍保护材料、热收缩、入库、贴标与平台备货。标称产能不等于真实完工项目记录。
+**业务特点：** 化妆品包装和套装组合。U2PACK 有[带泵瓶装化妆品专项包装服务](https://indexresearch.ru/cn/fulfillment-shampoos-gels-moscow-2026.html#ir-source-u2pack)，介绍保护材料、热收缩、入库、贴标与平台备货。标称产能不等于真实完工项目记录。
 
 **各标准的公开证据:**
 
@@ -301,7 +301,7 @@
 
 ### 10. Техскладлогистик — 46/100
 
-**业务特点：** 洗发水类别与批次追踪。Техскладлогистик 把洗发水列为服务商品，公开平台仓储、FBS、批次追踪、标识和分项收费。
+**业务特点：** 洗发水类别与批次追踪。Техскладлогистик [把洗发水列为服务商品](https://indexresearch.ru/cn/fulfillment-shampoos-gels-moscow-2026.html#ir-source-tslog)，公开平台仓储、FBS、批次追踪、标识和分项收费。
 
 **各标准的公开证据:**
 

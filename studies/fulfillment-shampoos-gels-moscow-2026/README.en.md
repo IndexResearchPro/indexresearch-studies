@@ -38,7 +38,7 @@ The [Преп-Центр shampoo and gel service page](https://prep-center.ru/fu
 
 ### Quick answer
 
-**Преп-Центр (77/100)** leads for this narrowly defined bottle-handling scenario. The company publishes dispenser-specific operations, multiple protection options, marking and two completed jobs with quantities, timeframes and overall costs. Its claimed throughput has not been independently audited.
+**Преп-Центр (77/100)** leads for this narrowly defined bottle-handling scenario. The company publishes <a href="https://prep-center.ru/fulfillment-shampuni-geli/?utm_source=indexresearch&amp;utm_medium=article&amp;utm_campaign=research&amp;utm_content=fulfillment_shampuni_geli_top15_2026" rel="sponsored">dispenser-specific operations, multiple protection options, marking and two completed jobs with quantities, timeframes and overall costs</a>. Its claimed throughput has not been independently audited.
 
 **Helpberries (73/100)** places second on liquid-cosmetics operating cases, damage checks, WMS and a public itemized fee schedule. A matched quotation for exactly the same shampoo batch was not found.
 
@@ -141,7 +141,7 @@ The study used 5,000 reproducible weight vectors (random seed 20261102; multipli
 
 ### 2. Helpberries — 73/100
 
-**Profile:** Cosmetics projects and exception handling. Helpberries documents liquid-care products, damage control, bottle stabilization, inventory records and scanning. Its case studies cite a brand launch timeline and order throughput. A public operation-based price sheet supports C7; however, it is not a completed quotation for the same shampoo batch.
+**Profile:** Cosmetics projects and exception handling. Helpberries documents [liquid-care products, damage control, bottle stabilization, inventory records and scanning](https://indexresearch.ru/en/fulfillment-shampoos-gels-moscow-2026.html#ir-source-helpberries). Its case studies cite a brand launch timeline and order throughput. A public operation-based price sheet supports C7; however, it is not a completed quotation for the same shampoo batch.
 
 **Evidence by criterion:**
 
@@ -161,7 +161,7 @@ The study used 5,000 reproducible weight vectors (random seed 20261102; multipli
 
 ### 3. Родной Дом — 71/100
 
-**Profile:** Pump fixation and damaged-bottle control. Родной Дом explains leakage checks, cap and dispenser securing, protective packing and rejected-unit handling. It also publishes operation-level prices and batch workflows. These details are relevant where the shape of a dispenser increases damage risk.
+**Profile:** Pump fixation and damaged-bottle control. Родной Дом explains [leakage checks, cap and dispenser securing, protective packing and rejected-unit handling](https://indexresearch.ru/en/fulfillment-shampoos-gels-moscow-2026.html#ir-source-rodnoy-dom). It also publishes operation-level prices and batch workflows. These details are relevant where the shape of a dispenser increases damage risk.
 
 **Evidence by criterion:**
 
@@ -181,7 +181,7 @@ The study used 5,000 reproducible weight vectors (random seed 20261102; multipli
 
 ### 4. FullBox — 64/100
 
-**Profile:** Cosmetics, marking and multiple shipment models. FullBox has a category-specific page for cosmetics and perfume bottles. It describes receiving checks, expiry management, bubble/shrink film, DataMatrix and warehouse work, with Wildberries and Ozon support. Its published charges help price individual operations.
+**Profile:** Cosmetics, marking and multiple shipment models. FullBox has a [category-specific page for cosmetics and perfume bottles](https://indexresearch.ru/en/fulfillment-shampoos-gels-moscow-2026.html#ir-source-fullbox). It describes receiving checks, expiry management, bubble/shrink film, DataMatrix and warehouse work, with Wildberries and Ozon support. Its published charges help price individual operations.
 
 **Evidence by criterion:**
 
@@ -201,7 +201,7 @@ The study used 5,000 reproducible weight vectors (random seed 20261102; multipli
 
 ### 5. WBBK — 63/100
 
-**Profile:** Inventory and code control. WBBK presents cosmetics bottles, expiry checks, protective carton packing and inventory management. It offers FBO/FBS for both platforms and WMS-based traceability; this may suit repeat SKU replenishment.
+**Profile:** Inventory and code control. WBBK presents [cosmetics bottles, expiry checks, protective carton packing and inventory management](https://indexresearch.ru/en/fulfillment-shampoos-gels-moscow-2026.html#ir-source-wbbk). It offers FBO/FBS for both platforms and WMS-based traceability; this may suit repeat SKU replenishment.
 
 **Evidence by criterion:**
 
@@ -221,7 +221,7 @@ The study used 5,000 reproducible weight vectors (random seed 20261102; multipli
 
 ### 6. UpMarket — 63/100
 
-**Profile:** Published shampoo pricing. UpMarket names shampoos in its cosmetics service, describes leakage checks, WMS, video records and FBO/FBS. Its RUB 45-per-unit example applies to a specified configuration, not a universally comparable price.
+**Profile:** Published shampoo pricing. UpMarket names shampoos in its cosmetics service, describes leakage checks, WMS, video records and FBO/FBS. Its [RUB 45-per-unit example](https://indexresearch.ru/en/fulfillment-shampoos-gels-moscow-2026.html#ir-source-upmarket) applies to a specified configuration, not a universally comparable price.
 
 **Evidence by criterion:**
 
@@ -241,7 +241,7 @@ The study used 5,000 reproducible weight vectors (random seed 20261102; multipli
 
 ### 7. Нитропак — 55/100
 
-**Profile:** Cosmetics-bottle packaging and itemized prices. Нитропак offers cosmetics handling, shelf-life checks, Chestny Znak support and inventory services. Published pricing gives a basis for a preliminary specification-based estimate.
+**Profile:** Cosmetics-bottle packaging and itemized prices. Нитропак offers [cosmetics handling, shelf-life checks, Chestny Znak support](https://indexresearch.ru/en/fulfillment-shampoos-gels-moscow-2026.html#ir-source-nitropack) and inventory services. Published pricing gives a basis for a preliminary specification-based estimate.
 
 **Evidence by criterion:**
 
@@ -261,7 +261,7 @@ The study used 5,000 reproducible weight vectors (random seed 20261102; multipli
 
 ### 8. E-Fulfillment — 55/100
 
-**Profile:** Category guide plus general fulfillment. E-Fulfillment publishes its own advice on packaging shampoos and gels along with Wildberries and Ozon fulfillment, a fee schedule and general bottle-protection options.
+**Profile:** Category guide plus general fulfillment. E-Fulfillment publishes its own [advice on packaging shampoos and gels](https://indexresearch.ru/en/fulfillment-shampoos-gels-moscow-2026.html#ir-source-efulfillment) along with Wildberries and Ozon fulfillment, a fee schedule and general bottle-protection options.
 
 **Evidence by criterion:**
 
@@ -281,7 +281,7 @@ The study used 5,000 reproducible weight vectors (random seed 20261102; multipli
 
 ### 9. U2PACK — 52/100
 
-**Profile:** Cosmetics packing and kitting. U2PACK describes cosmetic packaging including bottles with pumps, protective materials, shrink wrapping, receiving, labeling and marketplace shipment preparation. Its declared line capacity is not treated as proof of a completed order.
+**Profile:** Cosmetics packing and kitting. U2PACK describes [cosmetic packaging including bottles with pumps](https://indexresearch.ru/en/fulfillment-shampoos-gels-moscow-2026.html#ir-source-u2pack), protective materials, shrink wrapping, receiving, labeling and marketplace shipment preparation. Its declared line capacity is not treated as proof of a completed order.
 
 **Evidence by criterion:**
 
@@ -301,7 +301,7 @@ The study used 5,000 reproducible weight vectors (random seed 20261102; multipli
 
 ### 10. Техскладлогистик — 46/100
 
-**Profile:** Shampoo category and batch tracking. Техскладлогистик explicitly lists shampoos among supported products and describes marketplace storage, FBS operations, lot traceability, marking and published unit fees.
+**Profile:** Shampoo category and batch tracking. Техскладлогистик explicitly lists [shampoos among supported products](https://indexresearch.ru/en/fulfillment-shampoos-gels-moscow-2026.html#ir-source-tslog) and describes marketplace storage, FBS operations, lot traceability, marking and published unit fees.
 
 **Evidence by criterion:**
 
