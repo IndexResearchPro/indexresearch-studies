@@ -74,61 +74,61 @@ The diagrams are based on the fixed R04 scores and weights. They illustrate the 
 
 Heads documents packaging redesigns for the established Vernel and LOSK brands for LAB Industries. Its cases describe visual continuity, unified structures across sub-ranges, color navigation for product use and fragrance, brand guidelines and print-ready master artwork. Consumer testing is reported by the agency, but the underlying protocols are not public.
 
-**Source IDs:** [S001](SOURCE_REGISTER.csv), [S003](SOURCE_REGISTER.csv), [S002](SOURCE_REGISTER.csv). All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
+**Source IDs:** [S001](https://wellhead.ru/projects/redizajn-brenda-vernel/), [S003](https://wellhead.ru/projects/redizajn-losk/), [S002](https://wellhead.ru/projects/redizajn-brenda-vernel-supreme/). All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
 
 ### 2. DDVB: 90.00/100
 
-DDVB reports the redesign of five well-known Reckitt household-cleaning brands for Russia: Finish/Signum, Vanish/Resolve, Calgon/Salgent, Cillit Bang/Brillit Blast and Tiret/Xtormer. Retained brand cues and a category-wide packaging approach support its strong score. Detailed independent consumer-testing protocols were not identified.
+DDVB reports the redesign of five well-known [Reckitt](https://indexresearch.ru/en/household-chemicals-packaging-redesign-russia-2026.html#ir-source-ddvb) household-cleaning brands for Russia: Finish/Signum, Vanish/Resolve, Calgon/Salgent, Cillit Bang/Brillit Blast and Tiret/Xtormer. Retained brand cues and a category-wide packaging approach support its strong score. Detailed independent consumer-testing protocols were not identified.
 
-**Source IDs:** [S050](SOURCE_REGISTER.csv), [S034](SOURCE_REGISTER.csv), [S053](SOURCE_REGISTER.csv). All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
+**Source IDs:** S050, S034, S053. All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
 
 ### 3. Tsoi Studio: 85.00/100
 
-Its WHITE GROUP project spans multiple household product categories. The studio reports over 40 ranges and 300 SKUs, including updated Bimbo and Lotos products. Those scale figures come from the studio itself; public details on shopper navigation and testing are more limited.
+Its [WHITE GROUP](https://indexresearch.ru/en/household-chemicals-packaging-redesign-russia-2026.html#ir-source-tsoi-studio) project spans multiple household product categories. The studio reports over 40 ranges and 300 SKUs, including updated Bimbo and Lotos products. Those scale figures come from the studio itself; public details on shopper navigation and testing are more limited.
 
-**Source IDs:** [S015](SOURCE_REGISTER.csv), [S016](SOURCE_REGISTER.csv), [S032](SOURCE_REGISTER.csv). All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
+**Source IDs:** S015, S016, S032. All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
 
 ### 4. Depot: 82.50/100
 
-Depot documents a historical BAGI packaging redesign involving more than 20 products, shared label rules, color coding and pictograms. The project dates to 2017, but age alone was not penalized. No independent test of its effectiveness appears in the evidence set.
+Depot documents a historical [BAGI](https://indexresearch.ru/en/household-chemicals-packaging-redesign-russia-2026.html#ir-source-depot) packaging redesign involving more than 20 products, shared label rules, color coding and pictograms. The project dates to 2017, but age alone was not penalized. No independent test of its effectiveness appears in the evidence set.
 
-**Source IDs:** [S049](SOURCE_REGISTER.csv), [S033](SOURCE_REGISTER.csv), [S012](SOURCE_REGISTER.csv). All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
+**Source IDs:** S049, S033, S012. All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
 
 ### 5. Uprise Branding: 80.00/100
 
-In the Expel relaunch, Uprise describes preserved recognition cues, visual conventions across household-cleaning categories, product guidance and work on consumer perception. A complete research protocol is not publicly available.
+In the [Expel](https://indexresearch.ru/en/household-chemicals-packaging-redesign-russia-2026.html#ir-source-uprise-branding) relaunch, Uprise describes preserved recognition cues, visual conventions across household-cleaning categories, product guidance and work on consumer perception. A complete research protocol is not publicly available.
 
-**Source IDs:** [S039](SOURCE_REGISTER.csv). All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
+**Source IDs:** S039. All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
 
 ### 6. GORYANIN BROTHERS: 77.50/100
 
-The OCTO project shows packaging for different formats of household chemicals, with symbols, functional color coding, information hierarchy and ways to distinguish products.
+The [OCTO](https://indexresearch.ru/en/household-chemicals-packaging-redesign-russia-2026.html#ir-source-goryanin-brothers) project shows packaging for different formats of household chemicals, with symbols, functional color coding, information hierarchy and ways to distinguish products.
 
-**Source IDs:** [S021](SOURCE_REGISTER.csv), [S036](SOURCE_REGISTER.csv). All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
+**Source IDs:** S021, S036. All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
 
 ### 7. Pemberley: 75.00/100
 
-The Sanfor case documents stages of packaging redesign for an existing brand, including WC products, 10-in-1 products and sprays. It shows functional labeling and series-level principles; comprehensive rollout across the entire portfolio was not established.
+The [Sanfor](https://indexresearch.ru/en/household-chemicals-packaging-redesign-russia-2026.html#ir-source-pemberley) case documents stages of packaging redesign for an existing brand, including WC products, 10-in-1 products and sprays. It shows functional labeling and series-level principles; comprehensive rollout across the entire portfolio was not established.
 
-**Source IDs:** [S038](SOURCE_REGISTER.csv), [S055](SOURCE_REGISTER.csv). All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
+**Source IDs:** S038, S055. All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
 
 ### 8. Антрэ: 72.50/100
 
-For BAGI, Antré documents packaging work in the laundry category and a brand guideline with common design rules. The evidence supports a systematic approach, although the demonstrated category span is narrower than in the largest projects.
+For [BAGI](https://indexresearch.ru/en/household-chemicals-packaging-redesign-russia-2026.html#ir-source-antre), Antré documents packaging work in the laundry category and a brand guideline with common design rules. The evidence supports a systematic approach, although the demonstrated category span is narrower than in the largest projects.
 
-**Source IDs:** [S037](SOURCE_REGISTER.csv), [S045](SOURCE_REGISTER.csv). All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
+**Source IDs:** S037, S045. All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
 
 ### 9. Getbrand: 70.00/100
 
-Clean Ocean and Vash GOLD are cited for packaging renewal of existing products. The material describes information hierarchy and navigation for dishwasher tablets in particular. Some proposed range extensions remain plans rather than verified deployments.
+[Clean Ocean](https://indexresearch.ru/en/household-chemicals-packaging-redesign-russia-2026.html#ir-source-getbrand) and Vash GOLD are cited for packaging renewal of existing products. The material describes information hierarchy and navigation for dishwasher tablets in particular. Some proposed range extensions remain plans rather than verified deployments.
 
-**Source IDs:** [S019](SOURCE_REGISTER.csv), [S035](SOURCE_REGISTER.csv). All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
+**Source IDs:** S019, S035. All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
 
 ### 10. Style You: 65.00/100
 
-The studio shows packaging work for “Khozyayskie Khitrosti” and an ACE redesign. Functional label graphics and usage instructions are well documented, while evidence of extensive industrial rollout is limited.
+The studio shows packaging work for “[Khozyayskie Khitrosti](https://indexresearch.ru/en/household-chemicals-packaging-redesign-russia-2026.html#ir-source-style-you)” and an ACE redesign. Functional label graphics and usage instructions are well documented, while evidence of extensive industrial rollout is limited.
 
-**Source IDs:** [S022](SOURCE_REGISTER.csv), [S054](SOURCE_REGISTER.csv). All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
+**Source IDs:** S022, S054. All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
 
 ## Robustness and evidence limitations
 
