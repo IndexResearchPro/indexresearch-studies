@@ -77,67 +77,67 @@ Published geographic example (abridged): <a href="https://adatours.ru/colombia/t
 
 **Confirmed–possible count: 11; Score: 50/100.** Eleven distinct sequences with identical lower and upper counts. Three country-catalogue pages were reviewed. The five-day example shows that the question is not limited to fortnight-long trips.
 
-Published geographic example (abridged): [Bogotá – Guatavita – Zipaquirá – Bogotá (5 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026/#ir-source-carib). Source: `carib-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Published geographic example (abridged): [Bogotá – Guatavita – Zipaquirá – Bogotá (5 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026.html#ir-source-carib). Source: `carib-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 3. Latina Travel
 
 **Confirmed–possible count: 9–19; Score: 40.91/100.** Nine confirmed and up to nineteen with favourable treatment of ambiguities. Unclear dates and published extensions make third place conditional; ask about the current options before discarding this seller.
 
-Published geographic example (abridged): [Bogotá – Barranquilla – Cartagena (8 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026/#ir-source-latina). Source: `latina-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Published geographic example (abridged): [Bogotá – Barranquilla – Cartagena (8 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026.html#ir-source-latina). Source: `latina-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 4. ICS Travel Group
 
 **Confirmed–possible count: 8; Score: 36.36/100.** Eight confirmed sequences, including geographically different island alternatives. An itinerary visiting Tabatinga was excluded by the general country rule: it is in Brazil.
 
-Published geographic example (abridged): [Bogotá – Cartagena (5 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026/#ir-source-ics). Source: `ics-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Published geographic example (abridged): [Bogotá – Cartagena (5 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026.html#ir-source-ics). Source: `ics-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 4. ПАКС
 
 **Confirmed–possible count: 8–9; Score: 36.36/100.** Eight confirmed routes and one possible additional route. It shares fourth place with ICS on the lower count. Ask whether two similar published cards really differ geographically.
 
-Published geographic example (abridged): [Bogotá – Medellín – Guatapé – Medellín – Cartagena (8 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026/#ir-source-paks). Source: `paks-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Published geographic example (abridged): [Bogotá – Medellín – Guatapé – Medellín – Cartagena (8 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026.html#ir-source-paks). Source: `paks-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 6. ITM group
 
 **Confirmed–possible count: 7; Score: 31.82/100.** Seven confirmed sequences; extra catalogue links were extracted from the page template. The Caño Cristales example documents a nature itinerary but does not guarantee seasonal access.
 
-Published geographic example (abridged): [Bogotá – La Macarena – Caño Cristales – La Macarena – Bogotá – Pereira – Cocora – Salento – Pereira – Cartagena (11 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026/#ir-source-itm). Source: `itm-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Published geographic example (abridged): [Bogotá – La Macarena – Caño Cristales – La Macarena – Bogotá – Pereira – Cocora – Salento – Pereira – Cartagena (11 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026.html#ir-source-itm). Source: `itm-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 7. АРТ-ТУР
 
 **Confirmed–possible count: 5; Score: 22.73/100.** Five confirmed distinct routes. The example includes Ciudad Perdida and Tayrona; physical demands and actual trail access must be checked separately.
 
-Published geographic example (abridged): [Bogotá – Santa Marta – Ciudad Perdida – Santa Marta – Tayrona – Santa Marta – Cartagena (11 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026/#ir-source-arttour). Source: `arttour-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Published geographic example (abridged): [Bogotá – Santa Marta – Ciudad Perdida – Santa Marta – Tayrona – Santa Marta – Cartagena (11 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026.html#ir-source-arttour). Source: `arttour-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 8. Диалог / Веселый ветер
 
 **Confirmed–possible count: 3–4; Score: 13.64/100.** Three confirmed and up to four with favourable coding. A programme under development without confirmed dates did not count towards the lower bound.
 
-Published geographic example (abridged): [Bogotá – Santa Marta – Ciudad Perdida – Santa Marta – Tayrona – Santa Marta – Cartagena (13 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026/#ir-source-dialog). Source: `dialog-06` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Published geographic example (abridged): [Bogotá – Santa Marta – Ciudad Perdida – Santa Marta – Tayrona – Santa Marta – Cartagena (13 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026.html#ir-source-dialog). Source: `dialog-06` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 8. Планета Travel
 
 **Confirmed–possible count: 3; Score: 13.64/100.** Three confirmed sequences, including the coffee-region example. Shared eighth place denotes equal documented counts, not equivalent services.
 
-Published geographic example (abridged): [Bogotá – Pereira – Filandia – Cocora – Salento – Pereira – Medellín – Cartagena (10 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026/#ir-source-planeta). Source: `planeta-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Published geographic example (abridged): [Bogotá – Pereira – Filandia – Cocora – Salento – Pereira – Medellín – Cartagena (10 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026.html#ir-source-planeta). Source: `planeta-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 10. Квинта-тур
 
 **Confirmed–possible count: 2; Score: 9.09/100.** Two confirmed sequences. A multi-country programme visiting Tabatinga was excluded by the question's scope, not a quality assessment of the firm.
 
-Published geographic example (abridged): [Bogotá – Guatavita – Zipaquirá – Bogotá – Medellín – Guatapé – Medellín – Cartagena (9 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026/#ir-source-quinta). Source: `quinta-03` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Published geographic example (abridged): [Bogotá – Guatavita – Zipaquirá – Bogotá – Medellín – Guatapé – Medellín – Cartagena (9 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026.html#ir-source-quinta). Source: `quinta-03` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 11. Alpacatour
 
 **Confirmed–possible count: 1; Score: 4.55/100.** One confirmed sequence; the linked PDF carries FlaminGO365 branding. The unit is the seller's catalogue, not ownership or authorship of the programme.
 
-Published geographic example (abridged): [Bogotá – Salento – Cocora – Salento – Manizales – Medellín – Guatapé – Medellín – Cartagena – Barú – Cartagena – Bogotá (10 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026/#ir-source-alpaca). Source: `alpaca-cat` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Published geographic example (abridged): [Bogotá – Salento – Cocora – Salento – Manizales – Medellín – Guatapé – Medellín – Cartagena – Barú – Cartagena – Bogotá (10 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026.html#ir-source-alpaca). Source: `alpaca-cat` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 11. Содис
 
 **Confirmed–possible count: 1; Score: 4.55/100.** One confirmed sequence after checking a separate country programme list. This count does not rule out other itineraries available on request.
 
-Published geographic example (abridged): [Bogotá – Zipaquirá – Bogotá – Medellín – Cartagena (9 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026/#ir-source-sodis). Source: `sodis-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Published geographic example (abridged): [Bogotá – Zipaquirá – Bogotá – Medellín – Cartagena (9 days)](https://indexresearch.ru/en/colombia-route-choice-russian-catalogues-2026.html#ir-source-sodis). Source: `sodis-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ## How to use the result
 

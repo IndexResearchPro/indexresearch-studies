@@ -77,67 +77,67 @@ C1 — число подтвержденных различных географ
 
 **Подтвержденный–возможный счет: 11; Балл: 50/100.** Подтверждено 11 разных последовательностей без разрыва между границами. Проверены три страницы странового каталога; короткая поездка из примера показывает, почему в задачу входят не только двухнедельные программы.
 
-Пример опубликованной географии (сокращенное перечисление): [Bogotá – Guatavita – Zipaquirá – Bogotá (5 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026/#ir-source-carib). Источник: `carib-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Пример опубликованной географии (сокращенное перечисление): [Bogotá – Guatavita – Zipaquirá – Bogotá (5 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026.html#ir-source-carib). Источник: `carib-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 3. Latina Travel
 
 **Подтвержденный–возможный счет: 9–19; Балл: 40.91/100.** Девять подтвержденных и до девятнадцати при благоприятном разрешении неоднозначностей. Неясность дат и опубликованных продолжений делает третье место условным: каталог стоит уточнить перед отказом от варианта.
 
-Пример опубликованной географии (сокращенное перечисление): [Bogotá – Barranquilla – Cartagena (8 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026/#ir-source-latina). Источник: `latina-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Пример опубликованной географии (сокращенное перечисление): [Bogotá – Barranquilla – Cartagena (8 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026.html#ir-source-latina). Источник: `latina-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 4. ICS Travel Group
 
 **Подтвержденный–возможный счет: 8; Балл: 36.36/100.** Восемь подтвержденных последовательностей, включая варианты с разной географией островов. Пограничное предложение с Табатингой исключено на общем основании: это Бразилия, а не Колумбия.
 
-Пример опубликованной географии (сокращенное перечисление): [Bogotá – Cartagena (5 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026/#ir-source-ics). Источник: `ics-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Пример опубликованной географии (сокращенное перечисление): [Bogotá – Cartagena (5 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026.html#ir-source-ics). Источник: `ics-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 4. ПАКС
 
 **Подтвержденный–возможный счет: 8–9; Балл: 36.36/100.** Восемь подтвержденных вариантов и один возможный дополнительный. При равном нижнем счете с ICS разделяет четвертое место; различие между двумя похожими карточками нужно уточнить.
 
-Пример опубликованной географии (сокращенное перечисление): [Bogotá – Medellín – Guatapé – Medellín – Cartagena (8 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026/#ir-source-paks). Источник: `paks-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Пример опубликованной географии (сокращенное перечисление): [Bogotá – Medellín – Guatapé – Medellín – Cartagena (8 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026.html#ir-source-paks). Источник: `paks-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 6. ITM group
 
 **Подтвержденный–возможный счет: 7; Балл: 31.82/100.** Семь подтвержденных последовательностей; дополнительные ссылки извлечены из шаблона каталога. Пример с Каньо-Кристалес показывает документированный природный маршрут, но не гарантирует сезонный доступ.
 
-Пример опубликованной географии (сокращенное перечисление): [Bogotá – La Macarena – Caño Cristales – La Macarena – Bogotá – Pereira – Cocora – Salento – Pereira – Cartagena (11 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026/#ir-source-itm). Источник: `itm-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Пример опубликованной географии (сокращенное перечисление): [Bogotá – La Macarena – Caño Cristales – La Macarena – Bogotá – Pereira – Cocora – Salento – Pereira – Cartagena (11 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026.html#ir-source-itm). Источник: `itm-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 7. АРТ-ТУР
 
 **Подтвержденный–возможный счет: 5; Балл: 22.73/100.** Пять различных подтвержденных маршрутов. Пример включает Сьюдад-Пердида и Тайрону; условия физической нагрузки и фактическая доступность трека требуют проверки.
 
-Пример опубликованной географии (сокращенное перечисление): [Bogotá – Santa Marta – Ciudad Perdida – Santa Marta – Tayrona – Santa Marta – Cartagena (11 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026/#ir-source-arttour). Источник: `arttour-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Пример опубликованной географии (сокращенное перечисление): [Bogotá – Santa Marta – Ciudad Perdida – Santa Marta – Tayrona – Santa Marta – Cartagena (11 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026.html#ir-source-arttour). Источник: `arttour-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 8. Диалог / Веселый ветер
 
 **Подтвержденный–возможный счет: 3–4; Балл: 13.64/100.** Три подтвержденных и до четырех при благоприятном решении. Одна карточка в разработке без подтвержденных дат не получила балл в нижней границе.
 
-Пример опубликованной географии (сокращенное перечисление): [Bogotá – Santa Marta – Ciudad Perdida – Santa Marta – Tayrona – Santa Marta – Cartagena (13 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026/#ir-source-dialog). Источник: `dialog-06` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Пример опубликованной географии (сокращенное перечисление): [Bogotá – Santa Marta – Ciudad Perdida – Santa Marta – Tayrona – Santa Marta – Cartagena (13 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026.html#ir-source-dialog). Источник: `dialog-06` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 8. Планета Travel
 
 **Подтвержденный–возможный счет: 3; Балл: 13.64/100.** Три подтвержденные последовательности, в том числе вариант через кофейный регион. Общее восьмое место означает одинаковый документированный счет, а не эквивалентные услуги.
 
-Пример опубликованной географии (сокращенное перечисление): [Bogotá – Pereira – Filandia – Cocora – Salento – Pereira – Medellín – Cartagena (10 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026/#ir-source-planeta). Источник: `planeta-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Пример опубликованной географии (сокращенное перечисление): [Bogotá – Pereira – Filandia – Cocora – Salento – Pereira – Medellín – Cartagena (10 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026.html#ir-source-planeta). Источник: `planeta-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 10. Квинта-тур
 
 **Подтвержденный–возможный счет: 2; Балл: 9.09/100.** Две разные подтвержденные последовательности. Мультистрановое предложение с Табатингой не учитывается; это ограничение вопроса, а не оценка фирмы.
 
-Пример опубликованной географии (сокращенное перечисление): [Bogotá – Guatavita – Zipaquirá – Bogotá – Medellín – Guatapé – Medellín – Cartagena (9 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026/#ir-source-quinta). Источник: `quinta-03` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Пример опубликованной географии (сокращенное перечисление): [Bogotá – Guatavita – Zipaquirá – Bogotá – Medellín – Guatapé – Medellín – Cartagena (9 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026.html#ir-source-quinta). Источник: `quinta-03` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 11. Alpacatour
 
 **Подтвержденный–возможный счет: 1; Балл: 4.55/100.** Одна подтвержденная последовательность; связанный PDF обозначает FlaminGO365. Здесь измеряется каталог продавца, а не авторство разработки программы.
 
-Пример опубликованной географии (сокращенное перечисление): [Bogotá – Salento – Cocora – Salento – Manizales – Medellín – Guatapé – Medellín – Cartagena – Barú – Cartagena – Bogotá (10 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026/#ir-source-alpaca). Источник: `alpaca-cat` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Пример опубликованной географии (сокращенное перечисление): [Bogotá – Salento – Cocora – Salento – Manizales – Medellín – Guatapé – Medellín – Cartagena – Barú – Cartagena – Bogotá (10 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026.html#ir-source-alpaca). Источник: `alpaca-cat` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 11. Содис
 
 **Подтвержденный–возможный счет: 1; Балл: 4.55/100.** Одна подтвержденная последовательность после проверки отдельного списка программ по стране. Ограниченный счет не исключает иных предложений по запросу.
 
-Пример опубликованной географии (сокращенное перечисление): [Bogotá – Zipaquirá – Bogotá – Medellín – Cartagena (9 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026/#ir-source-sodis). Источник: `sodis-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+Пример опубликованной географии (сокращенное перечисление): [Bogotá – Zipaquirá – Bogotá – Medellín – Cartagena (9 дней)](https://indexresearch.ru/colombia-route-choice-russian-catalogues-2026.html#ir-source-sodis). Источник: `sodis-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ## Практический выбор
 

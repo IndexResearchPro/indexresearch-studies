@@ -103,43 +103,43 @@
 
 День 1 – Богота; день 3 – Кокора и ферма Эль-Окасо; день 5 – историческая Картахена; ночи 6–8 – Сан-Андрес; дни 7–8 свободны. Медельин и Гуатапе запланированы на дни 9–10. В дневном расписании 11 дней и 10 ночей, в таблице отелей 11 ночей: расчетная граница 12 дней. Подробное подтверждение взято из предоставленного утвержденного текста туроператора; точная публичная страница повторно не получена. <a href="https://adatours.ru/colombia/tour/" rel="sponsored">Каталог подтверждает название, длительность, кофе, Кокору и 3 ночи на острове</a>. Перед оплатой уточните календарь и отдельно оплачиваемые внутренние рейсы. Источник: S01, A01, A02, A03, A04. [Программа Ada Tours](https://adatours.ru/colombia/tour/colombia-complete-11-days/)
 
-### 2. New Way Travel · [Колумбия, 12 дней](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s21) — 6/7
+### 2. New Way Travel · [Колумбия, 12 дней](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s21) — 6/7
 
 12-дневный групповой маршрут включает все требуемые города, ферму и Кокору, Гуатапе и 3 ночи на Сан-Андресе. День 8 занят включенной морской прогулкой, день 9 свободен. При снятии требования двух свободных дней результат равен Ada. Источник: S21, A10. 
 
-### 2. Turismo Vivencial · [From the mountain to the sea](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s18) — 6/7
+### 2. Turismo Vivencial · [From the mountain to the sea](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s18) — 6/7
 
 12-дневный маршрут начинает знакомство с Колумбией в Медельине, включает Гуатапе, кофе/Кокору, Картахену и Сан-Андрес с двумя свободными днями. Богота отсутствует в основном расписании, поэтому 6/7. Если столица не нужна, результат совпадает с Ada. Источник: S18, A09. 
 
-### 4. Alpacatour · [Колумбия, 10 дней (PDF FlaminGO365)](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s13) — 5/7
+### 4. Alpacatour · [Колумбия, 10 дней (PDF FlaminGO365)](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s13) — 5/7
 
 Уточнение по связанному PDF FlaminGO365, стр. 13–25: Богота день 2, Кокора день 4 и кофейная ферма в Манисалесе день 5, Медельин день 6 и Гуатапе день 7, Картахена день 8. День 9 посвящен Бару и морским активностям, день 10 – возвращению в Боготу. Сан-Андрес не входит в эти 10 дней. Оценка исправлена на 5 из 7; бренд PDF не означает собственного авторства продавца. Источник: S13, A06, A01, A02. 
 
-### 4. ICS Travel Group · [Колумбия: 4 региона](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s06) — 5/7
+### 4. ICS Travel Group · [Колумбия: 4 региона](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s06) — 5/7
 
 В 11-дневном варианте есть Богота, Амазония, Картахена и Сан-Андрес; островные дни 8–10 свободны. Нет требуемой связки кофе/Кокора и Медельина с Гуатапе. Тарифные даты в описании старые; продажа сегодня не установлена. Источник: S06. 
 
-### 4. Latin Lands · [Colombia travel packages, 12 дней](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s16) — 5/7
+### 4. Latin Lands · [Colombia travel packages, 12 дней](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s16) — 5/7
 
 На странице несколько предложений; оценен только 12-дневный вариант с Боготой, кофе/Кокорой, Медельином/Гуатапе и Картахеной. Росарио – отдельная морская возможность, не Сан-Андрес. Источник: S16. 
 
-### 4. Квинта-тур · [Четыре региона: Анды, Амазония, Картахена, Сан-Андрес](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s12) — 5/7
+### 4. Квинта-тур · [Четыре региона: Анды, Амазония, Картахена, Сан-Андрес](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s12) — 5/7
 
 В отдельной программе четырех регионов описаны Богота, Амазония, Картахена и проживание на Сан-Андресе со свободными днями. Кофейный регион и Гуатапе не входят в прочитанный вариант. Источник: S12. 
 
-### 4. Travel in Colombia · [VIP Colombian Experience](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s15) — 5/7
+### 4. Travel in Colombia · [VIP Colombian Experience](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s15) — 5/7
 
 12-дневный VIP-маршрут подтверждает Боготу, Медельин/Гуатапе, кофе/Кокору и три ночи на Сан-Андресе. Историческая Картахена не входит в прочитанный вариант, островные дни 10–11 заняты. Источник: S15. 
 
-### 9. Al Natural Colombia · [Богота, кофейный регион, Медельин, Сан-Андрес, Картахена](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s22) — 4/7
+### 9. Al Natural Colombia · [Богота, кофейный регион, Медельин, Сан-Андрес, Картахена](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s22) — 4/7
 
 14-дневная программа включает Боготу, кофе/Кокору, Медельин/Гуатапе, Картахену. Островной блок с дня 9 по день 11 дает 2 ночи и один полный свободный день; 12-дневному ограничению не соответствует. Источник: S22. 
 
-### 9. АРТ-ТУР · [Манящая Колумбия + кофе тур](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s08) — 4/7
+### 9. АРТ-ТУР · [Манящая Колумбия + кофе тур](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s08) — 4/7
 
 Уточнение 30.11: день 3 – обзор Боготы, день 5 – Гуатапе и Эль-Пеньон, день 6 – Медельин, день 8 – историческая Картахена. Кофейная ферма Coloma находится рядом с Боготой, а Кокора в этом 10-дневном маршруте не указана. День 9 свободен в Картахене, не на Сан-Андресе; день 10 – обратный перелет. Оценка исправлена в пользу участника: 4 из 7. Источник: S08, A05. 
 
-### 9. Карибский клуб · [Виват Колумбия](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s03) — 4/7
+### 9. Карибский клуб · [Виват Колумбия](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s03) — 4/7
 
 Богота, кофейная асьенда Venecia, Кокора и Картахена входят в описанный основной маршрут. Гуатапе факультативен; островной блок отсутствует в прочитанном расписании. Источник: S03. 
 
@@ -147,15 +147,15 @@
 
 Состав схож с «Виват Колумбия»: Богота, кофейный регион с Кокорой, Картахена. Гуатапе и островные продления не засчитываются в основной вариант. Длительность учитывается консервативно. Источник: S05. 
 
-### 9. ITM group · [Виват Колумбия](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s07) — 4/7
+### 9. ITM group · [Виват Колумбия](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s07) — 4/7
 
 В московском предложении «Виват Колумбия» подтверждены Богота, кофе/Кокора, Картахена, длительность 10 дней. Гуатапе факультативен, островной блок не входит в базовый вариант. Источник: S07. 
 
-### 9. Latina Travel · [Виват Колумбия](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s02) — 4/7
+### 9. Latina Travel · [Виват Колумбия](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s02) — 4/7
 
 В основном 10-дневном маршруте есть экскурсии по Боготе, кофе и Кокора, Картахена. Гуатапе предлагается отдельно, Сан-Андрес не входит в прочитанную базовую программу. Источник: S02. 
 
-### 9. ПАКС · [Виват Колумбия, 10 дней](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s04) — 4/7
+### 9. ПАКС · [Виват Колумбия, 10 дней](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s04) — 4/7
 
 Программа на 10 дней включает Боготу, кофейное хозяйство и Кокору, Картахену. Поездка в Гуатапе указана дополнительно, островной отдых в основном расписании не указан. Источник: S04. 
 
@@ -163,27 +163,27 @@
 
 Богота, кофейное хозяйство с Кокорой и Картахена входят в 12-дневное предложение. Медельин без подтвержденной поездки в Гуатапе; морской отдых на Бару не соответствует именно Сан-Андресу. Источник: S11. 
 
-### 9. Real Local Experiences · [Colombia, вариант 22 дня](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s20) — 4/7
+### 9. Real Local Experiences · [Colombia, вариант 22 дня](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s20) — 4/7
 
 Вариант на 22 дня подтверждает Боготу, Медельин/Гуатапе, кофе/Кокору и Картахену. Морской этап связан с Мукурой; обе опубликованные длительности превышают даже 14 дней. Длительный маршрут может подходить другому туристу. Источник: S20. 
 
-### 18. Voyages Hub · [Rhythms of Colombia](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s19) — 3/7
+### 18. Voyages Hub · [Rhythms of Colombia](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s19) — 3/7
 
 Описаны Картахена, Сан-Андрес и 11-дневный календарь. Морская экскурсия занимает один полный островной день, другой свободен; кофе около Медельина не равно связке фермы Eje Cafetero с Кокорой. Богота и Гуатапе не подтверждаются в прочитанном маршруте. Источник: S19. 
 
-### 19. Планета Travel · [Вива, Колумбия!](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s10) — 2/7
+### 19. Планета Travel · [Вива, Колумбия!](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s10) — 2/7
 
 В доступном фрагменте подтверждены Картахена и 10-дневная длительность; Гуатапе дополнительный. Кокора указана, но посещение фермы и экскурсия по Боготе требуют уточнения. Источник: S10. 
 
-### 20. Kairo Travel · [Colombia & tropical San Andrés Island, 14 дней](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s17) — 1/7
+### 20. Kairo Travel · [Colombia & tropical San Andrés Island, 14 дней](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s17) — 1/7
 
 В расписании 14 дней и 13 ночей; Сан-Андрес с дня 11 до выезда в день 14. Общие заголовки Боготы, Кофейной оси, Медельина, Картахены и Кокоры не подтверждают все требуемые экскурсии. Свобода дней 12–13 не установлена. При увеличении срока до 14 дней верхняя граница допускает ничью. Источник: S17, A08. 
 
-### 20. Содис · [Почувствуйте себя колумбийцем](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s14) — 1/7
+### 20. Содис · [Почувствуйте себя колумбийцем](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s14) — 1/7
 
 Официальный список содержит именно 9 дней / 8 ночей. В открытом архиве от 25.11 сохранена география Богота – Сипакира – Богота – Медельин – Картахена, без островного этапа. Точный текст сейчас повторно не получен; подтвержден только календарь. Для актуального неизвестного содержания сохранена верхняя оценка 7/7; отдельно для архивной версии без острова она ограничена 5/7. Источник: S14, A01, A02, A07. 
 
-### 22. Диалог / Веселый ветер · [Колумбия за 18 дней](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026/#ir-source-s09) — 0/7
+### 22. Диалог / Веселый ветер · [Колумбия за 18 дней](https://indexresearch.ru/colombia-coffee-island-break-itineraries-2026.html#ir-source-s09) — 0/7
 
 Архив содержит 18-дневную географическую последовательность с Кокорой. Полное описание повторно не получено; отдельная экскурсия на ферму и точные городские экскурсии не подтверждены. Нулевой балл означает неполноту сохраненных сведений и превышение календаря, а не отсутствие сервиса. Источник: S09, A01, A02. 
 

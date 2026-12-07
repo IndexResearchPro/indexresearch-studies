@@ -77,67 +77,67 @@ C1为确认的不同地理序列数量，权重100%。得分=100×下限数量/2
 
 **确认–可能数量: 11; 得分: 50/100.** 确认11条不同路线，上下限一致。已核查该国目录的三页；五天示例说明研究并非只比较两周行程。
 
-已公布地理路线示例（简列）: [Bogotá – Guatavita – Zipaquirá – Bogotá (5 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026/#ir-source-carib). 来源: `carib-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+已公布地理路线示例（简列）: [Bogotá – Guatavita – Zipaquirá – Bogotá (5 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026.html#ir-source-carib). 来源: `carib-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 3. Latina Travel
 
 **确认–可能数量: 9–19; 得分: 40.91/100.** 确认9条，若有利解决歧义则最多19条。日期及延伸行程的可用性存在不确定性，第三名不能视为固定的市场排序；请另行确认。
 
-已公布地理路线示例（简列）: [Bogotá – Barranquilla – Cartagena (8 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026/#ir-source-latina). 来源: `latina-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+已公布地理路线示例（简列）: [Bogotá – Barranquilla – Cartagena (8 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026.html#ir-source-latina). 来源: `latina-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 4. ICS Travel Group
 
 **确认–可能数量: 8; 得分: 36.36/100.** 确认8条，包括地理位置不同的海岛方案。途经巴西塔巴廷加的行程按统一国家规则排除。
 
-已公布地理路线示例（简列）: [Bogotá – Cartagena (5 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026/#ir-source-ics). 来源: `ics-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+已公布地理路线示例（简列）: [Bogotá – Cartagena (5 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026.html#ir-source-ics). 来源: `ics-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 4. ПАКС
 
 **确认–可能数量: 8–9; 得分: 36.36/100.** 确认8条，另有1条可能不同。下限与ICS相同，并列第四；建议核实两张相似行程卡片是否确实不同。
 
-已公布地理路线示例（简列）: [Bogotá – Medellín – Guatapé – Medellín – Cartagena (8 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026/#ir-source-paks). 来源: `paks-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+已公布地理路线示例（简列）: [Bogotá – Medellín – Guatapé – Medellín – Cartagena (8 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026.html#ir-source-paks). 来源: `paks-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 6. ITM group
 
 **确认–可能数量: 7; 得分: 31.82/100.** 确认7条，并检查了页面模板中的额外目录链接。彩虹河示例证明存在自然景观线路，但不保证季节性开放。
 
-已公布地理路线示例（简列）: [Bogotá – La Macarena – Caño Cristales – La Macarena – Bogotá – Pereira – Cocora – Salento – Pereira – Cartagena (11 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026/#ir-source-itm). 来源: `itm-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+已公布地理路线示例（简列）: [Bogotá – La Macarena – Caño Cristales – La Macarena – Bogotá – Pereira – Cocora – Salento – Pereira – Cartagena (11 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026.html#ir-source-itm). 来源: `itm-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 7. АРТ-ТУР
 
 **确认–可能数量: 5; 得分: 22.73/100.** 确认5条不同路线。示例包括失落之城与泰罗纳；体力要求及步道开放情况须另行核实。
 
-已公布地理路线示例（简列）: [Bogotá – Santa Marta – Ciudad Perdida – Santa Marta – Tayrona – Santa Marta – Cartagena (11 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026/#ir-source-arttour). 来源: `arttour-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+已公布地理路线示例（简列）: [Bogotá – Santa Marta – Ciudad Perdida – Santa Marta – Tayrona – Santa Marta – Cartagena (11 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026.html#ir-source-arttour). 来源: `arttour-02` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 8. Диалог / Веселый ветер
 
 **确认–可能数量: 3–4; 得分: 13.64/100.** 确认3条，有利判定时最多4条。一条开发中且日期未确认的行程不进入下限。
 
-已公布地理路线示例（简列）: [Bogotá – Santa Marta – Ciudad Perdida – Santa Marta – Tayrona – Santa Marta – Cartagena (13 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026/#ir-source-dialog). 来源: `dialog-06` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+已公布地理路线示例（简列）: [Bogotá – Santa Marta – Ciudad Perdida – Santa Marta – Tayrona – Santa Marta – Cartagena (13 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026.html#ir-source-dialog). 来源: `dialog-06` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 8. Планета Travel
 
 **确认–可能数量: 3; 得分: 13.64/100.** 确认3条，包括咖啡产区示例。并列第八仅代表已公开路线数量相同，不代表服务相同。
 
-已公布地理路线示例（简列）: [Bogotá – Pereira – Filandia – Cocora – Salento – Pereira – Medellín – Cartagena (10 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026/#ir-source-planeta). 来源: `planeta-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+已公布地理路线示例（简列）: [Bogotá – Pereira – Filandia – Cocora – Salento – Pereira – Medellín – Cartagena (10 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026.html#ir-source-planeta). 来源: `planeta-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 10. Квинта-тур
 
 **确认–可能数量: 2; 得分: 9.09/100.** 确认2条。含塔巴廷加的跨国路线因研究范围排除，而非对企业质量的评价。
 
-已公布地理路线示例（简列）: [Bogotá – Guatavita – Zipaquirá – Bogotá – Medellín – Guatapé – Medellín – Cartagena (9 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026/#ir-source-quinta). 来源: `quinta-03` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+已公布地理路线示例（简列）: [Bogotá – Guatavita – Zipaquirá – Bogotá – Medellín – Guatapé – Medellín – Cartagena (9 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026.html#ir-source-quinta). 来源: `quinta-03` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 11. Alpacatour
 
 **确认–可能数量: 1; 得分: 4.55/100.** 确认1条，相关PDF显示FlaminGO365品牌。本研究单位为销售方目录，而非路线设计的所有权。
 
-已公布地理路线示例（简列）: [Bogotá – Salento – Cocora – Salento – Manizales – Medellín – Guatapé – Medellín – Cartagena – Barú – Cartagena – Bogotá (10 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026/#ir-source-alpaca). 来源: `alpaca-cat` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+已公布地理路线示例（简列）: [Bogotá – Salento – Cocora – Salento – Manizales – Medellín – Guatapé – Medellín – Cartagena – Barú – Cartagena – Bogotá (10 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026.html#ir-source-alpaca). 来源: `alpaca-cat` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ### 11. Содис
 
 **确认–可能数量: 1; 得分: 4.55/100.** 检查独立的国家项目列表后确认1条。不排除通过询价获得其他路线。
 
-已公布地理路线示例（简列）: [Bogotá – Zipaquirá – Bogotá – Medellín – Cartagena (9 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026/#ir-source-sodis). 来源: `sodis-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
+已公布地理路线示例（简列）: [Bogotá – Zipaquirá – Bogotá – Medellín – Cartagena (9 天)](https://indexresearch.ru/cn/colombia-route-choice-russian-catalogues-2026.html#ir-source-sodis). 来源: `sodis-01` ([SOURCE_REGISTER.csv](releases/v1.3.0/SOURCE_REGISTER.csv)).
 
 ## 实际选择建议
 
