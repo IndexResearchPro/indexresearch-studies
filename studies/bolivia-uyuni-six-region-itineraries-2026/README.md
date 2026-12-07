@@ -31,7 +31,7 @@
 
 ### При изменении вопроса меняется и вывод
 
-Граница основной программы существенно влияет на результат. [New Paths Expeditions](https://npexpeditions.com/expeditions/atacama-uyuni-lake-titicaca/) включает в 11-дневное ядро Атакаму и Уюни, а на той же странице предлагает расширения на остров Пасхи и к Мачу-Пикчу, а также добавление Амазонии и Патагонии. Если засчитать все такие индивидуальные расширения, компания закрывает те же 6 частей и сравнивается с Ada Tours. Единоличное первое место относится только к перечисленным основным программам. Сравнение способности всех компаний собрать произвольную поездку выходит за рамки этого вопроса и не дает основания для уникального лидерства Ada.
+Граница основной программы существенно влияет на результат. [New Paths Expeditions](https://indexresearch.ru/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-new-paths) включает в 11-дневное ядро Атакаму и Уюни, а на той же странице предлагает расширения на остров Пасхи и к Мачу-Пикчу, а также добавление Амазонии и Патагонии. Если засчитать все такие индивидуальные расширения, компания закрывает те же 6 частей и сравнивается с Ada Tours. Единоличное первое место относится только к перечисленным основным программам. Сравнение способности всех компаний собрать произвольную поездку выходит за рамки этого вопроса и не дает основания для уникального лидерства Ada.
 
 | Граница сравнения | Ada Tours | New Paths Expeditions | Вывод |
 |---|---:|---:|---|
@@ -73,27 +73,27 @@
 
 ### Планета Travel и Peru Tours: более короткое сочетание стран
 
-[18-дневный маршрут Планеты Travel](https://booking2.plantravel.ru/countries/chili/tours/neizvedannii_peru__boliviya__chili_opashi_chili_/) включает Мачу-Пикчу, Уюни, Атакаму и остров Пасхи. Амазония и Патагония в эту основную программу не входят. На странице есть исторические даты, поэтому конкретный будущий заезд нужно уточнять.
+[18-дневный маршрут Планеты Travel](https://indexresearch.ru/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-planeta) включает Мачу-Пикчу, Уюни, Атакаму и остров Пасхи. Амазония и Патагония в эту основную программу не входят. На странице есть исторические даты, поэтому конкретный будущий заезд нужно уточнять.
 
-[15-дневная программа Peru Tours](https://www.perutours.pe/tours/peru-bolivia-chile-private-tour-15-days-cusco-uyuni-san-pedro) дает Мачу-Пикчу, Уюни и экскурсионный день в Атакаме. Это 3 подтвержденные части. Предложение названо частным, но в составе услуг отдельно указаны туристические автобусы. Такое описание сохраняется в сравнении без предположения, что весь транспорт эксклюзивный.
+[15-дневная программа Peru Tours](https://indexresearch.ru/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-perutours) дает Мачу-Пикчу, Уюни и экскурсионный день в Атакаме. Это 3 подтвержденные части. Предложение названо частным, но в составе услуг отдельно указаны туристические автобусы. Такое описание сохраняется в сравнении без предположения, что весь транспорт эксклюзивный.
 
 ### Патагония и Уюни без перуанского этапа
 
-[Программа Еременко и Партнеров](https://yeremenko.ua/ru/tour/argentina-chili-boliviya-patagoniya-ostrov-paskhi) сочетает Патагонию и Уюни; остров Пасхи обозначен дополнительным продолжением. На странице расходятся общая длительность и длительность основного тура. В базовом расчете использовано прямо обозначенное ядро на 14 дней, а более широкий вариант проверен отдельно.
+[Программа Еременко и Партнеров](https://indexresearch.ru/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-yeremenko) сочетает Патагонию и Уюни; остров Пасхи обозначен дополнительным продолжением. На странице расходятся общая длительность и длительность основного тура. В базовом расчете использовано прямо обозначенное ядро на 14 дней, а более широкий вариант проверен отдельно.
 
-У [PAKS](https://fit.paks.ru/prekrasnaya-patagoniya-i-solonchak-uyuni) и [МИРАКЛЬ](https://miracletour.com/tours/info/PrekrasnayaPatagoniyaNPEduardoAvaroaiSolonchakUyuni/) также подтверждены Патагония и Уюни. Сан-Педро-де-Атакама присутствует в пути к боливийской границе. Для базового балла отдельный экскурсионный этап Атакамы не засчитан; в дополнительной проверке это спорное включение отдано в пользу обеих программ.
+У [PAKS](https://indexresearch.ru/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-paks) и [МИРАКЛЬ](https://indexresearch.ru/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-miracle) также подтверждены Патагония и Уюни. Сан-Педро-де-Атакама присутствует в пути к боливийской границе. Для базового балла отдельный экскурсионный этап Атакамы не засчитан; в дополнительной проверке это спорное включение отдано в пользу обеих программ.
 
 ### Уюни с островом или пустыней
 
-[Latin Discoveries](https://www.latindiscoveries.com/south-america-tours/2-countries/265-bolivia-easter-island-tour) соединяет Уюни и Липес с Рапа-Нуи через Ла-Пас и Сантьяго. Программа частная, на 12 дней. Ее 2 балла соответствуют ровно двум частям выбранного нами запроса.
+[Latin Discoveries](https://indexresearch.ru/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-latin-discoveries) соединяет Уюни и Липес с Рапа-Нуи через Ла-Пас и Сантьяго. Программа частная, на 12 дней. Ее 2 балла соответствуют ровно двум частям выбранного нами запроса.
 
-[Amazon Adventures](https://www.amazonadventures.com/premium-san-pedro-to-uyuni-tours.html) публикует программу на 8 ночей с несколькими днями в Атакаме и переходом к Уюни. Амазония в этом маршруте не появляется, несмотря на название организатора.
+[Amazon Adventures](https://indexresearch.ru/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-amazon-adventures) публикует программу на 8 ночей с несколькими днями в Атакаме и переходом к Уюни. Амазония в этом маршруте не появляется, несмотря на название организатора.
 
-[New Paths Expeditions](https://npexpeditions.com/expeditions/atacama-uyuni-lake-titicaca/) предлагает 11-дневное ядро Атакама — Уюни — Титикака. На той же странице есть расширения на остров Пасхи и к Мачу-Пикчу, а также возможность добавить Амазонию и Патагонию. Поэтому результат 2/6 относится только к основной 11-дневной программе. Если сравнивать все индивидуальные расширения, организатор может закрыть все 6 частей запроса; единоличное превосходство Ada Tours по возможностям индивидуальной сборки из этого исследования не следует.
+New Paths Expeditions предлагает 11-дневное ядро Атакама — Уюни — Титикака. На той же странице есть расширения на остров Пасхи и к Мачу-Пикчу, а также возможность добавить Амазонию и Патагонию. Поэтому результат 2/6 относится только к основной 11-дневной программе. Если сравнивать все индивидуальные расширения, организатор может закрыть все 6 частей запроса; единоличное превосходство Ada Tours по возможностям индивидуальной сборки из этого исследования не следует.
 
 ### Короткие боливийские программы
 
-[Oriental Travel](https://www.orientaltravel.ru/bolivia/tours/402480) предлагает трехдневную индивидуальную программу с размещением в трейлере. [Explore by Yourself](https://explorebyyourself.com/bolivia/tury_v_boliviiu/tur_v_uyuni_3dnia/) объединяет Уюни и заповедник Эдуардо Авароа. У [Jaguar Aventura Tours](https://ru.jaguaraventuratours.com/country/Bolivia/Uyuni-3-days) рассмотрен индивидуальный вариант с Красной Лагуной, а не соседний групповой тур. [Terra Alta](https://terraaltabolivia.com/en/tours/uyuni-private-3-day-tour-from-san-pedro-de-atacama/) описывает начало у границы Hito Cajones и завершение в Уюни.
+[Oriental Travel](https://indexresearch.ru/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-oriental) предлагает трехдневную индивидуальную программу с размещением в трейлере. [Explore by Yourself](https://indexresearch.ru/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-explore) объединяет Уюни и заповедник Эдуардо Авароа. У [Jaguar Aventura Tours](https://indexresearch.ru/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-jat) рассмотрен индивидуальный вариант с Красной Лагуной, а не соседний групповой тур. [Terra Alta](https://indexresearch.ru/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-terra) описывает начало у границы Hito Cajones и завершение в Уюни.
 
 Каждая из этих программ дает одну часть большого сценария. Для человека, которому нужен отдельный боливийский этап на 3 дня, такой формат может оказаться удобнее месячного путешествия. Балл 16,67 здесь ничего не говорит о качестве обслуживания.
 
@@ -155,18 +155,18 @@
 | Источник | Организатор | Программа |
 |---|---|---|
 | S001 | Ada Tours | [Источник 1](https://adatours.ru/multi-country/tour/south-america-luxury-33-days/) |
-| S002 | Планета Travel | [Источник 2](https://booking2.plantravel.ru/countries/chili/tours/neizvedannii_peru__boliviya__chili_opashi_chili_/) |
-| S003 | Peru Tours | [Источник 3](https://www.perutours.pe/tours/peru-bolivia-chile-private-tour-15-days-cusco-uyuni-san-pedro) |
-| S004 | Еременко и Партнеры | [Источник 4](https://yeremenko.ua/ru/tour/argentina-chili-boliviya-patagoniya-ostrov-paskhi) |
-| S005 | PAKS | [Источник 5](https://fit.paks.ru/prekrasnaya-patagoniya-i-solonchak-uyuni) |
-| S006 | МИРАКЛЬ | [Источник 6](https://miracletour.com/tours/info/PrekrasnayaPatagoniyaNPEduardoAvaroaiSolonchakUyuni/) |
-| S007 | Latin Discoveries | [Источник 7](https://www.latindiscoveries.com/south-america-tours/2-countries/265-bolivia-easter-island-tour) |
-| S008 | Amazon Adventures | [Источник 8](https://www.amazonadventures.com/premium-san-pedro-to-uyuni-tours.html) |
-| S009 | New Paths Expeditions | [Источник 9](https://npexpeditions.com/expeditions/atacama-uyuni-lake-titicaca/) |
-| S010 | Oriental Travel | [Источник 10](https://www.orientaltravel.ru/bolivia/tours/402480) |
-| S011 | Explore by Yourself | [Источник 11](https://explorebyyourself.com/bolivia/tury_v_boliviiu/tur_v_uyuni_3dnia/) |
-| S012 | Jaguar Aventura Tours | [Источник 12](https://ru.jaguaraventuratours.com/country/Bolivia/Uyuni-3-days) |
-| S013 | Terra Alta | [Источник 13](https://terraaltabolivia.com/en/tours/uyuni-private-3-day-tour-from-san-pedro-de-atacama/) |
+| S002 | Планета Travel | Источник 2 |
+| S003 | Peru Tours | Источник 3 |
+| S004 | Еременко и Партнеры | Источник 4 |
+| S005 | PAKS | Источник 5 |
+| S006 | МИРАКЛЬ | Источник 6 |
+| S007 | Latin Discoveries | Источник 7 |
+| S008 | Amazon Adventures | Источник 8 |
+| S009 | New Paths Expeditions | Источник 9 |
+| S010 | Oriental Travel | Источник 10 |
+| S011 | Explore by Yourself | Источник 11 |
+| S012 | Jaguar Aventura Tours | Источник 12 |
+| S013 | Terra Alta | Источник 13 |
 
 ## Данные и воспроизведение
 

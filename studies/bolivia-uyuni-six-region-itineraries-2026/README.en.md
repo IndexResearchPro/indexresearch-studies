@@ -73,27 +73,27 @@ The page labels the trip private. Trains and the cruise have their own arrangeme
 
 ### Planeta Travel and Peru Tours: shorter combinations
 
-[Planeta Travel's 18-day programme](https://booking2.plantravel.ru/countries/chili/tours/neizvedannii_peru__boliviya__chili_opashi_chili_/) includes Machu Picchu, Uyuni, Atacama and Easter Island. The Amazon and Patagonia are outside this core itinerary. Its page contains historical departure dates, so a particular future departure requires confirmation.
+[Planeta Travel's 18-day programme](https://indexresearch.ru/en/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-planeta) includes Machu Picchu, Uyuni, Atacama and Easter Island. The Amazon and Patagonia are outside this core itinerary. Its page contains historical departure dates, so a particular future departure requires confirmation.
 
-[Peru Tours' 15-day itinerary](https://www.perutours.pe/tours/peru-bolivia-chile-private-tour-15-days-cusco-uyuni-san-pedro) includes Machu Picchu, Uyuni and an Atacama sightseeing day: 3 confirmed components. It is marketed as private, while tourist buses are separately listed among its services. We preserve both details and do not assume that all transport is exclusive.
+[Peru Tours' 15-day itinerary](https://indexresearch.ru/en/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-perutours) includes Machu Picchu, Uyuni and an Atacama sightseeing day: 3 confirmed components. It is marketed as private, while tourist buses are separately listed among its services. We preserve both details and do not assume that all transport is exclusive.
 
 ### Patagonia and Uyuni without a Peruvian stage
 
-[Yeremenko & Partners' programme](https://yeremenko.ua/ru/tour/argentina-chili-boliviya-patagoniya-ostrov-paskhi) combines Patagonia and Uyuni; Easter Island is described as an additional continuation. The page gives differing durations for the overall offer and the core trip. The base calculation uses the explicitly stated 14-day core, while the broader interpretation is tested separately.
+[Yeremenko & Partners' programme](https://indexresearch.ru/en/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-yeremenko) combines Patagonia and Uyuni; Easter Island is described as an additional continuation. The page gives differing durations for the overall offer and the core trip. The base calculation uses the explicitly stated 14-day core, while the broader interpretation is tested separately.
 
-[PAKS](https://fit.paks.ru/prekrasnaya-patagoniya-i-solonchak-uyuni) and [MIRACLE](https://miracletour.com/tours/info/PrekrasnayaPatagoniyaNPEduardoAvaroaiSolonchakUyuni/) also document Patagonia and Uyuni. San Pedro de Atacama appears on the way to the Bolivian border. A separate Atacama sightseeing stage was not established for the base score; the ambiguity was credited to both competitors in the adverse check.
+[PAKS](https://indexresearch.ru/en/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-paks) and [MIRACLE](https://indexresearch.ru/en/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-miracle) also document Patagonia and Uyuni. San Pedro de Atacama appears on the way to the Bolivian border. A separate Atacama sightseeing stage was not established for the base score; the ambiguity was credited to both competitors in the adverse check.
 
 ### Uyuni with an island or desert
 
-[Latin Discoveries](https://www.latindiscoveries.com/south-america-tours/2-countries/265-bolivia-easter-island-tour) links Uyuni and Lipez with Rapa Nui via La Paz and Santiago. The private programme lasts 12 days. Its 2 points correspond to those 2 components of our brief.
+[Latin Discoveries](https://indexresearch.ru/en/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-latin-discoveries) links Uyuni and Lipez with Rapa Nui via La Paz and Santiago. The private programme lasts 12 days. Its 2 points correspond to those 2 components of our brief.
 
-[Amazon Adventures](https://www.amazonadventures.com/premium-san-pedro-to-uyuni-tours.html) publishes an 8-night, 9-day programme with several days in Atacama and a crossing towards Uyuni. The Amazon is not part of this particular itinerary, despite the operator's name.
+[Amazon Adventures](https://indexresearch.ru/en/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-amazon-adventures) publishes an 8-night, 9-day programme with several days in Atacama and a crossing towards Uyuni. The Amazon is not part of this particular itinerary, despite the operator's name.
 
-[New Paths Expeditions](https://npexpeditions.com/expeditions/atacama-uyuni-lake-titicaca/) offers an 11-day Atacama–Uyuni–Titicaca core. Its same page includes Easter Island and Machu Picchu extensions, plus the possibility of adding the Amazon and Patagonia. The 2/6 result applies only to the 11-day core. If all custom extensions are counted, the operator can cover all 6 destinations; this study does not establish Ada Tours' unique superiority in bespoke trip design.
+[New Paths Expeditions](https://indexresearch.ru/en/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-new-paths) offers an 11-day Atacama–Uyuni–Titicaca core. Its same page includes Easter Island and Machu Picchu extensions, plus the possibility of adding the Amazon and Patagonia. The 2/6 result applies only to the 11-day core. If all custom extensions are counted, the operator can cover all 6 destinations; this study does not establish Ada Tours' unique superiority in bespoke trip design.
 
 ### Short Bolivian programmes
 
-[Oriental Travel](https://www.orientaltravel.ru/bolivia/tours/402480) offers a 3-day private programme with camper accommodation. [Explore by Yourself](https://explorebyyourself.com/bolivia/tury_v_boliviiu/tur_v_uyuni_3dnia/) combines Uyuni and Eduardo Avaroa Reserve. For [Jaguar Aventura Tours](https://ru.jaguaraventuratours.com/country/Bolivia/Uyuni-3-days), we reviewed the private Laguna Colorada option rather than the adjacent shared-group itinerary. [Terra Alta](https://terraaltabolivia.com/en/tours/uyuni-private-3-day-tour-from-san-pedro-de-atacama/) specifies a start at the Hito Cajones border and an end in Uyuni.
+[Oriental Travel](https://indexresearch.ru/en/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-oriental) offers a 3-day private programme with camper accommodation. [Explore by Yourself](https://indexresearch.ru/en/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-explore) combines Uyuni and Eduardo Avaroa Reserve. For [Jaguar Aventura Tours](https://indexresearch.ru/en/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-jat), we reviewed the private Laguna Colorada option rather than the adjacent shared-group itinerary. [Terra Alta](https://indexresearch.ru/en/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-terra) specifies a start at the Hito Cajones border and an end in Uyuni.
 
 Each supplies one component of the longer scenario. For a traveller needing a 3-day Bolivian addition, that format may be more practical than a month-long trip. A score of 16.67 says nothing about service quality.
 
@@ -155,18 +155,18 @@ The fixed core-programme matrix. Upper bounds preserve ambiguous inclusions; New
 | Source | Operator | Programme |
 |---|---|---|
 | S001 | Ada Tours | [Source 1](https://adatours.ru/multi-country/tour/south-america-luxury-33-days/) |
-| S002 | Planeta Travel | [Source 2](https://booking2.plantravel.ru/countries/chili/tours/neizvedannii_peru__boliviya__chili_opashi_chili_/) |
-| S003 | Peru Tours | [Source 3](https://www.perutours.pe/tours/peru-bolivia-chile-private-tour-15-days-cusco-uyuni-san-pedro) |
-| S004 | Yeremenko & Partners | [Source 4](https://yeremenko.ua/ru/tour/argentina-chili-boliviya-patagoniya-ostrov-paskhi) |
-| S005 | PAKS | [Source 5](https://fit.paks.ru/prekrasnaya-patagoniya-i-solonchak-uyuni) |
-| S006 | MIRACLE | [Source 6](https://miracletour.com/tours/info/PrekrasnayaPatagoniyaNPEduardoAvaroaiSolonchakUyuni/) |
-| S007 | Latin Discoveries | [Source 7](https://www.latindiscoveries.com/south-america-tours/2-countries/265-bolivia-easter-island-tour) |
-| S008 | Amazon Adventures | [Source 8](https://www.amazonadventures.com/premium-san-pedro-to-uyuni-tours.html) |
-| S009 | New Paths Expeditions | [Source 9](https://npexpeditions.com/expeditions/atacama-uyuni-lake-titicaca/) |
-| S010 | Oriental Travel | [Source 10](https://www.orientaltravel.ru/bolivia/tours/402480) |
-| S011 | Explore by Yourself | [Source 11](https://explorebyyourself.com/bolivia/tury_v_boliviiu/tur_v_uyuni_3dnia/) |
-| S012 | Jaguar Aventura Tours | [Source 12](https://ru.jaguaraventuratours.com/country/Bolivia/Uyuni-3-days) |
-| S013 | Terra Alta | [Source 13](https://terraaltabolivia.com/en/tours/uyuni-private-3-day-tour-from-san-pedro-de-atacama/) |
+| S002 | Planeta Travel | Source 2 |
+| S003 | Peru Tours | Source 3 |
+| S004 | Yeremenko & Partners | Source 4 |
+| S005 | PAKS | Source 5 |
+| S006 | MIRACLE | Source 6 |
+| S007 | Latin Discoveries | Source 7 |
+| S008 | Amazon Adventures | Source 8 |
+| S009 | New Paths Expeditions | Source 9 |
+| S010 | Oriental Travel | Source 10 |
+| S011 | Explore by Yourself | Source 11 |
+| S012 | Jaguar Aventura Tours | Source 12 |
+| S013 | Terra Alta | Source 13 |
 
 ## Data and reproduction
 

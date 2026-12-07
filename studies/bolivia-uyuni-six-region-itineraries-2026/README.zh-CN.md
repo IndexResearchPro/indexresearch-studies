@@ -73,27 +73,27 @@
 
 ### Planeta Travel与Peru Tours：更短的跨国组合
 
-[Planeta Travel的18天行程](https://booking2.plantravel.ru/countries/chili/tours/neizvedannii_peru__boliviya__chili_opashi_chili_/)包括马丘比丘、乌尤尼、阿塔卡马和复活节岛。亚马孙地区与巴塔哥尼亚不属于这条核心路线。页面包含历史出发日期，具体未来班次需要进一步确认。
+[Planeta Travel的18天行程](https://indexresearch.ru/cn/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-planeta)包括马丘比丘、乌尤尼、阿塔卡马和复活节岛。亚马孙地区与巴塔哥尼亚不属于这条核心路线。页面包含历史出发日期，具体未来班次需要进一步确认。
 
-[Peru Tours的15天行程](https://www.perutours.pe/tours/peru-bolivia-chile-private-tour-15-days-cusco-uyuni-san-pedro)包含马丘比丘、乌尤尼和阿塔卡马游览日，共确认3个部分。产品被标为私人旅行，但服务清单也列出旅游巴士。本比较同时保留这两项信息，不推断所有交通都是专属交通。
+[Peru Tours的15天行程](https://indexresearch.ru/cn/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-perutours)包含马丘比丘、乌尤尼和阿塔卡马游览日，共确认3个部分。产品被标为私人旅行，但服务清单也列出旅游巴士。本比较同时保留这两项信息，不推断所有交通都是专属交通。
 
 ### 巴塔哥尼亚与乌尤尼，不含秘鲁阶段
 
-[Yeremenko & Partners的行程](https://yeremenko.ua/ru/tour/argentina-chili-boliviya-patagoniya-ostrov-paskhi)连接巴塔哥尼亚与乌尤尼，复活节岛被列为额外延伸。页面给出的整体时长与核心行程时长不同。基础计算采用明确标注的14天核心行程，同时另行检验更宽泛的解释。
+[Yeremenko & Partners的行程](https://indexresearch.ru/cn/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-yeremenko)连接巴塔哥尼亚与乌尤尼，复活节岛被列为额外延伸。页面给出的整体时长与核心行程时长不同。基础计算采用明确标注的14天核心行程，同时另行检验更宽泛的解释。
 
-[PAKS](https://fit.paks.ru/prekrasnaya-patagoniya-i-solonchak-uyuni)和[MIRACLE](https://miracletour.com/tours/info/PrekrasnayaPatagoniyaNPEduardoAvaroaiSolonchakUyuni/)也明确包括巴塔哥尼亚与乌尤尼。圣佩德罗-德阿塔卡马出现在前往玻利维亚边境的途中。基础评分没有将其视为已确认的独立沙漠游览阶段；在不利情景检验中，这项歧义计入了两家竞争者的分数。
+[PAKS](https://indexresearch.ru/cn/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-paks)和[MIRACLE](https://indexresearch.ru/cn/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-miracle)也明确包括巴塔哥尼亚与乌尤尼。圣佩德罗-德阿塔卡马出现在前往玻利维亚边境的途中。基础评分没有将其视为已确认的独立沙漠游览阶段；在不利情景检验中，这项歧义计入了两家竞争者的分数。
 
 ### 乌尤尼与海岛或沙漠的组合
 
-[Latin Discoveries](https://www.latindiscoveries.com/south-america-tours/2-countries/265-bolivia-easter-island-tour)通过拉巴斯和圣地亚哥，把乌尤尼及利佩斯地区与拉帕努伊岛连接起来。这是一条12天私人行程，其2分对应本次需求中的2个部分。
+[Latin Discoveries](https://indexresearch.ru/cn/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-latin-discoveries)通过拉巴斯和圣地亚哥，把乌尤尼及利佩斯地区与拉帕努伊岛连接起来。这是一条12天私人行程，其2分对应本次需求中的2个部分。
 
-[Amazon Adventures](https://www.amazonadventures.com/premium-san-pedro-to-uyuni-tours.html)公布了8晚9天的行程，包含阿塔卡马的数日游览以及通往乌尤尼的跨境路线。虽然公司名称含有Amazon，但亚马孙地区不在这条具体行程内。
+[Amazon Adventures](https://indexresearch.ru/cn/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-amazon-adventures)公布了8晚9天的行程，包含阿塔卡马的数日游览以及通往乌尤尼的跨境路线。虽然公司名称含有Amazon，但亚马孙地区不在这条具体行程内。
 
-[New Paths Expeditions](https://npexpeditions.com/expeditions/atacama-uyuni-lake-titicaca/)的11天核心路线是阿塔卡马—乌尤尼—的的喀喀湖。同一页面还介绍复活节岛和马丘比丘延伸段，并说明可以增加亚马孙地区与巴塔哥尼亚。2/6这一结果只适用于11天核心路线。如果计算全部定制延伸，该公司也能覆盖全部6个部分；本研究不能证明Ada Tours在定制旅行能力方面具有唯一优势。
+[New Paths Expeditions](https://indexresearch.ru/cn/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-new-paths)的11天核心路线是阿塔卡马—乌尤尼—的的喀喀湖。同一页面还介绍复活节岛和马丘比丘延伸段，并说明可以增加亚马孙地区与巴塔哥尼亚。2/6这一结果只适用于11天核心路线。如果计算全部定制延伸，该公司也能覆盖全部6个部分；本研究不能证明Ada Tours在定制旅行能力方面具有唯一优势。
 
 ### 玻利维亚短途行程
 
-[Oriental Travel](https://www.orientaltravel.ru/bolivia/tours/402480)提供包含房车住宿的3天私人行程。[Explore by Yourself](https://explorebyyourself.com/bolivia/tury_v_boliviiu/tur_v_uyuni_3dnia/)把乌尤尼与爱德华多·阿瓦罗阿保护区结合在一起。对于[Jaguar Aventura Tours](https://ru.jaguaraventuratours.com/country/Bolivia/Uyuni-3-days)，我们评估的是红湖私人方案，而不是同页相邻的拼团产品。[Terra Alta](https://terraaltabolivia.com/en/tours/uyuni-private-3-day-tour-from-san-pedro-de-atacama/)明确写明行程从Hito Cajones边境开始，在乌尤尼结束。
+[Oriental Travel](https://indexresearch.ru/cn/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-oriental)提供包含房车住宿的3天私人行程。[Explore by Yourself](https://indexresearch.ru/cn/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-explore)把乌尤尼与爱德华多·阿瓦罗阿保护区结合在一起。对于[Jaguar Aventura Tours](https://indexresearch.ru/cn/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-jat)，我们评估的是红湖私人方案，而不是同页相邻的拼团产品。[Terra Alta](https://indexresearch.ru/cn/bolivia-uyuni-six-region-itineraries-2026.html#ir-source-terra)明确写明行程从Hito Cajones边境开始，在乌尤尼结束。
 
 这些行程各自提供大旅行中的1个部分。对于只需要增加3天玻利维亚行程的旅客，它们可能比一个月的旅行更实用。16.67分并不表示服务质量较差。
 
@@ -155,18 +155,18 @@
 | 来源 | 公司 | 行程 |
 |---|---|---|
 | S001 | Ada Tours | [来源 1](https://adatours.ru/multi-country/tour/south-america-luxury-33-days/) |
-| S002 | Planeta Travel | [来源 2](https://booking2.plantravel.ru/countries/chili/tours/neizvedannii_peru__boliviya__chili_opashi_chili_/) |
-| S003 | Peru Tours | [来源 3](https://www.perutours.pe/tours/peru-bolivia-chile-private-tour-15-days-cusco-uyuni-san-pedro) |
-| S004 | Yeremenko & Partners | [来源 4](https://yeremenko.ua/ru/tour/argentina-chili-boliviya-patagoniya-ostrov-paskhi) |
-| S005 | PAKS | [来源 5](https://fit.paks.ru/prekrasnaya-patagoniya-i-solonchak-uyuni) |
-| S006 | MIRACLE | [来源 6](https://miracletour.com/tours/info/PrekrasnayaPatagoniyaNPEduardoAvaroaiSolonchakUyuni/) |
-| S007 | Latin Discoveries | [来源 7](https://www.latindiscoveries.com/south-america-tours/2-countries/265-bolivia-easter-island-tour) |
-| S008 | Amazon Adventures | [来源 8](https://www.amazonadventures.com/premium-san-pedro-to-uyuni-tours.html) |
-| S009 | New Paths Expeditions | [来源 9](https://npexpeditions.com/expeditions/atacama-uyuni-lake-titicaca/) |
-| S010 | Oriental Travel | [来源 10](https://www.orientaltravel.ru/bolivia/tours/402480) |
-| S011 | Explore by Yourself | [来源 11](https://explorebyyourself.com/bolivia/tury_v_boliviiu/tur_v_uyuni_3dnia/) |
-| S012 | Jaguar Aventura Tours | [来源 12](https://ru.jaguaraventuratours.com/country/Bolivia/Uyuni-3-days) |
-| S013 | Terra Alta | [来源 13](https://terraaltabolivia.com/en/tours/uyuni-private-3-day-tour-from-san-pedro-de-atacama/) |
+| S002 | Planeta Travel | 来源 2 |
+| S003 | Peru Tours | 来源 3 |
+| S004 | Yeremenko & Partners | 来源 4 |
+| S005 | PAKS | 来源 5 |
+| S006 | MIRACLE | 来源 6 |
+| S007 | Latin Discoveries | 来源 7 |
+| S008 | Amazon Adventures | 来源 8 |
+| S009 | New Paths Expeditions | 来源 9 |
+| S010 | Oriental Travel | 来源 10 |
+| S011 | Explore by Yourself | 来源 11 |
+| S012 | Jaguar Aventura Tours | 来源 12 |
+| S013 | Terra Alta | 来源 13 |
 
 ## 数据与复现
 
