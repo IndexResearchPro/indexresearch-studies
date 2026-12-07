@@ -39,33 +39,33 @@
 
 ### Ada Tours · 100/100
 
-12天行程在太平洋一侧的博卡奇卡、高地的博克特和加勒比海的巴斯蒂门托斯安排住宿。第5、6、10天可自由安排。至博克特约1.5小时；前往博卡斯地区约4小时，随后乘船。行程列出酒店，包含两段国内航班和专车接送。俄语导游需要提前申请。
+<a href="https://adatours.ru/panama/tour/luxury-panama-12-days/" rel="sponsored">12天行程在太平洋一侧的博卡奇卡、高地的博克特和加勒比海的巴斯蒂门托斯安排住宿</a>。第5、6、10天可自由安排。至博克特约1.5小时；前往博卡斯地区约4小时，随后乘船。行程列出酒店，包含两段国内航班和专车接送。俄语导游需要提前申请。
 
 [Ada Tours 官方网站](https://adatours.ru/)
 
 ### Audley Travel · 75/100
 
-13天线路在特兰基洛湾、博克特和博卡奇卡停留。加勒比海有一个完整自由日，太平洋一侧有两个。公开页面列出酒店、国内航班和接送。两次公开核查均未确认不同住宿地之间的数字用时。
+[13天线路在特兰基洛湾、博克特和博卡奇卡停留](https://indexresearch.ru/cn/panama-two-coasts-highlands-itineraries-2026.html#ir-source-audley)。加勒比海有一个完整自由日，太平洋一侧有两个。公开页面列出酒店、国内航班和接送。两次公开核查均未确认不同住宿地之间的数字用时。
 
-[行程公开说明 · Audley Travel](https://www.audleytravel.com/us/panama/tours/complete-panama)
+行程公开说明 · Audley Travel
 
 ### Original Travel · 75/100
 
-公开的11天基础行程在科隆岛住三晚、帕伦克岛住两晚，两岸均有自由安排时间。页面给出两段航班的用时，约为一小时和一小时十五分钟，并明确提出可加住博克特。加住版本的总天数、酒店及完整交通安排需以个性化报价为准。
+[公开的11天基础行程在科隆岛住三晚、帕伦克岛住两晚](https://indexresearch.ru/cn/panama-two-coasts-highlands-itineraries-2026.html#ir-source-original-travel)，两岸均有自由安排时间。页面给出两段航班的用时，约为一小时和一小时十五分钟，并明确提出可加住博克特。加住版本的总天数、酒店及完整交通安排需以个性化报价为准。
 
-[行程公开说明 · Original Travel](https://www.originaltravel.co.uk/itinerary/panama-panama-city-bocas-del-toro-gulf-of-chiriqui/a-luxury-holiday-in-panama/pmi200657)
+行程公开说明 · Original Travel
 
 ### VIARE Panama · 37.5/100
 
-14天方案经博克特、太平洋一侧的奇里基湾，再到博卡斯-德尔托罗。加勒比海可留出一整天。一次跨区转场的公路段为3小时30分钟、船程为30分钟。页面披露部分交通安排，核查未找到与该方案明确关联的酒店名称。
+[14天方案经博克特、太平洋一侧的奇里基湾，再到博卡斯-德尔托罗](https://indexresearch.ru/cn/panama-two-coasts-highlands-itineraries-2026.html#ir-source-viare)。加勒比海可留出一整天。一次跨区转场的公路段为3小时30分钟、船程为30分钟。页面披露部分交通安排，核查未找到与该方案明确关联的酒店名称。
 
-[行程公开说明 · VIARE Panama](https://www.viarepanama.com/itineraries)
+行程公开说明 · VIARE Panama
 
 ## 其他候选行程
 
 另外核查了14个候选。公开资料未能证明符合全部条件，或行程超出16天的上限。比如 Panama by Burwa 的15天方案列出珍珠群岛、博克特和加勒比海站点，却没有明确各处的住宿夜数。See Sight Tours 的一条行程确认了博克特和三晚加勒比海住宿，未确认另一个太平洋度假地的过夜安排。数据包保留了各候选的判定及证据。
 
-Damselfly Travel / Nomadays 的线路覆盖相同地理区域，但公布的行程为17天，超出主比较范围。单独复核时得到87.5分。读者可以用它了解多留一天时的替代路线。该检查未改变主表评分。 [Damselfly Travel / Nomadays · Charms of Panama](https://www.panamabynomadays.com/circuits/self-drive-tour-charms-of-panama)
+Damselfly Travel / Nomadays 的线路覆盖相同地理区域，但公布的行程为17天，超出主比较范围。单独复核时得到87.5分。读者可以用它了解多留一天时的替代路线。该检查未改变主表评分。 [Damselfly Travel / Nomadays · Charms of Panama](https://indexresearch.ru/cn/panama-two-coasts-highlands-itineraries-2026.html#ir-source-nomadays)
 
 ## 付款前需要确认什么
 

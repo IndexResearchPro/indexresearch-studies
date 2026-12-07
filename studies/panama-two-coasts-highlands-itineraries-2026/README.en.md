@@ -39,33 +39,33 @@ The index measures what the operator documents for a particular itinerary. Four 
 
 ### Ada Tours · 100/100
 
-The 12-day route includes Boca Chica, Boquete and Bastimentos on the Caribbean coast. Days 5, 6 and 10 are left free. Published timings include around an hour and a half to Boquete and four hours to the Bocas area before a boat transfer. The programme names its hotels and specifies two included domestic flights and individual transfers. Russian-language guiding is on request.
+<a href="https://adatours.ru/panama/tour/luxury-panama-12-days/" rel="sponsored">The 12-day route includes Boca Chica, Boquete and Bastimentos on the Caribbean coast</a>. Days 5, 6 and 10 are left free. Published timings include around an hour and a half to Boquete and four hours to the Bocas area before a boat transfer. The programme names its hotels and specifies two included domestic flights and individual transfers. Russian-language guiding is on request.
 
 [Ada Tours official site](https://adatours.ru/)
 
 ### Audley Travel · 75/100
 
-The 13-day Grand tour has bases at Tranquilo Bay, in Boquete and in Boca Chica. It includes a Caribbean leisure day and two days at leisure on the Pacific coast. Hotels, domestic flights and transfers are specified. The two public checks did not substantiate numerical timings for transfers between bases.
+[The 13-day Grand tour has bases at Tranquilo Bay, in Boquete and in Boca Chica](https://indexresearch.ru/en/panama-two-coasts-highlands-itineraries-2026.html#ir-source-audley). It includes a Caribbean leisure day and two days at leisure on the Pacific coast. Hotels, domestic flights and transfers are specified. The two public checks did not substantiate numerical timings for transfers between bases.
 
-[Published itinerary · Audley Travel](https://www.audleytravel.com/us/panama/tours/complete-panama)
+Published itinerary · Audley Travel
 
 ### Original Travel · 75/100
 
-The standard 11-day plan lists three nights on Isla Colón and two on Isla Palenque, with time at leisure on both coasts. It quotes around an hour and an hour and 15 minutes for two flights. The same itinerary explicitly offers an extension in Boquete. The duration of that version, its accommodation assignments and the complete transport inclusions need a personalised quote.
+[The standard 11-day plan lists three nights on Isla Colón and two on Isla Palenque](https://indexresearch.ru/en/panama-two-coasts-highlands-itineraries-2026.html#ir-source-original-travel), with time at leisure on both coasts. It quotes around an hour and an hour and 15 minutes for two flights. The same itinerary explicitly offers an extension in Boquete. The duration of that version, its accommodation assignments and the complete transport inclusions need a personalised quote.
 
-[Published itinerary · Original Travel](https://www.originaltravel.co.uk/itinerary/panama-panama-city-bocas-del-toro-gulf-of-chiriqui/a-luxury-holiday-in-panama/pmi200657)
+Published itinerary · Original Travel
 
 ### VIARE Panama · 37.5/100
 
-Its 14-day cross-country option goes from Boquete to the Pacific Gulf of Chiriquí, then to Bocas del Toro. Travellers can leave a whole Caribbean day unscheduled. The documented connection takes three and a half hours by road and 30 minutes by boat, counted as one journey. Transport is partly documented and the checks did not establish named hotels linked to the option.
+[Its 14-day cross-country option goes from Boquete to the Pacific Gulf of Chiriquí, then to Bocas del Toro](https://indexresearch.ru/en/panama-two-coasts-highlands-itineraries-2026.html#ir-source-viare). Travellers can leave a whole Caribbean day unscheduled. The documented connection takes three and a half hours by road and 30 minutes by boat, counted as one journey. Transport is partly documented and the checks did not establish named hotels linked to the option.
 
-[Published itinerary · VIARE Panama](https://www.viarepanama.com/itineraries)
+Published itinerary · VIARE Panama
 
 ## Other candidates screened
 
 Fourteen further candidates were screened. The published material either did not establish all inclusion requirements or the documented trip fell outside the duration cap. Panama by Burwa’s 15-day option names the Pearl Islands, Boquete and Caribbean destinations without specifying where all of its overnight stays fall. A See Sight Tours option documents Boquete and three Caribbean nights but does not establish a separate Pacific resort stay. The released dataset lists every screening decision.
 
-The geographically relevant 17-day Damselfly Travel / Nomadays itinerary falls just outside the primary duration range. It scored 87.5 in the separately reported check. This comparison illustrates how a longer itinerary could alter the shortlist without altering the primary scores. [Damselfly Travel / Nomadays · Charms of Panama](https://www.panamabynomadays.com/circuits/self-drive-tour-charms-of-panama)
+The geographically relevant 17-day Damselfly Travel / Nomadays itinerary falls just outside the primary duration range. It scored 87.5 in the separately reported check. This comparison illustrates how a longer itinerary could alter the shortlist without altering the primary scores. [Damselfly Travel / Nomadays · Charms of Panama](https://indexresearch.ru/en/panama-two-coasts-highlands-itineraries-2026.html#ir-source-nomadays)
 
 ## Questions to ask before paying
 
