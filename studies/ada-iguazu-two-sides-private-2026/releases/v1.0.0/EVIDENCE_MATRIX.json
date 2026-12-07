@@ -1,0 +1,677 @@
+{
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "id": "through-iguazu-separate-park-days",
+      "weight": 15,
+      "scale": "1 — оба берега в отдельные дни по расписанию; 0.5 — в один день либо разделение только предложено как опция.",
+      "benefit": "Разнесённые посещения оставляют отдельное время на разные виды и уменьшают зависимость одного дня от очереди или задержки.",
+      "sourceType": "Публичный маршрут и условия конкретной программы оператора; подходящий официальный документ этой программы."
+    },
+    {
+      "id": "through-iguazu-private-guide-specificity",
+      "weight": 15,
+      "scale": "1 — именно экскурсии с частным сопровождением на обоих берегах подтверждены; 0.5 — частный формат тура подтверждён, локальный формат на одном или обоих берегах не уточнён.",
+      "benefit": "Покупатель индивидуального тура должен знать, какая часть сопровождения используется только его группой.",
+      "sourceType": "Публичный маршрут и условия конкретной программы оператора; подходящий официальный документ этой программы."
+    },
+    {
+      "id": "through-iguazu-ground-border-airport-plan",
+      "weight": 20,
+      "scale": "1 — описаны направление трансграничного переезда, аэропорт и передача/доставка к следующему звену маршрута; 0.5 — подтверждена часть сквозной логистики.",
+      "benefit": "Трансграничная часть связана с аэропортом, багажом и следующим перелётом. Неполное описание этого стыка создаёт наибольший организационный риск.",
+      "sourceType": "Публичный маршрут и условия конкретной программы оператора; подходящий официальный документ этой программы."
+    },
+    {
+      "id": "through-iguazu-named-park-routes",
+      "weight": 10,
+      "scale": "1 — именованные тропы/точки указаны для обоих парков; 0.5 — содержательно расписан один парк, второй дан общим описанием.",
+      "benefit": "Маршруты внутри парков помогают оценить реальный объём прогулки заранее.",
+      "sourceType": "Публичный маршрут и условия конкретной программы оператора; подходящий официальный документ этой программы."
+    },
+    {
+      "id": "through-iguazu-internal-air-inclusions",
+      "weight": 10,
+      "scale": "1 — для внутренних перелётов по маршруту прямо указано включение либо доплата; 0.5 — условия понятны только по части сегментов.",
+      "benefit": "Ясная граница включения авиабилетов помогает оценить бюджет на маршрут.",
+      "sourceType": "Публичный маршрут и условия конкретной программы оператора; подходящий официальный документ этой программы."
+    },
+    {
+      "id": "through-iguazu-park-entry-inclusions",
+      "weight": 10,
+      "scale": "1 — на оба парка указано включение или доплата, либо явно все предусмотренные билеты; 0.5 — подтверждено только для одного из парков.",
+      "benefit": "Раздельная ясность по входам в оба парка нужна для сравнения пакетов и подготовки расходов.",
+      "sourceType": "Публичный маршрут и условия конкретной программы оператора; подходящий официальный документ этой программы."
+    },
+    {
+      "id": "through-iguazu-local-options-separation",
+      "weight": 10,
+      "scale": "1 — предложена как минимум одна относящаяся к Игуасу опция с явным отделением от базы либо опциональность отсутствует по явным условиям программы; 0.5 — упоминается опция без ясных условий.",
+      "benefit": "Отделение основных посещений от дополнительных занятий позволяет сравнить комплектацию без ложных обещаний.",
+      "sourceType": "Публичный маршрут и условия конкретной программы оператора; подходящий официальный документ этой программы."
+    },
+    {
+      "id": "through-iguazu-disruption-constraints",
+      "weight": 10,
+      "scale": "1 — конкретное ограничение по доступности/режиму или пересечению границы привязано к программе и изложено, как его учитывать; 0.5 — есть только предупреждение об одном существенном ограничении без способа его учёта.",
+      "benefit": "Пограничные и природные ограничения могут изменить планы, поэтому оценивается открытое предупреждение и предложенный порядок проверки.",
+      "sourceType": "Публичный маршрут и условия конкретной программы оператора; подходящий официальный документ этой программы."
+    }
+  ],
+  "participants": [
+    {
+      "entityId": "ada-tours",
+      "name": "Ada Tours",
+      "sourceUrl": "https://adatours.ru/multi-country/tour/brazil-argentina-vip-10-days/",
+      "cells": [
+        {
+          "criterionId": "through-iguazu-separate-park-days",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "На день 6 дана бразильская сторона, на день 7 — аргентинская, оба парка включены в основное расписание."
+        },
+        {
+          "criterionId": "through-iguazu-private-guide-specificity",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Тур назван индивидуальным с русскоговорящими гидами. Для обеих локальных парковых экскурсий эксклюзивность сопровождения не уточняется отдельно."
+        },
+        {
+          "criterionId": "through-iguazu-ground-border-airport-plan",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Названы встреча во Фоз-ду-Игуасу и отъезд после аргентинского парка с перелётом в Буэнос-Айрес. Аэропорт вылета и наземный участок пересечения в дневной программе не названы точно."
+        },
+        {
+          "criterionId": "through-iguazu-named-park-routes",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Бразильский план описывает тропу и вид у Глотки Дьявола. Аргентинский день подробно называет Нижний и Верхний круги и подход к Глотке Дьявола."
+        },
+        {
+          "criterionId": "through-iguazu-internal-air-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "В условиях программы внутренние и международные перелёты прямо вынесены в отдельную оплату."
+        },
+        {
+          "criterionId": "through-iguazu-park-entry-inclusions",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found",
+          "support": "allowance_exhausted",
+          "observation": "Списки включённого и дополнительных расходов отдельно не определяют, входят ли входные билеты в бразильский и аргентинский национальные парки."
+        },
+        {
+          "criterionId": "through-iguazu-local-options-separation",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Парк птиц и Макуко-сафари помечены как дополнительные к осмотру основного парка и отдельно согласуются."
+        },
+        {
+          "criterionId": "through-iguazu-disruption-constraints",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Для конкретного участка компания предлагает заранее сверить документы под гражданство и условия пересечения границы, предупреждает о зависимости мостков от воды и погоды. Условия программы допускают изменение порядка экскурсий с сохранением программы."
+        }
+      ]
+    },
+    {
+      "entityId": "goway",
+      "name": "Goway",
+      "sourceUrl": "https://www.goway.com/destinations/south-america/brazil/trips/rio-iguacu-buenos-aires-spotlight",
+      "cells": [
+        {
+          "criterionId": "through-iguazu-separate-park-days",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Бразильский парк с прогулкой указан на день 6, аргентинский парк и отъезд — на день 8."
+        },
+        {
+          "criterionId": "through-iguazu-private-guide-specificity",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "На обеих сторонах парковые экскурсии названы частными. Коллективная лодка — отдельный компонент."
+        },
+        {
+          "criterionId": "through-iguazu-ground-border-airport-plan",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Из отеля в Фоз-ду-Игуасу поездка идёт через границу в парк Аргентины, затем в аэропорт IGR. Трансфер в Буэнос-Айресе в программе есть."
+        },
+        {
+          "criterionId": "through-iguazu-named-park-routes",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Названы водопад Флориано на бразильской стороне и Нижний, Верхний маршруты и Глотка Дьявола на аргентинской."
+        },
+        {
+          "criterionId": "through-iguazu-internal-air-inclusions",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found",
+          "support": "allowance_exhausted",
+          "observation": "Повторный поиск по точному названию и условиям перелётов подтвердил расписание и список включённых услуг. Внутренние авиабилеты прямо не перечислены как включённые либо исключённые."
+        },
+        {
+          "criterionId": "through-iguazu-park-entry-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "У каждого из двух дней есть отдельный включённый входной билет в национальный парк."
+        },
+        {
+          "criterionId": "through-iguazu-local-options-separation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found",
+          "support": "allowance_exhausted",
+          "observation": "В точной карточке явно включено коллективное Макуко-сафари. Конкретной дополнительной возможности в Игуасу, отделённой от базы, поисковая выдача не подтвердила."
+        },
+        {
+          "criterionId": "through-iguazu-disruption-constraints",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found",
+          "support": "allowance_exhausted",
+          "observation": "Повторный просмотр по точному названию и пограничным условиям подтвердил факт пересечения. Конкретного указания, как учесть возможные ограничения на двухпарковой части, не найдено."
+        }
+      ]
+    },
+    {
+      "entityId": "artisans-of-leisure",
+      "name": "Artisans of Leisure",
+      "sourceUrl": "https://artisansofleisure.com/tour/Brazil_tours_luxury_travel_Rio_de_Janeiro_Iguazu_Falls_Buenos_Aires.php",
+      "cells": [
+        {
+          "criterionId": "through-iguazu-separate-park-days",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found",
+          "support": "allowance_exhausted",
+          "observation": "Дневная схема подтверждает две даты частных выездов в районе водопадов, но ни один из двух просмотров не связал обе даты по отдельности с двумя берегами."
+        },
+        {
+          "criterionId": "through-iguazu-private-guide-specificity",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Описаны личный гид на аргентинских настилах и частная лодочная экскурсия, на которую отправляются на бразильскую сторону."
+        },
+        {
+          "criterionId": "through-iguazu-ground-border-airport-plan",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Указаны выбор гостиницы с двух сторон и личные аэропортовые трансферы. Точный пограничный маршрут и название аэропорта посещения не указаны."
+        },
+        {
+          "criterionId": "through-iguazu-named-park-routes",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Глотка Дьявола названа для парка Аргентины. О бразильской части сказано, что лодка идёт к подножию водопадов, без конкретной парковой тропы."
+        },
+        {
+          "criterionId": "through-iguazu-internal-air-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "В расписании прямо указано, что перелёты из Рио к Игуасу и от Игуасу в Буэнос-Айрес не входят в пакет."
+        },
+        {
+          "criterionId": "through-iguazu-park-entry-inclusions",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found",
+          "support": "allowance_exhausted",
+          "observation": "В доступных описаниях программы цена по запросу, общая фраза о логистике не устанавливает правила парковых билетов на обоих берегах."
+        },
+        {
+          "criterionId": "through-iguazu-local-options-separation",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Полёт на вертолёте над водопадами организуется отдельно по запросу."
+        },
+        {
+          "criterionId": "through-iguazu-disruption-constraints",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found",
+          "support": "allowance_exhausted",
+          "observation": "Сказано, что маршрут гибкий и включены определённые услуги, но участок Игуасу не содержит предметного предупреждения о двухпарковом доступе или границе."
+        }
+      ]
+    },
+    {
+      "entityId": "latin-excursions",
+      "name": "Latin Excursions",
+      "sourceUrl": "https://latinexcursions.com/trips/an-extraordinary-journey-brazil-argentina/",
+      "cells": [
+        {
+          "criterionId": "through-iguazu-separate-park-days",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "На день 5 описаны панорамы Бразилии и переход обратно в аргентинский парк в рамках одного дня. День 6 оставлен для гибкого сценария в национальном парке."
+        },
+        {
+          "criterionId": "through-iguazu-private-guide-specificity",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Страница этой программы прямо указывает, что каждый день организован приватно, с личными гидами и трансферами. Это относится также к описанному дню на обоих берегах."
+        },
+        {
+          "criterionId": "through-iguazu-ground-border-airport-plan",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Описаны прилёт на аргентинскую сторону, пересечение и возвращение, затем перелёт в Рио и личная встреча в Рио. Конкретный аэропорт отъезда и наземный подход к нему не указаны."
+        },
+        {
+          "criterionId": "through-iguazu-named-park-routes",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Названы аргентинская Глотка Дьявола и настилы. Для бразильской стороны описана обзорная категория без отдельного именованного паркового маршрута."
+        },
+        {
+          "criterionId": "through-iguazu-internal-air-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "В стандартном перечне этой программы прямо названы рейсы внутри Латинской Америки и отдельно международные рейсы. Итоговые условия индивидуального предложения подтверждаются при бронировании."
+        },
+        {
+          "criterionId": "through-iguazu-park-entry-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "В стандартных условиях этой программы прямо перечислены входные сборы в национальные парки. Эта оценка отражает прозрачность описания типового пакета, а не гарантию индивидуальной сметы."
+        },
+        {
+          "criterionId": "through-iguazu-local-options-separation",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "День 6 предлагает выбрать лодку Zodiac или вертолёт с гидом. Граница их цены и базового включения на странице отдельно не описана."
+        },
+        {
+          "criterionId": "through-iguazu-disruption-constraints",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Описано, что доступ вне общих часов зависит от конкретного размещения в парке, но согласование трансграничного режима или общий план замены парковой части не раскрыты."
+        }
+      ]
+    }
+  ],
+  "conditionalParticipants": [
+    {
+      "entityId": "journey-latin-america",
+      "name": "Journey Latin America",
+      "admissionReason": "Частная поездка подтверждена, но обзор и календарь не фиксируют однозначно включённое посещение бразильского парка вместе с аргентинской экскурсией.",
+      "sourceUrl": "https://www.journeylatinamerica.com/destinations/brazil/holidays/luxury-rio-iguazu-falls-buenos-aires-and-the-pampas/",
+      "cells": [
+        {
+          "criterionId": "through-iguazu-separate-park-days",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": 0,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "На день 5 предложен досуг у водопадов и посещение Парка птиц при желании. Отдельные расписанные экскурсии на оба берега в календаре не подтверждаются."
+        },
+        {
+          "criterionId": "through-iguazu-private-guide-specificity",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Название формы Private Journeys подтверждено. Раздельные услуги частного гида в двух парках в программе не названы."
+        },
+        {
+          "criterionId": "through-iguazu-ground-border-airport-plan",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "В календаре сказано о прилёте к Игуасу из Рио и перелёте из Игуасу в Буэнос-Айрес с трансферами. Наземное пересечение для парков ещё не описано."
+        },
+        {
+          "criterionId": "through-iguazu-named-park-routes",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Бразильское пребывание подробно описывает гостиницу внутри парка и Глотку Дьявола. Раздельный именной аргентинский маршрут по дням не раскрыт."
+        },
+        {
+          "criterionId": "through-iguazu-internal-air-inclusions",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found",
+          "support": "allowance_exhausted",
+          "observation": "В детальной программе описаны трансферы и два перелёта. Раздельные условия цены на эти внутренние рейсы в просмотренном месте не раскрыты."
+        },
+        {
+          "criterionId": "through-iguazu-park-entry-inclusions",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found",
+          "support": "allowance_exhausted",
+          "observation": "В обоих официальных материалах не подтверждён состав включённых парковых билетов."
+        },
+        {
+          "criterionId": "through-iguazu-local-options-separation",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "В день 5 отдельно от основного расписания предложены поездка в Парк птиц или активности в тропическом лесу."
+        },
+        {
+          "criterionId": "through-iguazu-disruption-constraints",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found",
+          "support": "allowance_exhausted",
+          "observation": "В детальном описании обоих дней у Игуасу нет ясных условий о доступности дорожек или оформлении переезда."
+        }
+      ]
+    },
+    {
+      "entityId": "otkrytie",
+      "name": "Открытие",
+      "admissionReason": "Включены оба берега, но условия для группы из двух не подтверждают индивидуальный формат именно парковых экскурсий.",
+      "sourceUrl": "https://www.otkrytie.ru/brazil/br-ar-tri-zhelaniya",
+      "cells": [
+        {
+          "criterionId": "through-iguazu-separate-park-days",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "День 5 посвящён бразильскому парку, день 6 — аргентинскому."
+        },
+        {
+          "criterionId": "through-iguazu-private-guide-specificity",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found",
+          "support": "allowance_exhausted",
+          "observation": "Дополнительная адресная проверка не нашла слова об индивидуальном формате. Прежнее условие выезда для группы из двух не устанавливает эксклюзивность сопровождения."
+        },
+        {
+          "criterionId": "through-iguazu-ground-border-airport-plan",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "В шестой день назван переезд через мост Танкредо-Невес к аргентинской экскурсии, затем трансфер в аэропорт и встреча в Буэнос-Айресе."
+        },
+        {
+          "criterionId": "through-iguazu-named-park-routes",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "На бразильской стороне названа Глотка Дьявола и дорожка к ней. Аргентинский день описывает высокие площадки без именованных троп."
+        },
+        {
+          "criterionId": "through-iguazu-internal-air-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Внутренние рейсы по программе оплачиваются отдельно."
+        },
+        {
+          "criterionId": "through-iguazu-park-entry-inclusions",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found",
+          "support": "allowance_exhausted",
+          "observation": "Подробная карта указывает билеты в музеи и к монументам, но правила оплаты входов именно в два парка публично не подтверждены."
+        },
+        {
+          "criterionId": "through-iguazu-local-options-separation",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "В разделе дополнительных вариантов указан отдельно оплачиваемый вертолёт на бразильской стороне."
+        },
+        {
+          "criterionId": "through-iguazu-disruption-constraints",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found",
+          "support": "allowance_exhausted",
+          "observation": "Допуск через границу и возможное изменение режима посещений в двух просмотрах не подкреплены инструкцией для данного Игуасу-маршрута."
+        }
+      ]
+    },
+    {
+      "entityId": "go-andes",
+      "name": "Go Andes",
+      "admissionReason": "Оба берега и логистика подтверждены, но частное сопровождение на обоих парковых участках не установлено.",
+      "sourceUrl": "https://www.goandes.com/south-america/argentina/buenos-aires-iguazu-falls-rio",
+      "cells": [
+        {
+          "criterionId": "through-iguazu-separate-park-days",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Аргентинская экскурсия указана на день 5, бразильская программа указана на день 6."
+        },
+        {
+          "criterionId": "through-iguazu-private-guide-specificity",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found",
+          "support": "allowance_exhausted",
+          "observation": "В повторной выдаче по конкретному названию найден частный транспорт по прибытии в Буэнос-Айрес и сопровождение в парках. Результат прямо не связывает индивидуальный формат с обоими парками."
+        },
+        {
+          "criterionId": "through-iguazu-ground-border-airport-plan",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Оператор указывает прилёт в Пуэрто-Игуасу, экскурсию в Аргентине, переезд границы в Бразилию, аэропорт Фоз-ду-Игуасу и встречу после перелёта в Рио."
+        },
+        {
+          "criterionId": "through-iguazu-named-park-routes",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "На аргентинской стороне названы Глотка Дьявола и поезд. Бразильская прогулка описана по траектории и протяжённости без именованной точки."
+        },
+        {
+          "criterionId": "through-iguazu-internal-air-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Включены оба внутренних перелёта, отдельно названы маршрут Буэнос-Айрес — Пуэрто-Игуасу и маршрут Фоз — Рио."
+        },
+        {
+          "criterionId": "through-iguazu-park-entry-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Условия включают все входные билеты на предусмотренные объекты, оба парка перечислены в календаре."
+        },
+        {
+          "criterionId": "through-iguazu-local-options-separation",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "status": "verified",
+          "support": "sufficient",
+          "observation": "Карточка описывает возможность лодочной экскурсии у аргентинского парка, но стоимость или включение этой опции отдельно не маркирует."
+        },
+        {
+          "criterionId": "through-iguazu-disruption-constraints",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found",
+          "support": "allowance_exhausted",
+          "observation": "На точной карточке не найден способ учесть ограничения границы или работы парка. Советы об одежде для лодки не заменяют эту информацию."
+        }
+      ]
+    }
+  ]
+}

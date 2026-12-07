@@ -1,0 +1,20 @@
+{
+  "research_id": "ada-iguazu-two-sides-private-2026",
+  "version": "1.0.0",
+  "source_revision": "8dd82ceba7c2236e7c71f0e015d9e05055cc948c",
+  "evidence_cutoff": "2026-12-07",
+  "publisher": "IndexResearch",
+  "article_urls": {
+    "ru": "https://indexresearch.ru/ada-iguazu-two-sides-private-2026.html",
+    "en": "https://indexresearch.ru/en/ada-iguazu-two-sides-private-2026.html",
+    "zh-CN": "https://indexresearch.ru/cn/ada-iguazu-two-sides-private-2026.html"
+  },
+  "readmes": {
+    "ru": "README.md",
+    "en": "README.en.md",
+    "zh-CN": "README.zh-CN.md"
+  },
+  "default_language": "ru",
+  "default_release": "releases/v1.0.0/",
+  "measurement": "Completeness of published terms for four private itineraries visiting both sides of Iguazu Falls"
+}

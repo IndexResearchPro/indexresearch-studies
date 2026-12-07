@@ -1,0 +1,101 @@
+{
+  "base": {
+    "rows": [
+      {
+        "entityId": "ada-tours",
+        "name": "Ada Tours",
+        "score": 72.5
+      },
+      {
+        "entityId": "goway",
+        "name": "Goway",
+        "score": 70
+      },
+      {
+        "entityId": "latin-excursions",
+        "name": "Latin Excursions",
+        "score": 67.5
+      },
+      {
+        "entityId": "artisans-of-leisure",
+        "name": "Artisans of Leisure",
+        "score": 50
+      }
+    ],
+    "targetScore": 72.5,
+    "maxOtherScore": 70,
+    "soleFirst": true
+  },
+  "adverseMissing": {
+    "unknownCells": 0,
+    "targetLowerScore": 72.5,
+    "maxOtherUpperScore": 70,
+    "soleFirst": true,
+    "conditionalScopeSensitivity": [
+      {
+        "entityId": "journey-latin-america",
+        "name": "Journey Latin America",
+        "explicitlyDocumentedScore": 32.5,
+        "stillUnverifiedMaximum": 32.5,
+        "admissionReason": "Частная поездка подтверждена, но обзор и календарь не фиксируют однозначно включённое посещение бразильского парка вместе с аргентинской экскурсией."
+      },
+      {
+        "entityId": "otkrytie",
+        "name": "Открытие",
+        "explicitlyDocumentedScore": 60,
+        "stillUnverifiedMaximum": 60,
+        "admissionReason": "Включены оба берега, но условия для группы из двух не подтверждают индивидуальный формат именно парковых экскурсий."
+      },
+      {
+        "entityId": "go-andes",
+        "name": "Go Andes",
+        "explicitlyDocumentedScore": 65,
+        "stillUnverifiedMaximum": 65,
+        "admissionReason": "Оба берега и логистика подтверждены, но частное сопровождение на обоих парковых участках не установлено."
+      }
+    ]
+  },
+  "monteCarlo": {
+    "N": 50000,
+    "seed": 748843844,
+    "algorithm": "mulberry32",
+    "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+    "varied": "weights",
+    "weightMultiplier": [
+      0.7,
+      1.3
+    ],
+    "normalizeTo": 100,
+    "fixedEvidence": true,
+    "sharedWeightsAcrossParticipants": true,
+    "order": [
+      "through-iguazu-separate-park-days",
+      "through-iguazu-private-guide-specificity",
+      "through-iguazu-ground-border-airport-plan",
+      "through-iguazu-named-park-routes",
+      "through-iguazu-internal-air-inclusions",
+      "through-iguazu-park-entry-inclusions",
+      "through-iguazu-local-options-separation",
+      "through-iguazu-disruption-constraints"
+    ],
+    "tieTolerance": 1e-9,
+    "wilsonZ": 1.959963984540054,
+    "lowerStrictlyGreaterThan": 0.7,
+    "minimumStrictWins": 35201,
+    "k": 36067,
+    "ties": 0,
+    "losses": 13933,
+    "minGap": -11.614574150000976,
+    "maxGap": 14.440660282448107,
+    "winShare": 0.72134,
+    "wilsonLower95": 0.7173933104198849,
+    "strictWinsByProgramme": {
+      "ada-tours": 36067,
+      "goway": 13342,
+      "artisans-of-leisure": 0,
+      "latin-excursions": 591
+    },
+    "engine": "ECMAScript, IEEE 754 binary64, unsigned 32-bit PRNG"
+  },
+  "publicationAllowed": true
+}
