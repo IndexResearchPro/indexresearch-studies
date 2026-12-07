@@ -134,85 +134,85 @@
 
 ### 2. Deni-Art — 84/100
 
-Deni-Art 可上传项目文件询价。流程包括测量工程师到场、生产图纸、独立样品、投产前客户确认、安装及安装后功能检查。相比输出图纸，对输入格式的说明较少。
+Deni-Art 可上传[项目文件询价](https://indexresearch.ru/cn/furniture-ready-design-project-russia-2026.html#ir-source-deni-art)。流程包括测量工程师到场、生产图纸、独立样品、投产前客户确认、安装及安装后功能检查。相比输出图纸，对输入格式的说明较少。
 
 Elena Bogdan 的 Silver Fountain 和 Krasina Street 公寓是两个不同的可归属项目。后者有变形床及门洞周围的橡木木皮墙板；Frunzenskaya 案例描述将入户门纳入储物柜构图。真实技术细节及交付流程使其排名第二。已阅文本未明确独立的可制造性审查和管线协调程序。
 
-[D1](https://deniart.design/sotrudnichestvo/), [D5](https://deniart.design/proekty/), [D2](https://deniart.design/proekty/proekt-zhk-serebryannyy-fontan/), [D3](https://deniart.design/proekty/kvartira-na-krasina/), [D6](https://deniart.design/nashi-partnyery/), [D4](https://deniart.design/proekty/dom-na-frunzenskoy/)
+D1, D5, D2, D3, D6, D4
 
 ### 3. Atlas-Lux — 78/100
 
-Atlas-Lux 的项目部门展示包括 Natalia Chapilo、Natalia Kirichenko 等作者的已完成室内项目，描述柜门、配套门板、美国胡桃木木皮和滑动储物柜。工厂说明现场测量、检查墙地面及规划电器、插座、水、燃气和排风。联系方式页列出配送和安装服务。已阅资料未确认输入文件格式、单独生产文件包、正式质量控制与验收程序。
+Atlas-Lux 的[项目部门](https://indexresearch.ru/cn/furniture-ready-design-project-russia-2026.html#ir-source-atlas-lux)展示包括 Natalia Chapilo、Natalia Kirichenko 等作者的已完成室内项目，描述柜门、配套门板、美国胡桃木木皮和滑动储物柜。工厂说明现场测量、检查墙地面及规划电器、插座、水、燃气和排风。联系方式页列出配送和安装服务。已阅资料未确认输入文件格式、单独生产文件包、正式质量控制与验收程序。
 
-[A2](https://atlaslux-msk.ru/), [A1](https://atlas-lux.ru/), [A3](https://atlas-lux.ru/contacts)
+A2, A1, A3
 
 ### 3. Stylish Kitchens & Interiors — 78/100
 
-Stylish Kitchens & Interiors 公布 Yulia Vinogradova 和 Margarita Rozina 的案例，其中一项将台面与已有窗台相接，木结构住宅案例的内置柜门在安装后进行装饰灰泥处理。设计师服务及测量支持执行外部方案。非标准角度工程图来自索引资料，因此工程等级采用区间。未确认这些项目中具体五金及接受的文件格式。
+Stylish Kitchens & Interiors 公布 Yulia Vinogradova 和 [Margarita Rozina](https://indexresearch.ru/cn/furniture-ready-design-project-russia-2026.html#ir-source-stilnye-kuhni) 的案例，其中一项将台面与已有窗台相接，木结构住宅案例的内置柜门在安装后进行装饰灰泥处理。设计师服务及测量支持执行外部方案。非标准角度工程图来自索引资料，因此工程等级采用区间。未确认这些项目中具体五金及接受的文件格式。
 
-[T1](https://www.stilkuhni.ru/for-designers/), [T2](https://www.stilkuhni.ru/design-projects/proekt-svetlyi-gorod/), [T3](https://spb.stilkuhni.ru/design-projects/proekt-kukhni/), [T4](https://www.stilkuhni.ru/pokupatelyam/zamer/), [T5](https://spb.stilkuhni.ru/design-projects/dom-iz-kleenogo-brusa-240-m2/)
+T1, T2, T3, T4, T5
 
 ### 5. Angstrem — 75/100
 
-Angstrem 的定制家具页面描述 Nagatinskaya 已有设计师方案的项目和 Zyuzino 客户携带其他公司草图的项目。后者属于外部资料，而不一定是完整设计。实际案例包括内置家具、铣削装饰、漆面及开启机构；服务包括测量、生产、配送和安装。未确认无条件接受所有资料、独立可制造性审查或正式验收。
+Angstrem 的定制家具页面描述 [Nagatinskaya 已有设计师方案的项目](https://indexresearch.ru/cn/furniture-ready-design-project-russia-2026.html#ir-source-angstrem)和 Zyuzino 客户携带其他公司草图的项目。后者属于外部资料，而不一定是完整设计。实际案例包括内置家具、铣削装饰、漆面及开启机构；服务包括测量、生产、配送和安装。未确认无条件接受所有资料、独立可制造性审查或正式验收。
 
-[AN1](https://www.angstrem-mebel.ru/mebel-na-zakaz/)
+AN1
 
 ### 5. Maria — 75/100
 
-Maria 公布按客户图纸完成的厨房及建筑师 Daria 和 Leonid Soloviev 的另一项目。后者列出配色 Gola 型材及踢脚板、RAL 7036漆面、Hettich ArciTech 抽屉和内置电器，支持 C3、C4 得分。设计师服务有色样、纹理和木皮选择，常规流程包含测量、制造及安装。签约前应另行核实生产文件、技术审查和施工接口负责人。
+Maria 公布[按客户图纸完成的厨房](https://indexresearch.ru/cn/furniture-ready-design-project-russia-2026.html#ir-source-maria)及建筑师 Daria 和 Leonid Soloviev 的另一项目。后者列出配色 Gola 型材及踢脚板、RAL 7036漆面、Hettich ArciTech 抽屉和内置电器，支持 C3、C4 得分。设计师服务有色样、纹理和木皮选择，常规流程包含测量、制造及安装。签约前应另行核实生产文件、技术审查和施工接口负责人。
 
-[M1](https://www.marya.ru/portfolio/34838/), [M3](https://www.marya.ru/cooperation/designer/), [M4](https://www.marya.ru/services/), [M2](https://kaluga.marya.ru/kuhni-sovety/kukhnya-gostinaya-i-vannaya-komnata-iz-proekta-arkhitektorov-dari-i-leonida-solovevykh/)
+M1, M3, M4, M2
 
 ### 7. CUCINA — 73/100
 
-CUCINA 公布多项可归属的完成案例。Maria Gurova 和 Tatyana Kartashova 的项目采用 Renner 哑光漆、铣削饰面及 Hettich Sensys 铰链；Dizant/DEZZ INTERIOR 项目在柜门后设置隐藏储藏间入口。合作页介绍工程协助、材料调整、自有生产、测量、物流和安装。应确认输入格式、生产图纸及正式验收。
+CUCINA 公布多项可归属的完成案例。[Maria Gurova 和 Tatyana Kartashova 的项目](https://indexresearch.ru/cn/furniture-ready-design-project-russia-2026.html#ir-source-cucina)采用 Renner 哑光漆、铣削饰面及 Hettich Sensys 铰链；Dizant/DEZZ INTERIOR 项目在柜门后设置隐藏储藏间入口。合作页介绍工程协助、材料调整、自有生产、测量、物流和安装。应确认输入格式、生产图纸及正式验收。
 
-[CU1](https://kuhni-cucina.ru/franchise/designers), [CU2](https://kuhni-cucina.ru/news/march26/gurova/), [CU3](https://kuhni-cucina.ru/news/sept25/dizdezz/)
+CU1, CU2, CU3
 
 ### 7. First Furniture Factory — 73/100
 
-First Furniture Factory 介绍处理外部效果图及草图、讨论物理限制并编制技术文件。设计师页列有 Evgeniya Molostova、Lyudmila Yurko、Darina Ermak 和 Evgeniya Surmenelyan 的完成案例，以及数字化生产流程控制、配送与安装。
+First Furniture Factory 介绍[处理外部效果图及草图](https://indexresearch.ru/cn/furniture-ready-design-project-russia-2026.html#ir-source-first-furniture-factory)、讨论物理限制并编制技术文件。设计师页列有 Evgeniya Molostova、Lyudmila Yurko、Darina Ermak 和 Evgeniya Surmenelyan 的完成案例，以及数字化生产流程控制、配送与安装。
 
 可访问文本未提供足够的 C4 实施细节。未逐张审核案例照片，因此 C4 采用保守的0–5区间，不利情景下工厂可达93分。这不是能力缺失的证明。建议针对订单索取详细完成案例、连接节点图及确认的技术决定。
 
-[F1](https://www.1mf.ru/), [F2](https://msk.1mf.ru/journal/kak-dizayneru-i-mebelnomu-proizvodstvu-postroit-sovmestnuyu-rabotu/), [F3](https://www.1mf.ru/interior-decorators-and-designers/)
+F1, F2, F3
 
 ### 9. Arline — 67/100
 
-Arline 明确接受客户图纸及其他资料。流程包括测量、样品、图纸、自有生产、工序控制、配送、安装及签署验收单。作品展示楼梯下、斜顶和壁龛内置储物方案。已核实一个与 Irina Khakimova 相关的案例，未找到第二个明确归属的项目。建议索取相近案例及准确材料和五金说明。
+Arline 明确[接受客户图纸及其他资料](https://indexresearch.ru/cn/furniture-ready-design-project-russia-2026.html#ir-source-arline)。流程包括测量、样品、图纸、自有生产、工序控制、配送、安装及签署验收单。作品展示楼梯下、斜顶和壁龛内置储物方案。已核实一个与 Irina Khakimova 相关的案例，未找到第二个明确归属的项目。建议索取相近案例及准确材料和五金说明。
 
-[R1](https://arline.ru/howto/), [R2](https://arline.ru/catalog/gostinaya/), [R3](https://arline.ru/objects/)
+R1, R2, R3
 
 ### 10. ELWOOD — 58/100
 
-ELWOOD 介绍接收项目文件，包括 DWG/PDF/AutoCAD，并说明测量、样品、生产图纸和确认流程。案例包括按电视改造节目外部设计执行的家具及另一迪士尼主题住宅，后者有雕刻儿童家具、软包墙板和定制置物架，但未明确外部作者。因此案例归属得分受限。
+ELWOOD 介绍接收项目文件，包括 [DWG/PDF/AutoCAD](https://indexresearch.ru/cn/furniture-ready-design-project-russia-2026.html#ir-source-elwood)，并说明测量、样品、生产图纸和确认流程。案例包括按电视改造节目外部设计执行的家具及另一迪士尼主题住宅，后者有雕刻儿童家具、软包墙板和定制置物架，但未明确外部作者。因此案例归属得分受限。
 
-[L1](https://elwoodinteriors.com/), [L2](https://elwoodinteriors.com/for-designers), [L3](https://elwoodinteriors.com/portfolio/kvartirny-vopros), [L4](https://elwoodinteriors.com/portfolio/disney-gorskaya)
+L1, L2, L3, L4
 
 ### 11. ENAKI — 56/100
 
-ENAKI 明确接受外部设计、草图、图纸及效果图。内置家具案例描述弧形柜、胡桃木与漆面、壁龛、Hettich 五金及暖气罩，支持 C1 与 C4。已阅具体案例未明确外部作者或客户提供设计，C3 计零个已证实分值。应索取有明确作者的类似完成案例。
+ENAKI 明确[接受外部设计、草图、图纸及效果图](https://indexresearch.ru/cn/furniture-ready-design-project-russia-2026.html#ir-source-enaki)。内置家具案例描述弧形柜、胡桃木与漆面、壁龛、Hettich 五金及暖气罩，支持 C1 与 C4。已阅具体案例未明确外部作者或客户提供设计，C3 计零个已证实分值。应索取有明确作者的类似完成案例。
 
-[N1](https://enaki.ru/izgotovlenie-mebeli-po-proektu/), [N2](https://enaki.ru/projects/stilnyj-i-sovremennyj-dizajn-proekt-so-vstroennoj-mebelju-na-zakaz-dlja-semi/)
+N1, N2
 
 ### 12. 7 Vitrin — 55/100
 
-7 Vitrin 明确接收 PDF、DWG、3D模型及草图，由工厂工程师评估。索引资料介绍测量、生产文件、控制、确认和安装。作品集展示定制家具，但未确认与外部方案对应的具体完成案例。部分证据来自索引，C2、C4、C5 使用区间。
+7 Vitrin 明确接收 [PDF、DWG、3D模型及草图](https://indexresearch.ru/cn/furniture-ready-design-project-russia-2026.html#ir-source-7-vitrin)，由工厂工程师评估。索引资料介绍测量、生产文件、控制、确认和安装。作品集展示定制家具，但未确认与外部方案对应的具体完成案例。部分证据来自索引，C2、C4、C5 使用区间。
 
-[V1](https://vsemkuhni.ru/mebel/po-dizajn-proektu/), [V2](https://vsemkuhni.ru/kak-my-rabotaem/), [V3](https://vsemkuhni.ru/proizvodstvo/), [V4](https://vsemkuhni.ru/portfolio/)
+V1, V2, V3, V4
 
 ### 13. Sincos Furniture — 43/100
 
-Sincos Furniture 详细介绍合作流程：测量并记录插座和通风、结构咨询、图纸、材料选择、变更重新报价及合同协调，并提供自有生产、配送和安装。案例以家具类型展示，缺少单独归属和详细技术规格。良好的流程证据不能替代已完成外部项目证据。
+Sincos Furniture 详细介绍[合作流程](https://indexresearch.ru/cn/furniture-ready-design-project-russia-2026.html#ir-source-sincos)：测量并记录插座和通风、结构咨询、图纸、材料选择、变更重新报价及合同协调，并提供自有生产、配送和安装。案例以家具类型展示，缺少单独归属和详细技术规格。良好的流程证据不能替代已完成外部项目证据。
 
-[S1](https://sincos-mebel.ru/sotrudnichestvo/)
+S1
 
 ### 14. Dyatkovo Design — 38/100
 
-Dyatkovo Design 向设计师提供3D模型并允许调整参数。合作页描述电视改造项目中的家具，漆面颜色和尺寸按特定房间选择，确认一个外部案例。提供模型不等于接收外部生产图纸；未确认独立技术步骤和具体机构。
+Dyatkovo Design [向设计师提供3D模型](https://indexresearch.ru/cn/furniture-ready-design-project-russia-2026.html#ir-source-dyatkovo)并允许调整参数。合作页描述电视改造项目中的家具，漆面颜色和尺寸按特定房间选择，确认一个外部案例。提供模型不等于接收外部生产图纸；未确认独立技术步骤和具体机构。
 
-[DY1](https://dyatkovo.ru/designers/)
+DY1
 
 ## 如何按现成设计方案下单
 

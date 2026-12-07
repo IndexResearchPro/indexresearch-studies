@@ -134,85 +134,85 @@ Engineering and attributed cases earn maximum levels. Production, delivery, inst
 
 ### 2. Deni-Art — 84/100
 
-Deni-Art accepts a project file for an estimate. Its published process includes a site visit by a surveyor-engineer, working drawings and individual samples, client approval before manufacture, installation and a post-installation functional inspection. Incoming file formats are described less precisely than the output drawings.
+Deni-Art accepts a [project file for an estimate](https://indexresearch.ru/en/furniture-ready-design-project-russia-2026.html#ir-source-deni-art). Its published process includes a site visit by a surveyor-engineer, working drawings and individual samples, client approval before manufacture, installation and a post-installation functional inspection. Incoming file formats are described less precisely than the output drawings.
 
 Two separate Elena Bogdan projects, Silver Fountain and the Krasina Street apartment, are attributed in the portfolio and partner list. The latter includes a transformable bed and oak-veneered doorway panels. A Frunzenskaya project describes a storage system incorporating the entrance door. Detailed completed examples and hand-over workflow account for second place. Separate feasibility review and coordination of utilities are not established in the examined text.
 
-[D1](https://deniart.design/sotrudnichestvo/), [D5](https://deniart.design/proekty/), [D2](https://deniart.design/proekty/proekt-zhk-serebryannyy-fontan/), [D3](https://deniart.design/proekty/kvartira-na-krasina/), [D6](https://deniart.design/nashi-partnyery/), [D4](https://deniart.design/proekty/dom-na-frunzenskoy/)
+D1, D5, D2, D3, D6, D4
 
 ### 3. Atlas-Lux — 78/100
 
-Atlas-Lux’s project division lists completed interiors with named authors including Natalia Chapilo and Natalia Kirichenko. Examples describe fronts, matching doors, American walnut veneer and sliding storage. The factory describes measuring the site, checking floors and walls, and planning appliance niches, sockets, water, gas and extraction. Its contacts page describes company-managed delivery and installation. Incoming file formats, a separate production package and formal quality/acceptance procedures were not established.
+Atlas-Lux’s [project division](https://indexresearch.ru/en/furniture-ready-design-project-russia-2026.html#ir-source-atlas-lux) lists completed interiors with named authors including Natalia Chapilo and Natalia Kirichenko. Examples describe fronts, matching doors, American walnut veneer and sliding storage. The factory describes measuring the site, checking floors and walls, and planning appliance niches, sockets, water, gas and extraction. Its contacts page describes company-managed delivery and installation. Incoming file formats, a separate production package and formal quality/acceptance procedures were not established.
 
-[A2](https://atlaslux-msk.ru/), [A1](https://atlas-lux.ru/), [A3](https://atlas-lux.ru/contacts)
+A2, A1, A3
 
 ### 3. Stylish Kitchens & Interiors — 78/100
 
-Stylish Kitchens & Interiors presents attributed projects by Yulia Vinogradova and Margarita Rozina. One example connects a countertop to an existing window sill; the timber-house portfolio describes built-in cabinets finished with plaster after installation. The designer programme and site measurement service support an external-design workflow. Engineering includes an uncertainty interval for the indexed description of unusual-angle drawings. Exact incoming file formats and specific hardware in those projects were not established.
+Stylish Kitchens & Interiors presents attributed projects by Yulia Vinogradova and [Margarita Rozina](https://indexresearch.ru/en/furniture-ready-design-project-russia-2026.html#ir-source-stilnye-kuhni). One example connects a countertop to an existing window sill; the timber-house portfolio describes built-in cabinets finished with plaster after installation. The designer programme and site measurement service support an external-design workflow. Engineering includes an uncertainty interval for the indexed description of unusual-angle drawings. Exact incoming file formats and specific hardware in those projects were not established.
 
-[T1](https://www.stilkuhni.ru/for-designers/), [T2](https://www.stilkuhni.ru/design-projects/proekt-svetlyi-gorod/), [T3](https://spb.stilkuhni.ru/design-projects/proekt-kukhni/), [T4](https://www.stilkuhni.ru/pokupatelyam/zamer/), [T5](https://spb.stilkuhni.ru/design-projects/dom-iz-kleenogo-brusa-240-m2/)
+T1, T2, T3, T4, T5
 
 ### 5. Angstrem — 75/100
 
-Angstrem’s custom-furniture section describes a Nagatinskaya project with an existing designer’s plan and a Zyuzino customer who brought sketches from other companies. The latter is an external input, not necessarily a complete design package. Completed examples include built-in pieces, milling, enamel and opening mechanisms. Measurement, production, delivery and assembly are described. The examined corpus does not establish unrestricted input acceptance, separate feasibility checks or formal hand-over.
+Angstrem’s custom-furniture section describes a [Nagatinskaya project](https://indexresearch.ru/en/furniture-ready-design-project-russia-2026.html#ir-source-angstrem) with an existing designer’s plan and a Zyuzino customer who brought sketches from other companies. The latter is an external input, not necessarily a complete design package. Completed examples include built-in pieces, milling, enamel and opening mechanisms. Measurement, production, delivery and assembly are described. The examined corpus does not establish unrestricted input acceptance, separate feasibility checks or formal hand-over.
 
-[AN1](https://www.angstrem-mebel.ru/mebel-na-zakaz/)
+AN1
 
 ### 5. Maria — 75/100
 
-Maria documents an actual kitchen made from a customer’s drawings and a separate interior by architects Daria and Leonid Soloviev. The latter specifies a colour-matched Gola profile and plinth, RAL 7036 enamel, Hettich ArciTech drawers and integrated appliances. These are strong C3/C4 signals. The designer programme offers finish samples, textures and veneer selection; its service page lists measurement, manufacture and assembly. For an external drawing package, clarify production documentation, feasibility checks and coordination with contractors.
+Maria documents an actual kitchen made from a [customer’s drawings](https://indexresearch.ru/en/furniture-ready-design-project-russia-2026.html#ir-source-maria) and a separate interior by architects Daria and Leonid Soloviev. The latter specifies a colour-matched Gola profile and plinth, RAL 7036 enamel, Hettich ArciTech drawers and integrated appliances. These are strong C3/C4 signals. The designer programme offers finish samples, textures and veneer selection; its service page lists measurement, manufacture and assembly. For an external drawing package, clarify production documentation, feasibility checks and coordination with contractors.
 
-[M1](https://www.marya.ru/portfolio/34838/), [M3](https://www.marya.ru/cooperation/designer/), [M4](https://www.marya.ru/services/), [M2](https://kaluga.marya.ru/kuhni-sovety/kukhnya-gostinaya-i-vannaya-komnata-iz-proekta-arkhitektorov-dari-i-leonida-solovevykh/)
+M1, M3, M4, M2
 
 ### 7. CUCINA — 73/100
 
-CUCINA lists attributed completed projects. Maria Gurova and Tatyana Kartashova’s case specifies Renner matt enamel, milling and Hettich Sensys hinges; the Dizant/DEZZ INTERIOR collaboration has a hidden utility-room entrance behind a front. The partner page describes engineering help, material adaptation, own manufacturing, measurement, logistics and assembly. Input formats, the production drawing package and formal acceptance should be clarified.
+CUCINA lists attributed completed projects. [Maria Gurova and Tatyana Kartashova](https://indexresearch.ru/en/furniture-ready-design-project-russia-2026.html#ir-source-cucina)’s case specifies Renner matt enamel, milling and Hettich Sensys hinges; the Dizant/DEZZ INTERIOR collaboration has a hidden utility-room entrance behind a front. The partner page describes engineering help, material adaptation, own manufacturing, measurement, logistics and assembly. Input formats, the production drawing package and formal acceptance should be clarified.
 
-[CU1](https://kuhni-cucina.ru/franchise/designers), [CU2](https://kuhni-cucina.ru/news/march26/gurova/), [CU3](https://kuhni-cucina.ru/news/sept25/dizdezz/)
+CU1, CU2, CU3
 
 ### 7. First Furniture Factory — 73/100
 
-First Furniture Factory describes working with externally supplied visualisations and sketches, discussing physical constraints and preparing technical documents. Its designer page lists completed projects attributed to Evgeniya Molostova, Lyudmila Yurko, Darina Ermak and Evgeniya Surmenelyan, and describes digital production-stage control, delivery and installation.
+First Furniture Factory describes working with [externally supplied visualisations and sketches](https://indexresearch.ru/en/furniture-ready-design-project-russia-2026.html#ir-source-first-furniture-factory), discussing physical constraints and preparing technical documents. Its designer page lists completed projects attributed to Evgeniya Molostova, Lyudmila Yurko, Darina Ermak and Evgeniya Surmenelyan, and describes digital production-stage control, delivery and installation.
 
 The accessible text does not specify enough implementation details for C4 points. The galleries were not individually inspected, so C4 has a deliberately broad 0–5 interval and the factory can reach 93 in the adverse calculation. This is not evidence of missing capability. Request a detailed completed case, working joints and agreed technical decisions for the intended order.
 
-[F1](https://www.1mf.ru/), [F2](https://msk.1mf.ru/journal/kak-dizayneru-i-mebelnomu-proizvodstvu-postroit-sovmestnuyu-rabotu/), [F3](https://www.1mf.ru/interior-decorators-and-designers/)
+F1, F2, F3
 
 ### 9. Arline — 67/100
 
-Arline explicitly accepts customer drawings and other inputs. Its order workflow describes measurements and samples, drawings, own production, process control, delivery, installation and a signed hand-over document. Completed work includes storage under stairs, sloping ceilings and niches. One case is connected to designer Irina Khakimova; a second attributed property was not established. Request a comparable attributed project and exact material and hardware specifications.
+Arline explicitly [accepts customer drawings and other inputs](https://indexresearch.ru/en/furniture-ready-design-project-russia-2026.html#ir-source-arline). Its order workflow describes measurements and samples, drawings, own production, process control, delivery, installation and a signed hand-over document. Completed work includes storage under stairs, sloping ceilings and niches. One case is connected to designer Irina Khakimova; a second attributed property was not established. Request a comparable attributed project and exact material and hardware specifications.
 
-[R1](https://arline.ru/howto/), [R2](https://arline.ru/catalog/gostinaya/), [R3](https://arline.ru/objects/)
+R1, R2, R3
 
 ### 10. ELWOOD — 58/100
 
-ELWOOD publishes acceptance of project documents, including DWG/PDF/AutoCAD, and describes measurements, samples, working drawings and approval. Its portfolio includes furniture for an external television makeover design, and a separate Disney-themed house case with carved children’s furniture, soft panels and shelves. The latter does not clearly attribute an outside designer. This limits the provenance score despite useful bespoke work.
+ELWOOD publishes acceptance of project documents, including [DWG/PDF/AutoCAD](https://indexresearch.ru/en/furniture-ready-design-project-russia-2026.html#ir-source-elwood), and describes measurements, samples, working drawings and approval. Its portfolio includes furniture for an external television makeover design, and a separate Disney-themed house case with carved children’s furniture, soft panels and shelves. The latter does not clearly attribute an outside designer. This limits the provenance score despite useful bespoke work.
 
-[L1](https://elwoodinteriors.com/), [L2](https://elwoodinteriors.com/for-designers), [L3](https://elwoodinteriors.com/portfolio/kvartirny-vopros), [L4](https://elwoodinteriors.com/portfolio/disney-gorskaya)
+L1, L2, L3, L4
 
 ### 11. ENAKI — 56/100
 
-ENAKI explicitly describes manufacturing from an external design and accepting sketches, drawings and visualisations. A built-in furniture case describes a curved cabinet, walnut and enamel finishes, a niche, Hettich hardware and a radiator screen. These support C1 and C4. The examined property does not explicitly identify an external author or supplied project, so C3 is zero documented points. Request an attributed comparable case rather than treating this as missing capability.
+ENAKI explicitly describes [manufacturing from an external design](https://indexresearch.ru/en/furniture-ready-design-project-russia-2026.html#ir-source-enaki) and accepting sketches, drawings and visualisations. A built-in furniture case describes a curved cabinet, walnut and enamel finishes, a niche, Hettich hardware and a radiator screen. These support C1 and C4. The examined property does not explicitly identify an external author or supplied project, so C3 is zero documented points. Request an attributed comparable case rather than treating this as missing capability.
 
-[N1](https://enaki.ru/izgotovlenie-mebeli-po-proektu/), [N2](https://enaki.ru/projects/stilnyj-i-sovremennyj-dizajn-proekt-so-vstroennoj-mebelju-na-zakaz-dlja-semi/)
+N1, N2
 
 ### 12. 7 Vitrin — 55/100
 
-7 Vitrin explicitly accepts PDF, DWG, 3D models and sketches, with a factory engineer reviewing the project. Indexed process descriptions cover measurement, working documents, control, approval and fitting. The portfolio describes custom pieces but does not establish a specific completed object tied to external inputs. C2, C4 and C5 have intervals because parts of the evidence come from indexed text.
+7 Vitrin explicitly accepts [PDF, DWG, 3D models and sketches](https://indexresearch.ru/en/furniture-ready-design-project-russia-2026.html#ir-source-7-vitrin), with a factory engineer reviewing the project. Indexed process descriptions cover measurement, working documents, control, approval and fitting. The portfolio describes custom pieces but does not establish a specific completed object tied to external inputs. C2, C4 and C5 have intervals because parts of the evidence come from indexed text.
 
-[V1](https://vsemkuhni.ru/mebel/po-dizajn-proektu/), [V2](https://vsemkuhni.ru/kak-my-rabotaem/), [V3](https://vsemkuhni.ru/proizvodstvo/), [V4](https://vsemkuhni.ru/portfolio/)
+V1, V2, V3, V4
 
 ### 13. Sincos Furniture — 43/100
 
-Sincos Furniture describes a detailed partner workflow: site measurement with socket and ventilation positions, engineering advice, drawings, materials, recalculation of changes and contractual coordination. It lists own manufacturing, delivery and installation. The examples are labelled by furniture type, without individually attributable completed objects and detailed technical specifications. Strong workflow evidence does not substitute for documented external projects under this model.
+Sincos Furniture describes a detailed [partner workflow](https://indexresearch.ru/en/furniture-ready-design-project-russia-2026.html#ir-source-sincos): site measurement with socket and ventilation positions, engineering advice, drawings, materials, recalculation of changes and contractual coordination. It lists own manufacturing, delivery and installation. The examples are labelled by furniture type, without individually attributable completed objects and detailed technical specifications. Strong workflow evidence does not substitute for documented external projects under this model.
 
-[S1](https://sincos-mebel.ru/sotrudnichestvo/)
+S1
 
 ### 14. Dyatkovo Design — 38/100
 
-Dyatkovo Design offers 3D models to designers and parameter adaptation. Its designer page describes furniture made for a television makeover, with an enamel colour and dimensions selected for a particular room. One external case is established. Providing models for design is not the same as receiving outside production documentation. Separate technical steps and specific mechanisms were not established.
+Dyatkovo Design offers [3D models to designers](https://indexresearch.ru/en/furniture-ready-design-project-russia-2026.html#ir-source-dyatkovo) and parameter adaptation. Its designer page describes furniture made for a television makeover, with an enamel colour and dimensions selected for a particular room. One external case is established. Providing models for design is not the same as receiving outside production documentation. Separate technical steps and specific mechanisms were not established.
 
-[DY1](https://dyatkovo.ru/designers/)
+DY1
 
 ## How to commission furniture from a finished design
 
