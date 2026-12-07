@@ -92,61 +92,61 @@ The first 11 profiles describe Brazil-based incoming organizers. The final 4 ill
 
 ### Blumar
 
-**Published:** Rio-based DMC with customized Brazil itineraries including Amazon coverage. **To confirm:** Consumer booking channel, concrete Amazon inclusions and Russian-language support. **Sources:** S011.
+**Published:** [Rio-based DMC with customized Brazil itineraries including Amazon coverage](https://indexresearch.ru/en/amazon-private-tours-brazil-dmc-2026.html#ir-source-blumar). **To confirm:** Consumer booking channel, concrete Amazon inclusions and Russian-language support. **Sources:** S011.
 
 ### Matueté
 
-**Published:** Multi-region itinerary with a private Amazon yacht, Salvador and Trancoso. **To confirm:** Coordinator language and precise private-charter terms. **Sources:** S012.
+**Published:** [Multi-region itinerary with a private Amazon yacht, Salvador and Trancoso](https://indexresearch.ru/en/amazon-private-tours-brazil-dmc-2026.html#ir-source-matuete). **To confirm:** Coordinator language and precise private-charter terms. **Sources:** S012.
 
 ### Passion Brazil
 
-**Published:** Grand Tour including Manaus, a rainforest lodge, Iguazu and Rio. **To confirm:** Private nature activities, direct consumer booking and communication language. **Sources:** S013, S014.
+**Published:** [Grand Tour including Manaus, a rainforest lodge, Iguazu and Rio](https://indexresearch.ru/en/amazon-private-tours-brazil-dmc-2026.html#ir-source-passion-brazil). **To confirm:** Private nature activities, direct consumer booking and communication language. **Sources:** S013, S014.
 
 ### Viare Travel
 
-**Published:** Brazil-based incoming organizer offering customized multi-region travel including the Amazon. **To confirm:** Privacy of specific Amazon activities and Russian-language support. **Sources:** S015.
+**Published:** [Brazil-based incoming organizer offering customized multi-region travel including the Amazon](https://indexresearch.ru/en/amazon-private-tours-brazil-dmc-2026.html#ir-source-viare). **To confirm:** Privacy of specific Amazon activities and Russian-language support. **Sources:** S015.
 
 ### Brazil Sensations
 
-**Published:** Premium Amazon travel and private excursions are advertised. **To confirm:** Detailed inclusions, current availability and Russian-language communication. **Sources:** S016, S017.
+**Published:** [Premium Amazon travel and private excursions are advertised](https://indexresearch.ru/en/amazon-private-tours-brazil-dmc-2026.html#ir-source-brazil-sensations). **To confirm:** Detailed inclusions, current availability and Russian-language communication. **Sources:** S016, S017.
 
 ### Brazil Ecotour
 
-**Published:** Individual itineraries, Amazon lodge options and Russian-language website pages. **To confirm:** Whether a Russian-speaking coordinator actually handles bookings. **Sources:** S020, S021.
+**Published:** Individual itineraries, [Amazon lodge options](https://indexresearch.ru/en/amazon-private-tours-brazil-dmc-2026.html#ir-source-brazil-ecotour) and Russian-language website pages. **To confirm:** Whether a Russian-speaking coordinator actually handles bookings. **Sources:** S020, S021.
 
 ### Create Travel
 
-**Published:** Tailor-made Amazon trips and broader private itineraries around Brazil. **To confirm:** Specific itinerary, local supplier and contractual conditions. **Sources:** S022, S023.
+**Published:** [Tailor-made Amazon trips](https://indexresearch.ru/en/amazon-private-tours-brazil-dmc-2026.html#ir-source-create-travel) and broader private itineraries around Brazil. **To confirm:** Specific itinerary, local supplier and contractual conditions. **Sources:** S022, S023.
 
 ### Authentic Brazil Travel
 
-**Published:** Private multi-region Brazil travel with Amazon coverage. **To confirm:** A bookable offer for specific dates, operator status and language support. **Sources:** S024, S025.
+**Published:** [Private multi-region Brazil travel with Amazon coverage](https://indexresearch.ru/en/amazon-private-tours-brazil-dmc-2026.html#ir-source-authentic-brazil). **To confirm:** A bookable offer for specific dates, operator status and language support. **Sources:** S024, S025.
 
 ### VIP Deluxe Travel
 
-**Published:** Public multi-region Brazil materials refer to Manaus/Amazon travel. **To confirm:** A specific bookable private Amazon product, inclusions and guide language. **Sources:** S026.
+**Published:** [Public multi-region Brazil materials refer to Manaus/Amazon travel](https://indexresearch.ru/en/amazon-private-tours-brazil-dmc-2026.html#ir-source-vip-deluxe). **To confirm:** A specific bookable private Amazon product, inclusions and guide language. **Sources:** S026.
 
 ### Brazil Vip
 
-**Published:** Personalized routes combining the Amazon with Rio, Iguazu and other regions. **To confirm:** Private Amazon excursion terms and Russian-language service. **Sources:** S027.
+**Published:** [Personalized routes combining the Amazon with Rio, Iguazu and other regions](https://indexresearch.ru/en/amazon-private-tours-brazil-dmc-2026.html#ir-source-brazil-vip). **To confirm:** Private Amazon excursion terms and Russian-language service. **Sources:** S027.
 
 ## Alternative booking channels
 
 ### LATAM-CLUB
 
-**Published:** The TERRA “Amazon + Rio” product is a fixed-date group departure; private arrangements are advertised separately. **To confirm:** A private Amazon–Rio itinerary for the requested dates. **Sources:** S007, S008.
+**Published:** [The TERRA “Amazon + Rio” product is a fixed-date group departure](https://indexresearch.ru/en/amazon-private-tours-brazil-dmc-2026.html#ir-source-latam-club); private arrangements are advertised separately. **To confirm:** A private Amazon–Rio itinerary for the requested dates. **Sources:** S007, S008.
 
 ### Havas Creative Tours
 
-**Published:** Rio-based incoming operator with a Manaus “Meeting of the Waters” offering; officially B2B-only. **To confirm:** Travel-agency conditions; not a direct consumer booking channel. **Sources:** S018, S019.
+**Published:** Rio-based incoming operator with a Manaus “Meeting of the Waters” offering; [officially B2B-only](https://indexresearch.ru/en/amazon-private-tours-brazil-dmc-2026.html#ir-source-havas). **To confirm:** Travel-agency conditions; not a direct consumer booking channel. **Sources:** S018, S019.
 
 ### Carioca Travel
 
-**Published:** Describes Russian-speaking staff and incoming services in Brazil. **To confirm:** A specific Amazon product and direct booking channel were not established in the reviewed materials. **Sources:** S009, S010.
+**Published:** [Describes Russian-speaking staff and incoming services in Brazil](https://indexresearch.ru/en/amazon-private-tours-brazil-dmc-2026.html#ir-source-carioca). **To confirm:** A specific Amazon product and direct booking channel were not established in the reviewed materials. **Sources:** S009, S010.
 
 ### ART-TOUR
 
-**Published:** Russian outbound seller with an individual Amazon VIP program featuring a Russian-speaking nature guide. **To confirm:** Contractual terms through this different sales channel. This distinction does not imply lower service quality. **Sources:** S028.
+**Published:** Russian outbound seller with [an individual Amazon VIP program featuring a Russian-speaking nature guide](https://indexresearch.ru/en/amazon-private-tours-brazil-dmc-2026.html#ir-source-art-tour). **To confirm:** Contractual terms through this different sales channel. This distinction does not imply lower service quality. **Sources:** S028.
 
 ## Planning a private Amazon trip: itinerary, services and budget
 

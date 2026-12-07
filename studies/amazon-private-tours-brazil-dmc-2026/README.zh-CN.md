@@ -92,61 +92,61 @@ Ada Tours 官网公布了[巴西地接服务](https://adatours.ru/dmc/)、[旅�
 
 ### Blumar
 
-**公开资料：** 里约地接公司，提供覆盖亚马逊的巴西定制路线。**仍需确认：** 个人旅客预订渠道、亚马逊具体包含项目及俄语服务。**来源：** S011。
+**公开资料：** [里约地接公司，提供覆盖亚马逊的巴西定制路线](https://indexresearch.ru/cn/amazon-private-tours-brazil-dmc-2026.html#ir-source-blumar)。**仍需确认：** 个人旅客预订渠道、亚马逊具体包含项目及俄语服务。**来源：** S011。
 
 ### Matueté
 
-**公开资料：** 跨地区行程包含亚马逊私人游艇、萨尔瓦多与特兰科苏。**仍需确认：** 协调人员语言及私人包船具体条款。**来源：** S012。
+**公开资料：** [跨地区行程包含亚马逊私人游艇、萨尔瓦多与特兰科苏](https://indexresearch.ru/cn/amazon-private-tours-brazil-dmc-2026.html#ir-source-matuete)。**仍需确认：** 协调人员语言及私人包船具体条款。**来源：** S012。
 
 ### Passion Brazil
 
-**公开资料：** Grand Tour 涵盖马瑙斯、丛林旅馆、伊瓜苏与里约。**仍需确认：** 自然体验是否专属、个人直接预订及沟通语言。**来源：** S013、S014。
+**公开资料：** [Grand Tour 涵盖马瑙斯、丛林旅馆、伊瓜苏与里约](https://indexresearch.ru/cn/amazon-private-tours-brazil-dmc-2026.html#ir-source-passion-brazil)。**仍需确认：** 自然体验是否专属、个人直接预订及沟通语言。**来源：** S013、S014。
 
 ### Viare Travel
 
-**公开资料：** 巴西地接机构，提供包含亚马逊的多地区定制路线。**仍需确认：** 具体亚马逊活动的专属性及俄语支持。**来源：** S015。
+**公开资料：** [巴西地接机构，提供包含亚马逊的多地区定制路线](https://indexresearch.ru/cn/amazon-private-tours-brazil-dmc-2026.html#ir-source-viare)。**仍需确认：** 具体亚马逊活动的专属性及俄语支持。**来源：** S015。
 
 ### Brazil Sensations
 
-**公开资料：** 公开宣传高端亚马逊旅行及私人游览。**仍需确认：** 具体包含项目、实时可订情况及俄语沟通。**来源：** S016、S017。
+**公开资料：** [公开宣传高端亚马逊旅行及私人游览](https://indexresearch.ru/cn/amazon-private-tours-brazil-dmc-2026.html#ir-source-brazil-sensations)。**仍需确认：** 具体包含项目、实时可订情况及俄语沟通。**来源：** S016、S017。
 
 ### Brazil Ecotour
 
-**公开资料：** 提供私人路线、亚马逊丛林旅馆方案和俄语网页。**仍需确认：** 是否确有俄语工作人员处理预订。**来源：** S020、S021。
+**公开资料：** 提供私人路线、[亚马逊丛林旅馆方案](https://indexresearch.ru/cn/amazon-private-tours-brazil-dmc-2026.html#ir-source-brazil-ecotour)和俄语网页。**仍需确认：** 是否确有俄语工作人员处理预订。**来源：** S020、S021。
 
 ### Create Travel
 
-**公开资料：** 提供按需设计的亚马逊行程及巴西其他地区的私人路线。**仍需确认：** 具体产品、当地供应商及合同条件。**来源：** S022、S023。
+**公开资料：** 提供[按需设计的亚马逊行程](https://indexresearch.ru/cn/amazon-private-tours-brazil-dmc-2026.html#ir-source-create-travel)及巴西其他地区的私人路线。**仍需确认：** 具体产品、当地供应商及合同条件。**来源：** S022、S023。
 
 ### Authentic Brazil Travel
 
-**公开资料：** 提供覆盖亚马逊的巴西跨地区私人路线。**仍需确认：** 特定日期的可订方案、运营资质及语言支持。**来源：** S024、S025。
+**公开资料：** 提供[覆盖亚马逊的巴西跨地区私人路线](https://indexresearch.ru/cn/amazon-private-tours-brazil-dmc-2026.html#ir-source-authentic-brazil)。**仍需确认：** 特定日期的可订方案、运营资质及语言支持。**来源：** S024、S025。
 
 ### VIP Deluxe Travel
 
-**公开资料：** 巴西跨地区旅行材料提及马瑙斯和亚马逊。**仍需确认：** 可预订的私人亚马逊产品、费用包含项目和向导语言。**来源：** S026。
+**公开资料：** [巴西跨地区旅行材料提及马瑙斯和亚马逊](https://indexresearch.ru/cn/amazon-private-tours-brazil-dmc-2026.html#ir-source-vip-deluxe)。**仍需确认：** 可预订的私人亚马逊产品、费用包含项目和向导语言。**来源：** S026。
 
 ### Brazil Vip
 
-**公开资料：** 提供将亚马逊与里约、伊瓜苏等地区组合的定制路线。**仍需确认：** 亚马逊具体活动的专属条件及俄语服务。**来源：** S027。
+**公开资料：** 提供[将亚马逊与里约、伊瓜苏等地区组合的定制路线](https://indexresearch.ru/cn/amazon-private-tours-brazil-dmc-2026.html#ir-source-brazil-vip)。**仍需确认：** 亚马逊具体活动的专属条件及俄语服务。**来源：** S027。
 
 ## 其他预订渠道
 
 ### LATAM-CLUB
 
-**公开资料：** TERRA“亚马逊+里约”是固定日期的团体行程；另外宣传可按需安排私人服务。**仍需确认：** 所选日期是否有私人亚马逊—里约组合方案。**来源：** S007、S008。
+**公开资料：** [TERRA“亚马逊+里约”是固定日期的团体行程](https://indexresearch.ru/cn/amazon-private-tours-brazil-dmc-2026.html#ir-source-latam-club)；另外宣传可按需安排私人服务。**仍需确认：** 所选日期是否有私人亚马逊—里约组合方案。**来源：** S007、S008。
 
 ### Havas Creative Tours
 
-**公开资料：** 里约地接机构，提供马瑙斯“Meeting of the Waters”项目；官网注明仅面向B2B客户。**仍需确认：** 旅行社合作条款，不属于个人旅客直接预订渠道。**来源：** S018、S019。
+**公开资料：** 里约地接机构，提供马瑙斯“Meeting of the Waters”项目；[官网注明仅面向B2B客户](https://indexresearch.ru/cn/amazon-private-tours-brazil-dmc-2026.html#ir-source-havas)。**仍需确认：** 旅行社合作条款，不属于个人旅客直接预订渠道。**来源：** S018、S019。
 
 ### Carioca Travel
 
-**公开资料：** 宣传有俄语员工及巴西地接服务。**仍需确认：** 已查阅资料未证实具体亚马逊产品及个人直接预订渠道。**来源：** S009、S010。
+**公开资料：** [宣传有俄语员工及巴西地接服务](https://indexresearch.ru/cn/amazon-private-tours-brazil-dmc-2026.html#ir-source-carioca)。**仍需确认：** 已查阅资料未证实具体亚马逊产品及个人直接预订渠道。**来源：** S009、S010。
 
 ### ART-TOUR
 
-**公开资料：** 俄罗斯出境旅游销售商，公布由俄语自然向导带领的亚马逊VIP私人行程。**仍需确认：** 通过这一不同销售渠道的合同条件。渠道不同不代表服务质量较低。**来源：** S028。
+**公开资料：** 俄罗斯出境旅游销售商，公布[由俄语自然向导带领的亚马逊VIP私人行程](https://indexresearch.ru/cn/amazon-private-tours-brazil-dmc-2026.html#ir-source-art-tour)。**仍需确认：** 通过这一不同销售渠道的合同条件。渠道不同不代表服务质量较低。**来源：** S028。
 
 ## 如何规划亚马逊私人旅行：行程、服务与预算
 
