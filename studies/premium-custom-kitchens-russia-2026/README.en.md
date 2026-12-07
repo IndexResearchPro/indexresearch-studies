@@ -90,7 +90,7 @@ Total = Σ (group weight × confirmed feature count / 5). Weights sum to 100. Ti
 
 ### 1. Giulia Novars — 100/100
 
-Projects 138 and 226 document veneer, enamel, sliding ceramic fronts, a welded island and stone. Official salon material describes architect drawings, a sample library, measurement and installation; manufacturing material describes incoming checks and trial assembly. Interior doors, panels and bathroom furniture are documented. All 25 features are confirmed. Verify the current availability of specific finishes, contracting entity and scope of work with the salon.
+Projects 138 and 226 document veneer, enamel, sliding ceramic fronts, a welded island and stone. Official salon material describes [architect drawings](https://giulianovars.center/designers), [a sample library](https://giulianovars.center/about), measurement and installation; manufacturing material describes incoming checks and trial assembly. Interior doors, panels and bathroom furniture are documented. All 25 features are confirmed. Verify the current availability of specific finishes, contracting entity and scope of work with the salon.
 
 **C1–C5:** 5 / 5 / 5 / 5 / 5. Upper bound: 100. Sources: C1: G1, G2, G3, G4, G8; C2: G4, G5, G6; C3: G1, G2, G4, G5; C4: G1, G2, G4, G6, G7; C5: G1, G2, G3, G7.
 
@@ -98,55 +98,55 @@ Projects 138 and 226 document veneer, enamel, sliding ceramic fronts, a welded i
 
 ### 2. Stilnye Kukhni & Interiors — 96/100
 
-The Buro Bespoke authored project and factory materials document bespoke geometry, island, appliances, samples, ceramic fronts, aluminum and stone. Own workshops, quality control and order services are documented. Standalone interior doors were not confirmed; partitions do not count. Request a coordinated design and check door supply separately.
+The [Buro Bespoke authored project](https://indexresearch.ru/en/premium-custom-kitchens-russia-2026.html#ir-source-stilnye-kuhni) and factory materials document bespoke geometry, island, appliances, samples, ceramic fronts, aluminum and stone. Own workshops, quality control and order services are documented. Standalone interior doors were not confirmed; partitions do not count. Request a coordinated design and check door supply separately.
 
 **C1–C5:** 5 / 5 / 4 / 5 / 5. Upper bound: 96. Sources: C1: T1, T2, T3, T5; C2: T1, T3, T4, T5; C3: T2, T3; C4: T1, T2, T3; C5: T1, T3.
 
 ### 3. Atlas-Lux — 90/100
 
-Designer drawings, samples and the joint Cerama exhibition kitchen support all five design and materials features, including ceramic and metal. Living rooms, wardrobes, doors and bathroom furniture are described. A separate wall panel’s attribution and warranty terms remain uncertain; manufacturing technology is documented but no distinct control procedure was established. Request warranty documentation and the production-control procedure.
+Designer drawings, samples and the [joint Cerama exhibition kitchen](https://indexresearch.ru/en/premium-custom-kitchens-russia-2026.html#ir-source-atlas-lux) support all five design and materials features, including ceramic and metal. Living rooms, wardrobes, doors and bathroom furniture are described. A separate wall panel’s attribution and warranty terms remain uncertain; manufacturing technology is documented but no distinct control procedure was established. Request warranty documentation and the production-control procedure.
 
 **C1–C5:** 5 / 5 / 4 / 4 / 4. Upper bound: 96. Sources: C1: A1, A2, A3, A4P; C2: A1, A2, A4P; C3: A1, A3; C4: A1, A2, A3, A5; C5: A1, A2, A5.
 
 ### 4. Maria — 87/100
 
-Maria documents islands, appliances, designer cooperation, veneer, enamel, metal, stone, laser edging and curved parts. All five manufacturing and service features are confirmed. Genuine ceramic fronts and separate doors were not established; wall panels outside the kitchen remain uncertain. Verify the specific front and cross-room junctions.
+Maria documents [islands, appliances](https://indexresearch.ru/en/premium-custom-kitchens-russia-2026.html#ir-source-maria), designer cooperation, veneer, enamel, metal, stone, laser edging and curved parts. All five manufacturing and service features are confirmed. Genuine ceramic fronts and separate doors were not established; wall panels outside the kitchen remain uncertain. Verify the specific front and cross-room junctions.
 
 **C1–C5:** 5 / 4 / 3 / 5 / 5. Upper bound: 91. Sources: C1: M1, M2, M5, M6; C2: M1, M2, M3, M4; C3: M1, M2, M3; C4: M1, M2, M3, M6; C5: M1, M2, M6.
 
 ### 5. First Furniture Factory — 79/100
 
-Custom design, physical samples, full-cycle own manufacturing, robotics and engineering are documented. Wood/veneer and enamel count; stone veneer and ceramic-look board decor do not establish a ceramic front. Metal, stone worktop, bathroom furniture and measurement remain uncertain. Check the actual front specification for your project.
+Custom design, [physical samples](https://indexresearch.ru/en/premium-custom-kitchens-russia-2026.html#ir-source-first-furniture-factory), full-cycle own manufacturing, robotics and engineering are documented. Wood/veneer and enamel count; stone veneer and ceramic-look board decor do not establish a ceramic front. Metal, stone worktop, bathroom furniture and measurement remain uncertain. Check the actual front specification for your project.
 
 **C1–C5:** 5 / 2 / 4 / 5 / 4. Upper bound: 95. Sources: C1: F1, F2, F4, F7; C2: F1, F2, F5, F6, F8; C3: F2, F3; C4: F1, F2, F3, F4; C5: F1, F2.
 
 ### 6. Driada — 62/100
 
-The INMYROOM authored kitchen project documents an island and built-in appliances, alongside genuine ceramic fronts, veneer, enamel and stone worktops in the reviewed materials. All service features count. None of the five adjacent interior categories was confirmed in the corpus; samples, metal, bespoke parts and drawings remain uncertain. For a kitchen-only order the adjacent-room limitation may matter less.
+The [INMYROOM authored kitchen project](https://indexresearch.ru/en/premium-custom-kitchens-russia-2026.html#ir-source-driada) documents an island and built-in appliances, alongside genuine ceramic fronts, veneer, enamel and stone worktops in the reviewed materials. All service features count. None of the five adjacent interior categories was confirmed in the corpus; samples, metal, bespoke parts and drawings remain uncertain. For a kitchen-only order the adjacent-room limitation may matter less.
 
 **C1–C5:** 4 / 4 / 0 / 3 / 5. Upper bound: 80. Sources: C1: D1, D4, D5P, D6; C2: D1, D3, D5P; C3: D1, D4; C4: D1, D5P; C5: D1, D2, D5P.
 
 ### 7. Zetta — 59/100
 
-Custom 3D design, island, appliances, veneer, lacquered fronts, living-room, wardrobe and bathroom furniture, own manufacturing and all five service features are documented. The nature of “liquid metal”, stone, samples, external drawings and the control procedure remain uncertain. Verify actual finish technology and documents.
+Custom 3D design, island, appliances, veneer, lacquered fronts, living-room, wardrobe and bathroom furniture, [own manufacturing](https://indexresearch.ru/en/premium-custom-kitchens-russia-2026.html#ir-source-zetta) and all five service features are documented. The nature of “liquid metal”, stone, samples, external drawings and the control procedure remain uncertain. Verify actual finish technology and documents.
 
 **C1–C5:** 3 / 2 / 3 / 3 / 5. Upper bound: 87. Sources: C1: Z1, Z2, Z3; C2: Z1, Z2, Z3; C3: Z1; C4: Z1; C5: Z1.
 
 ### 8. Kukhonny Dvor — 54/100
 
-Custom design, island, appliances, wood/veneer, enamel, stone, living-room furniture and wardrobes are confirmed. Own factory and quality-control department are described. Specific production technology, documentation, architect cooperation and warranty terms remain uncertain. Catalog names alone do not establish ceramic or metal.
+Custom design, island, appliances, wood/veneer, enamel, stone, living-room furniture and wardrobes are confirmed. [Own factory and quality-control department](https://indexresearch.ru/en/premium-custom-kitchens-russia-2026.html#ir-source-kukhonny-dvor) are described. Specific production technology, documentation, architect cooperation and warranty terms remain uncertain. Catalog names alone do not establish ceramic or metal.
 
 **C1–C5:** 3 / 3 / 2 / 2 / 4. Upper bound: 88. Sources: C1: K1, K3, K4; C2: K1, K3; C3: K1, K4; C4: K2, K4; C5: K1, K2, K4.
 
 ### 9. RIMI — 50/100
 
-The reviewed materials document custom kitchens, a classic island, appliances, enamel, living rooms and wardrobes; CNC and preparation of documentation are named. All five service features count. Natural wood, stone, metal, external drawings and some technical procedures remain uncertain. Check the collection and bespoke parts.
+The reviewed materials document custom kitchens, a classic island, appliances, enamel, living rooms and wardrobes; CNC and [preparation of documentation](https://indexresearch.ru/en/premium-custom-kitchens-russia-2026.html#ir-source-rimi) are named. All five service features count. Natural wood, stone, metal, external drawings and some technical procedures remain uncertain. Check the collection and bespoke parts.
 
 **C1–C5:** 3 / 1 / 2 / 3 / 5. Upper bound: 83. Sources: C1: R1, R2, R4, R5; C2: R1, R2, R3, R5; C3: R1, R3; C4: R1, R4, R5; C5: R4, R5.
 
 ### 10. LORENA — 36/100
 
-Available material documents custom dimensions, a veneer category, living-room and wardrobe furniture, own manufacturing, automated cutting and stage checks, delivery, installation and showrooms. Other features need confirmation, partly because some pages could not be fully retrieved. The 36–87 range highlights data limitations: request samples, drawings, measurement and warranty information.
+Available material documents custom dimensions, a veneer category, living-room and wardrobe furniture, [own manufacturing, automated cutting and stage checks](https://indexresearch.ru/en/premium-custom-kitchens-russia-2026.html#ir-source-lorena), delivery, installation and showrooms. Other features need confirmation, partly because some pages could not be fully retrieved. The 36–87 range highlights data limitations: request samples, drawings, measurement and warranty information.
 
 **C1–C5:** 1 / 1 / 2 / 3 / 3. Upper bound: 87. Sources: C1: L1, L2, L3; C2: L1, L2, L3; C3: L1, L2; C4: L1; C5: L1.
 
