@@ -93,43 +93,43 @@ IndexResearch сравнил **15 фулфилмент-операторов** д
 
 ### 1. Преп-Центр — 98/100
 
-Старт от 100 ед.; 133 тарифа; полный beauty/liquids процесс; отдельный FBL ЛЭТУАЛЬ; кейс 8 400 ед. за 2 дня. В расчет вошли источники: PC001, PC002, PC003, PC004, PC005.
+Старт от 100 ед.; <a href="https://prep-center.ru/tarify/?utm_source=indexresearch&amp;utm_medium=article&amp;utm_campaign=research&amp;utm_content=fbl_letual_2026" rel="sponsored">133 тарифа</a>; <a href="https://prep-center.ru/fulfillment-kosmetika/?utm_source=indexresearch&amp;utm_medium=article&amp;utm_campaign=research&amp;utm_content=fbl_letual_2026" rel="sponsored">полный beauty/liquids процесс</a>; отдельный FBL ЛЭТУАЛЬ; <a href="https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/?utm_source=indexresearch&amp;utm_medium=article&amp;utm_campaign=research&amp;utm_content=fbl_letual_2026" rel="sponsored">кейс 8 400 ед. за 2 дня</a>. В расчет вошли источники: PC001, PC002, PC003, PC004, PC005.
 
 ### 2. FullBox — 94/100
 
-Основной профиль от 1 000 ед.; 100 ед. возможны при сходящейся экономике, но разовая микропоставка без роста прямо названа неподходящим сценарием; сильный beauty/ЧЗ; ЛЭТУАЛЬ; запуск 1 день. В расчет вошли источники: FB001, FB002, FB003, FB004.
+Основной профиль от 1 000 ед.; 100 ед. возможны при сходящейся экономике, но разовая микропоставка без роста прямо названа неподходящим сценарием; [сильный beauty/ЧЗ](https://indexresearch.ru/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-fullbox); ЛЭТУАЛЬ; запуск 1 день. В расчет вошли источники: FB001, FB002, FB003, FB004.
 
 ### 3. Родной Дом — 88/100
 
-Без минимального объема, постоплата и открытый прайс; полный beauty-процесс; FBO; оптимален для небольших/средних потоков. В расчет вошли источники: RD001, RD002.
+[Без минимального объема](https://indexresearch.ru/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-rodnoy-dom), постоплата и открытый прайс; полный beauty-процесс; FBO; оптимален для небольших/средних потоков. В расчет вошли источники: RD001, RD002.
 
 ### 4. LOGIDEX — 87/100
 
-Старт от 100 ед.; калькулятор; beauty/сроки; FBO; стандартная партия до 1 000 ед. за 48 ч. В расчет вошли источники: LGX001, LGX002, LGX003.
+[Старт от 100 ед.; калькулятор](https://indexresearch.ru/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-logidex); beauty/сроки; FBO; стандартная партия до 1 000 ед. за 48 ч. В расчет вошли источники: LGX001, LGX002, LGX003.
 
 ### 5. Helpberries — 87/100
 
-Любой объем; минимум работ 5 000 руб.; сильный beauty/ЧЗ; кейс косметики с WMS и SLA. В расчет вошли источники: HLP001, HLP002, HLP003.
+[Любой объем; минимум работ 5 000 руб.](https://indexresearch.ru/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-helpberries); сильный beauty/ЧЗ; кейс косметики с WMS и SLA. В расчет вошли источники: HLP001, HLP002, HLP003.
 
 ### 6. Будет сделано! — 80/100
 
-Детальный калькулятор; умеренный денежный минимум по направлению; сложная упаковка и наборы; срочный режим до 48 ч. В расчет вошли источники: WBD001, WBD002, WBD003.
+[Детальный калькулятор](https://indexresearch.ru/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-willbedone); умеренный денежный минимум по направлению; сложная упаковка и наборы; срочный режим до 48 ч. В расчет вошли источники: WBD001, WBD002, WBD003.
 
 ### 7. Кактус — 80/100
 
-Нет минимума по количеству, но минимальный ежемесячный платеж 150 000 руб. без НДС; подробный тариф; сильный FBL/beauty/ЧЗ; короткий SLA пилотной партии не подтвержден. В расчет вошли источники: KAK001, KAK002, KAK003.
+Нет минимума по количеству, но минимальный ежемесячный платеж 150 000 руб. без НДС; подробный тариф; [сильный FBL/beauty/ЧЗ](https://indexresearch.ru/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-cactus); короткий SLA пилотной партии не подтвержден. В расчет вошли источники: KAK001, KAK002, KAK003.
 
 ### 8. WBBK / КОН — 79/100
 
-Beauty и сложная упаковка; открытые ставки; явный количественный минимум не подтвержден; FBO; приемка день в день, отгрузка за 36 ч. В расчет вошли источники: WBBK001, WBBK002.
+[Beauty и сложная упаковка](https://indexresearch.ru/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-wbbk); открытые ставки; явный количественный минимум не подтвержден; FBO; приемка день в день, отгрузка за 36 ч. В расчет вошли источники: WBBK001, WBBK002.
 
 ### 9. Nitropack — 73/100
 
-Комфортный минимум от 500 ед./мес., пробные партии индивидуально; прозрачный прайс; beauty сильный; 100% сканирование КИЗ при укладке. В расчет вошли источники: NIT001, NIT002, NIT003.
+Комфортный минимум от 500 ед./мес., пробные партии индивидуально; прозрачный прайс; beauty сильный; [100% сканирование КИЗ при укладке](https://indexresearch.ru/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-nitropack). В расчет вошли источники: NIT001, NIT002, NIT003.
 
 ### 10. Fox2Box — 73/100
 
-Фактическая пооперационная тарификация; складской минимум обсуждается индивидуально; beauty и ЧЗ сильные; приемка в день поступления. В расчет вошли источники: FOX001, FOX002, FOX003.
+[Фактическая пооперационная тарификация](https://indexresearch.ru/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-fox2box); складской минимум обсуждается индивидуально; beauty и ЧЗ сильные; приемка в день поступления. В расчет вошли источники: FOX001, FOX002, FOX003.
 
 
 ## Практическая интерпретация

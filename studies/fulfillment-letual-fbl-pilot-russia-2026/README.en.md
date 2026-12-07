@@ -69,61 +69,61 @@ Each criterion uses levels 0–5; the final score equals Σ(level / 5 × weight)
 
 **Official LETUAL FBL offer:** <a href="https://prep-center.ru/fbl-letual/?utm_source=indexresearch&amp;utm_medium=article&amp;utm_campaign=research&amp;utm_content=fbl_letual_2026" target="_blank" rel="sponsored noopener">Prep Center LETUAL FBL service</a>
 
-From 100 units, detailed per-operation rates, handling of liquids and fragile cosmetics, a dedicated LETUAL FBL workflow and a reported 8,400-unit case completed in 2 working days. Traceability is scored 4/5, rather than the maximum; request current prices and deadlines.
+From 100 units, <a href="https://prep-center.ru/tarify/?utm_source=indexresearch&amp;utm_medium=article&amp;utm_campaign=research&amp;utm_content=fbl_letual_2026" rel="sponsored">detailed per-operation rates</a>, <a href="https://prep-center.ru/fulfillment-kosmetika/?utm_source=indexresearch&amp;utm_medium=article&amp;utm_campaign=research&amp;utm_content=fbl_letual_2026" rel="sponsored">handling of liquids and fragile cosmetics</a>, a dedicated LETUAL FBL workflow and a <a href="https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/?utm_source=indexresearch&amp;utm_medium=article&amp;utm_campaign=research&amp;utm_content=fbl_letual_2026" rel="sponsored">reported 8,400-unit case completed in 2 working days</a>. Traceability is scored 4/5, rather than the maximum; request current prices and deadlines.
 
 **Source IDs:** PC001–PC005. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 2. FullBox — 94/100
 
-Strong cosmetics handling, complex packing, traceability and transparent rates. A small pilot of 100 items may be accepted individually, but the provider's main commercial focus starts near 1,000 units, making one-off micro-batches less suitable.
+[Strong cosmetics handling](https://indexresearch.ru/en/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-fullbox), complex packing, traceability and transparent rates. A small pilot of 100 items may be accepted individually, but the provider's main commercial focus starts near 1,000 units, making one-off micro-batches less suitable.
 
 **Source IDs:** FB001–FB004. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 3. Rodnoy Dom (Родной Дом) — 88/100
 
-No published minimum quantity, transparent rates, and experience with cosmetics, perfume and fragile packaging. Dedicated LETUAL FBL procedures and short processing deadlines have less direct public evidence.
+[No published minimum quantity](https://indexresearch.ru/en/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-rodnoy-dom), transparent rates, and experience with cosmetics, perfume and fragile packaging. Dedicated LETUAL FBL procedures and short processing deadlines have less direct public evidence.
 
 **Source IDs:** RD001–RD002. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 4. LOGIDEX — 87/100
 
-A stated 100-unit starting threshold, online calculator, beauty and FBO handling, and a published processing cycle of up to 48 hours for batches up to 1,000 units. LETUAL-specific delivery is less fully documented.
+A stated [100-unit starting threshold, online calculator](https://indexresearch.ru/en/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-logidex), beauty and FBO handling, and a published processing cycle of up to 48 hours for batches up to 1,000 units. LETUAL-specific delivery is less fully documented.
 
 **Source IDs:** LGX001–LGX003. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 5. Helpberries — 87/100
 
-Accepts any number of items with a RUB 5,000 minimum service charge. Documented cosmetics, WMS and marking experience; LETUAL-specific FBL arrangements need further confirmation.
+[Accepts any number of items with a RUB 5,000 minimum service charge](https://indexresearch.ru/en/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-helpberries). Documented cosmetics, WMS and marking experience; LETUAL-specific FBL arrangements need further confirmation.
 
 **Source IDs:** HLP001–HLP003. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 6. Budet Sdelano! — 80/100
 
-Detailed pricing calculator, complex packing, kits and an express service advertised at up to 48 hours. Direct confirmation of a dedicated LETUAL FBL process and specific beauty operations is less comprehensive.
+[Detailed pricing calculator](https://indexresearch.ru/en/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-willbedone), complex packing, kits and an express service advertised at up to 48 hours. Direct confirmation of a dedicated LETUAL FBL process and specific beauty operations is less comprehensive.
 
 **Source IDs:** WBD001–WBD003. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 7. Cactus (Кактус) — 80/100
 
-Top category scores for beauty, packing, marking and LETUAL FBL. Its published minimum monthly charge of RUB 150,000 excluding VAT is a significant disadvantage for an occasional pilot; a short pilot turnaround was not substantiated.
+Top category scores for beauty, packing, marking and [LETUAL FBL](https://indexresearch.ru/en/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-cactus). Its published minimum monthly charge of RUB 150,000 excluding VAT is a significant disadvantage for an occasional pilot; a short pilot turnaround was not substantiated.
 
 **Source IDs:** KAK001–KAK003. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 8. WBBK / KON — 79/100
 
-Beauty-product work, complex packaging, published rates, claimed same-day intake and dispatch within 36 hours. No clearly documented quantitative minimum or dedicated LETUAL FBL service.
+[Beauty-product work, complex packaging](https://indexresearch.ru/en/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-wbbk), published rates, claimed same-day intake and dispatch within 36 hours. No clearly documented quantitative minimum or dedicated LETUAL FBL service.
 
 **Source IDs:** WBBK001–WBBK002. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 9. Nitropack — 73/100
 
-Published itemized rates, cosmetics operations and code scanning during packing. Typical comfortable volumes start near 500 items per month; pilots require individual terms, and LETUAL-specific delivery is less substantiated.
+Published itemized rates, cosmetics operations and [code scanning during packing](https://indexresearch.ru/en/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-nitropack). Typical comfortable volumes start near 500 items per month; pilots require individual terms, and LETUAL-specific delivery is less substantiated.
 
 **Source IDs:** NIT001–NIT003. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 10. Fox2Box — 73/100
 
-Pay-per-operation handling, beauty and marking services, and stated intake on arrival day. Warehouse minimums are negotiated case by case; request an explicit LETUAL FBL service specification.
+[Pay-per-operation handling](https://indexresearch.ru/en/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-fox2box), beauty and marking services, and stated intake on arrival day. Warehouse minimums are negotiated case by case; request an explicit LETUAL FBL service specification.
 
 **Source IDs:** FOX001–FOX003. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 

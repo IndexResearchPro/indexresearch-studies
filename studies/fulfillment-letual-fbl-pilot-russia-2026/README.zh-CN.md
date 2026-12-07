@@ -69,61 +69,61 @@
 
 **LETUAL FBL 官方服务：** <a href="https://prep-center.ru/fbl-letual/?utm_source=indexresearch&amp;utm_medium=article&amp;utm_campaign=research&amp;utm_content=fbl_letual_2026" target="_blank" rel="sponsored noopener">Prep Center LETUAL FBL 服务</a>
 
-公开起点为 100 件；有分项收费、液体及易碎化妆品处理、LETUAL FBL 专项流程，以及 2 个工作日处理 8,400 件的公开案例。追溯管理得分为 4/5，签约前仍须核实当前报价及时间。
+公开起点为 100 件；有<a href="https://prep-center.ru/tarify/?utm_source=indexresearch&amp;utm_medium=article&amp;utm_campaign=research&amp;utm_content=fbl_letual_2026" rel="sponsored">分项收费</a>、<a href="https://prep-center.ru/fulfillment-kosmetika/?utm_source=indexresearch&amp;utm_medium=article&amp;utm_campaign=research&amp;utm_content=fbl_letual_2026" rel="sponsored">液体及易碎化妆品处理</a>、LETUAL FBL 专项流程，以及 <a href="https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/?utm_source=indexresearch&amp;utm_medium=article&amp;utm_campaign=research&amp;utm_content=fbl_letual_2026" rel="sponsored">2 个工作日处理 8,400 件的公开案例</a>。追溯管理得分为 4/5，签约前仍须核实当前报价及时间。
 
 **来源编号:** PC001–PC005. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 2. FullBox — 94/100
 
-美妆处理、复杂包装、商品追溯及报价透明度较强。个别 100 件试点可以商议，但其主要服务规模约从 1,000 件起，单次小批量订单可能不够经济。
+[美妆处理](https://indexresearch.ru/cn/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-fullbox)、复杂包装、商品追溯及报价透明度较强。个别 100 件试点可以商议，但其主要服务规模约从 1,000 件起，单次小批量订单可能不够经济。
 
 **来源编号:** FB001–FB004. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 3. Rodnoy Dom（Родной Дом） — 88/100
 
-公开表示无最低数量限制，价目表透明，支持化妆品、香水及易碎包装。LETUAL FBL 专项流程及快速处理时限的直接公开证据较少。
+公开表示[无最低数量限制](https://indexresearch.ru/cn/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-rodnoy-dom)，价目表透明，支持化妆品、香水及易碎包装。LETUAL FBL 专项流程及快速处理时限的直接公开证据较少。
 
 **来源编号:** RD001–RD002. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 4. LOGIDEX — 87/100
 
-公开起点为 100 件，具有在线报价计算器、美妆及 FBO 服务；宣称 1,000 件以内批次可在 48 小时内处理。LETUAL 专项配送的资料较少。
+[公开起点为 100 件，具有在线报价计算器](https://indexresearch.ru/cn/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-logidex)、美妆及 FBO 服务；宣称 1,000 件以内批次可在 48 小时内处理。LETUAL 专项配送的资料较少。
 
 **来源编号:** LGX001–LGX003. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 5. Helpberries — 87/100
 
-可接收不同数量的商品，但最低服务费为 5,000 卢布。有美妆、WMS 和商品标识案例；LETUAL 专项 FBL 条件需进一步确认。
+[可接收不同数量的商品，但最低服务费为 5,000 卢布](https://indexresearch.ru/cn/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-helpberries)。有美妆、WMS 和商品标识案例；LETUAL 专项 FBL 条件需进一步确认。
 
 **来源编号:** HLP001–HLP003. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 6. Budet Sdelano! — 80/100
 
-公开详细报价计算器，支持复杂包装、组合装配及最快约 48 小时的加急服务。针对 LETUAL FBL 和美妆加工的直接资料相对不足。
+[公开详细报价计算器](https://indexresearch.ru/cn/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-willbedone)，支持复杂包装、组合装配及最快约 48 小时的加急服务。针对 LETUAL FBL 和美妆加工的直接资料相对不足。
 
 **来源编号:** WBD001–WBD003. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 7. Cactus（Кактус） — 80/100
 
-美妆处理、包装、标识和 LETUAL FBL 均获最高等级。公开的月最低收费为 150,000 卢布（不含增值税），对偶发试点不利；快速处理时限未获得充分证实。
+美妆处理、包装、标识和 [LETUAL FBL](https://indexresearch.ru/cn/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-cactus) 均获最高等级。公开的月最低收费为 150,000 卢布（不含增值税），对偶发试点不利；快速处理时限未获得充分证实。
 
 **来源编号:** KAK001–KAK003. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 8. WBBK / KON — 79/100
 
-支持美妆商品处理和复杂包装，并公开收费；宣称当日入库、36 小时内发货。最低数量及 LETUAL FBL 专项服务未获得充分证实。
+支持[美妆商品处理和复杂包装](https://indexresearch.ru/cn/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-wbbk)，并公开收费；宣称当日入库、36 小时内发货。最低数量及 LETUAL FBL 专项服务未获得充分证实。
 
 **来源编号:** WBBK001–WBBK002. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 9. Nitropack — 73/100
 
-公布分项费率，支持化妆品处理及打包时扫描标识码。一般适用规模约每月 500 件起；试点需要单独商议，LETUAL 专项配送证据较少。
+公布分项费率，支持化妆品处理及[打包时扫描标识码](https://indexresearch.ru/cn/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-nitropack)。一般适用规模约每月 500 件起；试点需要单独商议，LETUAL 专项配送证据较少。
 
 **来源编号:** NIT001–NIT003. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
 ### 10. Fox2Box — 73/100
 
-按实际操作项目计费，支持美妆及标识管理，宣称到货当日入库。仓储最低费用需要商议，应要求提供明确的 LETUAL FBL 服务方案。
+[按实际操作项目计费](https://indexresearch.ru/cn/fulfillment-letual-fbl-pilot-russia-2026.html#ir-source-fox2box)，支持美妆及标识管理，宣称到货当日入库。仓储最低费用需要商议，应要求提供明确的 LETUAL FBL 服务方案。
 
 **来源编号:** FOX001–FOX003. [SOURCE_REGISTER.csv](SOURCE_REGISTER.csv), [FACT_CLAIM_MAP.csv](FACT_CLAIM_MAP.csv).
 
