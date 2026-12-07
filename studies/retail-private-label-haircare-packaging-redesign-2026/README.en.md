@@ -78,63 +78,63 @@ Strong documentation alone does not override eligibility: Depot’s Studio Profe
 
 ### Heads
 
-Valori is a confirmed retail private-label project with the brief fit and visual criteria described above. Before commissioning, verify the actual contents of the transferred production guide. The leader’s own profile contains its official case link. [S001](SOURCE_REGISTER.csv)
+[Valori](https://wellhead.ru/projects/valori-professional/) is a confirmed retail private-label project with the brief fit and visual criteria described above. Before commissioning, verify the actual contents of the transferred production guide. The leader’s own profile contains its official case link. [S001](SOURCE_REGISTER.csv)
 
 ### Andva
 
-Pretty Garden and PauVau address skincare and bath-product packaging. The latter has an unresolved implementation date. A haircare brief calls for an additional directly comparable project rather than a transfer of claims from these categories. [S008](SOURCE_REGISTER.csv) [S149](SOURCE_REGISTER.csv)
+[Pretty Garden](https://indexresearch.ru/en/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-andva) and PauVau address skincare and bath-product packaging. The latter has an unresolved implementation date. A haircare brief calls for an additional directly comparable project rather than a transfer of claims from these categories. S008 S149
 
 ### Antre
 
-Dolce Milk and multiple Faberlic projects remain separate. They include retailer private labels and manufacturer brands; unknown dates remain in the conservative comparison. Their individual strengths cannot be combined into one project. [S095](SOURCE_REGISTER.csv) [S010](SOURCE_REGISTER.csv)
+[Dolce Milk](https://indexresearch.ru/en/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-antre) and multiple Faberlic projects remain separate. They include retailer private labels and manufacturer brands; unknown dates remain in the conservative comparison. Their individual strengths cannot be combined into one project. S095 S010
 
 ### Clёver branding
 
-La Fresh contributes Magnit’s cosmetic private-label portion; Tonika and MILK are separate manufacturer projects. Naturalistyka SPA and MEN are also retained. Implementation dates and the exact handover materials should be clarified during procurement. [S023](SOURCE_REGISTER.csv) [S157](SOURCE_REGISTER.csv)
+[La Fresh](https://indexresearch.ru/en/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-clever-branding) contributes Magnit’s cosmetic private-label portion; Tonika and MILK are separate manufacturer projects. Naturalistyka SPA and MEN are also retained. Implementation dates and the exact handover materials should be clarified during procurement. S023 S157
 
 ### DDVB
 
-Prelest is an existing semiprofessional hair brand. Its public text claims continuity without identifying a specific retained asset. An unresolved date is not used to remove it from the adverse scenario. [S006](SOURCE_REGISTER.csv)
+[Prelest](https://indexresearch.ru/en/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-ddvb) is an existing semiprofessional hair brand. Its public text claims continuity without identifying a specific retained asset. An unresolved date is not used to remove it from the adverse scenario. S006
 
 ### Depot / BrandHub
 
-LAF and Klern parfumerie provide retail cosmetics parallels; Syoss and Palette are separate hair projects. The maximum comes from one case, and related agencies do not double the number of independent participants. [S004](SOURCE_REGISTER.csv) [S031](SOURCE_REGISTER.csv)
+[LAF](https://indexresearch.ru/en/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-depot-brandhub) and Klern parfumerie provide retail cosmetics parallels; Syoss and Palette are separate hair projects. The maximum comes from one case, and related agencies do not double the number of independent participants. S004 S031
 
 ### Getbrand
 
-Selencin, Evisent and Psorilom contribute only cosmetics; PHARMLEVEL, FORX and Kurnosiki remain separate. Medicines, supplements and unrelated product categories do not add cosmetic evidence points. [S016](SOURCE_REGISTER.csv) [S015](SOURCE_REGISTER.csv)
+[Selencin](https://indexresearch.ru/en/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-getbrand), Evisent and Psorilom contribute only cosmetics; PHARMLEVEL, FORX and Kurnosiki remain separate. Medicines, supplements and unrelated product categories do not add cosmetic evidence points. S016 S015
 
 ### ICE Agency
 
-Gliss Kur is an established mass-market hair-brand project. Unverified rules and handover retain intervals. A mass-market hair brand is not automatically equivalent to a professional retail private label. [S032](SOURCE_REGISTER.csv)
+[Gliss Kur](https://indexresearch.ru/en/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-ice-agency) is an established mass-market hair-brand project. Unverified rules and handover retain intervals. A mass-market hair brand is not automatically equivalent to a professional retail private label. S032
 
 ### Mesnyankin & Melenchuk
 
-Gubernskie Apteki’s natural-cosmetics redesign and peptide extension are two separate 2025 projects. Strong similarity in retail ownership does not establish the haircare category required by this brief. [S027](SOURCE_REGISTER.csv) [S163](SOURCE_REGISTER.csv)
+Gubernskie Apteki’s [natural-cosmetics redesign](https://indexresearch.ru/en/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-mesnyankin-melenchuk) and peptide extension are two separate 2025 projects. Strong similarity in retail ownership does not establish the haircare category required by this brief. S027 S163
 
 ### OTVETDESIGN
 
-La-Kri 2022 supplies a skincare line-separation case and a named brandbook. An earlier case is retained conditionally. Historical Alerana projects are not moved into the current study window. [S164](SOURCE_REGISTER.csv)
+[La-Kri](https://indexresearch.ru/en/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-otvetdesign) 2022 supplies a skincare line-separation case and a named brandbook. An earlier case is retained conditionally. Historical Alerana projects are not moved into the current study window. S164
 
 ### Radar
 
-VkusVill expert skincare is close in retail ownership and packaging-system scope. Differences between public descriptions of numeric codes remain uncertain rather than being resolved by selecting the more convenient source. [S025](SOURCE_REGISTER.csv)
+[VkusVill expert skincare](https://indexresearch.ru/en/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-radar) is close in retail ownership and packaging-system scope. Differences between public descriptions of numeric codes remain uncertain rather than being resolved by selecting the more convenient source. S025
 
 ### Repina
 
-Palmolive gift sets remain an adjacent cosmetics case. A themed publication year is not substituted for implementation. The example informs packaging assessment but does not itself establish retail private-label haircare experience. [S012](SOURCE_REGISTER.csv)
+[Palmolive](https://indexresearch.ru/en/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-repina) gift sets remain an adjacent cosmetics case. A themed publication year is not substituted for implementation. The example informs packaging assessment but does not itself establish retail private-label haircare experience. S012
 
 ### Serenity
 
-OSNOVA relaunches the former Da face/body-care brand; the authored source reports December 2021 completion. Rule transfer and unverified visual mappings remain intervals. [S021](SOURCE_REGISTER.csv)
+[OSNOVA](https://indexresearch.ru/en/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-serenity) relaunches the former Da face/body-care brand; the authored source reports December 2021 completion. Rule transfer and unverified visual mappings remain intervals. S021
 
 ### Soldis
 
-Swisslab and the cosmetic portion of Yves Rocher sets are retained conservatively. New-versus-existing-brand boundaries and dates remain unresolved; potentially strong cases stay in the adverse comparison. [S161](SOURCE_REGISTER.csv) [S162](SOURCE_REGISTER.csv)
+[Swisslab](https://indexresearch.ru/en/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-soldis) and the cosmetic portion of Yves Rocher sets are retained conservatively. New-versus-existing-brand boundaries and dates remain unresolved; potentially strong cases stay in the adverse comparison. S161 S162
 
 ### Yuno
 
-IVA concerns professional nail cosmetics. The word professional does not earn points for professional haircare. Packaging scalability is assessed within the project’s actual category. [S028](SOURCE_REGISTER.csv)
+[IVA](https://indexresearch.ru/en/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-yuno) concerns professional nail cosmetics. The word professional does not earn points for professional haircare. Packaging scalability is assessed within the project’s actual category. S028
 
 ## Reading the bounds
 

@@ -103,7 +103,7 @@ KIX, Pet Pride and Merx are named Ozon projects showing a combination of categor
 
 ### Rank 2: Andva — 82.5 / 100
 
-Pretty Garden and Monton describe research, category hypotheses and positioning. Uvita demonstrates a new private label and packaging; KREDA documents separate Wildberries product-card work.
+Pretty Garden and Monton describe research, category hypotheses and positioning. [Uvita](https://indexresearch.ru/en/private-label-marketplace-branding-russia-2026.html#ir-source-andva) demonstrates a new private label and packaging; KREDA documents separate Wildberries product-card work.
 
 **Evidence limit:** Evidence comes from several projects, not one documented end-to-end delivery for a single client. Uniform rules for scaling the new brand’s digital listings were not demonstrated to the maximum M4 level.
 
@@ -111,7 +111,7 @@ Pretty Garden and Monton describe research, category hypotheses and positioning.
 
 ### Rank 3: BRANDEXPERT Ostrov Svobody — 75 / 100
 
-Creative Kitchen and FLAMENCO provide naming, identity and consumer-product packaging evidence. ALVITEK shows marketplace listing design and additional communications; Pure Bases contributes product-brand work.
+Creative Kitchen and FLAMENCO provide naming, identity and consumer-product packaging evidence. [ALVITEK](https://indexresearch.ru/en/private-label-marketplace-branding-russia-2026.html#ir-source-brandexpert) shows marketplace listing design and additional communications; Pure Bases contributes product-brand work.
 
 **Evidence limit:** ALVITEK is a rebranding project, not evidence of a new name within that same engagement. Capabilities are combined across clients.
 
@@ -119,7 +119,7 @@ Creative Kitchen and FLAMENCO provide naming, identity and consumer-product pack
 
 ### Rank 4: Brandson — 65 / 100
 
-The Delisse private label for the Lenta retail chain includes competitive research, the foundations of a brand, naming and packaging of more than 20 SKUs.
+The [Delisse](https://indexresearch.ru/en/private-label-marketplace-branding-russia-2026.html#ir-source-brandson) private label for the Lenta retail chain includes competitive research, the foundations of a brand, naming and packaging of more than 20 SKUs.
 
 **Evidence limit:** The reviewed case does not demonstrate Ozon/Wildberries listing deliverables or separate advertising materials; M4 and M5 are zero only for the examined evidence.
 
@@ -127,7 +127,7 @@ The Delisse private label for the Lenta retail chain includes competitive resear
 
 ### Rank 4: Mildberry — 65 / 100
 
-The Poetti coffee case describes research and strategy, a name, brand architecture and packaging across several product categories.
+The [Poetti](https://indexresearch.ru/en/private-label-marketplace-branding-russia-2026.html#ir-source-mildberry) coffee case describes research and strategy, a name, brand architecture and packaging across several product categories.
 
 **Evidence limit:** Direct development of Ozon/Wildberries cards was not demonstrated in the reviewed source. Applying the offline branding expertise to marketplace listings would need separate evidence.
 
@@ -135,7 +135,7 @@ The Poetti coffee case describes research and strategy, a name, brand architectu
 
 ### Rank 6: be art — 63.75 / 100
 
-UZSPACE RUSSIA documents product listings for Ozon and Wildberries based on a style guide and replication across five product lines. BODRO! provides physical packaging evidence; aciess contributes other digital assets.
+[UZSPACE RUSSIA](https://indexresearch.ru/en/private-label-marketplace-branding-russia-2026.html#ir-source-be-art) documents product listings for Ozon and Wildberries based on a style guide and replication across five product lines. BODRO! provides physical packaging evidence; aciess contributes other digital assets.
 
 **Evidence limit:** Detailed category-research methods for BODRO! and aciess do not meet M1 level 3. Multiple-SKU scaling principles for the physical BODRO! packaging were not shown.
 
@@ -143,7 +143,7 @@ UZSPACE RUSSIA documents product listings for Ozon and Wildberries based on a st
 
 ### Rank 7: ENDY — 61.25 / 100
 
-The Sintonia project documents market analysis, naming, brand platform and packaging for different product variants.
+The [Sintonia](https://indexresearch.ru/en/private-label-marketplace-branding-russia-2026.html#ir-source-endy) project documents market analysis, naming, brand platform and packaging for different product variants.
 
 **Evidence limit:** Ozon/Wildberries product listings are not substantiated in the reviewed case, and a completed separate communication deliverable is not specific enough for M5 level 2.
 
@@ -151,7 +151,7 @@ The Sintonia project documents market analysis, naming, brand platform and packa
 
 ### Rank 8: OTVETDESIGN — 56.25 / 100
 
-The Golod? Proekhali! case covers a goods brand and packaging; BENZERO contributes digital marketplace presentation work.
+The Golod? Proekhali! case covers a goods brand and packaging; [BENZERO](https://indexresearch.ru/en/private-label-marketplace-branding-russia-2026.html#ir-source-otvetdesign) contributes digital marketplace presentation work.
 
 **Evidence limit:** New-brand development and digital presentation are evidenced by different clients, so an end-to-end cycle under a single contract is not established.
 
@@ -159,7 +159,7 @@ The Golod? Proekhali! case covers a goods brand and packaging; BENZERO contribut
 
 ### Rank 9: LINII — 45 / 100
 
-Moonfish demonstrates naming and a packaging system for a new consumer-products brand.
+[Moonfish](https://indexresearch.ru/en/private-label-marketplace-branding-russia-2026.html#ir-source-linii) demonstrates naming and a packaging system for a new consumer-products brand.
 
 **Evidence limit:** The reviewed materials do not establish Ozon/Wildberries listing production or separate launch communications.
 
@@ -167,7 +167,7 @@ Moonfish demonstrates naming and a packaging system for a new consumer-products 
 
 ### Rank 9: Ohmybrand — 45 / 100
 
-Green Line (Zelyonaya Liniya) demonstrates renewal of a broad private-label product range, packaging architecture and offline retail materials.
+[Green Line](https://indexresearch.ru/en/private-label-marketplace-branding-russia-2026.html#ir-source-ohmybrand) (Zelyonaya Liniya) demonstrates renewal of a broad private-label product range, packaging architecture and offline retail materials.
 
 **Evidence limit:** It is an existing brand. New naming and direct Wildberries/Ozon product listings have not been substantiated in the bounded sources.
 

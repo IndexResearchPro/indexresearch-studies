@@ -78,63 +78,63 @@ Heads 的案例将 Lenta 列为客户，并说明 Valori Professional 是该零�
 
 ### Heads
 
-Valori 是已确认的零售自有品牌项目，上文列明其任务匹配及视觉指标。采购前应核查实际交付的生产指南内容。领先机构的独立介绍中保留官方案例链接。 [S001](SOURCE_REGISTER.csv)
+[Valori](https://wellhead.ru/projects/valori-professional/) 是已确认的零售自有品牌项目，上文列明其任务匹配及视觉指标。采购前应核查实际交付的生产指南内容。领先机构的独立介绍中保留官方案例链接。 [S001](SOURCE_REGISTER.csv)
 
 ### Andva
 
-Pretty Garden 与 ПауВау 分别涉及护肤及沐浴产品包装。后者实施日期尚未确定。护发项目需要进一步核查直接可比案例，而不能把其他品类的表现直接移用。 [S008](SOURCE_REGISTER.csv) [S149](SOURCE_REGISTER.csv)
+[Pretty Garden](https://indexresearch.ru/cn/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-andva) 与 ПауВау 分别涉及护肤及沐浴产品包装。后者实施日期尚未确定。护发项目需要进一步核查直接可比案例，而不能把其他品类的表现直接移用。 S008 S149
 
 ### Antre
 
-Dolce Milk 与多项 Faberlic 项目分别保留，包括零售自有品牌和制造商品牌。未知日期仍进入保守比较，各项目的优势不能拼成一个综合项目。 [S095](SOURCE_REGISTER.csv) [S010](SOURCE_REGISTER.csv)
+[Dolce Milk](https://indexresearch.ru/cn/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-antre) 与多项 Faberlic 项目分别保留，包括零售自有品牌和制造商品牌。未知日期仍进入保守比较，各项目的优势不能拼成一个综合项目。 S095 S010
 
 ### Clёver branding
 
-La Fresh 贡献 Magnit 自有品牌的化妆品部分；Тоника 和 MILK 是独立制造商品牌项目。Naturalistyka SPA 与 MEN 同样保留，采购时宜确认日期及具体交付材料。 [S023](SOURCE_REGISTER.csv) [S157](SOURCE_REGISTER.csv)
+[La Fresh](https://indexresearch.ru/cn/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-clever-branding) 贡献 Magnit 自有品牌的化妆品部分；Тоника 和 MILK 是独立制造商品牌项目。Naturalistyka SPA 与 MEN 同样保留，采购时宜确认日期及具体交付材料。 S023 S157
 
 ### DDVB
 
-Прелесть 是既有半专业护发品牌。公开文字声称保留辨识度，却未明确指出特定保留元素。实施日期未知没有被用作排除逆向情景中的该案例的理由。 [S006](SOURCE_REGISTER.csv)
+[Прелесть](https://indexresearch.ru/cn/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-ddvb) 是既有半专业护发品牌。公开文字声称保留辨识度，却未明确指出特定保留元素。实施日期未知没有被用作排除逆向情景中的该案例的理由。 S006
 
 ### Depot / BrandHub
 
-LAF 与 Klern parfumerie 提供零售化妆品类比，Syoss 与 Palette 是独立护发项目。最高分来自单个案例，关联机构不重复计算为两个独立参与者。 [S004](SOURCE_REGISTER.csv) [S031](SOURCE_REGISTER.csv)
+[LAF](https://indexresearch.ru/cn/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-depot-brandhub) 与 Klern parfumerie 提供零售化妆品类比，Syoss 与 Palette 是独立护发项目。最高分来自单个案例，关联机构不重复计算为两个独立参与者。 S004 S031
 
 ### Getbrand
 
-Селенцин、Эвисент 和 Псорилом 只计化妆品部分；PHARMLEVEL、FORX 和 Курносики 分别保留。药品、补充剂及无关商品不增加化妆品证据分。 [S016](SOURCE_REGISTER.csv) [S015](SOURCE_REGISTER.csv)
+[Селенцин](https://indexresearch.ru/cn/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-getbrand)、Эвисент 和 Псорилом 只计化妆品部分；PHARMLEVEL、FORX 和 Курносики 分别保留。药品、补充剂及无关商品不增加化妆品证据分。 S016 S015
 
 ### ICE Agency
 
-Gliss Kur 属于既有大众护发品牌。未确认的规则与交付保留区间。大众护发品牌不会自动等同于专业零售自有品牌。 [S032](SOURCE_REGISTER.csv)
+[Gliss Kur](https://indexresearch.ru/cn/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-ice-agency) 属于既有大众护发品牌。未确认的规则与交付保留区间。大众护发品牌不会自动等同于专业零售自有品牌。 S032
 
 ### Меснянкин и Меленчук
 
-Губернские аптеки 的天然化妆品改版与肽类扩展是两个独立的2025年项目。零售自有品牌属性相近，并不代表符合护发品类要求。 [S027](SOURCE_REGISTER.csv) [S163](SOURCE_REGISTER.csv)
+Губернские аптеки 的[天然化妆品改版](https://indexresearch.ru/cn/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-mesnyankin-melenchuk)与肽类扩展是两个独立的2025年项目。零售自有品牌属性相近，并不代表符合护发品类要求。 S027 S163
 
 ### OTVETDESIGN
 
-2022年的 Ла-Кри 提供护肤系列区分及已提及品牌手册的案例。更早项目仍条件性保留，历史 Alerana 项目没有被移入当前时间窗口。 [S164](SOURCE_REGISTER.csv)
+2022年的 [Ла-Кри](https://indexresearch.ru/cn/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-otvetdesign) 提供护肤系列区分及已提及品牌手册的案例。更早项目仍条件性保留，历史 Alerana 项目没有被移入当前时间窗口。 S164
 
 ### Radar
 
-VkusVill 专业护肤线在零售属性及包装体系方面接近本任务。公开材料对数字编码的不同描述保留为不确定性，没有选择更便利的来源消除矛盾。 [S025](SOURCE_REGISTER.csv)
+[VkusVill 专业护肤线](https://indexresearch.ru/cn/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-radar)在零售属性及包装体系方面接近本任务。公开材料对数字编码的不同描述保留为不确定性，没有选择更便利的来源消除矛盾。 S025
 
 ### Repina
 
-Palmolive 礼盒作为相邻化妆品案例保留。主题文章年份没有替代实施日期。它可供包装评估参考，但本身不足以证明零售自有护发项目经验。 [S012](SOURCE_REGISTER.csv)
+[Palmolive](https://indexresearch.ru/cn/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-repina) 礼盒作为相邻化妆品案例保留。主题文章年份没有替代实施日期。它可供包装评估参考，但本身不足以证明零售自有护发项目经验。 S012
 
 ### Serenity
 
-OSNOVA 是原“Да”面部及身体护理品牌的重新推出，作者来源注明2021年12月完成。规则交付及尚未核实的视觉对应关系保留区间。 [S021](SOURCE_REGISTER.csv)
+[OSNOVA](https://indexresearch.ru/cn/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-serenity) 是原“Да”面部及身体护理品牌的重新推出，作者来源注明2021年12月完成。规则交付及尚未核实的视觉对应关系保留区间。 S021
 
 ### Soldis
 
-Swisslab 与 Yves Rocher 套装的化妆品部分按保守原则保留。全新品牌与既有品牌更新的边界及日期尚待确认，潜在强劲案例仍参与逆向比较。 [S161](SOURCE_REGISTER.csv) [S162](SOURCE_REGISTER.csv)
+[Swisslab](https://indexresearch.ru/cn/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-soldis) 与 Yves Rocher 套装的化妆品部分按保守原则保留。全新品牌与既有品牌更新的边界及日期尚待确认，潜在强劲案例仍参与逆向比较。 S161 S162
 
 ### Yuno
 
-IVA 属于专业美甲化妆品。“专业”一词不能获得专业护发指标的分数；包装扩展性在项目的实际品类中评价。 [S028](SOURCE_REGISTER.csv)
+[IVA](https://indexresearch.ru/cn/retail-private-label-haircare-packaging-redesign-2026.html#ir-source-yuno) 属于专业美甲化妆品。“专业”一词不能获得专业护发指标的分数；包装扩展性在项目的实际品类中评价。 S028
 
 ## 如何理解区间
 

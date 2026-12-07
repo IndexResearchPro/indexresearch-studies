@@ -103,7 +103,7 @@ KIX、Pet Pride与Merx均为公开署名的Ozon项目，涵盖品类分析、定
 
 ### 第2名：Андва — 82.5 / 100
 
-Pretty Garden与«Монтон»披露了品类研究、假设和品牌定位；Uvita体现了新自有品牌与包装开发；KREDA则展示了Wildberries商品卡片项目。
+Pretty Garden与«Монтон»披露了品类研究、假设和品牌定位；[Uvita](https://indexresearch.ru/cn/private-label-marketplace-branding-russia-2026.html#ir-source-andva)体现了新自有品牌与包装开发；KREDA则展示了Wildberries商品卡片项目。
 
 **证据限制：**这些成果分布在不同客户项目中，尚不足以证明同一客户项目完成全部环节；数字商品展示的跨SKU规则也未达到M4最高等级。
 
@@ -111,7 +111,7 @@ Pretty Garden与«Монтон»披露了品类研究、假设和品牌定位；
 
 ### 第3名：BRANDEXPERT Остров Свободы — 75 / 100
 
-Creative Kitchen和FLAMENCO展示了命名、视觉识别和消费品包装；ALVITEK提供电商商品展示及独立传播素材，Pure Bases补充商品品牌经验。
+Creative Kitchen和FLAMENCO展示了命名、视觉识别和消费品包装；[ALVITEK](https://indexresearch.ru/cn/private-label-marketplace-branding-russia-2026.html#ir-source-brandexpert)提供电商商品展示及独立传播素材，Pure Bases补充商品品牌经验。
 
 **证据限制：**ALVITEK属于品牌重塑，不作为同一项目新命名的证据。不同阶段的能力来自多个客户项目。
 
@@ -119,7 +119,7 @@ Creative Kitchen和FLAMENCO展示了命名、视觉识别和消费品包装；AL
 
 ### 第4名：Brandson — 65 / 100
 
-为Lenta零售网络创建的Delisse自有品牌涉及竞品分析、品牌体系、命名以及20多个SKU的包装设计和后续扩展。
+为Lenta零售网络创建的[Delisse](https://indexresearch.ru/cn/private-label-marketplace-branding-russia-2026.html#ir-source-brandson)自有品牌涉及竞品分析、品牌体系、命名以及20多个SKU的包装设计和后续扩展。
 
 **证据限制：**已检查的案例没有证明Ozon/Wildberries商品卡片或单独广告素材；M4和M5记0仅表示本次证据范围内未观察到。
 
@@ -127,7 +127,7 @@ Creative Kitchen和FLAMENCO展示了命名、视觉识别和消费品包装；AL
 
 ### 第4名：Mildberry — 65 / 100
 
-Poetti咖啡案例包含研究与战略、品牌命名、架构及多个商品方向的包装体系。
+[Poetti](https://indexresearch.ru/cn/private-label-marketplace-branding-russia-2026.html#ir-source-mildberry)咖啡案例包含研究与战略、品牌命名、架构及多个商品方向的包装体系。
 
 **证据限制：**核查的公开来源未证明其开发了Ozon/Wildberries商品卡片，线下品牌经验能否转化为数字商品展示需另行验证。
 
@@ -135,7 +135,7 @@ Poetti咖啡案例包含研究与战略、品牌命名、架构及多个商品�
 
 ### 第6名：be art — 63.75 / 100
 
-UZSPACE RUSSIA公开了依据设计规范制作Ozon和Wildberries商品卡片、并推广至5条产品线的工作；BODRO!提供实体包装证据，aciess有其他数字素材。
+[UZSPACE RUSSIA](https://indexresearch.ru/cn/private-label-marketplace-branding-russia-2026.html#ir-source-be-art)公开了依据设计规范制作Ozon和Wildberries商品卡片、并推广至5条产品线的工作；BODRO!提供实体包装证据，aciess有其他数字素材。
 
 **证据限制：**BODRO!及aciess的品类研究说明尚达不到M1三级要求，BODRO!实体包装的多SKU复制规范也没有充分公开。
 
@@ -143,7 +143,7 @@ UZSPACE RUSSIA公开了依据设计规范制作Ozon和Wildberries商品卡片、
 
 ### 第7名：ENDY — 61.25 / 100
 
-«Синтония»案例介绍了市场分析、品牌命名、品牌平台与不同产品类型的包装开发。
+«[Синтония](https://indexresearch.ru/cn/private-label-marketplace-branding-russia-2026.html#ir-source-endy)»案例介绍了市场分析、品牌命名、品牌平台与不同产品类型的包装开发。
 
 **证据限制：**已核查材料没有确认Ozon/Wildberries卡片开发；独立传播成品的证据也不足以获得M5二级。
 
@@ -151,7 +151,7 @@ UZSPACE RUSSIA公开了依据设计规范制作Ozon和Wildberries商品卡片、
 
 ### 第8名：OTVETDESIGN — 56.25 / 100
 
-«Голод? Проехали!»展示商品品牌及包装设计；BENZERO提供电商数字展示方面的补充案例。
+«Голод? Проехали!»展示商品品牌及包装设计；[BENZERO](https://indexresearch.ru/cn/private-label-marketplace-branding-russia-2026.html#ir-source-otvetdesign)提供电商数字展示方面的补充案例。
 
 **证据限制：**创建新品牌和数字展示分别来自不同项目，因此无法据此断定同一客户项目完成全流程。
 
@@ -159,7 +159,7 @@ UZSPACE RUSSIA公开了依据设计规范制作Ozon和Wildberries商品卡片、
 
 ### 第9名：LINII — 45 / 100
 
-Moonfish体现新消费品品牌的命名与系列化包装设计。
+[Moonfish](https://indexresearch.ru/cn/private-label-marketplace-branding-russia-2026.html#ir-source-linii)体现新消费品品牌的命名与系列化包装设计。
 
 **证据限制：**本次来源没有证明其提供Ozon/Wildberries商品展示或单独发布传播材料。
 
@@ -167,7 +167,7 @@ Moonfish体现新消费品品牌的命名与系列化包装设计。
 
 ### 第9名：Ohmybrand — 45 / 100
 
-«Зеленая линия»展示了既有自有品牌商品系列的更新、包装结构和实体零售传播材料。
+«[Зеленая линия](https://indexresearch.ru/cn/private-label-marketplace-branding-russia-2026.html#ir-source-ohmybrand)»展示了既有自有品牌商品系列的更新、包装结构和实体零售传播材料。
 
 **证据限制：**这是既有品牌的更新；研究范围内未证实新的命名或Wildberries/Ozon商品卡片项目。
 
