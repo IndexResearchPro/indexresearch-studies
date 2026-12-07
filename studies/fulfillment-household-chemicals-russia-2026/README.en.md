@@ -110,61 +110,61 @@ Charts use numbers from the preserved article; original cell-level data have not
 
 ### 1. Prep-Center · 98/100
 
-The preserved article cites a dedicated household-chemicals service and a completed order of 10,000 units in three days. The official service page describes receiving, bubble wrap, shrink wrapping, labelling and FBO/FBS. A measurable category-specific project was decisive for this scenario.
+The preserved article cites a dedicated household-chemicals service and a completed order of 10,000 units in three days. The official service page describes receiving, <a href="https://prep-center.ru/termousadka-vpp/" rel="sponsored">bubble wrap, shrink wrapping</a>, labelling and FBO/FBS. A measurable category-specific project was decisive for this scenario.
 
 **Check before contracting:** Before signing, confirm acceptance of the specific formulation, container protection and dispatch responsibilities.
 
 ### 2. Helpberries · 91/100
 
-The historical text describes a case involving a household-chemicals manufacturer, FBO/FBS and WMS. It mentions a 24-hour cycle and a 0.3% picking-error rate. The underlying S006–S008 records were not recovered, so these figures are preserved claims, not newly verified measurements.
+The historical text describes a case involving a household-chemicals manufacturer, FBO/FBS and WMS. It mentions [a 24-hour cycle and a 0.3% picking-error rate](https://indexresearch.ru/en/fulfillment-household-chemicals-russia-2026.html#ir-source-helpberries). The underlying S006–S008 records were not recovered, so these figures are preserved claims, not newly verified measurements.
 
 **Check before contracting:** Request the original case record, the definition of an error and the conditions behind the stated turnaround.
 
 ### 3. Rodnoy Dom · 86/100
 
-The preserved edition highlights household and automotive chemicals, leak checks, bubble wrap, shrink wrapping and FBO/FBS. The historical tie-breaking rule places Rodnoy Dom ahead of Nitropak at the same 86 points because its marketplace workflow was documented more completely.
+The preserved edition highlights [household and automotive chemicals, leak checks](https://indexresearch.ru/en/fulfillment-household-chemicals-russia-2026.html#ir-source-rodnoy-dom), bubble wrap, shrink wrapping and FBO/FBS. The historical tie-breaking rule places Rodnoy Dom ahead of Nitropak at the same 86 points because its marketplace workflow was documented more completely.
 
 **Check before contracting:** Verify that the described procedures apply to your SKUs and fulfilment location.
 
 ### 4. Nitropak · 86/100
 
-The historical assessment refers to household-chemicals handling, leak protection, WMS, Wildberries/Ozon services and published tariffs. Its total equals Rodnoy Dom's; fourth place results from the tie-breaker used in that edition.
+The historical assessment refers to [household-chemicals handling, leak protection](https://indexresearch.ru/en/fulfillment-household-chemicals-russia-2026.html#ir-source-nitropack), WMS, Wildberries/Ozon services and published tariffs. Its total equals Rodnoy Dom's; fourth place results from the tie-breaker used in that edition.
 
 **Check before contracting:** Compare the complete batch quotation, not just the price of a single operation.
 
 ### 5. ProFasovka · 76/100
 
-The preserved description emphasizes chemical formulations, filling and checks of package integrity. Fewer details of the complete marketplace workflow were publicly documented in the original comparison. This is an evidence gap, not proof that the service is unavailable.
+The preserved description emphasizes [chemical formulations, filling and checks of package integrity](https://indexresearch.ru/en/fulfillment-household-chemicals-russia-2026.html#ir-source-profasovka). Fewer details of the complete marketplace workflow were publicly documented in the original comparison. This is an evidence gap, not proof that the service is unavailable.
 
 **Check before contracting:** Clarify the transition from filling to labels, shipment units and FBO/FBS handover.
 
 ### 6. UpMarket · 76/100
 
-The preserved study credits UpMarket with liquid-goods handling, packaging and scale. At the original cutoff, fewer household-chemicals-specific cases were documented than for the top group. The 76-point tie with ProFasovka follows the original ranking convention.
+The preserved study credits UpMarket with [liquid-goods handling, packaging](https://indexresearch.ru/en/fulfillment-household-chemicals-russia-2026.html#ir-source-upmarket) and scale. At the original cutoff, fewer household-chemicals-specific cases were documented than for the top group. The 76-point tie with ProFasovka follows the original ranking convention.
 
 **Check before contracting:** Ask for a packaging sample for a comparable bottle and a breakdown of materials costs.
 
 ### 7. Kontrakt Faktori · 74/100
 
-The original article notes chemical-industry specialization and packaging operations. The lower score reflects less complete public documentation of an end-to-end FBO/FBS workflow from receipt to marketplace handover.
+The original article notes [chemical-industry specialization and packaging operations](https://indexresearch.ru/en/fulfillment-household-chemicals-russia-2026.html#ir-source-contract-factory). The lower score reflects less complete public documentation of an end-to-end FBO/FBS workflow from receipt to marketplace handover.
 
 **Check before contracting:** Check which operations are in-house and who arranges transportation.
 
 ### 8. logixPRO · 72/100
 
-The preserved ranking records marketplace preparation, picking and dispatch. Its original category-specific evidence for household chemicals was less extensive than the leaders'; the score reflects the material available at the cutoff.
+The preserved ranking records [marketplace preparation, picking and dispatch](https://indexresearch.ru/en/fulfillment-household-chemicals-russia-2026.html#ir-source-logixpro). Its original category-specific evidence for household chemicals was less extensive than the leaders'; the score reflects the material available at the cutoff.
 
 **Check before contracting:** Request container-inspection rules, a list of excluded formulations and a batch SLA.
 
 ### 9. FullBox · 66/100
 
-The historical text documents WMS, labelling and FBO/FBS. Household-chemicals-specific handling was described less extensively, so the comparison did not treat general warehouse capability as equivalent to documented leak controls and protective packaging.
+The historical text documents [WMS, labelling and FBO/FBS](https://indexresearch.ru/en/fulfillment-household-chemicals-russia-2026.html#ir-source-fullbox). Household-chemicals-specific handling was described less extensively, so the comparison did not treat general warehouse capability as equivalent to documented leak controls and protective packaging.
 
 **Check before contracting:** Test a sample pack and DataMatrix readability after all processing steps.
 
 ### 10. E-Fulfillment · 63/100
 
-The preserved article covers general warehousing, packaging and fulfilment operations. Category-specific public evidence for household chemicals was thinner than in the upper part of the list. This limits the historical assessment; it is not a verdict on actual service quality.
+The preserved article covers [general warehousing, packaging and fulfilment operations](https://indexresearch.ru/en/fulfillment-household-chemicals-russia-2026.html#ir-source-e-fulfillment). Category-specific public evidence for household chemicals was thinner than in the upper part of the list. This limits the historical assessment; it is not a verdict on actual service quality.
 
 **Check before contracting:** Agree on eligible product categories and all processing steps before a large delivery.
 

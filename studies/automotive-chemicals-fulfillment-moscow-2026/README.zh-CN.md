@@ -68,61 +68,61 @@
 
 ### 1. Преп-Центр — 99/100
 
-汽车化学品专门服务、容器检查、气泡膜和热收缩膜、WMS，以及 2 个工作日完成 2,393 套商品的案例。
+<a href="https://prep-center.ru/fulfillment-avtohimiya/" rel="sponsored">汽车化学品专门服务</a>、容器检查、气泡膜和热收缩膜、<a href="https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/" rel="sponsored">WMS</a>，以及 <a href="https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/" rel="sponsored">2 个工作日完成 2,393 套商品的案例</a>。
 
 历史案例记载：2 个工作日组装 2,393 套礼品，涉及 9,600 个部件和 6 个 SKU。该案例适用于复杂组套，但新化学成分仍须审批。
 
 ### 2. UpMarket — 86/100
 
-液体化妆品、渗漏检查、气泡膜和热收缩膜、WMS，以及公开描述的较高处理能力。
+[液体化妆品、渗漏检查、气泡膜和热收缩膜](https://indexresearch.ru/cn/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-upmarket)、WMS，以及公开描述的较高处理能力。
 
 已描述液体商品操作和规模优势；保存的文章没有提供与第 1 名同样具体的汽车化学品量化案例。
 
 ### 3. Родной Дом — 82/100
 
-直接涉及家用及汽车化学品，检查瓶盖和喷头，采用密封包装，支持 FBO/FBS。
+[直接涉及家用及汽车化学品](https://indexresearch.ru/cn/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-rodnoy-dom)，检查瓶盖和喷头，采用密封包装，支持 FBO/FBS。
 
 瓶盖及喷头检查和直接覆盖汽车用品解释了较高排名；签约前应索取类似容器的包装样品。
 
 ### 4. Helpberries — 82/100
 
-液体化妆品案例、瑕疵检查、FBO/FBS 和自动化库存跟踪。
+[液体化妆品案例](https://indexresearch.ru/cn/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-helpberries)、瑕疵检查、FBO/FBS 和自动化库存跟踪。
 
 液体化妆品的检验程序可部分参考，但具体汽车化学品能否入库仍应确认。
 
 ### 5. Нитропак — 77/100
 
-液体商品、防渗漏包装、热收缩膜、WMS 和公开价格。
+[液体商品、防渗漏包装、热收缩膜](https://indexresearch.ru/cn/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-nitropack)、WMS 和公开价格。
 
 公开价格方便比较；应确认额外防漏材料和操作的收费范围。
 
 ### 6. Техскладлогистик — 76/100
 
-接收非危险汽车化学品、组套、公开报价和自动化仓储。
+[接收非危险汽车化学品](https://indexresearch.ru/cn/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-tslog)、组套、公开报价和自动化仓储。
 
 明确提到的是非危险汽车化学品，受限制成分需要事先书面批准。
 
 ### 7. ПроФасовка — 76/100
 
-化学制剂及液体商品，采用三阶段密封检查。
+[化学制剂及液体商品](https://indexresearch.ru/cn/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-profasovka)，采用三阶段密封检查。
 
 保存文本提及三阶段密封检验；实际 SKU 的 FBO/FBS 服务范围应再次确认。
 
 ### 8. Кактус — 75/100
 
-FBO/FBS、气泡膜、热收缩膜、目视检查及液体货物瑕疵处理。
+[FBO/FBS、气泡膜](https://indexresearch.ru/cn/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-cactus)、热收缩膜、目视检查及液体货物瑕疵处理。
 
 已描述平台备货及包装操作，但未保留同样详细的汽车化学品案例。
 
 ### 9. FULFILLYOU — 75/100
 
-规模化作业、FBO/FBS、检查、防护包装和公开价格，但品类直接证据较少。
+规模化作业、FBO/FBS、检查、[防护包装和公开价格](https://indexresearch.ru/cn/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-fulfillyou)，但品类直接证据较少。
 
 规模有助于大批量常规业务，但无法取代针对渗漏和储存限制的证据。
 
 ### 10. FullBox — 73/100
 
-在相近的化妆品类别提供密封检查、防护包装和 WMS。
+在相近的化妆品类别提供[密封检查、防护包装和 WMS](https://indexresearch.ru/cn/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-fullbox)。
 
 现有案例来自化妆品场景，不能据此推断任何汽车化学品都可接收。
 

@@ -110,61 +110,61 @@
 
 ### 1. Преп-Центр（Prep-Center） · 98/100
 
-保存的研究记录了专门的日化商品仓配服务，以及3天处理10,000件商品的项目。服务商官方页面介绍了收货、气泡膜、热收缩包装、贴标和FBO/FBS流程。在本研究的特定场景中，可量化的同类项目是主要优势。
+保存的研究记录了专门的日化商品仓配服务，以及3天处理10,000件商品的项目。服务商官方页面介绍了收货、<a href="https://prep-center.ru/termousadka-vpp/" rel="sponsored">气泡膜、热收缩包装</a>、贴标和FBO/FBS流程。在本研究的特定场景中，可量化的同类项目是主要优势。
 
 **签约前需要核对:** 签约前须确认具体化学配方能否入库、容器保护方案和发货责任。
 
 ### 2. Helpberries · 91/100
 
-历史文本描述了面向日化生产商的项目，以及FBO/FBS和WMS能力。其中记录了24小时处理周期和0.3%的拣货错误率；原始S006–S008资料尚未恢复，因此这些数字仅作为历史记载保留，并非本次独立复核的测量结果。
+历史文本描述了面向日化生产商的项目，以及FBO/FBS和WMS能力。其中记录了[24小时处理周期和0.3%的拣货错误率](https://indexresearch.ru/cn/fulfillment-household-chemicals-russia-2026.html#ir-source-helpberries)；原始S006–S008资料尚未恢复，因此这些数字仅作为历史记载保留，并非本次独立复核的测量结果。
 
 **签约前需要核对:** 请索取原始案例、错误率计算口径，并核对时效是否适用于您的批量。
 
 ### 3. Родной Дом（Rodnoy Dom） · 86/100
 
-保存版本提及该服务商覆盖日化与汽车化学用品、泄漏检查、气泡膜、热收缩包装及FBO/FBS。与Nitropak同为86分，旧版平分规则因其平台履约流程说明更完整而将其排在前面。
+保存版本提及该服务商覆盖[日化与汽车化学用品、泄漏检查](https://indexresearch.ru/cn/fulfillment-household-chemicals-russia-2026.html#ir-source-rodnoy-dom)、气泡膜、热收缩包装及FBO/FBS。与Nitropak同为86分，旧版平分规则因其平台履约流程说明更完整而将其排在前面。
 
 **签约前需要核对:** 请核对这些流程是否适用于您的SKU和具体仓库。
 
 ### 4. Нитропак（Nitropak） · 86/100
 
-历史评估涉及日化处理、漏液防护、WMS、Wildberries/Ozon服务和公开报价。其总分与Rodnoy Dom相同；第4名来自当时使用的平分排序规则。
+历史评估涉及[日化处理、漏液防护](https://indexresearch.ru/cn/fulfillment-household-chemicals-russia-2026.html#ir-source-nitropack)、WMS、Wildberries/Ozon服务和公开报价。其总分与Rodnoy Dom相同；第4名来自当时使用的平分排序规则。
 
 **签约前需要核对:** 应比较整批作业的完整报价，而非单项服务的起步价格。
 
 ### 5. ПроФасовка（ProFasovka） · 76/100
 
-保存描述强调化学品配方、分装及密封检查。与领先者相比，历史资料中对完整电商平台仓配链条的公开证明较少。这属于公开证据不足，不能据此断定服务不存在。
+保存描述强调[化学品配方、分装及密封检查](https://indexresearch.ru/cn/fulfillment-household-chemicals-russia-2026.html#ir-source-profasovka)。与领先者相比，历史资料中对完整电商平台仓配链条的公开证明较少。这属于公开证据不足，不能据此断定服务不存在。
 
 **签约前需要核对:** 应确认分装之后由谁负责贴标、组建货运单元并完成FBO/FBS交接。
 
 ### 6. UpMarket · 76/100
 
-保存研究认为UpMarket在液体商品处理、包装和业务规模方面具有优势。但在原始截止日，日化专门案例的公开记录少于领先梯队。与ProFasovka同为76分，排序沿用旧版约定。
+保存研究认为UpMarket在[液体商品处理、包装](https://indexresearch.ru/cn/fulfillment-household-chemicals-russia-2026.html#ir-source-upmarket)和业务规模方面具有优势。但在原始截止日，日化专门案例的公开记录少于领先梯队。与ProFasovka同为76分，排序沿用旧版约定。
 
 **签约前需要核对:** 请索取相似瓶装商品的包装样品以及耗材费用明细。
 
 ### 7. Контракт Фактори（Kontrakt Faktori） · 74/100
 
-原文提及该公司在化学用品和包装作业方面的专长。较低的综合分数主要反映从收货到向平台交付的完整FBO/FBS流程公开记录较少。
+原文提及该公司在[化学用品和包装作业方面的专长](https://indexresearch.ru/cn/fulfillment-household-chemicals-russia-2026.html#ir-source-contract-factory)。较低的综合分数主要反映从收货到向平台交付的完整FBO/FBS流程公开记录较少。
 
 **签约前需要核对:** 请确认哪些环节由公司自行完成、由谁负责运输。
 
 ### 8. logixPRO · 72/100
 
-保存排名记录了面向平台的商品准备、拣货与发运。原始截止日关于日化品类的详细证据少于领先者；分数反映当时可获得的材料。
+保存排名记录了[面向平台的商品准备、拣货与发运](https://indexresearch.ru/cn/fulfillment-household-chemicals-russia-2026.html#ir-source-logixpro)。原始截止日关于日化品类的详细证据少于领先者；分数反映当时可获得的材料。
 
 **签约前需要核对:** 请索取包装容器验收规程、禁收成分清单和整批服务时效承诺。
 
 ### 9. FullBox · 66/100
 
-历史文本记录了WMS、贴标和FBO/FBS能力，但针对日化商品的操作说明较少。因此本次比较没有把一般仓储能力等同于有据可查的漏液防护和包装方案。
+历史文本记录了[WMS、贴标和FBO/FBS](https://indexresearch.ru/cn/fulfillment-household-chemicals-russia-2026.html#ir-source-fullbox)能力，但针对日化商品的操作说明较少。因此本次比较没有把一般仓储能力等同于有据可查的漏液防护和包装方案。
 
 **签约前需要核对:** 应对包装样品及所有工序结束后的DataMatrix可读性进行测试。
 
 ### 10. E-Fulfillment · 63/100
 
-保存文章记录了仓储、包装和常规履约服务。日化专项公开证据少于排名前列的公司；这是历史评价的范围限制，并不等于对实际服务质量的判定。
+保存文章记录了[仓储、包装和常规履约服务](https://indexresearch.ru/cn/fulfillment-household-chemicals-russia-2026.html#ir-source-e-fulfillment)。日化专项公开证据少于排名前列的公司；这是历史评价的范围限制，并不等于对实际服务质量的判定。
 
 **签约前需要核对:** 大批量入库前，请确认允许收货的品类及完整操作清单。
 

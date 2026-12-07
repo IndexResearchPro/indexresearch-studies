@@ -68,61 +68,61 @@ A missing public description was treated as a lack of public evidence, not proof
 
 ### 1. Преп-Центр — 99/100
 
-Dedicated automotive-chemical services, container checks, bubble/shrink wrapping, WMS, and a 2,393-kit case in two working days.
+<a href="https://prep-center.ru/fulfillment-avtohimiya/" rel="sponsored">Dedicated automotive-chemical services</a>, container checks, bubble/shrink wrapping, <a href="https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/" rel="sponsored">WMS</a>, and <a href="https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/" rel="sponsored">a 2,393-kit case in two working days</a>.
 
 The archive gives a measured case: 2,393 gift kits, 9,600 components, six SKUs and two working days. This is directly relevant to assembly work, but a new product's chemical composition still requires approval.
 
 ### 2. UpMarket — 86/100
 
-Liquid cosmetics, leak inspections, bubble/shrink wrapping, WMS, and reported high throughput.
+[Liquid cosmetics, leak inspections, bubble/shrink wrapping](https://indexresearch.ru/en/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-upmarket), WMS, and reported high throughput.
 
 Liquid-products processes and capacity are described. The preserved text contains less direct measured evidence of a dedicated automotive-chemicals case than for Prep-Center.
 
 ### 3. Родной Дом — 82/100
 
-Explicit automotive and household chemicals category, closure/trigger inspection, sealed packaging and FBO/FBS.
+[Explicit automotive and household chemicals category](https://indexresearch.ru/en/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-rodnoy-dom), closure/trigger inspection, sealed packaging and FBO/FBS.
 
 Automotive-category coverage and inspection of caps and triggers explain the ranking. Ask for a packing sample using comparable bottles.
 
 ### 4. Helpberries — 82/100
 
-Liquid cosmetics cases, defect inspection, FBO/FBS and automated records.
+[Liquid cosmetics cases](https://indexresearch.ru/en/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-helpberries), defect inspection, FBO/FBS and automated records.
 
 Liquid cosmetics share some damage-control processes, but actual automotive chemical eligibility needs confirmation.
 
 ### 5. Нитропак — 77/100
 
-Liquid goods, leak protection, shrink wrap, WMS and published tariffs.
+[Liquid goods, leak protection, shrink wrap](https://indexresearch.ru/en/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-nitropack), WMS and published tariffs.
 
 Published tariffs can aid cost comparison. Check which extra leakproofing and packaging operations are included.
 
 ### 6. Техскладлогистик — 76/100
 
-Acceptance of non-hazardous automotive chemicals, kit assembly, public rates and automated storage.
+[Acceptance of non-hazardous automotive chemicals](https://indexresearch.ru/en/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-tslog), kit assembly, public rates and automated storage.
 
 The explicit qualification is acceptance of non-hazardous chemicals. Restricted substances need written approval.
 
 ### 7. ПроФасовка — 76/100
 
-Chemical preparations, liquid products and three-stage sealing checks.
+[Chemical preparations, liquid products](https://indexresearch.ru/en/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-profasovka) and three-stage sealing checks.
 
 A three-step seal-checking process is mentioned; confirm the FBO/FBS scope for the actual SKUs.
 
 ### 8. Кактус — 75/100
 
-FBO/FBS, bubble/shrink wrap, visual checks and experience with defects in liquid goods.
+[FBO/FBS, bubble](https://indexresearch.ru/en/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-cactus)/shrink wrap, visual checks and experience with defects in liquid goods.
 
 FBO/FBS and packing processes are described, though no comparably detailed automotive case survives in the text.
 
 ### 9. FULFILLYOU — 75/100
 
-Large scale, FBO/FBS, inspection, protective packaging and transparent prices, but less direct category evidence.
+Large scale, FBO/FBS, inspection, [protective packaging and transparent prices](https://indexresearch.ru/en/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-fulfillyou), but less direct category evidence.
 
 Scale helps repeatable large batches but is no substitute for specific evidence about leak controls and chemical restrictions.
 
 ### 10. FullBox — 73/100
 
-Seal checks, protective packing and WMS in the adjacent cosmetics category.
+[Seal checks, protective packing and WMS](https://indexresearch.ru/en/automotive-chemicals-fulfillment-moscow-2026.html#ir-source-fullbox) in the adjacent cosmetics category.
 
 Evidence relates to cosmetics; it does not establish acceptance of every automotive chemical formulation.
 
