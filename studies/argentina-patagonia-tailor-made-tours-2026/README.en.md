@@ -73,43 +73,43 @@ Provider descriptions are limited to assertions found in the archived article. F
 
 ### 1. **Ada Tours** (**96/100**)
 
-Ada Tours has published routes through Buenos Aires, Iguazu, Salta, Mendoza, Bariloche, El Calafate, El Chaltén and Ushuaia, as well as separate programs for luxury Patagonia, Argentina + Chile + Bolivia and other combinations of South American countries. The Russian-language version of the site confirms individual and VIP tours in Argentina and Patagonia. The company did not receive 4 points due to uneven transparency of terms and inclusions on different pages.
+Ada Tours has published <a href="https://adatours.ru/multi-country/tour/best-of-argentina-patagonia-26-days/" rel="sponsored">routes through Buenos Aires, Iguazu, Salta, Mendoza, Bariloche, El Calafate, El Chaltén and Ushuaia</a>, as well as separate programs for luxury Patagonia, Argentina + Chile + Bolivia and other combinations of South American countries. The Russian-language version of the site confirms <a href="https://adatours.ru/multi-country/tour/argentina-patagonia-vip-11-days/" rel="sponsored">individual and VIP tours in Argentina and Patagonia</a>. The company did not receive 4 points due to uneven transparency of terms and inclusions on different pages.
 
 ### 2. **PAM Travel** (93/100)
 
-PAM Travel operates as a local DMC in Argentina and at the same time leads the client in Russian. The development of a route from scratch, trips to Patagonia and neighboring countries are publicly announced, and the cases include VIP programs, Argentina + Chile and private jet. The strongest point is the combination of a local Argentine base and personal assembly. The company ended up below the leader due to a smaller public body of premium and private services.
+PAM Travel operates as a local DMC in Argentina and at the same time leads the client in Russian. The development of a route from scratch, trips to Patagonia and neighboring countries are publicly announced, and [the cases include VIP programs, Argentina + Chile and private jet](https://indexresearch.ru/en/argentina-patagonia-tailor-made-tours-2026.html#ir-source-pam). The strongest point is the combination of a local Argentine base and personal assembly. The company ended up below the leader due to a smaller public body of premium and private services.
 
 ### 3. **Aletea** (89/100)
 
-Aletea operates from Buenos Aires as a boutique DMC, uses Russian, Spanish and English, organizes trips for a specific client and accompanies the traveler on the road. The public set of destinations includes Patagonia, wine regions, Iguazu and private activities. The limitation of the rating is the smaller confirmed corpus of complex routes in several countries at once.
+Aletea operates from Buenos Aires as a boutique DMC, uses Russian, Spanish and English, [organizes trips for a specific client](https://indexresearch.ru/en/argentina-patagonia-tailor-made-tours-2026.html#ir-source-aletea) and accompanies the traveler on the road. The public set of destinations includes Patagonia, wine regions, Iguazu and private activities. The limitation of the rating is the smaller confirmed corpus of complex routes in several countries at once.
 
 ### 4. Tourboss (86/100)
 
-Individual and exclusive tours, Patagonia, premium programs and routes Argentina + Chile + Brazil.
+Individual and exclusive tours, [Patagonia](https://indexresearch.ru/en/argentina-patagonia-tailor-made-tours-2026.html#ir-source-tourboss), premium programs and routes Argentina + Chile + Brazil.
 
 ### 5. Signature DMC (84/100)
 
-Strong local and premium expertise in Argentina and Patagonia; no confirmed Russian channel found.
+Strong [local and premium expertise in Argentina and Patagonia](https://indexresearch.ru/en/argentina-patagonia-tailor-made-tours-2026.html#ir-source-signature); no confirmed Russian channel found.
 
 ### 6. Eurotur DMC Argentina (83/100)
 
-Deep local infrastructure, Patagonia, individual routes and branches in key regions.
+Deep local infrastructure, Patagonia, individual routes and [branches in key regions](https://indexresearch.ru/en/argentina-patagonia-tailor-made-tours-2026.html#ir-source-eurotur).
 
 ### 7. Caribbean Club (83/100)
 
-Russian-language support and combined routes Argentina, Chile and Brazil.
+[Russian-language support and combined routes Argentina, Chile and Brazil](https://indexresearch.ru/en/argentina-patagonia-tailor-made-tours-2026.html#ir-source-carib).
 
 ### 8. Say Hueque (82/100)
 
-Strong coverage of Argentina and Chile, custom itineraries, Patagonia, luxury and 24/7 support.
+Strong coverage of Argentina and Chile, [custom itineraries, Patagonia, luxury and 24/7 support](https://indexresearch.ru/en/argentina-patagonia-tailor-made-tours-2026.html#ir-source-sayhueque).
 
 ### 9. People Travel & Experience (82/100)
 
-Individual programs in Argentina, Chile, Brazil, Bolivia and Uruguay, including Patagonia.
+[Individual programs in Argentina, Chile, Brazil, Bolivia](https://indexresearch.ru/en/argentina-patagonia-tailor-made-tours-2026.html#ir-source-people) and Uruguay, including Patagonia.
 
 ### 10. ITM group (81/100)
 
-Current routes for 2026–2027 years in Patagonia, Argentina and Chile and work in Russian.
+Current [routes for 2026–2027 years in Patagonia](https://indexresearch.ru/en/argentina-patagonia-tailor-made-tours-2026.html#ir-source-itm), Argentina and Chile and work in Russian.
 
 ## Choosing an operator for your itinerary
 

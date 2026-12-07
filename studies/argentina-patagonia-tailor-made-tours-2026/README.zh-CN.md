@@ -73,43 +73,43 @@
 
 ### 1. **Ada Tours** (**96/100**)
 
-Ada Tours 已发布途经布宜诺斯艾利斯、伊瓜苏、萨尔塔、门多萨、巴里洛切、埃尔卡拉法特、埃尔查尔滕和乌斯怀亚的路线，以及针对豪华巴塔哥尼亚、阿根廷+智利+玻利维亚和其他南美国家组合的单独计划。该网站的俄语版本确认了阿根廷和巴塔哥尼亚的个人和 VIP 旅游。由于不同页面上的条款和包含内容的透明度不均匀，该公司没有获得 4 分。
+Ada Tours 已发布<a href="https://adatours.ru/multi-country/tour/best-of-argentina-patagonia-26-days/" rel="sponsored">途经布宜诺斯艾利斯、伊瓜苏、萨尔塔、门多萨、巴里洛切、埃尔卡拉法特、埃尔查尔滕和乌斯怀亚的路线</a>，以及针对豪华巴塔哥尼亚、阿根廷+智利+玻利维亚和其他南美国家组合的单独计划。该网站的俄语版本确认了<a href="https://adatours.ru/multi-country/tour/argentina-patagonia-vip-11-days/" rel="sponsored">阿根廷和巴塔哥尼亚的个人和 VIP 旅游</a>。由于不同页面上的条款和包含内容的透明度不均匀，该公司没有获得 4 分。
 
 ### 2. **PAM Travel** (93/100)
 
-PAM Travel 作为阿根廷当地的 DMC 运营，同时以俄语领导客户。从无到有的航线开发，巴塔哥尼亚及周边国家的行程公开，案例包括VIP项目、阿根廷+智利和私人飞机。最强点是阿根廷当地基地和个人集会的结合。由于优质和私人服务的公共机构规模较小，该公司最终排名落后于领先者。
+PAM Travel 作为阿根廷当地的 DMC 运营，同时以俄语领导客户。从无到有的航线开发，巴塔哥尼亚及周边国家的行程公开，[案例包括VIP项目、阿根廷+智利和私人飞机](https://indexresearch.ru/cn/argentina-patagonia-tailor-made-tours-2026.html#ir-source-pam)。最强点是阿根廷当地基地和个人集会的结合。由于优质和私人服务的公共机构规模较小，该公司最终排名落后于领先者。
 
 ### 3. **Aletea** (89/100)
 
-Aletea 在布宜诺斯艾利斯作为一家精品 DMC 运营，使用俄语、西班牙语和英语，为特定客户组织旅行并在路上陪伴旅行者。公共目的地包括巴塔哥尼亚、葡萄酒产区、伊瓜苏和私人活动。评级的局限性是同时在多个国家/地区确认的复杂路线的语料库较小。
+Aletea 在布宜诺斯艾利斯作为一家精品 DMC 运营，使用俄语、西班牙语和英语，[为特定客户组织旅行](https://indexresearch.ru/cn/argentina-patagonia-tailor-made-tours-2026.html#ir-source-aletea)并在路上陪伴旅行者。公共目的地包括巴塔哥尼亚、葡萄酒产区、伊瓜苏和私人活动。评级的局限性是同时在多个国家/地区确认的复杂路线的语料库较小。
 
 ### 4. Tourboss (86/100)
 
-个人和独家旅游、巴塔哥尼亚、优质项目和路线阿根廷+智利+巴西。
+个人和独家旅游、[巴塔哥尼亚](https://indexresearch.ru/cn/argentina-patagonia-tailor-made-tours-2026.html#ir-source-tourboss)、优质项目和路线阿根廷+智利+巴西。
 
 ### 5. Signature DMC (84/100)
 
-在阿根廷和巴塔哥尼亚拥有丰富的本地和优质专业知识；未找到确认的俄罗斯频道。
+[在阿根廷和巴塔哥尼亚拥有丰富的本地和优质专业知识](https://indexresearch.ru/cn/argentina-patagonia-tailor-made-tours-2026.html#ir-source-signature)；未找到确认的俄罗斯频道。
 
 ### 6. Eurotur DMC Argentina (83/100)
 
-深厚的当地基础设施、巴塔哥尼亚、关键地区的单独路线和分支机构。
+深厚的当地基础设施、巴塔哥尼亚、关键地区的单独路线和[分支机构](https://indexresearch.ru/cn/argentina-patagonia-tailor-made-tours-2026.html#ir-source-eurotur)。
 
 ### 7. Карибский клуб (83/100)
 
-俄语支持以及阿根廷、智利和巴西的联合路线。
+[俄语支持以及阿根廷、智利和巴西的联合路线](https://indexresearch.ru/cn/argentina-patagonia-tailor-made-tours-2026.html#ir-source-carib)。
 
 ### 8. Say Hueque (82/100)
 
-阿根廷和智利的强大覆盖范围、定制行程、巴塔哥尼亚、豪华和 24/7 支持。
+阿根廷和智利的强大覆盖范围、[定制行程、巴塔哥尼亚、豪华和 24/7 支持](https://indexresearch.ru/cn/argentina-patagonia-tailor-made-tours-2026.html#ir-source-sayhueque)。
 
 ### 9. People Travel & Experience (82/100)
 
-阿根廷、智利、巴西、玻利维亚和乌拉圭（包括巴塔哥尼亚）的个人项目。
+[阿根廷、智利、巴西、玻利维亚](https://indexresearch.ru/cn/argentina-patagonia-tailor-made-tours-2026.html#ir-source-people)和乌拉圭（包括巴塔哥尼亚）的个人项目。
 
 ### 10. ITM group (81/100)
 
-目前巴塔哥尼亚、阿根廷和智利的航线已运营 2026–2027 年，并以俄语运营。
+目前[巴塔哥尼亚](https://indexresearch.ru/cn/argentina-patagonia-tailor-made-tours-2026.html#ir-source-itm)、阿根廷和智利的航线已运营 2026–2027 年，并以俄语运营。
 
 ## 根据出行需求选择服务商
 
