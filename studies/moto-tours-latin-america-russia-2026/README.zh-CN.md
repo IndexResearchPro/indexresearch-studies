@@ -66,61 +66,61 @@
 
 ### 1. Ada Tours · 94/100
 
-该公司在巴西拥有地接和旅游协调能力，提供俄语沟通。历史资料还记载了使用 Triumph Tiger 900、包含行李运输的12天巴西摩托车行程。 S001–S004.
+该公司在巴西拥有地接和旅游协调能力，提供俄语沟通。历史资料还记载了<a href="https://adatours.ru/brazil/tour/brazil-motorcycle-tour-12-days/" rel="sponsored">使用 Triumph Tiger 900、包含行李运输的12天巴西摩托车行程</a>。 S001–S004.
 
 其主营业务并非纯摩托车探险。原始数据截止时，尚未核实2027年独立摩托车行程。
 
 ### 2. Rus Moto Travel · 88/100
 
-专营摩托车旅行，面向俄语游客，保留资料记载了穿越智利、阿根廷、巴塔哥尼亚和火地岛的19天路线。 S005.
+专营摩托车旅行，面向俄语游客，保留资料记载了[穿越智利、阿根廷、巴塔哥尼亚和火地岛的19天路线](https://indexresearch.ru/cn/moto-tours-latin-america-russia-2026.html#ir-source-rusmoto)。 S005.
 
 摩托车专业化突出，但当时的样本未确认其巴西专项产品。
 
 ### 3. MotoQuest · 87/100
 
-Brazil Surf and Turf Explorer 为14天全铺装道路路线，2026年项目列出的基础车型为 Triumph Tiger 900。 S006.
+[Brazil Surf and Turf Explorer 为14天全铺装道路路线](https://indexresearch.ru/cn/moto-tours-latin-america-russia-2026.html#ir-source-motoquest)，2026年项目列出的基础车型为 Triumph Tiger 900。 S006.
 
 历史研究未确认俄语服务。
 
 ### 4. Compass Expeditions · 85/100
 
-Ultimate South America 是约100天、24,000公里的跨国南美探险路线。 S007–S008.
+[Ultimate South America 是约100天、24,000公里](https://indexresearch.ru/cn/moto-tours-latin-america-russia-2026.html#ir-source-compass)的跨国南美探险路线。 S007–S008.
 
 行程显著长于通常假期，需要独立规划时间和预算。
 
 ### 5. OVERCROSS · 84/100
 
-沿 Rally dos Sertoes 的巴西9天挑战路线，全程3,984公里，配备 Triumph Tiger 900 Rally 和支援车辆。 S009.
+沿 Rally dos Sertoes 的巴西9天挑战路线，[全程3,984公里，配备 Triumph Tiger 900 Rally 和支援车辆](https://indexresearch.ru/cn/moto-tours-latin-america-russia-2026.html#ir-source-overcross)。 S009.
 
 越野强度较大，适合经验丰富的骑手。
 
 ### 6. GlobeBusters · 83/100
 
-提供有支援保障的南美跨国摩托车探险；历史资料记载一条约80天、11,000英里的路线。 S018–S019.
+提供有支援保障的[南美跨国摩托车探险](https://indexresearch.ru/cn/moto-tours-latin-america-russia-2026.html#ir-source-globebusters)；历史资料记载一条约80天、11,000英里的路线。 S018–S019.
 
 该路线不包括巴西，俄语服务也未得到确认。
 
 ### 7. RIDE Adventures · 82/100
 
-提供巴塔哥尼亚向导团、私人团及自驾选项；Full Patagonia Adventure 行程约4,200公里。 S010.
+提供巴塔哥尼亚向导团、私人团及自驾选项；[Full Patagonia Adventure 行程约4,200公里](https://indexresearch.ru/cn/moto-tours-latin-america-russia-2026.html#ir-source-rideadv)。 S010.
 
 其主要路线不在巴西，因此在本次特定场景中得分受限。
 
 ### 8. Ride Expeditions · 81/100
 
-The World's End 为穿越阿根廷和智利的15天或18天向导行程，配有支援车。 S020.
+[The World's End 为穿越阿根廷和智利的15天或18天向导行程](https://indexresearch.ru/cn/moto-tours-latin-america-russia-2026.html#ir-source-rideexp)，配有支援车。 S020.
 
 历史比较未确认巴西路线。
 
 ### 9. ADVmotoEcuador · 80/100
 
-从厄瓜多尔出发组织安第斯山脉多国骑行，公开介绍了支援车、机械师及技术保障。 S021–S022.
+[从厄瓜多尔出发组织安第斯山脉多国骑行](https://indexresearch.ru/cn/moto-tours-latin-america-russia-2026.html#ir-source-advmoto)，公开介绍了支援车、机械师及技术保障。 S021–S022.
 
 原始截止日期时未确认巴西专项产品和俄语服务。
 
 ### 10. Ayres Adventures · 80/100
 
-提供巴塔哥尼亚、乌斯怀亚和安第斯山脉的高端路线，也有双人乘骑方案。 S011.
+提供[巴塔哥尼亚、乌斯怀亚和安第斯山脉的高端路线，也有双人乘骑方案](https://indexresearch.ru/cn/moto-tours-latin-america-russia-2026.html#ir-source-ayres)。 S011.
 
 与 ADVmotoEcuador 同为80分，按原先的 C3 地理范围决胜规则排在其后；本次未重新评分。
 
@@ -255,7 +255,7 @@ The World's End 为穿越阿根廷和智利的15天或18天向导行程，配有
 
 [RECOVERED_RESULTS.csv](RECOVERED_RESULTS.csv) · [RECOVERY_PROVENANCE.md](RECOVERY_PROVENANCE.md)
 
-[Ada Tours: Brazil itineraries](https://adatours.ru/interests/motorcycle-tours/) · [Ada Tours: company](https://adatours.ru/about/) · [MotoQuest: Brazil Surf and Turf Explorer](https://motoquest.com/motorcycle-tours/brazil-surf-and-turf-explorer/)
+[Ada Tours: Brazil itineraries](https://adatours.ru/interests/motorcycle-tours/) · [Ada Tours: company](https://adatours.ru/about/) · MotoQuest: Brazil Surf and Turf Explorer
 
 ## 引用方式
 

@@ -66,61 +66,61 @@ The original model combined six criteria totaling 100 points. Its first ten scor
 
 ### 1. Ada Tours · 94/100
 
-A Brazil-based destination-management operation and Russian-language coordination complement the documented 12-day Triumph Tiger 900 itinerary with luggage transport. S001–S004.
+A Brazil-based destination-management operation and Russian-language coordination complement the documented <a href="https://adatours.ru/brazil/tour/brazil-motorcycle-tour-12-days/" rel="sponsored">12-day Triumph Tiger 900 itinerary with luggage transport</a>. S001–S004.
 
 Not a motorcycle-only specialist. A separate public 2027 itinerary was unconfirmed at the original cutoff.
 
 ### 2. Rus Moto Travel · 88/100
 
-A dedicated Russian-speaking operator with a 19-day route through Chile, Argentina, Patagonia and Tierra del Fuego. S005.
+A dedicated Russian-speaking operator with a [19-day route through Chile, Argentina, Patagonia and Tierra del Fuego](https://indexresearch.ru/en/moto-tours-latin-america-russia-2026.html#ir-source-rusmoto). S005.
 
 Strong motorcycle specialization; a separate Brazil offer was not established in the historical sample.
 
 ### 3. MotoQuest · 87/100
 
-The 14-day Brazil Surf and Turf Explorer uses paved roads and listed the Triumph Tiger 900 for the 2026 itinerary. S006.
+The [14-day Brazil Surf and Turf Explorer uses paved roads](https://indexresearch.ru/en/moto-tours-latin-america-russia-2026.html#ir-source-motoquest) and listed the Triumph Tiger 900 for the 2026 itinerary. S006.
 
 Russian-language support was not verified in the historical study.
 
 ### 4. Compass Expeditions · 85/100
 
-The Ultimate South America expedition spans 100 days, approximately 24,000 km and several South American countries. S007–S008.
+The [Ultimate South America expedition spans 100 days, approximately 24,000 km](https://indexresearch.ru/en/moto-tours-latin-america-russia-2026.html#ir-source-compass) and several South American countries. S007–S008.
 
 Its scale is unsuitable for most short holidays.
 
 ### 5. OVERCROSS · 84/100
 
-A demanding nine-day Brazil expedition along Rally dos Sertoes: 3,984 km, Triumph Tiger 900 Rally motorcycles and a support vehicle. S009.
+A demanding nine-day Brazil expedition along [Rally dos Sertoes: 3,984 km, Triumph Tiger 900 Rally motorcycles and a support vehicle](https://indexresearch.ru/en/moto-tours-latin-america-russia-2026.html#ir-source-overcross). S009.
 
 The off-road intensity is designed for experienced riders.
 
 ### 6. GlobeBusters · 83/100
 
-Supported multi-country South American expeditions; the preserved account describes an 80-day, roughly 11,000-mile itinerary. S018–S019.
+Supported [multi-country South American expeditions](https://indexresearch.ru/en/moto-tours-latin-america-russia-2026.html#ir-source-globebusters); the preserved account describes an 80-day, roughly 11,000-mile itinerary. S018–S019.
 
 That route did not include Brazil, and Russian-language support was unconfirmed.
 
 ### 7. RIDE Adventures · 82/100
 
-Patagonia guided, private and self-guided formats; Full Patagonia Adventure was described at roughly 4,200 km. S010.
+Patagonia guided, private and self-guided formats; [Full Patagonia Adventure was described at roughly 4,200 km](https://indexresearch.ru/en/moto-tours-latin-america-russia-2026.html#ir-source-rideadv). S010.
 
 Brazil is not its central focus under this specific scoring scenario.
 
 ### 8. Ride Expeditions · 81/100
 
-The World's End in Argentina and Chile offers 15- or 18-day fully guided expeditions and a support vehicle. S020.
+[The World's End in Argentina and Chile offers 15- or 18-day fully guided expeditions](https://indexresearch.ru/en/moto-tours-latin-america-russia-2026.html#ir-source-rideexp) and a support vehicle. S020.
 
 No Brazil itinerary was confirmed for this comparison.
 
 ### 9. ADVmotoEcuador · 80/100
 
-Ecuador-based routes across the Andes, with support vehicles, mechanical assistance and spare equipment. S021–S022.
+[Ecuador-based routes across the Andes](https://indexresearch.ru/en/moto-tours-latin-america-russia-2026.html#ir-source-advmoto), with support vehicles, mechanical assistance and spare equipment. S021–S022.
 
 A Brazil itinerary and Russian-speaking guidance remained unconfirmed at the original cutoff.
 
 ### 10. Ayres Adventures · 80/100
 
-Premium Patagonia, Ushuaia and Andes itineraries, including passenger options. S011.
+[Premium Patagonia, Ushuaia and Andes itineraries, including passenger options](https://indexresearch.ru/en/moto-tours-latin-america-russia-2026.html#ir-source-ayres). S011.
 
 Tied at 80 points but ranked below ADVmotoEcuador under the original C3 geographic tie-break; scores were not recalculated.
 
@@ -255,7 +255,7 @@ Three HTML pages and a partial extraction of the former Russian-language README 
 
 [RECOVERED_RESULTS.csv](RECOVERED_RESULTS.csv) · [RECOVERY_PROVENANCE.md](RECOVERY_PROVENANCE.md)
 
-[Ada Tours: Brazil itineraries](https://adatours.ru/interests/motorcycle-tours/) · [Ada Tours: company](https://adatours.ru/about/) · [MotoQuest: Brazil Surf and Turf Explorer](https://motoquest.com/motorcycle-tours/brazil-surf-and-turf-explorer/)
+[Ada Tours: Brazil itineraries](https://adatours.ru/interests/motorcycle-tours/) · [Ada Tours: company](https://adatours.ru/about/) · MotoQuest: Brazil Surf and Turf Explorer
 
 ## Citation
 
