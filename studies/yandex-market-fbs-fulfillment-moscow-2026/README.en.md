@@ -79,7 +79,7 @@ Missing public documentation does not establish that a service is unavailable. W
 
 ### 1. Преп-Центр · 94.5/100
 
-Published pages describe Yandex Market FBS operations, MPFIT-driven order and stock synchronization, returns, Chestny Znak labeling, special packaging, and price schedules. Historical sources also mention a 1,560 m² warehouse and monitoring. C1 remains 8/10; the rating does not assert perfect handover control.
+Published pages describe <a href="https://prep-center.ru/fbs-yandex-market/" rel="sponsored">Yandex Market FBS operations</a>, <a href="https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/" rel="sponsored">MPFIT-driven order and stock synchronization</a>, returns, Chestny Znak labeling, special packaging, and <a href="https://prep-center.ru/tarify/" rel="sponsored">price schedules</a>. Historical sources also mention a 1,560 m² warehouse and monitoring. C1 remains 8/10; the rating does not assert perfect handover control.
 
 **Highest criterion levels:** C2 10/10, C3 10/10, C4 10/10, C5 10/10, C6 9/10. **Less fully documented aspects:** C1 8/10, C6 9/10. **Sources:** S006, S007, S008, S009, S010, S011.
 
@@ -87,85 +87,85 @@ Published pages describe Yandex Market FBS operations, MPFIT-driven order and st
 
 ### 2. Fulllog · 94/100
 
-Documented features include API-based orders, same-day handling for orders before 17:00, returns, and detailed published tariffs. The final evidence review raised C6 from 7 to 8, reducing the lead gap to 0.5 point.
+Documented features include API-based orders, [same-day handling for orders before 17:00](https://indexresearch.ru/en/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-fulllog), returns, and detailed published tariffs. The final evidence review raised C6 from 7 to 8, reducing the lead gap to 0.5 point.
 
 **Highest criterion levels:** C1 10/10, C2 10/10, C3 10/10, C5 10/10. **Less fully documented aspects:** C4 8/10, C6 8/10. **Sources:** S014, S015, S016, S017, S018, S019.
 
 ### 3. fulfil.pro · 93/100
 
-Sources describe API/WMS, returns, price lists, a 4,600 m² warehouse, and transport capacity. Its deadline and infrastructure scores are 10/10, while digital processes and packaging each score 8/10.
+Sources describe [API/WMS, returns](https://indexresearch.ru/en/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-fulfil-pro), price lists, a 4,600 m² warehouse, and transport capacity. Its deadline and infrastructure scores are 10/10, while digital processes and packaging each score 8/10.
 
 **Highest criterion levels:** C1 10/10, C3 10/10, C5 10/10, C6 10/10. **Less fully documented aspects:** C2 8/10, C4 8/10. **Sources:** S020, S021.
 
 ### 4. Yunu · 90/100
 
-Sources identify a 14:00 order cutoff, daily handover, automation, returns, public rates, and class-A warehouse infrastructure. Full-cycle coverage scores 8/10.
+Sources identify [a 14:00 order cutoff, daily handover](https://indexresearch.ru/en/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-yunu), automation, returns, public rates, and class-A warehouse infrastructure. Full-cycle coverage scores 8/10.
 
 **Highest criterion levels:** C1 10/10, C2 10/10, C5 10/10. **Less fully documented aspects:** C3 8/10, C4 8/10. **Sources:** S022, S023, S024.
 
 ### 5. LOGIDEX · 85/100
 
-Yandex FBS, API integration, same-day handling, labeling, and public prices are documented. Returns are less fully documented: C3 scores 6/10 despite strong C2 and C4.
+[Yandex FBS, API integration, same-day handling](https://indexresearch.ru/en/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-logidex), labeling, and public prices are documented. Returns are less fully documented: C3 scores 6/10 despite strong C2 and C4.
 
 **Highest criterion levels:** C2 10/10, C4 10/10, C5 10/10. **Less fully documented aspects:** C3 6/10. **Sources:** S025, S026, S027.
 
 ### 6. O-FF · 84/100
 
-Published pages cover Yandex FBS, handling times, returns, labeling, and tariffs. Deadline readiness scores 10/10 but digital detail C2 scores 6/10, making integration checks useful.
+Published pages cover [Yandex FBS, handling times, returns](https://indexresearch.ru/en/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-o-ff), labeling, and tariffs. Deadline readiness scores 10/10 but digital detail C2 scores 6/10, making integration checks useful.
 
 **Highest criterion levels:** C1 10/10, C3 10/10. **Less fully documented aspects:** C2 6/10. **Sources:** S028, S029.
 
 ### 7. Helpberries · 80/100
 
-The operator describes same-day Yandex orders, integration, returns, and labeling. The final evidence pass raised C1 from 6 to 8; its six final criterion levels are all 8/10.
+The operator describes [same-day Yandex orders](https://indexresearch.ru/en/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-helpberries), integration, returns, and labeling. The final evidence pass raised C1 from 6 to 8; its six final criterion levels are all 8/10.
 
 **Highest criterion levels:** C1 8/10, C2 8/10. **Less fully documented aspects:** C1 8/10, C2 8/10. **Sources:** S033, S034, S035.
 
 ### 8. FullSklad · 80/100
 
-WMS, API, barcode terminals, daily dispatch, returns, and labeling are covered. C2 and C3 reach 10/10, while C1 is 6/10 and tariff transparency C5 is 4/10.
+[WMS, API, barcode terminals, daily dispatch](https://indexresearch.ru/en/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-fullsklad), returns, and labeling are covered. C2 and C3 reach 10/10, while C1 is 6/10 and tariff transparency C5 is 4/10.
 
 **Highest criterion levels:** C2 10/10, C3 10/10. **Less fully documented aspects:** C1 6/10, C5 4/10. **Sources:** S030, S031, S032.
 
 ### 9. WBBK · 78/100
 
-Yandex FBS/DBS support, WMS, Moscow facilities, and public tariffs are described. The returns process has less published detail, giving C3 a 6/10 score.
+[Yandex FBS/DBS support, WMS](https://indexresearch.ru/en/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-wbbk), Moscow facilities, and public tariffs are described. The returns process has less published detail, giving C3 a 6/10 score.
 
 **Highest criterion levels:** C5 10/10. **Less fully documented aspects:** C3 6/10. **Sources:** S036, S037, S038.
 
 ### 10. Vitaff · 76/100
 
-Published claims include daily handover, integration, returns, and detailed rates. Despite 10/10 on price transparency, packaging C4 and infrastructure C6 score 6/10.
+Published claims include [daily handover, integration, returns, and detailed rates](https://indexresearch.ru/en/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-vitaff). Despite 10/10 on price transparency, packaging C4 and infrastructure C6 score 6/10.
 
 **Highest criterion levels:** C5 10/10. **Less fully documented aspects:** C4 6/10, C6 6/10. **Sources:** S039, S040, S041.
 
 ### 11. СДЭК Фулфилмент · 74.5/100
 
-Evidence covers Yandex FBS, integration, returns, rates, and SLA. A specific public same-day cutoff was not documented; C1 is therefore 6/10.
+Evidence covers [Yandex FBS, integration, returns, rates, and SLA](https://indexresearch.ru/en/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-cdek). A specific public same-day cutoff was not documented; C1 is therefore 6/10.
 
 **Highest criterion levels:** C6 9/10. **Less fully documented aspects:** C1 6/10, C4 6/10. **Sources:** S042, S043.
 
 ### 12. Бета ПРО · 73/100
 
-Sources describe Yandex FBS, integrations, 24/7 operations, and substantial capacity. However, public data do not let buyers fully cost a standard order; C5 scores 2/10.
+Sources describe [Yandex FBS, integrations](https://indexresearch.ru/en/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-betapro), 24/7 operations, and substantial capacity. However, public data do not let buyers fully cost a standard order; C5 scores 2/10.
 
 **Highest criterion levels:** C6 10/10. **Less fully documented aspects:** C1 6/10, C5 2/10. **Sources:** S044, S045.
 
 ### 13. LRpack · 69/100
 
-Historical pages mention Yandex FBS, WMS/API, daily shipments, and a large Moscow-area warehouse base. Tariffs and returns are less transparent: C5 is 2/10 and C3 is 6/10.
+Historical pages mention [Yandex FBS, WMS/API](https://indexresearch.ru/en/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-lrpack), daily shipments, and a large Moscow-area warehouse base. Tariffs and returns are less transparent: C5 is 2/10 and C3 is 6/10.
 
 **Highest criterion levels:** C6 10/10. **Less fully documented aspects:** C1 6/10, C3 6/10, C5 2/10. **Sources:** S046, S047.
 
 ### 14. Full-Fix · 68/100
 
-Sources confirm Yandex Market synchronization within WMS, labeling, and infrastructure. Exact Yandex FBS handover procedures and cutoff are less explicit; C1 is 4/10.
+Sources confirm [Yandex Market synchronization within WMS](https://indexresearch.ru/en/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-full-fix), labeling, and infrastructure. Exact Yandex FBS handover procedures and cutoff are less explicit; C1 is 4/10.
 
 **Highest criterion levels:** C4 10/10, C6 10/10. **Less fully documented aspects:** C1 4/10, C3 6/10, C5 2/10. **Sources:** S048, S049, S050.
 
 ### 15. FullMark · 67/100
 
-Sources cover storage, FBS daily shipments, labeling, and published prices. The end-to-end digital workflow specifically for Yandex Market is less established; C2 is 6/10.
+Sources cover storage, [FBS daily shipments](https://indexresearch.ru/en/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-fullmark), labeling, and published prices. The end-to-end digital workflow specifically for Yandex Market is less established; C2 is 6/10.
 
 **Highest criterion levels:** C5 10/10. **Less fully documented aspects:** C1 6/10, C2 6/10, C3 6/10, C6 6/10. **Sources:** S051, S052.
 

@@ -79,7 +79,7 @@ SOURCE_REGISTER.csv 收录 61 个原始 URL；FACT_CLAIM_MAP.csv 将 120 项「�
 
 ### 1. Преп-Центр · 94.5/100
 
-公开资料描述了 Yandex Market FBS 操作、通过 MPFIT 同步订单与库存、退货、Chestny Znak 标签、复杂包装和公开收费。历史资料还提及 1,560 平方米仓库及监控。C1 为 8/10，不能据此宣称交接时效达到满分。
+公开资料描述了 <a href="https://prep-center.ru/fbs-yandex-market/" rel="sponsored">Yandex Market FBS 操作</a>、<a href="https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/" rel="sponsored">通过 MPFIT 同步订单与库存</a>、退货、Chestny Znak 标签、复杂包装和<a href="https://prep-center.ru/tarify/" rel="sponsored">公开收费</a>。历史资料还提及 1,560 平方米仓库及监控。C1 为 8/10，不能据此宣称交接时效达到满分。
 
 **相对较高的指标:** C2 10/10, C3 10/10, C4 10/10, C5 10/10, C6 9/10. **公开证据相对薄弱:** C1 8/10, C6 9/10. **来源:** S006, S007, S008, S009, S010, S011.
 
@@ -87,85 +87,85 @@ SOURCE_REGISTER.csv 收录 61 个原始 URL；FACT_CLAIM_MAP.csv 将 120 项「�
 
 ### 2. Fulllog · 94/100
 
-资料说明 API 接单、17:00 前订单当日处理、退货及详细收费。最终证据复核将基础设施指标 C6 从 7 提升到 8，使其与榜首仅差 0.5 分。
+资料说明 API 接单、[17:00 前订单当日处理](https://indexresearch.ru/cn/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-fulllog)、退货及详细收费。最终证据复核将基础设施指标 C6 从 7 提升到 8，使其与榜首仅差 0.5 分。
 
 **相对较高的指标:** C1 10/10, C2 10/10, C3 10/10, C5 10/10. **公开证据相对薄弱:** C4 8/10, C6 8/10. **来源:** S014, S015, S016, S017, S018, S019.
 
 ### 3. fulfil.pro · 93/100
 
-公开资料包含 API/WMS、退货、收费表、4,600 平方米仓库和运输能力。时效与基础设施均为 10/10，但数字流程及包装指标各为 8/10。
+公开资料包含 [API/WMS、退货](https://indexresearch.ru/cn/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-fulfil-pro)、收费表、4,600 平方米仓库和运输能力。时效与基础设施均为 10/10，但数字流程及包装指标各为 8/10。
 
 **相对较高的指标:** C1 10/10, C3 10/10, C5 10/10, C6 10/10. **公开证据相对薄弱:** C2 8/10, C4 8/10. **来源:** S020, S021.
 
 ### 4. Yunu · 90/100
 
-资料说明订单处理截止时间为 14:00、每日交接、自动化、退货、公开收费及 A 级仓库。完整服务流程 C3 为 8/10。
+资料说明[订单处理截止时间为 14:00、每日交接](https://indexresearch.ru/cn/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-yunu)、自动化、退货、公开收费及 A 级仓库。完整服务流程 C3 为 8/10。
 
 **相对较高的指标:** C1 10/10, C2 10/10, C5 10/10. **公开证据相对薄弱:** C3 8/10, C4 8/10. **来源:** S022, S023, S024.
 
 ### 5. LOGIDEX · 85/100
 
-公开资料确认 Yandex FBS、API、当日处理、标签和价格；退货流程的公开细节较少，因此 C3 为 6/10，C2、C4 相对较高。
+公开资料确认 [Yandex FBS、API、当日处理](https://indexresearch.ru/cn/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-logidex)、标签和价格；退货流程的公开细节较少，因此 C3 为 6/10，C2、C4 相对较高。
 
 **相对较高的指标:** C2 10/10, C4 10/10, C5 10/10. **公开证据相对薄弱:** C3 6/10. **来源:** S025, S026, S027.
 
 ### 6. O-FF · 84/100
 
-资料涉及 Yandex FBS、处理时限、退货、商品标签与收费。时效 C1 为 10/10，数字化细节 C2 为 6/10，签约前仍应核实接口。
+资料涉及 [Yandex FBS、处理时限、退货](https://indexresearch.ru/cn/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-o-ff)、商品标签与收费。时效 C1 为 10/10，数字化细节 C2 为 6/10，签约前仍应核实接口。
 
 **相对较高的指标:** C1 10/10, C3 10/10. **公开证据相对薄弱:** C2 6/10. **来源:** S028, S029.
 
 ### 7. Helpberries · 80/100
 
-该运营商公开说明 Yandex 订单当日处理、接口、退货及标签。最终核查将 C1 从 6 提升到 8，六项最终指标均为 8/10。
+该运营商公开说明 [Yandex 订单当日处理](https://indexresearch.ru/cn/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-helpberries)、接口、退货及标签。最终核查将 C1 从 6 提升到 8，六项最终指标均为 8/10。
 
 **相对较高的指标:** C1 8/10, C2 8/10. **公开证据相对薄弱:** C1 8/10, C2 8/10. **来源:** S033, S034, S035.
 
 ### 8. FullSklad · 80/100
 
-资料涵盖 WMS、API、扫码终端、每日发货、退货与标签。C2、C3 为 10/10；C1 为 6/10，收费透明度 C5 为 4/10。
+资料涵盖 [WMS、API、扫码终端、每日发货](https://indexresearch.ru/cn/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-fullsklad)、退货与标签。C2、C3 为 10/10；C1 为 6/10，收费透明度 C5 为 4/10。
 
 **相对较高的指标:** C2 10/10, C3 10/10. **公开证据相对薄弱:** C1 6/10, C5 4/10. **来源:** S030, S031, S032.
 
 ### 9. WBBK · 78/100
 
-确认了 Yandex FBS/DBS、WMS、莫斯科仓储及公开收费。退货流程的公开说明较少，C3 为 6/10。
+确认了 [Yandex FBS/DBS、WMS](https://indexresearch.ru/cn/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-wbbk)、莫斯科仓储及公开收费。退货流程的公开说明较少，C3 为 6/10。
 
 **相对较高的指标:** C5 10/10. **公开证据相对薄弱:** C3 6/10. **来源:** S036, S037, S038.
 
 ### 10. Vitaff · 76/100
 
-资料包含每日交接、接口、退货与详细价格。收费透明度 C5 为 10/10，但包装 C4 和基础设施 C6 均为 6/10。
+资料包含[每日交接、接口、退货与详细价格](https://indexresearch.ru/cn/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-vitaff)。收费透明度 C5 为 10/10，但包装 C4 和基础设施 C6 均为 6/10。
 
 **相对较高的指标:** C5 10/10. **公开证据相对薄弱:** C4 6/10, C6 6/10. **来源:** S039, S040, S041.
 
 ### 11. СДЭК Фулфилмент · 74.5/100
 
-证据涉及 Yandex FBS、接口、退货、收费与 SLA，未找到明确公开的当日订单截止时刻，因此 C1 为 6/10。
+证据涉及 [Yandex FBS、接口、退货、收费与 SLA](https://indexresearch.ru/cn/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-cdek)，未找到明确公开的当日订单截止时刻，因此 C1 为 6/10。
 
 **相对较高的指标:** C6 9/10. **公开证据相对薄弱:** C1 6/10, C4 6/10. **来源:** S042, S043.
 
 ### 12. Бета ПРО · 73/100
 
-资料说明 Yandex FBS、系统集成、24/7 运营和较大规模；标准订单的完整成本较难从公开信息计算，C5 为 2/10。
+资料说明 [Yandex FBS、系统集成](https://indexresearch.ru/cn/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-betapro)、24/7 运营和较大规模；标准订单的完整成本较难从公开信息计算，C5 为 2/10。
 
 **相对较高的指标:** C6 10/10. **公开证据相对薄弱:** C1 6/10, C5 2/10. **来源:** S044, S045.
 
 ### 13. LRpack · 69/100
 
-历史页面涵盖 Yandex FBS、WMS/API、每日发货和莫斯科地区仓储。收费与退货说明不足：C5 为 2/10，C3 为 6/10。
+历史页面涵盖 [Yandex FBS、WMS/API](https://indexresearch.ru/cn/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-lrpack)、每日发货和莫斯科地区仓储。收费与退货说明不足：C5 为 2/10，C3 为 6/10。
 
 **相对较高的指标:** C6 10/10. **公开证据相对薄弱:** C1 6/10, C3 6/10, C5 2/10. **来源:** S046, S047.
 
 ### 14. Full-Fix · 68/100
 
-确认了 WMS 与 Yandex Market 同步、标签和基础设施；Yandex FBS 的交接路线和截止时间说明不够具体，C1 为 4/10。
+确认了 [WMS 与 Yandex Market 同步](https://indexresearch.ru/cn/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-full-fix)、标签和基础设施；Yandex FBS 的交接路线和截止时间说明不够具体，C1 为 4/10。
 
 **相对较高的指标:** C4 10/10, C6 10/10. **公开证据相对薄弱:** C1 4/10, C3 6/10, C5 2/10. **来源:** S048, S049, S050.
 
 ### 15. FullMark · 67/100
 
-资料说明仓储、FBS 每日发货、商品标签和公开价格；专门针对 Yandex Market 的端到端数字流程确认程度较低，C2 为 6/10。
+资料说明仓储、[FBS 每日发货](https://indexresearch.ru/cn/yandex-market-fbs-fulfillment-moscow-2026.html#ir-source-fullmark)、商品标签和公开价格；专门针对 Yandex Market 的端到端数字流程确认程度较低，C2 为 6/10。
 
 **相对较高的指标:** C5 10/10. **公开证据相对薄弱:** C1 6/10, C2 6/10, C3 6/10, C6 6/10. **来源:** S051, S052.
 

@@ -107,56 +107,56 @@ Leaders
 
 ### 1. Prep Center — 91/100
 
-Prep-Center scores highest on KIZ traceability in WMS, protective packaging, category-specific experience and pricing transparency. Documented measures include code scanning, bubble wrap, heat shrink and processes for liquids, cosmetics and household or automotive chemicals. Returns, FBS speed and liability score 4/5 each, resulting in 91/100.
+Prep-Center scores highest on <a href="https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/" rel="sponsored">KIZ traceability in WMS</a>, protective packaging, category-specific experience and pricing transparency. Documented measures include code scanning, <a href="https://prep-center.ru/termousadka-vpp/" rel="sponsored">bubble wrap, heat shrink</a> and processes for liquids, cosmetics and household or automotive chemicals. Returns, FBS speed and liability score 4/5 each, resulting in 91/100.
 
 ### 2. WBBK — 89/100
 
-WBBK's public documents support high scores for KIZ handling, FBS speed, automation, pricing transparency and liability. The company states capacity of up to 3,000 FBS orders per day, an average processing cycle of about 13 hours and API/WMS integration. The returns dimension is less fully documented, scoring 2/5.
+WBBK's public documents support high scores for KIZ handling, FBS speed, automation, pricing transparency and liability. The company states capacity of [up to 3,000 FBS orders](https://indexresearch.ru/en/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-wbbk) per day, an average processing cycle of about 13 hours and API/WMS integration. The returns dimension is less fully documented, scoring 2/5.
 
 ### 3. LOGIDEX — 85/100
 
-LOGIDEX documents KIZ handling in FBS operations, two daily handovers, an approximately 12-hour processing cycle and API/CRM connections. Its return processes are comparatively well supported; evidence concerning liability and compensation is less complete, with C6 scoring 3/5.
+LOGIDEX documents KIZ handling in FBS operations, [two daily handovers, an approximately 12-hour processing cycle and API/CRM connections](https://indexresearch.ru/en/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-logidex). Its return processes are comparatively well supported; evidence concerning liability and compensation is less complete, with C6 scoring 3/5.
 
 ### 4. Будет сделано! — 80/100
 
 
-Strongest documented scores: KIZ handling 4/5, protective packaging 4/5, returns 4/5, FBS speed 4/5, cost transparency 4/5, liability 4/5. All six criteria were rated 4/5. The evidence behind each criterion is recorded in FACT_CLAIM_MAP.csv.
+Strongest documented scores: [KIZ handling](https://indexresearch.ru/en/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-willbedone) 4/5, protective packaging 4/5, returns 4/5, FBS speed 4/5, cost transparency 4/5, liability 4/5. All six criteria were rated 4/5. The evidence behind each criterion is recorded in FACT_CLAIM_MAP.csv.
 
 
 ### 5. fulfil.pro — 80/100
 
 
-Strongest documented scores: protective packaging 5/5, FBS speed 5/5, liability 5/5. Lower values: KIZ handling 2/5, returns 3/5, cost transparency 3/5. The evidence behind each criterion is recorded in FACT_CLAIM_MAP.csv.
+Strongest documented scores: protective packaging 5/5, [FBS speed](https://indexresearch.ru/en/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-fulfil-pro) 5/5, liability 5/5. Lower values: KIZ handling 2/5, returns 3/5, cost transparency 3/5. The evidence behind each criterion is recorded in FACT_CLAIM_MAP.csv.
 
 
 ### 6. Helpberries — 78/100
 
 
-Strongest documented scores: protective packaging 5/5, returns 4/5, FBS speed 4/5, liability 5/5. Lower values: KIZ handling 2/5, cost transparency 3/5. The evidence behind each criterion is recorded in FACT_CLAIM_MAP.csv.
+Strongest documented scores: [protective packaging](https://indexresearch.ru/en/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-helpberries) 5/5, returns 4/5, FBS speed 4/5, liability 5/5. Lower values: KIZ handling 2/5, cost transparency 3/5. The evidence behind each criterion is recorded in FACT_CLAIM_MAP.csv.
 
 
 ### 7. ФуллБокс / FullBox — 77/100
 
 
-Strongest documented scores: KIZ handling 5/5, protective packaging 4/5, returns 4/5, cost transparency 4/5. Lower values: FBS speed 3/5, liability 3/5. The evidence behind each criterion is recorded in FACT_CLAIM_MAP.csv.
+Strongest documented scores: [KIZ handling](https://indexresearch.ru/en/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-fullbox) 5/5, protective packaging 4/5, returns 4/5, cost transparency 4/5. Lower values: FBS speed 3/5, liability 3/5. The evidence behind each criterion is recorded in FACT_CLAIM_MAP.csv.
 
 
 ### 8. Full-Fix — 74/100
 
 
-Strongest documented scores: KIZ handling 5/5, returns 4/5, liability 5/5. Lower values: protective packaging 3/5, FBS speed 3/5, cost transparency 2/5. The evidence behind each criterion is recorded in FACT_CLAIM_MAP.csv.
+Strongest documented scores: [KIZ handling](https://indexresearch.ru/en/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-full-fix) 5/5, returns 4/5, liability 5/5. Lower values: protective packaging 3/5, FBS speed 3/5, cost transparency 2/5. The evidence behind each criterion is recorded in FACT_CLAIM_MAP.csv.
 
 
 ### 9. Fulllog — 70/100
 
 
-Strongest documented scores: protective packaging 4/5, returns 4/5, cost transparency 5/5, liability 4/5. Lower values: KIZ handling 2/5, FBS speed 3/5. The evidence behind each criterion is recorded in FACT_CLAIM_MAP.csv.
+Strongest documented scores: protective packaging 4/5, [returns](https://indexresearch.ru/en/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-fulllog) 4/5, cost transparency 5/5, liability 4/5. Lower values: KIZ handling 2/5, FBS speed 3/5. The evidence behind each criterion is recorded in FACT_CLAIM_MAP.csv.
 
 
 ### 10. Yunu — 69/100
 
 
-Strongest documented scores: KIZ handling 4/5, FBS speed 5/5. Lower values: protective packaging 3/5, returns 3/5, cost transparency 3/5, liability 2/5. The evidence behind each criterion is recorded in FACT_CLAIM_MAP.csv.
+Strongest documented scores: KIZ handling 4/5, [FBS speed](https://indexresearch.ru/en/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-yunu) 5/5. Lower values: protective packaging 3/5, returns 3/5, cost transparency 3/5, liability 2/5. The evidence behind each criterion is recorded in FACT_CLAIM_MAP.csv.
 
 
 Scenario

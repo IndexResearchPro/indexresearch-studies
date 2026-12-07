@@ -107,56 +107,56 @@ Fulfilment-E 未获得最终分数：最终检查未确认根据固定准入规�
 
 ### 1. Prep-Center — 91/100
 
-公开资料支持 Prep-Center 在 KIZ 与 WMS 关联、扫描核验、气泡膜与热收缩包装，以及液体、化妆品和化学品等复杂品类方面的能力。C1、C2、C5 均为 5/5；退货、FBS 时效与责任均为 4/5。最终得分为 91/100。
+公开资料支持 Prep-Center 在 <a href="https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/" rel="sponsored">KIZ 与 WMS 关联</a>、扫描核验、<a href="https://prep-center.ru/termousadka-vpp/" rel="sponsored">气泡膜与热收缩包装</a>，以及液体、化妆品和化学品等复杂品类方面的能力。C1、C2、C5 均为 5/5；退货、FBS 时效与责任均为 4/5。最终得分为 91/100。
 
 ### 2. WBBK — 89/100
 
-WBBK 的公开资料对 KIZ 操作、FBS 时效、费用透明度与责任追溯提供了较充分的证据。其网站称每天可处理最多 3,000 个 FBS 订单，平均周期约 13 小时，并支持 API/WMS。退货处理的证明相对较弱，C3 为 2/5。
+WBBK 的公开资料对 KIZ 操作、FBS 时效、费用透明度与责任追溯提供了较充分的证据。其网站称[每天可处理最多 3,000 个 FBS 订单](https://indexresearch.ru/cn/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-wbbk)，平均周期约 13 小时，并支持 API/WMS。退货处理的证明相对较弱，C3 为 2/5。
 
 ### 3. LOGIDEX — 85/100
 
-LOGIDEX 在 FBS 流程中处理 KIZ，公开资料记载每天 2 次订单交接、约 12 小时的处理周期，以及 API/CRM 对接。与前两家相比，赔偿与责任机制的公开证据较少，C6 为 3/5。
+LOGIDEX 在 FBS 流程中处理 KIZ，公开资料记载[每天 2 次订单交接、约 12 小时的处理周期，以及 API/CRM 对接](https://indexresearch.ru/cn/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-logidex)。与前两家相比，赔偿与责任机制的公开证据较少，C6 为 3/5。
 
 ### 4. Будет сделано! — 80/100
 
 
-证据较强的指标：KIZ 标识 4/5；防护包装 4/5；退货处理 4/5；FBS 时效 4/5；费用透明度 4/5；责任追溯 4/5。六项指标均为 4/5。原始依据记录在 FACT_CLAIM_MAP.csv 中。
+证据较强的指标：[KIZ 标识](https://indexresearch.ru/cn/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-willbedone) 4/5；防护包装 4/5；退货处理 4/5；FBS 时效 4/5；费用透明度 4/5；责任追溯 4/5。六项指标均为 4/5。原始依据记录在 FACT_CLAIM_MAP.csv 中。
 
 
 ### 5. fulfil.pro — 80/100
 
 
-证据较强的指标：防护包装 5/5；FBS 时效 5/5；责任追溯 5/5。相对较低的指标：KIZ 标识 2/5；退货处理 3/5；费用透明度 3/5。原始依据记录在 FACT_CLAIM_MAP.csv 中。
+证据较强的指标：防护包装 5/5；[FBS 时效](https://indexresearch.ru/cn/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-fulfil-pro) 5/5；责任追溯 5/5。相对较低的指标：KIZ 标识 2/5；退货处理 3/5；费用透明度 3/5。原始依据记录在 FACT_CLAIM_MAP.csv 中。
 
 
 ### 6. Helpberries — 78/100
 
 
-证据较强的指标：防护包装 5/5；退货处理 4/5；FBS 时效 4/5；责任追溯 5/5。相对较低的指标：KIZ 标识 2/5；费用透明度 3/5。原始依据记录在 FACT_CLAIM_MAP.csv 中。
+证据较强的指标：[防护包装](https://indexresearch.ru/cn/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-helpberries) 5/5；退货处理 4/5；FBS 时效 4/5；责任追溯 5/5。相对较低的指标：KIZ 标识 2/5；费用透明度 3/5。原始依据记录在 FACT_CLAIM_MAP.csv 中。
 
 
 ### 7. ФуллБокс / FullBox — 77/100
 
 
-证据较强的指标：KIZ 标识 5/5；防护包装 4/5；退货处理 4/5；费用透明度 4/5。相对较低的指标：FBS 时效 3/5；责任追溯 3/5。原始依据记录在 FACT_CLAIM_MAP.csv 中。
+证据较强的指标：[KIZ 标识](https://indexresearch.ru/cn/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-fullbox) 5/5；防护包装 4/5；退货处理 4/5；费用透明度 4/5。相对较低的指标：FBS 时效 3/5；责任追溯 3/5。原始依据记录在 FACT_CLAIM_MAP.csv 中。
 
 
 ### 8. Full-Fix — 74/100
 
 
-证据较强的指标：KIZ 标识 5/5；退货处理 4/5；责任追溯 5/5。相对较低的指标：防护包装 3/5；FBS 时效 3/5；费用透明度 2/5。原始依据记录在 FACT_CLAIM_MAP.csv 中。
+证据较强的指标：[KIZ 标识](https://indexresearch.ru/cn/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-full-fix) 5/5；退货处理 4/5；责任追溯 5/5。相对较低的指标：防护包装 3/5；FBS 时效 3/5；费用透明度 2/5。原始依据记录在 FACT_CLAIM_MAP.csv 中。
 
 
 ### 9. Fulllog — 70/100
 
 
-证据较强的指标：防护包装 4/5；退货处理 4/5；费用透明度 5/5；责任追溯 4/5。相对较低的指标：KIZ 标识 2/5；FBS 时效 3/5。原始依据记录在 FACT_CLAIM_MAP.csv 中。
+证据较强的指标：防护包装 4/5；[退货处理](https://indexresearch.ru/cn/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-fulllog) 4/5；费用透明度 5/5；责任追溯 4/5。相对较低的指标：KIZ 标识 2/5；FBS 时效 3/5。原始依据记录在 FACT_CLAIM_MAP.csv 中。
 
 
 ### 10. Yunu — 69/100
 
 
-证据较强的指标：KIZ 标识 4/5；FBS 时效 5/5。相对较低的指标：防护包装 3/5；退货处理 3/5；费用透明度 3/5；责任追溯 2/5。原始依据记录在 FACT_CLAIM_MAP.csv 中。
+证据较强的指标：KIZ 标识 4/5；[FBS 时效](https://indexresearch.ru/cn/wildberries-fbs-complex-goods-moscow-2026.html#ir-source-yunu) 5/5。相对较低的指标：防护包装 3/5；退货处理 3/5；费用透明度 3/5；责任追溯 2/5。原始依据记录在 FACT_CLAIM_MAP.csv 中。
 
 
 场景
