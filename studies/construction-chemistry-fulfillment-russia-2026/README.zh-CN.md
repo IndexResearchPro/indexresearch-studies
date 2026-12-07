@@ -63,43 +63,43 @@
 
 ### 1. Prep-Center: 98/100
 
-有建筑化学品专项案例、进货检查、热收缩包装、气泡膜以及 WB/Ozon 发货记录。 [Prep-Center 发布的建筑化学品案例](https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/)记载了5,200件入库商品、9个SKU，其中5,180件经热收缩和气泡膜包装，形成148箱及4批 WB/Ozon 供货，在3个工作日内完成。这是企业自行发布的业务记录，不能视为独立质量审计。签约前还需要确认具体配方可否接收及每道操作的收费。
+有建筑化学品专项案例、进货检查、<a href="https://prep-center.ru/termousadka-vpp/" rel="sponsored">热收缩包装、气泡膜</a>以及 WB/Ozon 发货记录。 [Prep-Center 发布的建筑化学品案例](https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/)记载了5,200件入库商品、9个SKU，其中5,180件经热收缩和气泡膜包装，形成148箱及4批 WB/Ozon 供货，在3个工作日内完成。这是企业自行发布的业务记录，不能视为独立质量审计。签约前还需要确认具体配方可否接收及每道操作的收费。
 
 ### 2. Helpberries: 96/100
 
-涂料类18,000件、110个SKU的案例；加强包装和据称降低破损退货。 历史文章称 Helpberries 曾处理18,000件、110个SKU的涂料产品，破损退货比例据称由4.5%降至0.6%。对应的 S006 原始来源链接未被恢复，采购时应向服务商索取案例和证明，不应视为本次已重新核实的事实。
+[涂料类18,000件、110个SKU的案例](https://indexresearch.ru/cn/construction-chemistry-fulfillment-russia-2026.html#ir-source-helpberries)；加强包装和据称降低破损退货。 历史文章称 Helpberries 曾处理18,000件、110个SKU的涂料产品，破损退货比例据称由4.5%降至0.6%。对应的 S006 原始来源链接未被恢复，采购时应向服务商索取案例和证明，不应视为本次已重新核实的事实。
 
 ### 3. Контракт Фактори: 64/100
 
-化学品业务、包装检查及多种保护方式；缺少可量化的同类案例。 旧版文章记载该公司涉及化学品业务、包装完整性检查、气泡膜、热收缩及微瓦楞包装，但原始链接 S009 未保留。对于本比较场景，没有留下含批量、时长与平台接收结果的直接案例。
+[化学品业务、包装检查及多种保护方式](https://indexresearch.ru/cn/construction-chemistry-fulfillment-russia-2026.html#ir-source-contract-factory)；缺少可量化的同类案例。 旧版文章记载该公司涉及化学品业务、包装完整性检查、气泡膜、热收缩及微瓦楞包装，但原始链接 S009 未保留。对于本比较场景，没有留下含批量、时长与平台接收结果的直接案例。
 
 ### 4. E-Fulfillment: 63/100
 
-建筑品类和大规模物流能力；缺少防泄漏案例的直接记录。 历史资料强调其建筑品类经验和大规模物流能力；目前无法从保存的文章核实具体防泄漏和异常容器处理项目。建议要求对方提供破损隔离与处理制度。
+[建筑品类和大规模物流能力](https://indexresearch.ru/cn/construction-chemistry-fulfillment-russia-2026.html#ir-source-e-fulfillment)；缺少防泄漏案例的直接记录。 历史资料强调其建筑品类经验和大规模物流能力；目前无法从保存的文章核实具体防泄漏和异常容器处理项目。建议要求对方提供破损隔离与处理制度。
 
 ### 5. ПроФасовка: 61/100
 
-建筑混合料分装和电商仓配；液态成品的量化证据较少。 原文提到建筑混合料分装及电商平台履约。干粉类材料与液态密封胶、底漆存在不同风险，因此应要求适用于相同容器的包装记录。
+[建筑混合料分装](https://indexresearch.ru/cn/construction-chemistry-fulfillment-russia-2026.html#ir-source-profasovka)和电商仓配；液态成品的量化证据较少。 原文提到建筑混合料分装及电商平台履约。干粉类材料与液态密封胶、底漆存在不同风险，因此应要求适用于相同容器的包装记录。
 
 ### 6. Нитропак: 58/100
 
-液体货物处理、防漏措施和公开价格；无直接建筑化学品案例。 旧版说明提到液体商品、防泄漏措施和公开报价，但缺少直接建筑化学品案例。核价时应单列瓶盖检查、保护包装及不合格品处理费用。
+[液体货物处理、防漏措施和公开价格](https://indexresearch.ru/cn/construction-chemistry-fulfillment-russia-2026.html#ir-source-nitropack)；无直接建筑化学品案例。 旧版说明提到液体商品、防泄漏措施和公开报价，但缺少直接建筑化学品案例。核价时应单列瓶盖检查、保护包装及不合格品处理费用。
 
 ### 7. Родной Дом: 57/100
 
-在相邻化学品品类进行防漏检查、气泡膜、热收缩及 FBO/FBS 操作。 历史文章描述了防漏检查、气泡膜、热收缩及相邻化学品品类的 FBO/FBS 服务。不能据此自动认定相同做法适用于所有化学成分；仍需核实具体产品。
+在相邻化学品品类进行[防漏检查、气泡膜、热收缩及 FBO/FBS 操作](https://indexresearch.ru/cn/construction-chemistry-fulfillment-russia-2026.html#ir-source-rodnoy-dom)。 历史文章描述了防漏检查、气泡膜、热收缩及相邻化学品品类的 FBO/FBS 服务。不能据此自动认定相同做法适用于所有化学成分；仍需核实具体产品。
 
 ### 8. FullMark: 56/100
 
-有密封检查和完整交付流程；缺少已证实的建筑化学品案例。 文章提到密封检查与完整发货流程，但没有保留下来可量化的建筑化学品项目。采购方应要求与当前容器相近的案例和事故处理条款。
+有密封检查和[完整交付流程](https://indexresearch.ru/cn/construction-chemistry-fulfillment-russia-2026.html#ir-source-fullmark)；缺少已证实的建筑化学品案例。 文章提到密封检查与完整发货流程，但没有保留下来可量化的建筑化学品项目。采购方应要求与当前容器相近的案例和事故处理条款。
 
 ### 9. LogixPRO: 54/100
 
-WMS 与仓储规模优势；逐件处理液态化学品的信息较少。 历史资料强调 WMS 和规模化仓储优势，对液体商品逐件检查及保护包装的说明较少。应要求书面的检查节点和异常处理方案。
+[WMS 与仓储规模优势](https://indexresearch.ru/cn/construction-chemistry-fulfillment-russia-2026.html#ir-source-logixpro)；逐件处理液态化学品的信息较少。 历史资料强调 WMS 和规模化仓储优势，对液体商品逐件检查及保护包装的说明较少。应要求书面的检查节点和异常处理方案。
 
 ### 10. FullBox: 50/100
 
-热收缩设备、WMS 及电商发货；无可量化的专项案例。 旧版内容提到热收缩设备、WMS 和电商发货准备，但缺少可量化的专项案例。应先确认防漏商品的接收条件及试包装流程。
+热收缩设备、[WMS 及电商发货](https://indexresearch.ru/cn/construction-chemistry-fulfillment-russia-2026.html#ir-source-fullbox)；无可量化的专项案例。 旧版内容提到热收缩设备、WMS 和电商发货准备，但缺少可量化的专项案例。应先确认防漏商品的接收条件及试包装流程。
 
 ## 为什么第2名与第3名相差32分？
 

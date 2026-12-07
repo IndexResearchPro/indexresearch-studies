@@ -63,43 +63,43 @@ The historical sample focused on publicly described services and cases. Missing 
 
 ### 1. Prep-Center: 98/100
 
-Direct construction-chemicals case with incoming checks, shrink wrapping, bubble wrap and completed WB/Ozon shipments. The operator's [published construction-chemicals case](https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/) describes 5,200 received items across 9 SKUs, with 5,180 units subsequently shrink-wrapped and bubble-wrapped. The operator reports 148 strengthened boxes and 4 WB/Ozon shipments completed in 3 working days. These figures come from the company's own published account, not an independent performance audit. Confirm chemical eligibility and per-operation charges before booking.
+Direct construction-chemicals case with incoming checks, <a href="https://prep-center.ru/termousadka-vpp/" rel="sponsored">shrink wrapping, bubble wrap</a> and completed WB/Ozon shipments. The operator's [published construction-chemicals case](https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/) describes 5,200 received items across 9 SKUs, with 5,180 units subsequently shrink-wrapped and bubble-wrapped. The operator reports 148 strengthened boxes and 4 WB/Ozon shipments completed in 3 working days. These figures come from the company's own published account, not an independent performance audit. Confirm chemical eligibility and per-operation charges before booking.
 
 ### 2. Helpberries: 96/100
 
-Coatings case involving 18,000 units and 110 SKUs; reinforced packing and reported drop in damage returns. The historical article attributes a paint-and-coatings case of 18,000 items and 110 SKUs to Helpberries, including a reported reduction in damage returns from 4.5% to 0.6%. The original URL, labelled S006, is missing. Buyers should request the case record rather than assume these historical figures were newly verified.
+[Coatings case involving 18,000 units and 110 SKUs](https://indexresearch.ru/en/construction-chemistry-fulfillment-russia-2026.html#ir-source-helpberries); reinforced packing and reported drop in damage returns. The historical article attributes a paint-and-coatings case of 18,000 items and 110 SKUs to Helpberries, including a reported reduction in damage returns from 4.5% to 0.6%. The original URL, labelled S006, is missing. Buyers should request the case record rather than assume these historical figures were newly verified.
 
 ### 3. Контракт Фактори: 64/100
 
-Chemical-sector specialization and packaging controls; no comparable measurable construction-chemicals case. The historic profile reports chemical-sector operations, integrity checks, bubble wrap, shrink wrapping and micro-corrugated packing. The source address S009 was not recovered. The former comparison did not identify a directly comparable case with batch size, completion time and marketplace acceptance.
+[Chemical-sector specialization and packaging controls](https://indexresearch.ru/en/construction-chemistry-fulfillment-russia-2026.html#ir-source-contract-factory); no comparable measurable construction-chemicals case. The historic profile reports chemical-sector operations, integrity checks, bubble wrap, shrink wrapping and micro-corrugated packing. The source address S009 was not recovered. The former comparison did not identify a directly comparable case with batch size, completion time and marketplace acceptance.
 
 ### 4. E-Fulfillment: 63/100
 
-Construction-sector logistics at scale; no direct documented leak-handling case in this material. The article highlighted construction-related goods and large-scale logistics. A directly measured project involving leaking containers and marketplace acceptance was not preserved. Ask for the operator's quarantine and damaged-container procedure.
+[Construction-sector logistics at scale](https://indexresearch.ru/en/construction-chemistry-fulfillment-russia-2026.html#ir-source-e-fulfillment); no direct documented leak-handling case in this material. The article highlighted construction-related goods and large-scale logistics. A directly measured project involving leaking containers and marketplace acceptance was not preserved. Ask for the operator's quarantine and damaged-container procedure.
 
 ### 5. ПроФасовка: 61/100
 
-Construction-mix packing and marketplace fulfillment; less evidence about packaged liquids. The archived description mentions construction mixtures and marketplace preparation. Dry mixtures and consumer-packed liquids have different risks. For sealants or primers, request evidence of packing comparable containers.
+[Construction-mix packing](https://indexresearch.ru/en/construction-chemistry-fulfillment-russia-2026.html#ir-source-profasovka) and marketplace fulfillment; less evidence about packaged liquids. The archived description mentions construction mixtures and marketplace preparation. Dry mixtures and consumer-packed liquids have different risks. For sealants or primers, request evidence of packing comparable containers.
 
 ### 6. Нитропак: 58/100
 
-Liquid handling, leak protection and public prices; no specific construction-chemicals case found. The original profile described liquids, leak protection and published prices, but no dedicated construction-chemicals case. Check whether cap inspection, protective packaging and handling of rejects are included in quoted pricing.
+[Liquid handling, leak protection and public prices](https://indexresearch.ru/en/construction-chemistry-fulfillment-russia-2026.html#ir-source-nitropack); no specific construction-chemicals case found. The original profile described liquids, leak protection and published prices, but no dedicated construction-chemicals case. Check whether cap inspection, protective packaging and handling of rejects are included in quoted pricing.
 
 ### 7. Родной Дом: 57/100
 
-Leak checks, bubble wrap, shrink wrapping and FBO/FBS for adjacent chemicals. The historic account mentions leakage inspection, bubble wrap, shrink wrapping and FBO/FBS in adjacent chemical categories. Ask whether the same steps are offered for the exact product formula and packaging.
+[Leak checks, bubble wrap, shrink wrapping and FBO/FBS](https://indexresearch.ru/en/construction-chemistry-fulfillment-russia-2026.html#ir-source-rodnoy-dom) for adjacent chemicals. The historic account mentions leakage inspection, bubble wrap, shrink wrapping and FBO/FBS in adjacent chemical categories. Ask whether the same steps are offered for the exact product formula and packaging.
 
 ### 8. FullMark: 56/100
 
-Seal checks and complete fulfillment cycle; no verified construction-chemicals case. Seal inspection and end-to-end shipping were mentioned, but no measurable construction-chemicals case survives. Request evidence involving the actual container type and documented damage-handling rules.
+Seal checks and [complete fulfillment cycle](https://indexresearch.ru/en/construction-chemistry-fulfillment-russia-2026.html#ir-source-fullmark); no verified construction-chemicals case. Seal inspection and end-to-end shipping were mentioned, but no measurable construction-chemicals case survives. Request evidence involving the actual container type and documented damage-handling rules.
 
 ### 9. LogixPRO: 54/100
 
-Warehouse management system and scale; fewer documented details on per-unit liquid handling. The historical review described strong WMS capabilities and warehouse scale. Item-level liquid inspection and protective packing were less thoroughly documented. These operational details should be verified directly.
+[Warehouse management system and scale](https://indexresearch.ru/en/construction-chemistry-fulfillment-russia-2026.html#ir-source-logixpro); fewer documented details on per-unit liquid handling. The historical review described strong WMS capabilities and warehouse scale. Item-level liquid inspection and protective packing were less thoroughly documented. These operational details should be verified directly.
 
 ### 10. FullBox: 50/100
 
-Shrink-wrapping line, WMS and marketplace deliveries; no direct measurable category case. The operator was described as using shrink-wrapping equipment, WMS and marketplace shipment preparation, without a measurable construction-chemicals case. Confirm acceptance limits and packaging trials for leak-prone products.
+Shrink-wrapping line, [WMS and marketplace deliveries](https://indexresearch.ru/en/construction-chemistry-fulfillment-russia-2026.html#ir-source-fullbox); no direct measurable category case. The operator was described as using shrink-wrapping equipment, WMS and marketplace shipment preparation, without a measurable construction-chemicals case. Confirm acceptance limits and packaging trials for leak-prone products.
 
 ## What drove the large gap below second place?
 
