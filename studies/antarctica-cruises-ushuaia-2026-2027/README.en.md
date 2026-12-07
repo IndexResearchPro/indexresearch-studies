@@ -74,7 +74,7 @@ Selection of an Antarctic cruise and the opportunity to complement the trip with
 
 | Measure | Value |
 |---|---|
-| Program | Antarctica: A Journey of Discovery and Learning |
+| Program | <a href="https://adatours.ru/antarctica/tour/antarctica-discovery-learning-11-days/" rel="sponsored">Antarctica: A Journey of Discovery and Learning</a> |
 | Package dates | 27.12.2026–06.01.2027 |
 | Vessel | Not confirmed |
 | Hotel | Not confirmed |
@@ -94,7 +94,7 @@ Russian-speaking seller of a package on the ship SH Diana, with an overnight sta
 
 | Measure | Value |
 |---|---|
-| Program | Antarctic Peninsula Cruise |
+| Program | [Antarctic Peninsula Cruise](https://indexresearch.ru/en/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p05) |
 | Package dates | 12.11.2026–21.11.2026 |
 | Vessel | SH Diana |
 | Hotel | Included |
@@ -104,7 +104,7 @@ Russian-speaking seller of a package on the ship SH Diana, with an overnight sta
 
 **Limitation:** Fares and inclusions apply to the selected offer and do not apply to all Swan Hellenic flights. There is also an earlier version on SH Minerva 11.11.
 
-**Primary sources:** [V3-S006](https://www.arttour.ru/country/antarktida-chast-sveta/tours/kruiz-antarkticheskij-poluostrov/)
+**Primary sources:** V3-S006
 
 ### Quinta tour
 
@@ -114,7 +114,7 @@ Selling an expedition cruise via Buenos Aires and Ushuaia with hotel, charter fl
 
 | Measure | Value |
 |---|---|
-| Program | Cruise to the shores of Antarctica - Classic |
+| Program | [Cruise to the shores of Antarctica - Classic](https://indexresearch.ru/en/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p02) |
 | Package dates | 12.11.2026–21.11.2026 |
 | Vessel | SH Diana |
 | Hotel | Included |
@@ -124,7 +124,7 @@ Selling an expedition cruise via Buenos Aires and Ushuaia with hotel, charter fl
 
 **Limitation:** 11.11.2026 appeared in the updated catalog as an additional item. As an illustration, 12.11 remains on SH Diana; the status of the Russian group on this flight has not been proven.
 
-**Primary sources:** [V3-S003](https://www.quinta.ru/antarctic/tours/kruiz-k-beregam-antarktidy/)
+**Primary sources:** V3-S003
 
 ### Polar Travel Club
 
@@ -134,7 +134,7 @@ On a specific flight 08.12–19.12.2026 the label “Russian-speaking group” w
 
 | Measure | Value |
 |---|---|
-| Program | The world of icebergs and penguins |
+| Program | [The world of icebergs and penguins](https://indexresearch.ru/en/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p04) |
 | Package dates | 08.12.2026–19.12.2026 |
 | Vessel | Not confirmed |
 | Hotel | Not confirmed |
@@ -144,7 +144,7 @@ On a specific flight 08.12–19.12.2026 the label “Russian-speaking group” w
 
 **Limitation:** The Russian language of the entire ship's crew and lectures is not confirmed; The vessel of the selected voyage is not identified.
 
-**Primary sources:** [V3-S005](https://polartravelclub.ru/info-for-travelers/antarktida-2026-2027/), [V3-S022](https://polartravelclub.ru/tours/kruizy-v-dekabre/)
+**Primary sources:** V3-S005, V3-S022
 
 ### RussiaDiscovery
 
@@ -154,7 +154,7 @@ The expedition tour “Antarctic Energy” on the Ortelius vessel is for sale; S
 
 | Measure | Value |
 |---|---|
-| Program | Energy of Antarctica |
+| Program | [Energy of Antarctica](https://indexresearch.ru/en/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p03) |
 | Package dates | 03.11.2026–15.11.2026 |
 | Vessel | Ortelius |
 | Hotel | Not confirmed |
@@ -164,7 +164,7 @@ The expedition tour “Antarctic Energy” on the Ortelius vessel is for sale; S
 
 **Limitation:** Do not attribute ownership of the vessel to the seller. Transfers before and after the cruise have different conditions.
 
-**Primary sources:** [V3-S004](https://www.russiadiscovery.ru/tours/aktiviti-tur-12-dney/)
+**Primary sources:** V3-S004
 
 ## International travel companies
 
@@ -176,7 +176,7 @@ A ready-made example with a hotel in Ushuaia and conditional group transfers; fl
 
 | Measure | Value |
 |---|---|
-| Program | Antarctic Peninsula: The Classic Voyage, ACPLACOA |
+| Program | [Antarctic Peninsula: The Classic Voyage, ACPLACOA](https://indexresearch.ru/en/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p22) |
 | Package dates | 22.11.2026–03.12.2026 (12-day package; day 1 Ushuaia hotel) |
 | Vessel | Ocean Albatros |
 | Hotel | Included |
@@ -186,7 +186,7 @@ A ready-made example with a hotel in Ushuaia and conditional group transfers; fl
 
 **Limitation:** 22.11 is the beginning of the commercial package, 23.11 is the physical landing. The legal ship operator of the Chimu transaction has not been confirmed.
 
-**Primary sources:** [V3-S008](https://www.chimuadventures.com/en-gb/antarctica/antarctic-peninsula-classic-voyage-12-day-ocean-albatros), [V3-S025](https://www.chimuadventures.com/en-gb/antarctica/antarctic-peninsula-classic-voyage-12-day-ocean-albatros)
+**Primary sources:** V3-S008, V3-S025
 
 ### G Adventures
 
@@ -196,7 +196,7 @@ Antarctica Classic in Depth expedition on G Expedition with hotel and specified 
 
 | Measure | Value |
 |---|---|
-| Program | Antarctica Classic in Depth, trip XVAESX |
+| Program | [Antarctica Classic in Depth, trip XVAESX](https://indexresearch.ru/en/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p13) |
 | Package dates | 11.11.2026–23.11.2026 (13 days) |
 | Vessel | G Expedition |
 | Hotel | Included |
@@ -206,7 +206,7 @@ Antarctica Classic in Depth expedition on G Expedition with hotel and specified 
 
 **Limitation:** The date 11.11 refers to the package; physical landing the next day is determined according to the program. Exact inclusions vary by flight.
 
-**Primary sources:** [V3-S007](https://www.gadventures.com/trips/antarctica-classic-in-depth/XVAESX/)
+**Primary sources:** V3-S007
 
 ### Intrepid Travel
 
@@ -216,7 +216,7 @@ Program seller on Ocean Albatros with hotel; Polar Latitudes named as Polar Crui
 
 | Measure | Value |
 |---|---|
-| Program | Exploring Antarctica’s Spring (Ocean Albatros), GXMS |
+| Program | [Exploring Antarctica’s Spring (Ocean Albatros), GXMS](https://indexresearch.ru/en/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p23) |
 | Package dates | 04.11.2026–14.11.2026 |
 | Vessel | Ocean Albatros |
 | Hotel | Included |
@@ -226,7 +226,7 @@ Program seller on Ocean Albatros with hotel; Polar Latitudes named as Polar Crui
 
 **Limitation:** One expedition may appear in the Intrepid and Polar Latitudes offerings; additional activities are paid separately.
 
-**Primary sources:** [V3-S009](https://www.intrepidtravel.com/us/antarctica/exploring-antarcticas-spring-ocean-albatros-172371), [V3-S010](https://www.intrepidtravel.com/us/antarctica/exploring-antarcticas-spring-ocean-albatros-172371)
+**Primary sources:** V3-S009, V3-S010
 
 ## Expedition cruise operators
 
@@ -238,7 +238,7 @@ Direct proposal Across the Antarctic Circle on Sylvia Earle; The program has a h
 
 | Measure | Value |
 |---|---|
-| Program | Across the Antarctic Circle, ANC017S |
+| Program | [Across the Antarctic Circle, ANC017S](https://indexresearch.ru/en/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p12) |
 | Package dates | 13.11.2026–25.11.2026 |
 | Vessel | Sylvia Earle |
 | Hotel | Included |
@@ -248,7 +248,7 @@ Direct proposal Across the Antarctic Circle on Sylvia Earle; The program has a h
 
 **Limitation:** Airfare is not stated as included. The voyage page in one tool did not open, but the official calendar confirms the dates and the ship.
 
-**Primary sources:** [V3-S014](https://www.aurora-expeditions.com/eu/expedition/across-the-antarctic-circle?tourcode=anc017s), [V3-S023](https://www.aurora-expeditions.com/eu/expedition/across-the-antarctic-circle?tourcode=anc017s), [V3-S027](https://www.aurora-expeditions.com/voyage-calendar)
+**Primary sources:** V3-S014, V3-S023, V3-S027
 
 ### Oceanwide Expeditions
 
@@ -258,7 +258,7 @@ Direct ship product HDS25-27 on Hondius, departing Ushuaia 27.12.2026.
 
 | Measure | Value |
 |---|---|
-| Program | Antarctica — Discovery and learning, HDS25-27 |
+| Program | [Antarctica — Discovery and learning, HDS25-27](https://indexresearch.ru/en/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p17) |
 | Package dates | 27.12.2026–06.01.2027 |
 | Vessel | Hondius |
 | Hotel | Not included |
@@ -268,7 +268,7 @@ Direct ship product HDS25-27 on Hondius, departing Ushuaia 27.12.2026.
 
 **Limitation:** Air tickets and ground program before/after are excluded; The oncoming transfer to the ship and the return transfer have different conditions.
 
-**Primary sources:** [V3-S019](https://oceanwide-expeditions.com/antarctica/cruises/hds25-27-antarctica-discovery-and-learning-voyage), [V3-S020](https://oceanwide-expeditions.com/trips/dates-rates), [V3-S021](https://cdn.oceanwide-expeditions.com/dr/Antarctica_2026-2027USD.pdf?202601110111=)
+**Primary sources:** V3-S019, V3-S020, V3-S021
 
 ### Polar Latitudes Expeditions
 
@@ -278,7 +278,7 @@ Direct operator Ocean Albatros; The starter package includes an overnight stay i
 
 | Measure | Value |
 |---|---|
-| Program | Exploring Antarctica’s Spring |
+| Program | [Exploring Antarctica’s Spring](https://indexresearch.ru/en/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p15) |
 | Package dates | 04.11.2026–14.11.2026 |
 | Vessel | Ocean Albatros |
 | Hotel | Included |
@@ -288,7 +288,7 @@ Direct operator Ocean Albatros; The starter package includes an overnight stay i
 
 **Limitation:** The onboard expedition coincides with Intrepid's proposal; Language and paid options cannot be mixed.
 
-**Primary sources:** [V3-S016](https://polar-latitudes.com/expeditions/antarctica/exploring-antarcticas-spring/), [V3-S017](https://polar-latitudes.com/rates-and-dates/)
+**Primary sources:** V3-S016, V3-S017
 
 ### PONANT
 
@@ -298,7 +298,7 @@ Direct offer from L’Austral with Buenos Aires hotel + flights to/from Ushuaia 
 
 | Measure | Value |
 |---|---|
-| Program | Emblematic Antarctica, AU181126 |
+| Program | [Emblematic Antarctica, AU181126](https://indexresearch.ru/en/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p09) |
 | Package dates | 18.11.2026–28.11.2026 |
 | Vessel | L’Austral |
 | Hotel | Included |
@@ -308,7 +308,7 @@ Direct offer from L’Austral with Buenos Aires hotel + flights to/from Ushuaia 
 
 **Limitation:** On the website for the calendar dates 18–28 November the duration of 12 days is indicated, the discrepancy is not corrected by assumption.
 
-**Primary sources:** [V3-S011](https://en.ponant.com/antarctica-emblematic-antarctica-au181126-9)
+**Primary sources:** V3-S011
 
 ### Poseidon Expeditions
 
@@ -318,7 +318,7 @@ Direct flight 28.11–09.12.2026 on Sea Spirit with expeditionary landings under
 
 | Measure | Value |
 |---|---|
-| Program | Realm of Penguins & Icebergs |
+| Program | [Realm of Penguins & Icebergs](https://indexresearch.ru/en/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p14) |
 | Package dates | 28.11.2026–09.12.2026 |
 | Vessel | Sea Spirit |
 | Hotel | Not confirmed |
@@ -328,7 +328,7 @@ Direct flight 28.11–09.12.2026 on Sea Spirit with expeditionary landings under
 
 **Limitation:** Hotels, flights and ground transfers are not confirmed for a specific rate.
 
-**Primary sources:** [V3-S015](https://poseidonexpeditions.com/antarctica/antarctic-peninsula-best-of-antarctica/)
+**Primary sources:** V3-S015
 
 ### Quark Expeditions
 
@@ -338,7 +338,7 @@ Ocean Explorer expedition option with arrival in Ushuaia, hotel and landing on t
 
 | Measure | Value |
 |---|---|
-| Program | Antarctic Explorer: Discovering the 7th Continent, Ocean Explorer |
+| Program | [Antarctic Explorer: Discovering the 7th Continent, Ocean Explorer](https://indexresearch.ru/en/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p10) |
 | Package dates | 12.11.2026–22.11.2026 |
 | Vessel | Ocean Explorer |
 | Hotel | Included |
@@ -348,7 +348,7 @@ Ocean Explorer expedition option with arrival in Ushuaia, hotel and landing on t
 
 **Limitation:** Charters from Buenos Aires refer to other Quark packages, do not attribute them to the selected 11-day option.
 
-**Primary sources:** [V3-S012](https://www.quarkexpeditions.com/dates-and-rates), [V3-S013](https://www.quarkexpeditions.com/uk/expeditions/antarctic-explorer-discovering-the-7th-continent)
+**Primary sources:** V3-S012, V3-S013
 
 ### Swan Hellenic
 
@@ -358,7 +358,7 @@ Direct flight 11–20.11.2026 on SH Minerva; The Cruise Plus rate includes chart
 
 | Measure | Value |
 |---|---|
-| Program | Antarctic Wonders, M3026111109 |
+| Program | [Antarctic Wonders, M3026111109](https://indexresearch.ru/en/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p16) |
 | Package dates | 11.11.2026–20.11.2026 |
 | Vessel | SH Minerva |
 | Hotel | Included |
@@ -368,7 +368,7 @@ Direct flight 11–20.11.2026 on SH Minerva; The Cruise Plus rate includes chart
 
 **Limitation:** Cruise Plus fare inclusions cannot be transferred to other Swan Hellenic variants.
 
-**Primary sources:** [V3-S018](https://www.swanhellenic.com/cruise/antarctic-wonders-roundtrip-cruise-from-ushuaia-2026-11-11)
+**Primary sources:** V3-S018
 
 ## What to check before booking
 

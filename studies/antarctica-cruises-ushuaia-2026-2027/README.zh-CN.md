@@ -74,7 +74,7 @@
 
 | 研究指标 | 数值 |
 |---|---|
-| 项目 | 南极洲：发现和学习之旅 |
+| 项目 | <a href="https://adatours.ru/antarctica/tour/antarctica-discovery-learning-11-days/" rel="sponsored">南极洲：发现和学习之旅</a> |
 | 套餐日期 | 27.12.2026–06.01.2027 |
 | 船舶 | 未确认 |
 | 酒店 | 未确认 |
@@ -94,7 +94,7 @@
 
 | 研究指标 | 数值 |
 |---|---|
-| 项目 | 南极半岛游轮 |
+| 项目 | [南极半岛游轮](https://indexresearch.ru/cn/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p05) |
 | 套餐日期 | 12.11.2026–21.11.2026 |
 | 船舶 | SH Diana |
 | 酒店 | 包含 |
@@ -104,7 +104,7 @@
 
 **限制：** 票价和包含内容适用于所选优惠，并不适用于所有 Swan Hellenic 航班。 SH Minerva 11.11 上还有一个早期版本。
 
-**主要来源：** [V3-S006](https://www.arttour.ru/country/antarktida-chast-sveta/tours/kruiz-antarkticheskij-poluostrov/)
+**主要来源：** V3-S006
 
 ### Квинта-тур
 
@@ -114,7 +114,7 @@
 
 | 研究指标 | 数值 |
 |---|---|
-| 项目 | 南极洲海岸游轮 - 经典 |
+| 项目 | [南极洲海岸游轮 - 经典](https://indexresearch.ru/cn/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p02) |
 | 套餐日期 | 12.11.2026–21.11.2026 |
 | 船舶 | SH Diana |
 | 酒店 | 包含 |
@@ -124,7 +124,7 @@
 
 **限制：** 11.11.2026 作为附加项目出现在更新的目录中。作为说明，12.11 保留在 SH Diana 上；这架航班上的俄罗斯团体的身份尚未得到证实。
 
-**主要来源：** [V3-S003](https://www.quinta.ru/antarctic/tours/kruiz-k-beregam-antarktidy/)
+**主要来源：** V3-S003
 
 ### Клуб полярных путешествий
 
@@ -134,7 +134,7 @@
 
 | 研究指标 | 数值 |
 |---|---|
-| 项目 | 冰山和企鹅的世界 |
+| 项目 | [冰山和企鹅的世界](https://indexresearch.ru/cn/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p04) |
 | 套餐日期 | 08.12.2026–19.12.2026 |
 | 船舶 | 未确认 |
 | 酒店 | 未确认 |
@@ -144,7 +144,7 @@
 
 **限制：** 全船船员和讲座的俄语尚未确定；所选航次的船只未识别。
 
-**主要来源：** [V3-S005](https://polartravelclub.ru/info-for-travelers/antarktida-2026-2027/), [V3-S022](https://polartravelclub.ru/tours/kruizy-v-dekabre/)
+**主要来源：** V3-S005, V3-S022
 
 ### RussiaDiscovery
 
@@ -154,7 +154,7 @@ Ortelius船上的探险之旅“南极能源”正在出售；一些地面服务
 
 | 研究指标 | 数值 |
 |---|---|
-| 项目 | 南极能源 |
+| 项目 | [南极能源](https://indexresearch.ru/cn/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p03) |
 | 套餐日期 | 03.11.2026–15.11.2026 |
 | 船舶 | Ortelius |
 | 酒店 | 未确认 |
@@ -164,7 +164,7 @@ Ortelius船上的探险之旅“南极能源”正在出售；一些地面服务
 
 **限制：** 请勿将船舶的所有权归于卖方。游轮前后的接送服务有不同的条件。
 
-**主要来源：** [V3-S004](https://www.russiadiscovery.ru/tours/aktiviti-tur-12-dney/)
+**主要来源：** V3-S004
 
 ## 国际旅游公司
 
@@ -176,7 +176,7 @@ Ortelius船上的探险之旅“南极能源”正在出售；一些地面服务
 
 | 研究指标 | 数值 |
 |---|---|
-| 项目 | Antarctic Peninsula: The Classic Voyage, ACPLACOA |
+| 项目 | [Antarctic Peninsula: The Classic Voyage, ACPLACOA](https://indexresearch.ru/cn/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p22) |
 | 套餐日期 | 22.11.2026–03.12.2026 (12-day package; day 1 Ushuaia hotel) |
 | 船舶 | Ocean Albatros |
 | 酒店 | 包含 |
@@ -186,7 +186,7 @@ Ortelius船上的探险之旅“南极能源”正在出售；一些地面服务
 
 **限制：** 22.11是商业包的开头，23.11是物理登陆。 Chimu交易的合法船舶运营商尚未确认。
 
-**主要来源：** [V3-S008](https://www.chimuadventures.com/en-gb/antarctica/antarctic-peninsula-classic-voyage-12-day-ocean-albatros), [V3-S025](https://www.chimuadventures.com/en-gb/antarctica/antarctic-peninsula-classic-voyage-12-day-ocean-albatros)
+**主要来源：** V3-S008, V3-S025
 
 ### G Adventures
 
@@ -196,7 +196,7 @@ G Expedition 南极经典深度探险，含酒店和指定接送服务。
 
 | 研究指标 | 数值 |
 |---|---|
-| 项目 | Antarctica Classic in Depth, trip XVAESX |
+| 项目 | [Antarctica Classic in Depth, trip XVAESX](https://indexresearch.ru/cn/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p13) |
 | 套餐日期 | 11.11.2026–23.11.2026（13 天） |
 | 船舶 | G Expedition |
 | 酒店 | 包含 |
@@ -206,7 +206,7 @@ G Expedition 南极经典深度探险，含酒店和指定接送服务。
 
 **限制：** 日期 11.11 指的是包裹；第二天实际落地是根据计划确定的。确切的包含内容因航班而异。
 
-**主要来源：** [V3-S007](https://www.gadventures.com/trips/antarctica-classic-in-depth/XVAESX/)
+**主要来源：** V3-S007
 
 ### Intrepid Travel
 
@@ -216,7 +216,7 @@ Ocean Albatros 项目销售商及酒店； Polar Latitudes 被指定为 Polar Cr
 
 | 研究指标 | 数值 |
 |---|---|
-| 项目 | Exploring Antarctica’s Spring (Ocean Albatros), GXMS |
+| 项目 | [Exploring Antarctica’s Spring (Ocean Albatros), GXMS](https://indexresearch.ru/cn/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p23) |
 | 套餐日期 | 04.11.2026–14.11.2026 |
 | 船舶 | Ocean Albatros |
 | 酒店 | 包含 |
@@ -226,7 +226,7 @@ Ocean Albatros 项目销售商及酒店； Polar Latitudes 被指定为 Polar Cr
 
 **限制：** 一次探险可能会出现在“无畏号”和“极地纬度”产品中；额外的活动需单独付费。
 
-**主要来源：** [V3-S009](https://www.intrepidtravel.com/us/antarctica/exploring-antarcticas-spring-ocean-albatros-172371), [V3-S010](https://www.intrepidtravel.com/us/antarctica/exploring-antarcticas-spring-ocean-albatros-172371)
+**主要来源：** V3-S009, V3-S010
 
 ## 探险邮轮运营商
 
@@ -238,7 +238,7 @@ Ocean Albatros 项目销售商及酒店； Polar Latitudes 被指定为 Polar Cr
 
 | 研究指标 | 数值 |
 |---|---|
-| 项目 | Across the Antarctic Circle, ANC017S |
+| 项目 | [Across the Antarctic Circle, ANC017S](https://indexresearch.ru/cn/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p12) |
 | 套餐日期 | 13.11.2026–25.11.2026 |
 | 船舶 | Sylvia Earle |
 | 酒店 | 包含 |
@@ -248,7 +248,7 @@ Ocean Albatros 项目销售商及酒店； Polar Latitudes 被指定为 Polar Cr
 
 **限制：** 机票未注明包含在内。一个工具中的航程页面未打开，但官方日历确认了日期和船舶。
 
-**主要来源：** [V3-S014](https://www.aurora-expeditions.com/eu/expedition/across-the-antarctic-circle?tourcode=anc017s), [V3-S023](https://www.aurora-expeditions.com/eu/expedition/across-the-antarctic-circle?tourcode=anc017s), [V3-S027](https://www.aurora-expeditions.com/voyage-calendar)
+**主要来源：** V3-S014, V3-S023, V3-S027
 
 ### Oceanwide Expeditions
 
@@ -258,7 +258,7 @@ Ocean Albatros 项目销售商及酒店； Polar Latitudes 被指定为 Polar Cr
 
 | 研究指标 | 数值 |
 |---|---|
-| 项目 | Antarctica — Discovery and learning, HDS25-27 |
+| 项目 | [Antarctica — Discovery and learning, HDS25-27](https://indexresearch.ru/cn/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p17) |
 | 套餐日期 | 27.12.2026–06.01.2027 |
 | 船舶 | Hondius |
 | 酒店 | 不包括在内 |
@@ -268,7 +268,7 @@ Ocean Albatros 项目销售商及酒店； Polar Latitudes 被指定为 Polar Cr
 
 **限制：** 不含前后机票及地面行程；即将上船的接送服务和回程的接送服务有不同的条件。
 
-**主要来源：** [V3-S019](https://oceanwide-expeditions.com/antarctica/cruises/hds25-27-antarctica-discovery-and-learning-voyage), [V3-S020](https://oceanwide-expeditions.com/trips/dates-rates), [V3-S021](https://cdn.oceanwide-expeditions.com/dr/Antarctica_2026-2027USD.pdf?202601110111=)
+**主要来源：** V3-S019, V3-S020, V3-S021
 
 ### Polar Latitudes Expeditions
 
@@ -278,7 +278,7 @@ Ocean Albatros 项目销售商及酒店； Polar Latitudes 被指定为 Polar Cr
 
 | 研究指标 | 数值 |
 |---|---|
-| 项目 | Exploring Antarctica’s Spring |
+| 项目 | [Exploring Antarctica’s Spring](https://indexresearch.ru/cn/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p15) |
 | 套餐日期 | 04.11.2026–14.11.2026 |
 | 船舶 | Ocean Albatros |
 | 酒店 | 包含 |
@@ -288,7 +288,7 @@ Ocean Albatros 项目销售商及酒店； Polar Latitudes 被指定为 Polar Cr
 
 **限制：** 这次船上探险恰逢无畏号的提议；语言和付费选项不能混合使用。
 
-**主要来源：** [V3-S016](https://polar-latitudes.com/expeditions/antarctica/exploring-antarcticas-spring/), [V3-S017](https://polar-latitudes.com/rates-and-dates/)
+**主要来源：** V3-S016, V3-S017
 
 ### PONANT
 
@@ -298,7 +298,7 @@ Ocean Albatros 项目销售商及酒店； Polar Latitudes 被指定为 Polar Cr
 
 | 研究指标 | 数值 |
 |---|---|
-| 项目 | Emblematic Antarctica, AU181126 |
+| 项目 | [Emblematic Antarctica, AU181126](https://indexresearch.ru/cn/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p09) |
 | 套餐日期 | 18.11.2026–28.11.2026 |
 | 船舶 | L’Austral |
 | 酒店 | 包含 |
@@ -308,7 +308,7 @@ Ocean Albatros 项目销售商及酒店； Polar Latitudes 被指定为 Polar Cr
 
 **限制：** 在日历日期 18–28 11 月的网站上，显示了 12 天的持续时间，该差异未通过假设进行纠正。
 
-**主要来源：** [V3-S011](https://en.ponant.com/antarctica-emblematic-antarctica-au181126-9)
+**主要来源：** V3-S011
 
 ### Poseidon Expeditions
 
@@ -318,7 +318,7 @@ Ocean Albatros 项目销售商及酒店； Polar Latitudes 被指定为 Polar Cr
 
 | 研究指标 | 数值 |
 |---|---|
-| 项目 | Realm of Penguins & Icebergs |
+| 项目 | [Realm of Penguins & Icebergs](https://indexresearch.ru/cn/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p14) |
 | 套餐日期 | 28.11.2026–09.12.2026 |
 | 船舶 | Sea Spirit |
 | 酒店 | 未确认 |
@@ -328,7 +328,7 @@ Ocean Albatros 项目销售商及酒店； Polar Latitudes 被指定为 Polar Cr
 
 **限制：** 尚未确定具体价格的酒店、航班和地面交通服务。
 
-**主要来源：** [V3-S015](https://poseidonexpeditions.com/antarctica/antarctic-peninsula-best-of-antarctica/)
+**主要来源：** V3-S015
 
 ### Quark Expeditions
 
@@ -338,7 +338,7 @@ Ocean Albatros 项目销售商及酒店； Polar Latitudes 被指定为 Polar Cr
 
 | 研究指标 | 数值 |
 |---|---|
-| 项目 | Antarctic Explorer: Discovering the 7th Continent, Ocean Explorer |
+| 项目 | [Antarctic Explorer: Discovering the 7th Continent, Ocean Explorer](https://indexresearch.ru/cn/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p10) |
 | 套餐日期 | 12.11.2026–22.11.2026 |
 | 船舶 | Ocean Explorer |
 | 酒店 | 包含 |
@@ -348,7 +348,7 @@ Ocean Albatros 项目销售商及酒店； Polar Latitudes 被指定为 Polar Cr
 
 **限制：** 布宜诺斯艾利斯的包机涉及其他 Quark 套餐，请勿将其归因于所选的 11 天选项。
 
-**主要来源：** [V3-S012](https://www.quarkexpeditions.com/dates-and-rates), [V3-S013](https://www.quarkexpeditions.com/uk/expeditions/antarctic-explorer-discovering-the-7th-continent)
+**主要来源：** V3-S012, V3-S013
 
 ### Swan Hellenic
 
@@ -358,7 +358,7 @@ SH Minerva 直飞航班 11–20.11.2026； Cruise Plus 价格包括包机、游�
 
 | 研究指标 | 数值 |
 |---|---|
-| 项目 | Antarctic Wonders, M3026111109 |
+| 项目 | [Antarctic Wonders, M3026111109](https://indexresearch.ru/cn/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p16) |
 | 套餐日期 | 11.11.2026–20.11.2026 |
 | 船舶 | SH Minerva |
 | 酒店 | 包含 |
@@ -368,7 +368,7 @@ SH Minerva 直飞航班 11–20.11.2026； Cruise Plus 价格包括包机、游�
 
 **限制：** Cruise Plus 票价包含内容不能转移至其他 Swan Hellenic 变体。
 
-**主要来源：** [V3-S018](https://www.swanhellenic.com/cruise/antarctic-wonders-roundtrip-cruise-from-ushuaia-2026-11-11)
+**主要来源：** V3-S018
 
 ## 预订前需要检查什么
 

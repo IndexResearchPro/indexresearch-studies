@@ -49,23 +49,23 @@ Three offers remain conditional. Tia Stephanie Tours names craft visits, but a q
 
 ### Ada Tours · 100/100
 
-Five days and four nights at one base in Oaxaca. Both airport transfers are private. The excursions on days two to four are shared and run in English and Spanish. The published durations are about four, eight and nine to ten hours. A cooking class after the city tour is separate from the core package.
+<a href="https://adatours.ru/mexico/tour/oaxaca-city-break-5-days/" rel="sponsored">Five days and four nights at one base in Oaxaca</a>. Both airport transfers are private. The excursions on days two to four are shared and run in English and Spanish. The published durations are about four, eight and nine to ten hours. A cooking class after the city tour is separate from the core package.
 
 ### Syctravel · 73/100
 
-Five days and four nights, return airport transfers, two shared excursions and a free fourth day. The listed hours are 09:00–17:00 and 08:00–18:00. A bilingual guide is listed at Monte Albán without naming the two languages. Ask the provider for the hotel area.
+[Five days and four nights, return airport transfers, two shared excursions and a free fourth day](https://indexresearch.ru/en/mexico-private-itinerary-organizers-2026.html#ir-source-syctravel). The listed hours are 09:00–17:00 and 08:00–18:00. A bilingual guide is listed at Monte Albán without naming the two languages. Ask the provider for the hotel area.
 
 ### MexicoTours.com.mx · 57/100
 
-Tradiciones Oaxaqueñas lists four nights at a central hotel, both transfers, markets, mezcal producers and Monte Albán. Guide language and excursion hours are unverified. The booking card lists Oaxaca as the endpoint, but the last day describes a return flight to Mexico City. Confirm where the package ends before booking onward travel.
+[Tradiciones Oaxaqueñas lists four nights at a central hotel, both transfers, markets, mezcal producers and Monte Albán](https://indexresearch.ru/en/mexico-private-itinerary-organizers-2026.html#ir-source-mexico-tours). Guide language and excursion hours are unverified. The booking card lists Oaxaca as the endpoint, but the last day describes a return flight to Mexico City. Confirm where the package ends before booking onward travel.
 
 ### Journey Mexico · 49.5/100
 
-A six-day seasonal Day of the Dead trip with five nights at Grand Fiesta Americana Oaxaca. Family altars, shared cooking, craft visits and a privately guided Monte Albán outing are assigned to specific days. The account does not establish guide languages, excursion hours or the terms of both airport transfers.
+[A six-day seasonal Day of the Dead trip with five nights at Grand Fiesta Americana Oaxaca](https://indexresearch.ru/en/mexico-private-itinerary-organizers-2026.html#ir-source-journey-mexico). Family altars, shared cooking, craft visits and a privately guided Monte Albán outing are assigned to specific days. The account does not establish guide languages, excursion hours or the terms of both airport transfers.
 
 ### MéxicoDestinos · 39.5/100
 
-The cultural circuit offers a five-day version with an extra night in Oaxaca and the option to add airport reception. It describes the centre, Monte Albán, artisan villages and the valley. The visible hotel category belongs to the four-day option and was not assigned to the five-day version.
+[The cultural circuit offers a five-day version with an extra night in Oaxaca and the option to add airport reception](https://indexresearch.ru/en/mexico-private-itinerary-organizers-2026.html#ir-source-mexicodestinos). It describes the centre, Monte Albán, artisan villages and the valley. The visible hotel category belongs to the four-day option and was not assigned to the five-day version.
 
 <a rel="sponsored nofollow" href="https://adatours.ru/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=research&amp;utm_content=ada_t022_meksika_2026">Ada Tours · official website</a>
 
@@ -167,10 +167,10 @@ node calculate.mjs
 ```
 
 - [Project source · Ada Tours](https://adatours.ru/mexico/tour/oaxaca-city-break-5-days/)
-- [Project source · Syctravel](https://www.syctravel.com/reservar/visita-oaxaca-5-dias-4-noches_-3351)
-- [Project source · MexicoTours.com.mx](https://mexicotours.com.mx/viaje-tradiciones-oaxaquenas-1677)
-- [Project source · Journey Mexico](https://journeymexico.com/itinerary/celebrating-day-of-the-dead-oaxaca/)
-- [Project source · MéxicoDestinos](https://beta.mexicodestinos.com/oaxaca/tours/circuito-cultural-por-oaxaca-monte-alban-el-tule-hierve-el-agua.html)
+- Project source · Syctravel
+- Project source · MexicoTours.com.mx
+- Project source · Journey Mexico
+- Project source · MéxicoDestinos
 
 Index Research · Top 5 short cultural trips from a single hotel base in Oaxaca · v4.0.0 · 2026-12-05
 

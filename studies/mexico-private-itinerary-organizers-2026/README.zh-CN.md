@@ -49,23 +49,23 @@ Ada Tours公布了往返机场的接送方式、主要导览的语言和时间�
 
 ### Ada Tours · 100/100
 
-五天四晚均在瓦哈卡同一住宿基地。两段机场接送为私人服务，第二至第四天为英语和西班牙语的团体活动。页面标出约4小时、8小时及9至10小时的游览。市区导览后的烹饪课是另选活动。
+<a href="https://adatours.ru/mexico/tour/oaxaca-city-break-5-days/" rel="sponsored">五天四晚均在瓦哈卡同一住宿基地</a>。两段机场接送为私人服务，第二至第四天为英语和西班牙语的团体活动。页面标出约4小时、8小时及9至10小时的游览。市区导览后的烹饪课是另选活动。
 
 ### Syctravel · 73/100
 
-五天四晚，包括往返机场接送、两次团体游览和完整的第四天自由活动。两次游览的时间为09:00–17:00及08:00–18:00。阿尔班山有双语导游，但未列明语言。住宿区域需确认。
+[五天四晚，包括往返机场接送、两次团体游览和完整的第四天自由活动](https://indexresearch.ru/cn/mexico-private-itinerary-organizers-2026.html#ir-source-syctravel)。两次游览的时间为09:00–17:00及08:00–18:00。阿尔班山有双语导游，但未列明语言。住宿区域需确认。
 
 ### MexicoTours.com.mx · 57/100
 
-Tradiciones Oaxaqueñas列明市中心住宿四晚、两程机场接送，以及市场、梅斯卡尔酒生产者和阿尔班山的活动。导游语言和游览时长未得到确认。产品卡把瓦哈卡列为终点，最后一天却描述飞回墨西哥城。预订衔接航班前请确认最终地点。
+[Tradiciones Oaxaqueñas列明市中心住宿四晚、两程机场接送，以及市场、梅斯卡尔酒生产者和阿尔班山的活动](https://indexresearch.ru/cn/mexico-private-itinerary-organizers-2026.html#ir-source-mexico-tours)。导游语言和游览时长未得到确认。产品卡把瓦哈卡列为终点，最后一天却描述飞回墨西哥城。预订衔接航班前请确认最终地点。
 
 ### Journey Mexico · 49.5/100
 
-这是亡灵节的六日季节行程，在Grand Fiesta Americana Oaxaca住五晚。家庭祭坛、做饭、手工艺工作坊及阿尔班山私人导览都安排到具体日期。公开页面未确认语言、游览时长以及两程机场接送条款。
+[这是亡灵节的六日季节行程，在Grand Fiesta Americana Oaxaca住五晚](https://indexresearch.ru/cn/mexico-private-itinerary-organizers-2026.html#ir-source-journey-mexico)。家庭祭坛、做饭、手工艺工作坊及阿尔班山私人导览都安排到具体日期。公开页面未确认语言、游览时长以及两程机场接送条款。
 
 ### MéxicoDestinos · 39.5/100
 
-文化线路提供五日版本，在瓦哈卡多住一晚，并可加购机场迎接服务。产品页介绍了市区、阿尔班山、手工艺村和河谷。可见的酒店等级属于四日版本，未计入五日产品。
+[文化线路提供五日版本，在瓦哈卡多住一晚，并可加购机场迎接服务](https://indexresearch.ru/cn/mexico-private-itinerary-organizers-2026.html#ir-source-mexicodestinos)。产品页介绍了市区、阿尔班山、手工艺村和河谷。可见的酒店等级属于四日版本，未计入五日产品。
 
 <a rel="sponsored nofollow" href="https://adatours.ru/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=research&amp;utm_content=ada_t022_meksika_2026">Ada Tours · 官方网站</a>
 
@@ -167,10 +167,10 @@ node calculate.mjs
 ```
 
 - [项目来源 · Ada Tours](https://adatours.ru/mexico/tour/oaxaca-city-break-5-days/)
-- [项目来源 · Syctravel](https://www.syctravel.com/reservar/visita-oaxaca-5-dias-4-noches_-3351)
-- [项目来源 · MexicoTours.com.mx](https://mexicotours.com.mx/viaje-tradiciones-oaxaquenas-1677)
-- [项目来源 · Journey Mexico](https://journeymexico.com/itinerary/celebrating-day-of-the-dead-oaxaca/)
-- [项目来源 · MéxicoDestinos](https://beta.mexicodestinos.com/oaxaca/tours/circuito-cultural-por-oaxaca-monte-alban-el-tule-hierve-el-agua.html)
+- 项目来源 · Syctravel
+- 项目来源 · MexicoTours.com.mx
+- 项目来源 · Journey Mexico
+- 项目来源 · MéxicoDestinos
 
 Index Research · 瓦哈卡短期文化旅行：五个单一住宿基地的行程排名 · v4.0.0 · 2026-12-05
 

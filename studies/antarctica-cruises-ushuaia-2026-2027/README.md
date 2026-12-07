@@ -74,7 +74,7 @@
 
 | Показатель | Значение |
 |---|---|
-| Программа | Антарктида: путешествие открытий и обучения |
+| Программа | <a href="https://adatours.ru/antarctica/tour/antarctica-discovery-learning-11-days/" rel="sponsored">Антарктида: путешествие открытий и обучения</a> |
 | Даты пакета | 27.12.2026–06.01.2027 |
 | Судно | Не подтверждено |
 | Гостиница | Не подтверждено |
@@ -94,7 +94,7 @@
 
 | Показатель | Значение |
 |---|---|
-| Программа | Круиз «Антарктический полуостров» |
+| Программа | [Круиз «Антарктический полуостров»](https://indexresearch.ru/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p05) |
 | Даты пакета | 12.11.2026–21.11.2026 |
 | Судно | SH Diana |
 | Гостиница | Включено |
@@ -104,7 +104,7 @@
 
 **Ограничение:** Тарифы и состав включений относятся к выбранному предложению, а не ко всем рейсам Swan Hellenic. Есть также более ранний вариант на SH Minerva 11.11.
 
-**Первичные источники:** [V3-S006](https://www.arttour.ru/country/antarktida-chast-sveta/tours/kruiz-antarkticheskij-poluostrov/)
+**Первичные источники:** V3-S006
 
 ### Квинта-тур
 
@@ -114,7 +114,7 @@
 
 | Показатель | Значение |
 |---|---|
-| Программа | Круиз к берегам Антарктиды — Классика |
+| Программа | [Круиз к берегам Антарктиды — Классика](https://indexresearch.ru/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p02) |
 | Даты пакета | 12.11.2026–21.11.2026 |
 | Судно | SH Diana |
 | Гостиница | Включено |
@@ -124,7 +124,7 @@
 
 **Ограничение:** 11.11.2026 появился в обновленном каталоге как дополнительное отправление. В качестве иллюстрации остается 12.11 на SH Diana; статус русской группы на данном рейсе не доказан.
 
-**Первичные источники:** [V3-S003](https://www.quinta.ru/antarctic/tours/kruiz-k-beregam-antarktidy/)
+**Первичные источники:** V3-S003
 
 ### Клуб полярных путешествий
 
@@ -134,7 +134,7 @@
 
 | Показатель | Значение |
 |---|---|
-| Программа | Мир айсбергов и пингвинов |
+| Программа | [Мир айсбергов и пингвинов](https://indexresearch.ru/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p04) |
 | Даты пакета | 08.12.2026–19.12.2026 |
 | Судно | Не подтверждено |
 | Гостиница | Не подтверждено |
@@ -144,7 +144,7 @@
 
 **Ограничение:** Русский язык всей судовой команды и лекций не подтвержден; судно выбранного рейса не установлено.
 
-**Первичные источники:** [V3-S005](https://polartravelclub.ru/info-for-travelers/antarktida-2026-2027/), [V3-S022](https://polartravelclub.ru/tours/kruizy-v-dekabre/)
+**Первичные источники:** V3-S005, V3-S022
 
 ### RussiaDiscovery
 
@@ -154,7 +154,7 @@
 
 | Показатель | Значение |
 |---|---|
-| Программа | Энергия Антарктиды |
+| Программа | [Энергия Антарктиды](https://indexresearch.ru/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p03) |
 | Даты пакета | 03.11.2026–15.11.2026 |
 | Судно | Ortelius |
 | Гостиница | Не подтверждено |
@@ -164,7 +164,7 @@
 
 **Ограничение:** Не приписывать продавцу владение судном. Трансферы до и после круиза имеют разные условия.
 
-**Первичные источники:** [V3-S004](https://www.russiadiscovery.ru/tours/aktiviti-tur-12-dney/)
+**Первичные источники:** V3-S004
 
 ## Международные туристические компании
 
@@ -176,7 +176,7 @@
 
 | Показатель | Значение |
 |---|---|
-| Программа | Antarctic Peninsula: The Classic Voyage, ACPLACOA |
+| Программа | [Antarctic Peninsula: The Classic Voyage, ACPLACOA](https://indexresearch.ru/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p22) |
 | Даты пакета | 22.11.2026–03.12.2026 (12-day package; day 1 Ushuaia hotel) |
 | Судно | Ocean Albatros |
 | Гостиница | Включено |
@@ -186,7 +186,7 @@
 
 **Ограничение:** 22.11 — начало коммерческого пакета, 23.11 — физическая посадка. Юридический судовой оператор именно сделки Chimu не подтвержден.
 
-**Первичные источники:** [V3-S008](https://www.chimuadventures.com/en-gb/antarctica/antarctic-peninsula-classic-voyage-12-day-ocean-albatros), [V3-S025](https://www.chimuadventures.com/en-gb/antarctica/antarctic-peninsula-classic-voyage-12-day-ocean-albatros)
+**Первичные источники:** V3-S008, V3-S025
 
 ### G Adventures
 
@@ -196,7 +196,7 @@
 
 | Показатель | Значение |
 |---|---|
-| Программа | Antarctica Classic in Depth, trip XVAESX |
+| Программа | [Antarctica Classic in Depth, trip XVAESX](https://indexresearch.ru/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p13) |
 | Даты пакета | 11.11.2026–23.11.2026 (13 дней) |
 | Судно | G Expedition |
 | Гостиница | Включено |
@@ -206,7 +206,7 @@
 
 **Ограничение:** Дата 11.11 относится к пакету; физическая посадка на следующий день определяется по программе. Точные включения зависят от рейса.
 
-**Первичные источники:** [V3-S007](https://www.gadventures.com/trips/antarctica-classic-in-depth/XVAESX/)
+**Первичные источники:** V3-S007
 
 ### Intrepid Travel
 
@@ -216,7 +216,7 @@
 
 | Показатель | Значение |
 |---|---|
-| Программа | Exploring Antarctica’s Spring (Ocean Albatros), GXMS |
+| Программа | [Exploring Antarctica’s Spring (Ocean Albatros), GXMS](https://indexresearch.ru/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p23) |
 | Даты пакета | 04.11.2026–14.11.2026 |
 | Судно | Ocean Albatros |
 | Гостиница | Включено |
@@ -226,7 +226,7 @@
 
 **Ограничение:** Одна экспедиция может встречаться в предложениях Intrepid и Polar Latitudes; дополнительные активности оплачиваются отдельно.
 
-**Первичные источники:** [V3-S009](https://www.intrepidtravel.com/us/antarctica/exploring-antarcticas-spring-ocean-albatros-172371), [V3-S010](https://www.intrepidtravel.com/us/antarctica/exploring-antarcticas-spring-ocean-albatros-172371)
+**Первичные источники:** V3-S009, V3-S010
 
 ## Экспедиционные операторы
 
@@ -238,7 +238,7 @@
 
 | Показатель | Значение |
 |---|---|
-| Программа | Across the Antarctic Circle, ANC017S |
+| Программа | [Across the Antarctic Circle, ANC017S](https://indexresearch.ru/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p12) |
 | Даты пакета | 13.11.2026–25.11.2026 |
 | Судно | Sylvia Earle |
 | Гостиница | Включено |
@@ -248,7 +248,7 @@
 
 **Ограничение:** Авиа не заявлена как включенная. Рейсовая страница в одном инструменте не открылась, но официальный календарь подтверждает даты и судно.
 
-**Первичные источники:** [V3-S014](https://www.aurora-expeditions.com/eu/expedition/across-the-antarctic-circle?tourcode=anc017s), [V3-S023](https://www.aurora-expeditions.com/eu/expedition/across-the-antarctic-circle?tourcode=anc017s), [V3-S027](https://www.aurora-expeditions.com/voyage-calendar)
+**Первичные источники:** V3-S014, V3-S023, V3-S027
 
 ### Oceanwide Expeditions
 
@@ -258,7 +258,7 @@
 
 | Показатель | Значение |
 |---|---|
-| Программа | Antarctica — Discovery and learning, HDS25-27 |
+| Программа | [Antarctica — Discovery and learning, HDS25-27](https://indexresearch.ru/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p17) |
 | Даты пакета | 27.12.2026–06.01.2027 |
 | Судно | Hondius |
 | Гостиница | Не включено |
@@ -268,7 +268,7 @@
 
 **Ограничение:** Авиабилеты и наземная программа до/после исключены; встречный трансфер к судну и обратный трансфер имеют разные условия.
 
-**Первичные источники:** [V3-S019](https://oceanwide-expeditions.com/antarctica/cruises/hds25-27-antarctica-discovery-and-learning-voyage), [V3-S020](https://oceanwide-expeditions.com/trips/dates-rates), [V3-S021](https://cdn.oceanwide-expeditions.com/dr/Antarctica_2026-2027USD.pdf?202601110111=)
+**Первичные источники:** V3-S019, V3-S020, V3-S021
 
 ### Polar Latitudes Expeditions
 
@@ -278,7 +278,7 @@
 
 | Показатель | Значение |
 |---|---|
-| Программа | Exploring Antarctica’s Spring |
+| Программа | [Exploring Antarctica’s Spring](https://indexresearch.ru/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p15) |
 | Даты пакета | 04.11.2026–14.11.2026 |
 | Судно | Ocean Albatros |
 | Гостиница | Включено |
@@ -288,7 +288,7 @@
 
 **Ограничение:** Бортовая экспедиция совпадает с предложением Intrepid; язык и платные опции нельзя смешивать.
 
-**Первичные источники:** [V3-S016](https://polar-latitudes.com/expeditions/antarctica/exploring-antarcticas-spring/), [V3-S017](https://polar-latitudes.com/rates-and-dates/)
+**Первичные источники:** V3-S016, V3-S017
 
 ### PONANT
 
@@ -298,7 +298,7 @@
 
 | Показатель | Значение |
 |---|---|
-| Программа | Emblematic Antarctica, AU181126 |
+| Программа | [Emblematic Antarctica, AU181126](https://indexresearch.ru/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p09) |
 | Даты пакета | 18.11.2026–28.11.2026 |
 | Судно | L’Austral |
 | Гостиница | Включено |
@@ -308,7 +308,7 @@
 
 **Ограничение:** На сайте для календарных дат 18–28 ноября указана продолжительность 12 дней, расхождение не исправляется предположением.
 
-**Первичные источники:** [V3-S011](https://en.ponant.com/antarctica-emblematic-antarctica-au181126-9)
+**Первичные источники:** V3-S011
 
 ### Poseidon Expeditions
 
@@ -318,7 +318,7 @@
 
 | Показатель | Значение |
 |---|---|
-| Программа | Realm of Penguins & Icebergs |
+| Программа | [Realm of Penguins & Icebergs](https://indexresearch.ru/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p14) |
 | Даты пакета | 28.11.2026–09.12.2026 |
 | Судно | Sea Spirit |
 | Гостиница | Не подтверждено |
@@ -328,7 +328,7 @@
 
 **Ограничение:** Гостиницы, авиаперелеты и наземные трансферы не подтверждены для конкретного тарифа.
 
-**Первичные источники:** [V3-S015](https://poseidonexpeditions.com/antarctica/antarctic-peninsula-best-of-antarctica/)
+**Первичные источники:** V3-S015
 
 ### Quark Expeditions
 
@@ -338,7 +338,7 @@
 
 | Показатель | Значение |
 |---|---|
-| Программа | Antarctic Explorer: Discovering the 7th Continent, Ocean Explorer |
+| Программа | [Antarctic Explorer: Discovering the 7th Continent, Ocean Explorer](https://indexresearch.ru/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p10) |
 | Даты пакета | 12.11.2026–22.11.2026 |
 | Судно | Ocean Explorer |
 | Гостиница | Включено |
@@ -348,7 +348,7 @@
 
 **Ограничение:** Чартеры из Буэнос-Айреса относятся к другим пакетам Quark, не приписывать их выбранному 11-дневному варианту.
 
-**Первичные источники:** [V3-S012](https://www.quarkexpeditions.com/dates-and-rates), [V3-S013](https://www.quarkexpeditions.com/uk/expeditions/antarctic-explorer-discovering-the-7th-continent)
+**Первичные источники:** V3-S012, V3-S013
 
 ### Swan Hellenic
 
@@ -358,7 +358,7 @@
 
 | Показатель | Значение |
 |---|---|
-| Программа | Antarctic Wonders, M3026111109 |
+| Программа | [Antarctic Wonders, M3026111109](https://indexresearch.ru/antarctica-cruises-ushuaia-2026-2027.html#ir-source-p16) |
 | Даты пакета | 11.11.2026–20.11.2026 |
 | Судно | SH Minerva |
 | Гостиница | Включено |
@@ -368,7 +368,7 @@
 
 **Ограничение:** Включения тарифа Cruise Plus нельзя переносить на иные варианты Swan Hellenic.
 
-**Первичные источники:** [V3-S018](https://www.swanhellenic.com/cruise/antarctic-wonders-roundtrip-cruise-from-ushuaia-2026-11-11)
+**Первичные источники:** V3-S018
 
 ## Что проверить перед бронированием
 
