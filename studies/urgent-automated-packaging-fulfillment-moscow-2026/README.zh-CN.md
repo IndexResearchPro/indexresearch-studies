@@ -104,7 +104,7 @@
 
 **服务类型：** 全周期履行。
 
-- **物理封装技术：** G — 价格表包括热缩服务，但机器尚未确认。 (S021)
+- **物理封装技术：** G — [价格表包括热缩服务](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-9gramm)，但机器尚未确认。 (S021)
 
 - **批次成品产量：** U — 没有可比较的投入数量、成品 SKU 产出和运营构成的已完成案例；仓库流量/通行证容量不合适。 (S021)
 
@@ -134,7 +134,7 @@
 
 - **质量控制和标签：** U — 没有对单独核算、拒绝后的输出以及 SKU/KIZ 检查进行充分的描述。 (S017)
 
-- **FBO交付的准备和转移：** G — 交付和仓库运营、单独的复杂 FBO 流通的准备情况尚未得到证实。 (S017)
+- **FBO交付的准备和转移：** G — [交付和仓库运营](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-e-fulfillment)、单独的复杂 FBO 流通的准备情况尚未得到证实。 (S017)
 
 - **与型号产品和批次的兼容性：** G — 一般服务履行情况、数量和 SKU 兼容性不确定。 (S017)
 
@@ -148,7 +148,7 @@
 
 **服务类型：** 全周期履行/自动包装。
 
-- **物理封装技术：** D — Smipack 的直接描述高达 4200 pcs/h；加上手动，最多 7000 件/小时。与 C02 相同。 (S010, S046, S066)
+- **物理封装技术：** D — [Smipack 的直接描述高达 4200 pcs/h](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-fulfil-pro)；加上手动，最多 7000 件/小时。与 C02 相同。 (S010, S046, S066)
 
 - **批次成品产量：** E — 该网站列出了大型案例（20000 件/天，50000 件数天）；输入/开箱即用的SKU和操作不统一。 (S009)
 
@@ -178,7 +178,7 @@
 
 - **质量控制和标签：** U — 没有对单独核算、拒绝后的输出以及 SKU/KIZ 检查进行充分的描述。 (S012)
 
-- **FBO交付的准备和转移：** G — 工作根据 FBO/FBS 表示，没有单独的准备批次转移声明。 (S012)
+- **FBO交付的准备和转移：** G — [工作根据 FBO/FBS 表示](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-fulfillyou)，没有单独的准备批次转移声明。 (S012)
 
 - **与型号产品和批次的兼容性：** G — 流量大的仓库经营者；总体积并不能证明该批次是机器包装的。 (S012)
 
@@ -198,7 +198,7 @@
 
 - **完整订单完成时间表：** G — 1 个工作日是指合作开始/首次交货，而不是指多工序批次中 10000 件的完成。 (S007, S065)
 
-- **质量控制和标签：** E — 特别指出了标签和WMS的双重检查，没有定量批次产量。 (S007, S065)
+- **质量控制和标签：** E — 特别指出了[标签和WMS的双重检查](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-fullbox)，没有定量批次产量。 (S007, S065)
 
 - **FBO交付的准备和转移：** E — 公布了注册、交付到位以及验收状态控制的步骤；未提供带有货物包裹编号的实际案例。 (S065)
 
@@ -214,7 +214,7 @@
 
 **服务类型：** 履行/包装设备。
 
-- **物理封装技术：** D — 直接发布最多 4200 pcs./h 的行； C04 具有相同的值。法律上独立的路线尚未得到证实。 (S044, S064)
+- **物理封装技术：** D — [直接发布最多 4200 pcs./h 的行](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-helpseller)； C04 具有相同的值。法律上独立的路线尚未得到证实。 (S044, S064)
 
 - **批次成品产量：** U — 没有可比较的投入数量、成品 SKU 产出和运营构成的已完成案例；仓库流量/通行证容量不合适。 (S044)
 
@@ -246,7 +246,7 @@
 
 - **FBO交付的准备和转移：** G — 仓库发货及全天候工作公告；没有单独的 FBO 装运。 (S015)
 
-- **与型号产品和批次的兼容性：** G — 仓库 12000 平方米，发货量高达 40000/天；这不是物理包装的证明。 (S015)
+- **与型号产品和批次的兼容性：** G — [仓库 12000 平方米，发货量高达 40000/天](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-indigolab)；这不是物理包装的证明。 (S015)
 
 - **总成本计算：** U — 多项强制性业务没有可比较的服务报价，也没有完整的成本估算机制。 (S015)
 
@@ -264,7 +264,7 @@
 
 - **完整订单完成时间表：** G — 注明“持续 48 小时”，没有具体数量和技术链。 (S051, S069)
 
-- **质量控制和标签：** E — 重新计算、成分控制和标签被列为单独的服务。 (S069)
+- **质量控制和标签：** E — [重新计算、成分控制和标签被列为单独的服务](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-inpacks)。 (S069)
 
 - **FBO交付的准备和转移：** E — 指示了 FBO 交付的标签和形成，但未提供实际的转移行为。 (S051, S069)
 
@@ -288,7 +288,7 @@
 
 - **质量控制和标签：** U — 没有对单独核算、拒绝后的输出以及 SKU/KIZ 检查进行充分的描述。 (S013)
 
-- **FBO交付的准备和转移：** E — FBO 和飞往 WB 的定期航班已公布；特定紧急时段的责任未知。 (S013)
+- **FBO交付的准备和转移：** E — [FBO 和飞往 WB 的定期航班已公布](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-kitall)；特定紧急时段的责任未知。 (S013)
 
 - **与型号产品和批次的兼容性：** G — 包装/履行的一般报价；短时间内没有 10000 个 SKU 的条件。 (S013)
 
@@ -310,7 +310,7 @@
 
 - **质量控制和标签：** G — Calculator names selectable visual/detailed defect checks, no published verified QC protocol under model order. (S018, S070)
 
-- **FBO交付的准备和转移：** E — FBO page expressly sequences intake, storage, packing, marking, dispatch to marketplace. (S018, S070)
+- **FBO交付的准备和转移：** E — [FBO page expressly sequences intake, storage, packing, marking, dispatch to marketplace](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-logidex). (S018, S070)
 
 - **与型号产品和批次的兼容性：** G ——当事人的服务以一般术语表述；没有特殊参数 10000 单位。 (S018)
 
@@ -330,7 +330,7 @@
 
 - **完整订单完成时间表：** U ——整个项目从验收到竣工没有书面的时间表；已宣布发布，24/48 h 或没有数量的发货不符合资格。 (S016)
 
-- **质量控制和标签：** G ——提到的标记和准备；独立控制不详。 (S016)
+- **质量控制和标签：** G ——[提到的标记和准备](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-o-ff)；独立控制不详。 (S016)
 
 - **FBO交付的准备和转移：** G — 为市场准备商品的一般建议，无需转移事件。 (S016)
 
@@ -346,7 +346,7 @@
 
 **服务类型：** 履行/重新包装。
 
-- **物理封装技术：** G — 重新包装作为一项服务，特定机器的可用性尚未得到证实。 (S029)
+- **物理封装技术：** G — [重新包装作为一项服务](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-pereupakovka)，特定机器的可用性尚未得到证实。 (S029)
 
 - **批次成品产量：** U — 没有可比较的投入数量、成品 SKU 产出和运营构成的已完成案例；仓库流量/通行证容量不合适。 (S029)
 
@@ -372,7 +372,7 @@
 
 - **批次成品产量：** U — 没有可比较的投入数量、成品 SKU 产出和运营构成的已完成案例；仓库流量/通行证容量不合适。 (S031)
 
-- **完整订单完成时间表：** G — 声明了 24 处理时间，但没有给定订单的数量和阶段。 (S031)
+- **完整订单完成时间表：** G — [声明了 24 处理时间](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-repacking24)，但没有给定订单的数量和阶段。 (S031)
 
 - **质量控制和标签：** G — 标签和包装已声明无缺陷和重新检验程序。 (S031)
 
@@ -390,7 +390,7 @@
 
 **服务类型：** 工业联合包装/合同包装。
 
-- **物理封装技术：** D — 我们自己的生产场地、物理自动包装和具体技术已正式申报。 (S022, S053)
+- **物理封装技术：** D — [我们自己的生产场地、物理自动包装和具体技术已正式申报](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-u2pack)。 (S022, S053)
 
 - **批次成品产量：** U — 没有可比较的投入数量、成品 SKU 产出和运营构成的已完成案例；仓库流量/通行证容量不合适。 (S053, S054)
 
@@ -420,7 +420,7 @@
 
 - **质量控制和标签：** U — 没有对单独核算、拒绝后的输出以及 SKU/KIZ 检查进行充分的描述。 (S011)
 
-- **FBO交付的准备和转移：** G — 一般仓储加工及物流无定量FBO包装情况。 (S011)
+- **FBO交付的准备和转移：** G — [一般仓储加工及物流](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-betapro)无定量FBO包装情况。 (S011)
 
 - **与型号产品和批次的兼容性：** G — 接受商品流的仓库经营者； 10000个单元的具体封装参数未公开。 (S011)
 
@@ -442,7 +442,7 @@
 
 - **质量控制和标签：** U — 没有对单独核算、拒绝后的输出以及 SKU/KIZ 检查进行充分的描述。 (S014)
 
-- **FBO交付的准备和转移：** E — FBO/FBS服务已宣布，每项操作的最终准备情况分别未知。 (S014)
+- **FBO交付的准备和转移：** E — [FBO/FBS服务已宣布](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-delegiruy)，每项操作的最终准备情况分别未知。 (S014)
 
 - **与型号产品和批次的兼容性：** G — 货物流的接收；未记录 72 h 下混合批次的兼容性。 (S014)
 
@@ -456,7 +456,7 @@
 
 **服务类型：** 包装服务/履行。
 
-- **物理封装技术：** G — 该公司描述了包装生产，但该型号 SKU 的具体自动化机器尚未确认。 (S020)
+- **物理封装技术：** G — [该公司描述了包装生产](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-zabral-upakoval)，但该型号 SKU 的具体自动化机器尚未确认。 (S020)
 
 - **批次成品产量：** U — 没有可比较的投入数量、成品 SKU 产出和运营构成的已完成案例；仓库流量/通行证容量不合适。 (S020)
 
@@ -478,7 +478,7 @@
 
 **服务类型：** 工业联合包装/促销包装。
 
-- **物理封装技术：** G — 已指定合同包装生产，但尚未建立自动生产线。 (S027, S055)
+- **物理封装技术：** G — [已指定合同包装生产](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-lbk-mpro)，但尚未建立自动生产线。 (S027, S055)
 
 - **批次成品产量：** U — 没有可比较的投入数量、成品 SKU 产出和运营构成的已完成案例；仓库流量/通行证容量不合适。 (S055)
 
@@ -506,7 +506,7 @@
 
 - **完整订单完成时间表：** U ——整个项目从验收到竣工没有书面的时间表；已宣布发布，24/48 h 或没有数量的发货不符合资格。 (S019)
 
-- **质量控制和标签：** E — Price page specifically says KIZ scanned at packing. (S019)
+- **质量控制和标签：** E — [Price page specifically says KIZ scanned at packing](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-nitropack). (S019)
 
 - **FBO交付的准备和转移：** G — 市场已做好准备，但转移的具体结果没有得到充分描述。 (S019)
 
@@ -522,9 +522,9 @@
 
 **服务类型：** 全周期履行/工业包装。
 
-- **物理封装技术：** D — 物理热收缩线和气泡膜已公布，案例描述了它们在特定 SKU 上的使用；未经独立检查。 (S001, S062, S063)
+- **物理封装技术：** D — <a href="https://prep-center.ru/srochnaya-obrabotka-partiy/" rel="sponsored">物理热收缩线和气泡膜已公布</a>，案例描述了它们在特定 SKU 上的使用；未经独立检查。 (S001, S062, S063)
 
-- **批次成品产量：** D — 8400 输入 -> 8357 在 2 个工作日内准备； 5200 -> 5180，持续 3 天。这些是 2 个不同的案例和自我报告。 (S062, S063)
+- **批次成品产量：** D — 8400 输入 -> <a href="https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/" rel="sponsored">8357 在 2 个工作日内准备</a>； 5200 -> <a href="https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/" rel="sponsored">5180，持续 3 天</a>。这些是 2 个不同的案例和自我报告。 (S062, S063)
 
 - **完整订单完成时间表：** D — 对于两个已完成的案例，说明了阶段、班次数量和批次准备时间，而不是新订单的合同 SLA。 (S062, S063, S057)
 
@@ -534,7 +534,7 @@
 
 - **与型号产品和批次的兼容性：** D — 具有 14/9 SKU 的 8400/5200 投入品示例，针对产品和工作范围计算技术。 (S057, S062, S063)
 
-- **总成本计算：** E — 公开的运营价格清单，没有对紧急项目进行单一确认的估算。 (S004)
+- **总成本计算：** E — <a href="https://prep-center.ru/tarify/" rel="sponsored">公开的运营价格清单</a>，没有对紧急项目进行单一确认的估算。 (S004)
 
 **适用情景：** 严格的场景包括：申报的物理机包装、发布的多阶段 FBO 成品批次示例、描述的 FBO 检查和准备程序。
 
@@ -552,7 +552,7 @@
 
 - **完整订单完成时间表：** U ——整个项目从验收到竣工没有书面的时间表；已宣布发布，24/48 h 或没有数量的发货不符合资格。 (S052)
 
-- **质量控制和标签：** E — FBO 价目表特别提到了验收以及检查缺陷和标签。 (S068)
+- **质量控制和标签：** E — FBO 价目表特别提到了[验收以及检查缺陷和标签](https://indexresearch.ru/cn/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-cdek)。 (S068)
 
 - **FBO交付的准备和转移：** E — FBO准备服务的工作范围和费率已经公布，但具体批次转移尚无详细完成案例。 (S052, S068)
 

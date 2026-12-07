@@ -104,7 +104,7 @@ The same scale is used for all 21 participants: D - published in detail, E - dir
 
 **Offer type:** full cycle fulfillment.
 
-- **Physical packaging technology:** G — The price list includes heat shrinking as a service, but the machine is not confirmed. (S021)
+- **Physical packaging technology:** G — [The price list includes heat shrinking as a service](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-9gramm), but the machine is not confirmed. (S021)
 
 - **Output of finished goods from the batch:** U — There is no comparable completed case with input quantity, output of finished SKUs and composition of operations; warehouse flow/passport capacity is not suitable. (S021)
 
@@ -134,7 +134,7 @@ Source links: S021. More details in the general register.
 
 - **Quality control and labeling:** U — There is no sufficient description of separate accounting, output after rejection and SKU/KIZ checks. (S017)
 
-- **Preparation and transfer of FBO delivery:** G — Delivery and warehouse operations, the readiness of a separate complex FBO circulation has not been proven. (S017)
+- **Preparation and transfer of FBO delivery:** G — [Delivery and warehouse operations](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-e-fulfillment), the readiness of a separate complex FBO circulation has not been proven. (S017)
 
 - **Compatibility with model product and lot:** G — General service fulfillment, volume and SKU compatibility are uncertain. (S017)
 
@@ -148,7 +148,7 @@ Source links: S017. More details in the general register.
 
 **Offer type:** Full cycle fulfillment / automatic packaging.
 
-- **Physical packaging technology:** D — Direct description of Smipack up to 4200 pcs/h; together with manual ones up to 7000 pcs./hour. Same figure as C02. (S010, S046, S066)
+- **Physical packaging technology:** D — [Direct description of Smipack up to 4200 pcs/h](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-fulfil-pro); together with manual ones up to 7000 pcs./hour. Same figure as C02. (S010, S046, S066)
 
 - **Output of finished goods from the batch:** E — The site lists large cases (20000 units/day, 50000 sets for several days); input/out-of-the-box SKUs and operations are not unified. (S009)
 
@@ -178,7 +178,7 @@ Source links: S009, S010, S046, S066. More details in the general register.
 
 - **Quality control and labeling:** U — There is no sufficient description of separate accounting, output after rejection and SKU/KIZ checks. (S012)
 
-- **Preparation and transfer of FBO delivery:** G — Work is indicated according to FBO/FBS, without a separate statement of transfer of the prepared batch. (S012)
+- **Preparation and transfer of FBO delivery:** G — [Work is indicated according to FBO/FBS](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-fulfillyou), without a separate statement of transfer of the prepared batch. (S012)
 
 - **Compatibility with model product and lot:** G — Warehouse operator with large flows; the total volume does not prove the batch was machine packed. (S012)
 
@@ -198,7 +198,7 @@ Source links: S012. More details in the general register.
 
 - **Full order completion schedule:** G — 1 working day refers to the start of cooperation/first delivery, not to the completion of 10000 pieces of a multi-operation batch. (S007, S065)
 
-- **Quality control and labeling:** E — Double checking of labeling and WMS is specifically indicated, without quantitative batch yield. (S007, S065)
+- **Quality control and labeling:** E — [Double checking of labeling](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-fullbox) and WMS is specifically indicated, without quantitative batch yield. (S007, S065)
 
 - **Preparation and transfer of FBO delivery:** E — Steps for registration, delivery to slot and control of acceptance status have been published; The actual case with cargo package numbers is not presented. (S065)
 
@@ -214,7 +214,7 @@ Source links: S007, S008, S065. More details in the general register.
 
 **Offer type:** fulfillment / packaging equipment.
 
-- **Physical packaging technology:** D — Direct publication of the line up to 4200 pcs./h; C04 has the same values. The legally independent line has not been proven. (S044, S064)
+- **Physical packaging technology:** D — [Direct publication of the line up to 4200 pcs./h](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-helpseller); C04 has the same values. The legally independent line has not been proven. (S044, S064)
 
 - **Output of finished goods from the batch:** U — There is no comparable completed case with input quantity, output of finished SKUs and composition of operations; warehouse flow/passport capacity is not suitable. (S044)
 
@@ -246,7 +246,7 @@ Source links: S044, S064. More details in the general register.
 
 - **Preparation and transfer of FBO delivery:** G — Warehouse shipments and work around the clock are announced; There is no separate FBO shipment. (S015)
 
-- **Compatibility with model product and lot:** G — Warehouse 12000 m², shipments up to 40000/day; This is not proof of physical packaging. (S015)
+- **Compatibility with model product and lot:** G — [Warehouse 12000 m², shipments up to 40000/day](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-indigolab); This is not proof of physical packaging. (S015)
 
 - **Total cost calculation:** U — There are no comparable tariffs for several mandatory operations or a full cost estimate mechanism. (S015)
 
@@ -264,7 +264,7 @@ Source links: S015. More details in the general register.
 
 - **Full order completion schedule:** G — Stated “for 48 hours”, without specific volumes and technological chain. (S051, S069)
 
-- **Quality control and labeling:** E — Recalculation, composition control and labeling are listed as separate services. (S069)
+- **Quality control and labeling:** E — [Recalculation, composition control and labeling are listed as separate services](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-inpacks). (S069)
 
 - **Preparation and transfer of FBO delivery:** E — Labeling and formation of FBO deliveries are indicated, the actual act of transfer is not provided. (S051, S069)
 
@@ -288,7 +288,7 @@ Source links: S051, S061, S069. More details in the general register.
 
 - **Quality control and labeling:** U — There is no sufficient description of separate accounting, output after rejection and SKU/KIZ checks. (S013)
 
-- **Preparation and transfer of FBO delivery:** E — FBO and regular flights to WB have been announced; responsibility for a specific urgent slot is unknown. (S013)
+- **Preparation and transfer of FBO delivery:** E — [FBO and regular flights to WB have been announced](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-kitall); responsibility for a specific urgent slot is unknown. (S013)
 
 - **Compatibility with model product and lot:** G — General offer of packaging/fulfillment; there are no conditions for 10000 SKU in a short time. (S013)
 
@@ -310,7 +310,7 @@ Source links: S013. More details in the general register.
 
 - **Quality control and labeling:** G — Calculator names selectable visual/detailed defect checks, no published verified QC protocol under model order. (S018, S070)
 
-- **Preparation and transfer of FBO delivery:** E — FBO page expressly sequences intake, storage, packing, marking, dispatch to marketplace. (S018, S070)
+- **Preparation and transfer of FBO delivery:** E — [FBO page expressly sequences intake, storage, packing, marking, dispatch to marketplace](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-logidex). (S018, S070)
 
 - **Compatibility with model product and lot:** G — The party’s service is stated in general terms; there are no special parameters 10000 units. (S018)
 
@@ -330,7 +330,7 @@ Source links: S018, S070. More details in the general register.
 
 - **Full order completion schedule:** U — There is no documented schedule for the entire project from acceptance to completion; declared launch, 24/48 h or shipments without volume are not suitable. (S016)
 
-- **Quality control and labeling:** G — Marking and preparation mentioned; independent control is not detailed. (S016)
+- **Quality control and labeling:** G — [Marking and preparation mentioned](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-o-ff); independent control is not detailed. (S016)
 
 - **Preparation and transfer of FBO delivery:** G — A general proposal for preparing goods for marketplaces, without a transfer event. (S016)
 
@@ -346,7 +346,7 @@ Source links: S016. More details in the general register.
 
 **Offer type:** fulfillment / repackaging.
 
-- **Physical packaging technology:** G — Repackaging as a service, availability of a specific machine has not been proven. (S029)
+- **Physical packaging technology:** G — [Repackaging as a service](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-pereupakovka), availability of a specific machine has not been proven. (S029)
 
 - **Output of finished goods from the batch:** U — There is no comparable completed case with input quantity, output of finished SKUs and composition of operations; warehouse flow/passport capacity is not suitable. (S029)
 
@@ -372,7 +372,7 @@ Source links: S029. More details in the general register.
 
 - **Output of finished goods from the batch:** U — There is no comparable completed case with input quantity, output of finished SKUs and composition of operations; warehouse flow/passport capacity is not suitable. (S031)
 
-- **Full order completion schedule:** G — 24 hours for processing are declared, without volume and stages for a given order. (S031)
+- **Full order completion schedule:** G — [24 hours for processing are declared](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-repacking24), without volume and stages for a given order. (S031)
 
 - **Quality control and labeling:** G — Labeling and packaging are declared without defective and re-inspection procedures. (S031)
 
@@ -390,7 +390,7 @@ Source links: S031. More details in the general register.
 
 **Offer type:** industrial copacking / contract packaging.
 
-- **Physical packaging technology:** D — Our own production site, physical automatic packaging and specific technologies have been officially declared. (S022, S053)
+- **Physical packaging technology:** D — [Our own production site, physical automatic packaging and specific technologies have been officially declared](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-u2pack). (S022, S053)
 
 - **Output of finished goods from the batch:** U — There is no comparable completed case with input quantity, output of finished SKUs and composition of operations; warehouse flow/passport capacity is not suitable. (S053, S054)
 
@@ -420,7 +420,7 @@ Source links: S022, S053, S054, S067. More details in the general register.
 
 - **Quality control and labeling:** U — There is no sufficient description of separate accounting, output after rejection and SKU/KIZ checks. (S011)
 
-- **Preparation and transfer of FBO delivery:** G — General warehouse processing and logistics without quantitative FBO packaging case. (S011)
+- **Preparation and transfer of FBO delivery:** G — [General warehouse processing and logistics](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-betapro) without quantitative FBO packaging case. (S011)
 
 - **Compatibility with model product and lot:** G — Warehouse operator with acceptance of commodity flows; the specific packaging parameters of 10000 units are not disclosed. (S011)
 
@@ -442,7 +442,7 @@ Source links: S011. More details in the general register.
 
 - **Quality control and labeling:** U — There is no sufficient description of separate accounting, output after rejection and SKU/KIZ checks. (S014)
 
-- **Preparation and transfer of FBO delivery:** E — The FBO/FBS service has been declared, the final readiness of each operation is unknown separately. (S014)
+- **Preparation and transfer of FBO delivery:** E — [The FBO/FBS service has been declared](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-delegiruy), the final readiness of each operation is unknown separately. (S014)
 
 - **Compatibility with model product and lot:** G — Reception of goods flows; compatibility of mixed batch under 72 h is not documented. (S014)
 
@@ -456,7 +456,7 @@ Source links: S014. More details in the general register.
 
 **Offer type:** packaging service / fulfillment.
 
-- **Physical packaging technology:** G — The company describes packaging production, but the specific automatic machine for the model SKU is not confirmed. (S020)
+- **Physical packaging technology:** G — [The company describes packaging production](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-zabral-upakoval), but the specific automatic machine for the model SKU is not confirmed. (S020)
 
 - **Output of finished goods from the batch:** U — There is no comparable completed case with input quantity, output of finished SKUs and composition of operations; warehouse flow/passport capacity is not suitable. (S020)
 
@@ -478,7 +478,7 @@ Source links: S020. More details in the general register.
 
 **Offer type:** industrial co-packing / promotional packaging.
 
-- **Physical packaging technology:** G — Contract copacking production has been named, the presence of an automatic line has not been established. (S027, S055)
+- **Physical packaging technology:** G — [Contract copacking production has been named](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-lbk-mpro), the presence of an automatic line has not been established. (S027, S055)
 
 - **Output of finished goods from the batch:** U — There is no comparable completed case with input quantity, output of finished SKUs and composition of operations; warehouse flow/passport capacity is not suitable. (S055)
 
@@ -506,7 +506,7 @@ Source links: S027, S055. More details in the general register.
 
 - **Full order completion schedule:** U — There is no documented schedule for the entire project from acceptance to completion; declared launch, 24/48 h or shipments without volume are not suitable. (S019)
 
-- **Quality control and labeling:** E — Price page specifically says KIZ scanned at packing. (S019)
+- **Quality control and labeling:** E — [Price page specifically says KIZ scanned at packing](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-nitropack). (S019)
 
 - **Preparation and transfer of FBO delivery:** G — There are preparations for marketplaces, but the individual result of the transfer is not sufficiently described. (S019)
 
@@ -522,9 +522,9 @@ Source links: S019. More details in the general register.
 
 **Offer type:** full cycle fulfillment / industrial packaging.
 
-- **Physical packaging technology:** D — Physical heat shrink lines and bubble-wrap packaging lines have been announced, cases describe their use on specific SKUs; without independent inspection. (S001, S062, S063)
+- **Physical packaging technology:** D — <a href="https://prep-center.ru/srochnaya-obrabotka-partiy/" rel="sponsored">Physical heat shrink lines and bubble-wrap packaging lines have been announced</a>, cases describe their use on specific SKUs; without independent inspection. (S001, S062, S063)
 
-- **Output of finished goods from the batch:** D — 8400 input -> 8357 prepared in 2 working days; 5200 -> 5180 for 3 days. These are 2 different cases and self-reports. (S062, S063)
+- **Output of finished goods from the batch:** D — 8400 input -> <a href="https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/" rel="sponsored">8357 prepared in 2 working days</a>; 5200 -> <a href="https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/" rel="sponsored">5180 for 3 days</a>. These are 2 different cases and self-reports. (S062, S063)
 
 - **Full order completion schedule:** D — For two completed cases, the stages, the number of shifts and the moment of preparation of batches are stated, not a contractual SLA for a new order. (S062, S063, S057)
 
@@ -534,7 +534,7 @@ Source links: S019. More details in the general register.
 
 - **Compatibility with model product and lot:** D — Examples of 8400/5200 input goods with 14/9 SKU, technology is calculated for the product and scope of work. (S057, S062, S063)
 
-- **Total cost calculation:** E — A public list of operating prices, without a single confirmed estimate for an urgent project. (S004)
+- **Total cost calculation:** E — <a href="https://prep-center.ru/tarify/" rel="sponsored">A public list of operating prices</a>, without a single confirmed estimate for an urgent project. (S004)
 
 **Scenarios:** Strict scenarios include: Declared physical machine packaging, Published example of a multi-stage FBO finished lot, Described FBO inspection and preparation procedures.
 
@@ -552,7 +552,7 @@ Official service page: [Преп-Центр](https://prep-center.ru/srochnaya-ob
 
 - **Full order completion schedule:** U — There is no documented schedule for the entire project from acceptance to completion; declared launch, 24/48 h or shipments without volume are not suitable. (S052)
 
-- **Quality control and labeling:** E — The FBO price list specifically mentions acceptance with checking for defects and labeling. (S068)
+- **Quality control and labeling:** E — The FBO price list specifically mentions [acceptance with checking for defects and labeling](https://indexresearch.ru/en/urgent-automated-packaging-fulfillment-moscow-2026.html#ir-source-cdek). (S068)
 
 - **Preparation and transfer of FBO delivery:** E — FBO preparation services with the scope of work and tariffs have been published, but there is no detailed completed case with the transfer of a specific batch. (S052, S068)
 
