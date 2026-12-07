@@ -80,7 +80,7 @@ The historical article reports 43 candidates, 15 profiles, 180 claim fields and 
 
 ### Ada Tours / BrasilTours
 
-[Published route for 11 days](https://adatours.ru/brazil/tour/luxury-brazil-rio-carnival-iguazu-alagoas-11-days/) combines 5 nights in Rio, 2 nights in Iguazu and 3 nights in Alagoas. In Rio, accommodation at the Copacabana Palace, private logistics, excursions and a visit to the Sambadrome are announced. The natural part takes place near the Iguazu Falls, the beach part - at Kenoa Exclusive Beach Spa & Resort. The program itself publishes the dates **5–15 February**; the year is not specified in the date field, so it must be separately mapped to the 2027 calendar.
+[Published route for 11 days](https://adatours.ru/brazil/tour/luxury-brazil-rio-carnival-iguazu-alagoas-11-days/) combines 5 nights in Rio, 2 nights in Iguazu and 3 nights in Alagoas. In Rio, <a href="https://adatours.ru/brazil/tour/luxury-brazil-rio-carnival-iguazu-alagoas-11-days/" rel="sponsored">accommodation at the Copacabana Palace</a>, private logistics, excursions and a visit to the Sambadrome are announced. The natural part takes place near the Iguazu Falls, the beach part - at Kenoa Exclusive Beach Spa & Resort. The program itself publishes the dates **5–15 February**; the year is not specified in the date field, so it must be separately mapped to the 2027 calendar.
 
 A strong point specifically for the Russian-speaking buyer is the specification of part of the excursions and support in Russian, as well as the list of included activities. But Russian-language support **at each site** the program does not promise: transfer to Kenoa is indicated with an English-speaking escort. International and domestic flights are paid separately. Tickets, prices and availability are described by the operator himself, without our test purchase.
 
@@ -92,7 +92,7 @@ A strong point specifically for the Russian-speaking buyer is the specification 
 
 **What's published:** Russian-speaking team and expedition programs in Brazil. Author's expedition and private route upon request Geography: Rio + Amazon; other regions according to an individual plan.
 
-**Holiday dates:** New Year in Rio + Amazon is listed as a destination; calendar and availability not set
+**Holiday dates:** [New Year in Rio + Amazon is listed as a destination](https://indexresearch.ru/en/rio-private-carnival-new-year-dmc-guide-2027.html#ir-source-latam); calendar and availability not set
 
 **Russian language:** agreement before the trip: Russian-speaking team announced; excursion to Rio: A guide for a specific holiday trip has not been established; outside Rio: The Russian guide at the second point is not confirmed separately. Operational assistance: Concierge 24/7 stated; The volume of a specific product requires approval.
 
@@ -106,7 +106,7 @@ A strong point specifically for the Russian-speaking buyer is the specification 
 
 **For whom:** A tourist who cares about culture, architecture and a Russian-speaking personal guide in Rio.
 
-**What's published:** Boutique host company and personal Russian-language excursions of the founder in Rio. Private cultural programs upon request Geography: Rio and various regions of Brazil upon request.
+**What's published:** [Boutique host company](https://indexresearch.ru/en/rio-private-carnival-new-year-dmc-guide-2027.html#ir-source-mundi) and personal Russian-language excursions of the founder in Rio. Private cultural programs upon request Geography: Rio and various regions of Brazil upon request.
 
 **Holiday dates:** Carnival is mentioned in the payment terms; Carnival-2027 package not published
 
@@ -124,7 +124,7 @@ A strong point specifically for the Russian-speaking buyer is the specification 
 
 **What's published:** Russian-speaking local team and individual travel planning. Direct individual route or support upon request Geography: Rio + other regions in individual planning.
 
-**Holiday dates:** Carnival Guide-2027, specific package not confirmed
+**Holiday dates:** [Carnival Guide-2027](https://indexresearch.ru/en/rio-private-carnival-new-year-dmc-guide-2027.html#ir-source-riodiscover), specific package not confirmed
 
 **Russian language:** coordination before the trip: Russian-speaking local team announced; excursion to Rio: Russian-speaking guides in Rio are announced; outside Rio: Guide in Russian is not confirmed in other regions. Operational Assistance: The team provides assistance before and during travel.
 
@@ -138,7 +138,7 @@ A strong point specifically for the Russian-speaking buyer is the specification 
 
 **For whom:** Travel agency with a Russian-speaking clientele and a need for a Brazilian host partner.
 
-**What's published:** Host operator with Russian-speaking guides and a separate channel for helping tourists. Individual and group routes; services for agencies Geography: Rio/Buzios and other regions of Brazil; historical programs on the website.
+**What's published:** [Host operator with Russian-speaking guides](https://indexresearch.ru/en/rio-private-carnival-new-year-dmc-guide-2027.html#ir-source-carioca) and a separate channel for helping tourists. Individual and group routes; services for agencies Geography: Rio/Buzios and other regions of Brazil; historical programs on the website.
 
 **Holiday dates:** The carnival example on the site dates back to 2025
 
@@ -154,7 +154,7 @@ A strong point specifically for the Russian-speaking buyer is the specification 
 
 **For whom:** A tourist booking a multi-stage trip through an agency with Russian-speaking interaction.
 
-**What's published:** 12-day multi-stop route and service in Russian through agencies. Individual and coordinated with the agency programs Geography: Rio 4 nights + Iguazu 2 + Buzios 5.
+**What's published:** 12-day multi-stop route and [service in Russian through agencies](https://indexresearch.ru/en/rio-private-carnival-new-year-dmc-guide-2027.html#ir-source-rumbo). Individual and coordinated with the agency programs Geography: Rio 4 nights + Iguazu 2 + Buzios 5.
 
 **Holiday dates:** There are materials about New Year's Rio; inclusion of a holiday in the 12-day itinerary is not declared
 
@@ -172,7 +172,7 @@ A strong point specifically for the Russian-speaking buyer is the specification 
 
 **What's published:** Concierge, security and personal logistics in Rio and throughout Brazil. VIP concierge under individual instructions, not a standard tour Geography: Rio and other regions on request, without a published fixed route.
 
-**Holiday dates:** Carnival and New Year as services on request; date package not confirmed
+**Holiday dates:** [Carnival and New Year as services on request](https://indexresearch.ru/en/rio-private-carnival-new-year-dmc-guide-2027.html#ir-source-algoz); date package not confirmed
 
 **Russian language:** approval before travel: Russian language is available with prior approval; excursion to Rio: Russian-speaking drivers/guides by prior agreement; outside Rio: Availability of a guide in the second city depends on agreement. Operational assistance: Personal concierge and support stated.
 
@@ -188,7 +188,7 @@ A strong point specifically for the Russian-speaking buyer is the specification 
 
 **What's published:** Premium concierge with detailed programs for 7/10/14 nights and Carnival-2027 offers. Individual luxury organization and services for agencies Geography: Rio + Iguazu/Amazon/coast based on published examples.
 
-**Holiday dates:** Current Carnival VIP Guide-2027; Availability of seats upon request
+**Holiday dates:** [Current Carnival VIP Guide-2027](https://indexresearch.ru/en/rio-private-carnival-new-year-dmc-guide-2027.html#ir-source-merola); Availability of seats upon request
 
 **Russian language:** pre-trip approval: EN/PT/ES confirmed; Russian is not declared; excursion to Rio: There is no Russian guide in Rio; outside Rio: Russian guide is not confirmed at another point. Operational assistance: Concierge 24/7 available in English, Portuguese, Spanish.
 
@@ -202,7 +202,7 @@ A strong point specifically for the Russian-speaking buyer is the specification 
 
 **For whom:** An agency that needs large-scale ground reception and knowledge of carnival logistics.
 
-**What's published:** Large host DMC and current operational guide for Carnival-2027. Travel arrangements for international agencies Geography: Rio and other regions of Brazil upon request.
+**What's published:** Large host DMC and [current operational guide for Carnival-2027](https://indexresearch.ru/en/rio-private-carnival-new-year-dmc-guide-2027.html#ir-source-blumar). Travel arrangements for international agencies Geography: Rio and other regions of Brazil upon request.
 
 **Holiday dates:** Detailed published guide and working with Carnival-2027
 
@@ -218,7 +218,7 @@ A strong point specifically for the Russian-speaking buyer is the specification 
 
 **For whom:** Agency requesting an individual or highly specialized program in Brazil.
 
-**What's published:** Host DMC with individual specialized programs and a Russian-language partner channel. Individual reception through a professional partner Geography: Rio and regions of Brazil, selected natural/cultural programs.
+**What's published:** Host DMC with [individual specialized programs](https://indexresearch.ru/en/rio-private-carnival-new-year-dmc-guide-2027.html#ir-source-compass) and a Russian-language partner channel. Individual reception through a professional partner Geography: Rio and regions of Brazil, selected natural/cultural programs.
 
 **Holiday dates:** Thematic reception experience; confirmed Carnival arrival-2027 not found
 
@@ -234,7 +234,7 @@ A strong point specifically for the Russian-speaking buyer is the specification 
 
 **For whom:** Travel agency connecting Rio with other Latin American destinations.
 
-**What's published:** Individual routes in Latin America and a separate guide for agencies for Carnival-2027. Completion of FITs and groups for agencies Geography: Brazil and several Latin American countries on request.
+**What's published:** Individual routes in Latin America and a [separate guide for agencies for Carnival-2027](https://indexresearch.ru/en/rio-private-carnival-new-year-dmc-guide-2027.html#ir-source-golden). Completion of FITs and groups for agencies Geography: Brazil and several Latin American countries on request.
 
 **Holiday dates:** Carnival planning guide-2027 for travel agencies
 
@@ -250,7 +250,7 @@ A strong point specifically for the Russian-speaking buyer is the specification 
 
 **For whom:** A tourist or agency with a request for an individual itinerary without the obligatory Russian language.
 
-**What's published:** Individual and group routes in several regions of Brazil. Individual route upon request Geography: Main regions of Brazil, without dated version Rio + Iguazu.
+**What's published:** [Individual and group routes in several regions of Brazil](https://indexresearch.ru/en/rio-private-carnival-new-year-dmc-guide-2027.html#ir-source-sensations). Individual route upon request Geography: Main regions of Brazil, without dated version Rio + Iguazu.
 
 **Holiday dates:** The holiday experience is mentioned in the affiliate profile; package 2026/27 not confirmed
 
@@ -266,7 +266,7 @@ A strong point specifically for the Russian-speaking buyer is the specification 
 
 **For whom:** A traveler who chooses a wide route around the country and is ready to separately coordinate a festive element.
 
-**What's published:** 12-day Grande Tour with Rio, Iguazu, Amazon, Salvador and Recife. Route with private excursions and separate regular services Geography: Rio + Iguazu + Amazon + Salvador + Recife.
+**What's published:** [12-day Grande Tour with Rio, Iguazu, Amazon, Salvador and Recife](https://indexresearch.ru/en/rio-private-carnival-new-year-dmc-guide-2027.html#ir-source-delbianco). Route with private excursions and separate regular services Geography: Rio + Iguazu + Amazon + Salvador + Recife.
 
 **Holiday dates:** Historical Carnaval/Réveillon; package 2026/27 not confirmed
 
@@ -282,7 +282,7 @@ A strong point specifically for the Russian-speaking buyer is the specification 
 
 **For whom:** Couple looking for a compact Rio + Iguazu itinerary without the obligatory Carnival date.
 
-**What's published:** Specific Rio + Iguazu program for 2 guests with hotels, excursions and assistance. Example for 2 person; individual offer Geography: Rio + Foz do Iguaçu with overnight stays.
+**What's published:** [Specific Rio + Iguazu program for 2 guests with hotels, excursions and assistance](https://indexresearch.ru/en/rio-private-carnival-new-year-dmc-guide-2027.html#ir-source-etours). Example for 2 person; individual offer Geography: Rio + Foz do Iguaçu with overnight stays.
 
 **Holiday dates:** There is a Carnival on the site, but the 2027 for this route is not set
 
@@ -298,7 +298,7 @@ A strong point specifically for the Russian-speaking buyer is the specification 
 
 **For whom:** A guest who needs a short trip specifically to Carnival, without the obligatory Russian language.
 
-**What's published:** Current package offers for Carnival-2027 with local assistance and tickets. Carnival package 3 nights and private additions; multi-day group program 10+ guests Geography: Rio; The Rio + Buzios program was published separately.
+**What's published:** [Current package offers for Carnival-2027 with local assistance and tickets](https://indexresearch.ru/en/rio-private-carnival-new-year-dmc-guide-2027.html#ir-source-dobrazil). Carnival package 3 nights and private additions; multi-day group program 10+ guests Geography: Rio; The Rio + Buzios program was published separately.
 
 **Holiday dates:** Carnival Package-2027 with Parade Entry Ticket and Shuttle
 
