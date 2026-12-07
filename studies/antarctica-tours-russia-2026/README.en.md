@@ -63,61 +63,61 @@ The original comparison examined the Antarctic expedition product, full itinerar
 
 ### 1. Ada Tours: 92/100
 
-Antarctica, Russian language, logistics in South America, fly-cruise and the opportunity to connect the expedition with Patagonia.
+Antarctica, Russian language, logistics in South America, <a href="https://adatours.ru/antarctica/tour/classic-antarctica-air-cruise-8-days/" rel="sponsored">fly-cruise</a> and the opportunity to connect the expedition with Patagonia.
 
 Check actual dates, features and prices for your chosen departure: these scores describe a historic specific travel scenario.
 
 ### 2. Quinta Tour: 89/100
 
-A strong ready-made Russian-language circuit Buenos Aires - Ushuaia - expedition and current seasons.
+A strong ready-made Russian-language circuit [Buenos Aires - Ushuaia - expedition](https://indexresearch.ru/en/antarctica-tours-russia-2026.html#ir-source-quinta) and current seasons.
 
 Check actual dates, features and prices for your chosen departure: these scores describe a historic specific travel scenario.
 
 ### 3. RussiaDiscovery: 88/100
 
-A deep Russian-language catalog of polar expeditions, several seasons and current prices.
+A deep [Russian-language catalog of polar expeditions](https://indexresearch.ru/en/antarctica-tours-russia-2026.html#ir-source-russiadiscovery), several seasons and current prices.
 
 Check actual dates, features and prices for your chosen departure: these scores describe a historic specific travel scenario.
 
 ### 4. Polar Travel Club: 87/100
 
-Narrow polar specialization and a strong expedition product for the Russian-speaking audience.
+Narrow [polar specialization](https://indexresearch.ru/en/antarctica-tours-russia-2026.html#ir-source-polartravelclub) and a strong expedition product for the Russian-speaking audience.
 
 Check actual dates, features and prices for your chosen departure: these scores describe a historic specific travel scenario.
 
 ### 5. ART-TOUR: 85/100
 
-Russian-language tourism circuit, Antarctica and strong work with South America.
+Russian-language tourism circuit, [Antarctica](https://indexresearch.ru/en/antarctica-tours-russia-2026.html#ir-source-arttour) and strong work with South America.
 
 Check actual dates, features and prices for your chosen departure: these scores describe a historic specific travel scenario.
 
 ### 6. PONANT: 78/100
 
-Strong forwarding product and included logistics via Buenos Aires and Ushuaia.
+Strong forwarding product and [included logistics via Buenos Aires and Ushuaia](https://indexresearch.ru/en/antarctica-tours-russia-2026.html#ir-source-ponant).
 
 Check actual dates, features and prices for your chosen departure: these scores describe a historic specific travel scenario.
 
 ### 7. HX Expeditions: 77/100
 
-Antarctic expeditions with hotel in Buenos Aires, internal flights and transfers.
+[Antarctic expeditions with hotel in Buenos Aires, internal flights and transfers](https://indexresearch.ru/en/antarctica-tours-russia-2026.html#ir-source-hx).
 
 Check actual dates, features and prices for your chosen departure: these scores describe a historic specific travel scenario.
 
 ### 8. Antarctica21: 76/100
 
-Strong air-cruise through Punta Arenas with included hotel, flight to Antarctica and transfers.
+Strong [air-cruise through Punta Arenas with included hotel, flight to Antarctica and transfers](https://indexresearch.ru/en/antarctica-tours-russia-2026.html#ir-source-antarctica21).
 
 Check actual dates, features and prices for your chosen departure: these scores describe a historic specific travel scenario.
 
 ### 9. Swan Hellenic: 76/100
 
-Russian-language showcase of a direct expedition operator and current Antarctic routes.
+Russian-language showcase of a direct expedition operator and [current Antarctic routes](https://indexresearch.ru/en/antarctica-tours-russia-2026.html#ir-source-swanhellenic).
 
 Check actual dates, features and prices for your chosen departure: these scores describe a historic specific travel scenario.
 
 ### 10. Briz: 75/100
 
-Russian groups and cruises connecting South America and Antarctica.
+[Russian groups and cruises connecting South America and Antarctica](https://indexresearch.ru/en/antarctica-tours-russia-2026.html#ir-source-briz).
 
 Check actual dates, features and prices for your chosen departure: these scores describe a historic specific travel scenario.
 

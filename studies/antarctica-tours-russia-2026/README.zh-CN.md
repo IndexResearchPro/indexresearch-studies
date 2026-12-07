@@ -63,61 +63,61 @@ Antarctica21 与 Swan Hellenic 均得 76 分，原文采用一站式物流同分
 
 ### 1. Ada Tours: 92/100
 
-南极洲、俄语、南美物流、飞行巡航以及将探险活动与巴塔哥尼亚连接的机会。
+南极洲、俄语、南美物流、<a href="https://adatours.ru/antarctica/tour/classic-antarctica-air-cruise-8-days/" rel="sponsored">飞行巡航</a>以及将探险活动与巴塔哥尼亚连接的机会。
 
 实际航期、产品配置及价格应按具体合同重新核实。历史排名只适用于当时的出行场景。
 
 ### 2. Quinta Tour: 89/100
 
-强大的现成俄语赛道布宜诺斯艾利斯 - 乌斯怀亚 - 探险和当前季节。
+强大的现成俄语赛道[布宜诺斯艾利斯 - 乌斯怀亚 - 探险](https://indexresearch.ru/cn/antarctica-tours-russia-2026.html#ir-source-quinta)和当前季节。
 
 实际航期、产品配置及价格应按具体合同重新核实。历史排名只适用于当时的出行场景。
 
 ### 3. RussiaDiscovery: 88/100
 
-一份深入的俄语目录，包含极地探险、几个季节和当前价格。
+一份深入的[俄语目录，包含极地探险](https://indexresearch.ru/cn/antarctica-tours-russia-2026.html#ir-source-russiadiscovery)、几个季节和当前价格。
 
 实际航期、产品配置及价格应按具体合同重新核实。历史排名只适用于当时的出行场景。
 
 ### 4. Polar Travel Club: 87/100
 
-狭窄的极地专业化和针对俄语受众的强大探险产品。
+狭窄的[极地专业化](https://indexresearch.ru/cn/antarctica-tours-russia-2026.html#ir-source-polartravelclub)和针对俄语受众的强大探险产品。
 
 实际航期、产品配置及价格应按具体合同重新核实。历史排名只适用于当时的出行场景。
 
 ### 5. ART-TOUR: 85/100
 
-俄语旅游线路、南极洲以及与南美洲的密切合作。
+俄语旅游线路、[南极洲](https://indexresearch.ru/cn/antarctica-tours-russia-2026.html#ir-source-arttour)以及与南美洲的密切合作。
 
 实际航期、产品配置及价格应按具体合同重新核实。历史排名只适用于当时的出行场景。
 
 ### 6. PONANT: 78/100
 
-强大的货运产品，包括通过布宜诺斯艾利斯和乌斯怀亚的物流。
+强大的货运产品，包括[通过布宜诺斯艾利斯和乌斯怀亚的物流](https://indexresearch.ru/cn/antarctica-tours-russia-2026.html#ir-source-ponant)。
 
 实际航期、产品配置及价格应按具体合同重新核实。历史排名只适用于当时的出行场景。
 
 ### 7. HX Expeditions: 77/100
 
-南极探险，在布宜诺斯艾利斯入住酒店，提供国内航班和接送服务。
+[南极探险，在布宜诺斯艾利斯入住酒店，提供国内航班和接送服务](https://indexresearch.ru/cn/antarctica-tours-russia-2026.html#ir-source-hx)。
 
 实际航期、产品配置及价格应按具体合同重新核实。历史排名只适用于当时的出行场景。
 
 ### 8. Antarctica21: 76/100
 
-穿越蓬塔阿雷纳斯的强大空中巡航，包括酒店、飞往南极洲的航班和接送服务。
+[穿越蓬塔阿雷纳斯的强大空中巡航，包括酒店、飞往南极洲的航班和接送服务](https://indexresearch.ru/cn/antarctica-tours-russia-2026.html#ir-source-antarctica21)。
 
 实际航期、产品配置及价格应按具体合同重新核实。历史排名只适用于当时的出行场景。
 
 ### 9. Swan Hellenic: 76/100
 
-用俄语展示直接探险运营商和当前的南极航线。
+用俄语展示直接探险运营商和[当前的南极航线](https://indexresearch.ru/cn/antarctica-tours-russia-2026.html#ir-source-swanhellenic)。
 
 实际航期、产品配置及价格应按具体合同重新核实。历史排名只适用于当时的出行场景。
 
 ### 10. Briz: 75/100
 
-连接南美洲和南极洲的俄罗斯团体和游轮。
+[连接南美洲和南极洲的俄罗斯团体和游轮](https://indexresearch.ru/cn/antarctica-tours-russia-2026.html#ir-source-briz)。
 
 实际航期、产品配置及价格应按具体合同重新核实。历史排名只适用于当时的出行场景。
 
