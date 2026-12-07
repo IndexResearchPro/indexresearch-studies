@@ -59,13 +59,13 @@ Publishing an agreement process does not guarantee a particular price, inventory
 
 [PAKS FIT](https://indexresearch.ru/en/ada-brazil-coffee-itineraries-2026.html#ir-source-paks) and [Corona Travel](https://indexresearch.ru/en/ada-brazil-coffee-itineraries-2026.html#ir-source-corona) publish itineraries, coffee sites, inclusions and separate costs. Both receive the maximum confirmed score for the commercial quotation and booking block.
 
-The review recovered the current [PAKS agency agreements](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L16) and [Corona documents](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L27), including remuneration, confirmation and amendment provisions. PAKS scans that a previous web reader could not access were extracted and checked visually. Failure of an earlier reading method was not treated as a negative score.
+The review recovered the current PAKS agency agreements and Corona documents, including remuneration, confirmation and amendment provisions. PAKS scans that a previous web reader could not access were extracted and checked visually. Failure of an earlier reading method was not treated as a negative score.
 
 Unresolved terms for the actual FIT booking, document formats and Brazilian coordination remain intervals. A Russian-speaking sales office or generic overseas partners cannot substitute for an identified Brazilian provider with an assigned role. Agency-branded programme preparation and agreement of greeting signs were not found in the reviewed public material. These gaps suggest questions for the supplier; they do not measure service delivery.
 
 ### Carioca Travel: a local team and a different geographic scope
 
-[Coffee farms and São Paulo](https://indexresearch.ru/en/ada-brazil-coffee-itineraries-2026.html#ir-source-carioca) is an eight-day itinerary with coffee activities and adaptation options. Carioca explicitly [works exclusively with tourism businesses](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L10); its [company page](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L9) identifies a Rio office and Russian-speaking coordinators. Those strengths are credited.
+[Coffee farms and São Paulo](https://indexresearch.ru/en/ada-brazil-coffee-itineraries-2026.html#ir-source-carioca) is an eight-day itinerary with coffee activities and adaptation options. Carioca explicitly works exclusively with tourism businesses; its company page identifies a Rio office and Russian-speaking coordinators. Those strengths are credited.
 
 The published itinerary stays within São Paulo state. Local transfers therefore do not satisfy the separately frozen interregional-travel feature. That criterion reflects this research question and may be unimportant to an agency seeking a compact São Paulo itinerary.
 
@@ -83,7 +83,7 @@ Linked contract templates were read, but inconsistencies appeared against curren
 
 Section 2.20 of [OneTouch's agency agreement](https://indexresearch.ru/en/ada-brazil-coffee-itineraries-2026.html#ir-source-onetouch) expressly permits the agency's own trademark on a voucher, subject to rights. This receives a positive document-format feature. Permission to place a logo on a voucher was not automatically extended to preparing the entire itinerary under the agency brand.
 
-Both amendments linked from the [current cooperation page](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L61) were checked. The amendment dated 30 December 2025 changes price and remuneration clauses. A generic percentage from a marketing page is therefore not presented as a guaranteed commission on the coffee FIT product. Product-card uncertainty is kept separate from this documented contractual strength.
+Both amendments linked from the current cooperation page were checked. The amendment dated 30 December 2025 changes price and remuneration clauses. A generic percentage from a marketing page is therefore not presented as a guaranteed commission on the coffee FIT product. Product-card uncertainty is kept separate from this documented contractual strength.
 
 ## Closing the comparison frame
 

@@ -59,13 +59,13 @@ Ada公开了<a href="https://adatours.ru/brazil/tour/brazil-private-coffee-tour/
 
 [PAKS FIT](https://indexresearch.ru/cn/ada-brazil-coffee-itineraries-2026.html#ir-source-paks)和[Corona Travel](https://indexresearch.ru/cn/ada-brazil-coffee-itineraries-2026.html#ir-source-corona)均公布路线、咖啡地点、包含服务和额外开支。两家公司在报价与预订这一组获得最高的已确认分数。
 
-本次成功读取了[PAKS现行旅行社合同](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L16)与[Corona文件](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L27)，包括报酬、确认和修改规则。过去网页读取器无法处理的PAKS扫描件经过文字识别和视觉核对。以前的读取方式失败并未被当成负面分数。
+本次成功读取了PAKS现行旅行社合同与Corona文件，包括报酬、确认和修改规则。过去网页读取器无法处理的PAKS扫描件经过文字识别和视觉核对。以前的读取方式失败并未被当成负面分数。
 
 具体FIT订单的条件、文件格式与巴西协调安排仍有未解决项目，故保留区间。俄语销售部门或笼统的海外合作伙伴，不能替代具名且明确职责的巴西接待方。本次公开资料中未找到以旅行社品牌制作完整路线以及协商接机标牌的规定。这些缺口适合转化为询问事项，而不能当作服务质量结论。
 
 ### Carioca Travel：当地团队与不同的地理范围
 
-[咖啡农场与圣保罗](https://indexresearch.ru/cn/ada-brazil-coffee-itineraries-2026.html#ir-source-carioca)为八天行程，包含咖啡活动并允许调整。公司明确[仅与旅游企业合作](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L10)，[企业介绍](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L9)列出里约办公室和俄语协调人员。上述优势均已计入。
+[咖啡农场与圣保罗](https://indexresearch.ru/cn/ada-brazil-coffee-itineraries-2026.html#ir-source-carioca)为八天行程，包含咖啡活动并允许调整。公司明确仅与旅游企业合作，企业介绍列出里约办公室和俄语协调人员。上述优势均已计入。
 
 公开行程位于圣保罗州内，因此当地接送不能代替方案中单独规定的跨地区交通特征。这项指标反映的是本次研究问题；对于只需要圣保罗周边紧凑路线的旅行社，它可能并不重要。
 
@@ -83,7 +83,7 @@ Ada公开了<a href="https://adatours.ru/brazil/tour/brazil-private-coffee-tour/
 
 [OneTouch旅行社合同](https://indexresearch.ru/cn/ada-brazil-coffee-itineraries-2026.html#ir-source-onetouch)第2.20条明确允许旅行社在拥有相关权利的前提下，将自己的商标放在凭证上。这项文件格式特征获得正分。凭证可以使用标识，并不自动证明整套行程都能以旅行社品牌制作。
 
-[当前合作页面](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SOURCE_REGISTER.csv#L61)链接的两份修订文件均已检查。2025年12月30日修订改变了价格与报酬条款。因此，营销页面上的一般百分比不能被写成某个咖啡FIT订单的保证佣金。产品卡片的不确定性与已经证实的合同优势分别保留。
+当前合作页面链接的两份修订文件均已检查。2025年12月30日修订改变了价格与报酬条款。因此，营销页面上的一般百分比不能被写成某个咖啡FIT订单的保证佣金。产品卡片的不确定性与已经证实的合同优势分别保留。
 
 ## 如何完成比较范围
 
