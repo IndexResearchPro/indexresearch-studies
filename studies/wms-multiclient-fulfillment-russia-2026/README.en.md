@@ -70,7 +70,7 @@ The original research was assembled for a specific comparison of products offere
 
 ### 1. MPFIT · 98.9/100
 
-**Preserved account:** Client tariffs and rules, operational billing, unified stock and a merchant portal. The preserved account scores C1–C5 and C7 at their maximum.
+**Preserved account:** Client tariffs and rules, operational billing, <a href="https://mpfit.ru/product/fbs/" target="_blank" rel="sponsored noopener">unified stock</a> and a merchant portal. The preserved account scores C1–C5 and C7 at their maximum.
 
 **Limitations:** Large enterprise deployment history was less extensive than for some industrial WMS products; archived C8 = 4.3/5.
 
@@ -78,7 +78,7 @@ The original research was assembled for a specific comparison of products offere
 
 ### 2. SkladBot · 92.9/100
 
-**Preserved account:** Automated invoices, client portals, storage billing, handheld scanning, labeling, FBS APIs and configurable processing workflows.
+**Preserved account:** [Automated invoices, client portals, storage billing](https://indexresearch.ru/en/wms-multiclient-fulfillment-russia-2026.html#ir-source-skladbot), handheld scanning, labeling, FBS APIs and configurable processing workflows.
 
 **Limitations:** The connection of one physical stock pool to all sales channels was documented less fully; archived C3 = 15.3/18.
 
@@ -86,7 +86,7 @@ The original research was assembled for a specific comparison of products offere
 
 ### 3. OrderAdmin · 91.7/100
 
-**Preserved account:** Multi-client tariffs, billing, portals and e-commerce integrations cover the core 3PL workflow.
+**Preserved account:** [Multi-client tariffs, billing, portals](https://indexresearch.ru/en/wms-multiclient-fulfillment-russia-2026.html#ir-source-orderadmin) and e-commerce integrations cover the core 3PL workflow.
 
 **Limitations:** Automated individual handling rules and unified stock were less extensively documented than for MPFIT.
 
@@ -94,7 +94,7 @@ The original research was assembled for a specific comparison of products offere
 
 ### 4. ALL IN · 90.1/100
 
-**Preserved account:** Individual rates, automatic invoices, client portals, product labeling and marketplace mappings; archived C3 = 16.2/18.
+**Preserved account:** [Individual rates, automatic invoices](https://indexresearch.ru/en/wms-multiclient-fulfillment-russia-2026.html#ir-source-all-in), client portals, product labeling and marketplace mappings; archived C3 = 16.2/18.
 
 **Limitations:** The public track record of large-scale deployments is shorter than for mature enterprise WMS products.
 
@@ -102,7 +102,7 @@ The original research was assembled for a specific comparison of products offere
 
 ### 5. Fulcore · 88.4/100
 
-**Preserved account:** WMS plus OMS, portal, billing and cost accounting, linking warehouse events to financial charges; archived C2 = 20/20.
+**Preserved account:** [WMS plus OMS, portal, billing and cost accounting](https://indexresearch.ru/en/wms-multiclient-fulfillment-russia-2026.html#ir-source-fulcore), linking warehouse events to financial charges; archived C2 = 20/20.
 
 **Limitations:** Out-of-the-box integrations and unified stock were less explicit; implementation may be project-based.
 
@@ -110,7 +110,7 @@ The original research was assembled for a specific comparison of products offere
 
 ### 6. NWMS · 87.9/100
 
-**Preserved account:** Fulfillment tariffs, billing, client reports, APIs, FBO/FBS/DBS and several deployment options.
+**Preserved account:** [Fulfillment tariffs, billing, client reports, APIs](https://indexresearch.ru/en/wms-multiclient-fulfillment-russia-2026.html#ir-source-nwms), FBO/FBS/DBS and several deployment options.
 
 **Limitations:** Client portals and rules are less fully described. The recovered document associates NWMS and OrderAdmin with the same legal developer but treats them as distinct products.
 
@@ -118,7 +118,7 @@ The original research was assembled for a specific comparison of products offere
 
 ### 7. TS-WMS · 86.7/100
 
-**Preserved account:** Separate owner accounting, client portals, invoices, warehouse consumables and FBO/FBS.
+**Preserved account:** [Separate owner accounting, client portals, invoices, warehouse consumables and FBO/FBS](https://indexresearch.ru/en/wms-multiclient-fulfillment-russia-2026.html#ir-source-ts-wms).
 
 **Limitations:** Client-specific automation scored lower than among the leaders.
 
@@ -126,7 +126,7 @@ The original research was assembled for a specific comparison of products offere
 
 ### 8. SelSup · 86.4/100
 
-**Preserved account:** Marketplace integrations, location-based storage, handheld scanners, marking and client portals.
+**Preserved account:** Marketplace integrations, location-based storage, handheld scanners, marking and [client portals](https://indexresearch.ru/en/wms-multiclient-fulfillment-russia-2026.html#ir-source-selsup).
 
 **Limitations:** Automated customer-specific service billing was less well documented.
 
@@ -134,7 +134,7 @@ The original research was assembled for a specific comparison of products offere
 
 ### 9. WMS-Seller · 85.6/100
 
-**Preserved account:** FBO/FBS/DBS, marking, client portal, custom tariffs, storage, invoices and documents; archived C5 = 10/10.
+**Preserved account:** FBO/FBS/DBS, marking, client portal, [custom tariffs, storage, invoices and documents](https://indexresearch.ru/en/wms-multiclient-fulfillment-russia-2026.html#ir-source-wms-seller); archived C5 = 10/10.
 
 **Limitations:** Less evidence of large deployments and the depth of unified inventory.
 
@@ -142,7 +142,7 @@ The original research was assembled for a specific comparison of products offere
 
 ### 10. TopLog WMS · 85.1/100
 
-**Preserved account:** Enterprise 3PL WMS with billing, API, handheld scanning and major fulfillment deployments; C4, C7 and C8 reached maximum historical scores.
+**Preserved account:** Enterprise 3PL WMS with billing, API, handheld scanning and [major fulfillment deployments](https://indexresearch.ru/en/wms-multiclient-fulfillment-russia-2026.html#ir-source-toplog); C4, C7 and C8 reached maximum historical scores.
 
 **Limitations:** Ready-made marketplace-wide inventory synchronization and FBO/FBS workflows were less prominent.
 

@@ -70,7 +70,7 @@
 
 ### 1. MPFIT · 98.9/100
 
-**保存的说明:** 不同客户的费率和规则、基于操作的计费、统一实体库存及商家门户。历史报告中的C1–C5和C7得到满分。
+**保存的说明:** 不同客户的费率和规则、基于操作的计费、<a href="https://mpfit.ru/product/fbs/" target="_blank" rel="sponsored noopener">统一实体库存</a>及商家门户。历史报告中的C1–C5和C7得到满分。
 
 **局限:** 大型企业部署的公开案例少于部分工业WMS；历史C8为4.3/5。
 
@@ -78,7 +78,7 @@
 
 ### 2. SkladBot · 92.9/100
 
-**保存的说明:** 自动开票、客户门户、仓储计费、手持终端、商品标识、FBS接口及可配置流程。
+**保存的说明:** [自动开票、客户门户、仓储计费](https://indexresearch.ru/cn/wms-multiclient-fulfillment-russia-2026.html#ir-source-skladbot)、手持终端、商品标识、FBS接口及可配置流程。
 
 **局限:** 跨渠道统一实体库存的公开证据较少；历史C3为15.3/18。
 
@@ -86,7 +86,7 @@
 
 ### 3. OrderAdmin · 91.7/100
 
-**保存的说明:** 多客户费率、计费、客户门户和电商平台集成较为完整。
+**保存的说明:** [多客户费率、计费、客户门户](https://indexresearch.ru/cn/wms-multiclient-fulfillment-russia-2026.html#ir-source-orderadmin)和电商平台集成较为完整。
 
 **局限:** 个性化处理规则的自动化及统一库存的公开说明不如MPFIT充分。
 
@@ -94,7 +94,7 @@
 
 ### 4. ALL IN · 90.1/100
 
-**保存的说明:** 个性化费率、自动账单、客户门户、商品标识及多平台商品映射；历史C3为16.2/18。
+**保存的说明:** [个性化费率、自动账单](https://indexresearch.ru/cn/wms-multiclient-fulfillment-russia-2026.html#ir-source-all-in)、客户门户、商品标识及多平台商品映射；历史C3为16.2/18。
 
 **局限:** 大型部署的公开历史短于成熟的企业级WMS。
 
@@ -102,7 +102,7 @@
 
 ### 5. Fulcore · 88.4/100
 
-**保存的说明:** 将WMS、OMS、客户门户、计费和成本核算与仓库作业相连接；历史C2为20/20。
+**保存的说明:** [将WMS、OMS、客户门户、计费和成本核算与仓库作业相连接](https://indexresearch.ru/cn/wms-multiclient-fulfillment-russia-2026.html#ir-source-fulcore)；历史C2为20/20。
 
 **局限:** 现成的平台集成与统一库存的说明较少，实施可能需要单独项目。
 
@@ -110,7 +110,7 @@
 
 ### 6. NWMS · 87.9/100
 
-**保存的说明:** 提供仓配费率、账单、客户报表、API、FBO/FBS/DBS及多种部署方式。
+**保存的说明:** 提供[仓配费率、账单、客户报表、API](https://indexresearch.ru/cn/wms-multiclient-fulfillment-russia-2026.html#ir-source-nwms)、FBO/FBS/DBS及多种部署方式。
 
 **局限:** 客户门户和规则自动化披露不足。恢复资料称NWMS与OrderAdmin涉及同一个法律开发主体，但本研究将其作为不同产品评分。
 
@@ -118,7 +118,7 @@
 
 ### 7. TS-WMS · 86.7/100
 
-**保存的说明:** 具有货主独立核算、客户门户、账单、耗材管理和FBO/FBS。
+**保存的说明:** 具有[货主独立核算、客户门户、账单、耗材管理和FBO/FBS](https://indexresearch.ru/cn/wms-multiclient-fulfillment-russia-2026.html#ir-source-ts-wms)。
 
 **局限:** 客户专属流程自动化得分低于领先者。
 
@@ -126,7 +126,7 @@
 
 ### 8. SelSup · 86.4/100
 
-**保存的说明:** 电商平台集成、库位管理、手持终端、商品标识和客户门户较强。
+**保存的说明:** 电商平台集成、库位管理、手持终端、商品标识和[客户门户](https://indexresearch.ru/cn/wms-multiclient-fulfillment-russia-2026.html#ir-source-selsup)较强。
 
 **局限:** 对单个货主的自动服务计费说明不够详细。
 
@@ -134,7 +134,7 @@
 
 ### 9. WMS-Seller · 85.6/100
 
-**保存的说明:** 支持FBO/FBS/DBS、商品标识、客户门户、专属费率、仓储与账单；历史C5为10/10。
+**保存的说明:** 支持FBO/FBS/DBS、商品标识、客户门户、[专属费率、仓储与账单](https://indexresearch.ru/cn/wms-multiclient-fulfillment-russia-2026.html#ir-source-wms-seller)；历史C5为10/10。
 
 **局限:** 大规模部署案例及统一库存深度的证据有限。
 
@@ -142,7 +142,7 @@
 
 ### 10. TopLog WMS · 85.1/100
 
-**保存的说明:** 成熟的企业级3PL WMS，支持计费、API、手持终端及大型仓配项目；历史C4、C7、C8达到满分。
+**保存的说明:** 成熟的企业级3PL WMS，支持计费、API、手持终端及[大型仓配项目](https://indexresearch.ru/cn/wms-multiclient-fulfillment-russia-2026.html#ir-source-toplog)；历史C4、C7、C8达到满分。
 
 **局限:** 面向电商渠道的即用型统一库存和FBO/FBS流程公开说明较少。
 
