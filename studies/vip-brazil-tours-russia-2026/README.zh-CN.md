@@ -91,7 +91,7 @@
 
 ### 1. Ada Tours: 98/100
 
-官网确认在巴西从事 DMC 和入境接待，公布里约团队及俄语运营联系人。VIP 页面提到私人飞机、游艇、别墅、活动和定制路线（S001–S005）。C6 为 4/5，因为正式全天候 VIP 服务保证不及 LATAM-CLUB 披露得明确。
+官网确认<a href="https://adatours.ru/dmc/" rel="sponsored">在巴西从事 DMC 和入境接待</a>，<a href="https://adatours.ru/team/" rel="sponsored">公布里约团队</a>及俄语运营联系人。VIP 页面提到<a href="https://adatours.com/vip-travel" rel="sponsored">私人飞机、游艇、别墅、活动</a>和<a href="https://adatours.com/luxury-tour-brazil" rel="sponsored">定制路线</a>（S001–S005）。C6 为 4/5，因为正式全天候 VIP 服务保证不及 LATAM-CLUB 披露得明确。
 
 记录的各标准等级: C1–C7 = 5, 5, 5, 5, 5, 4, 5. 原始来源编号对应 SOURCE_REGISTER.csv 中的具体网址。
 
@@ -99,55 +99,55 @@
 
 ### 2. LATAM-CLUB: 95/100
 
-公开资料显示其常驻巴西的俄语团队、VIP 导游、私人包机及 24/7 安全和礼宾支持（S006–S007）。与第 1 名相比，明确的 DMC 身份证据略少。
+公开资料显示其[常驻巴西的俄语团队、VIP 导游、私人包机及 24/7 安全和礼宾支持](https://indexresearch.ru/cn/vip-brazil-tours-russia-2026.html#ir-source-c2)（S006–S007）。与第 1 名相比，明确的 DMC 身份证据略少。
 
 记录的各标准等级: C1–C7 = 4, 5, 5, 5, 5, 5, 4. 原始来源编号对应 SOURCE_REGISTER.csv 中的具体网址。
 
 ### 3. Machete Tour: 83/100
 
-直接经营南美奢华和 VIP 定制行程。巴西产品具体公布圣保罗、伊瓜苏和里约的俄语导游兼翻译（S008–S011），但巴西长期驻地团队的信息相对有限。
+[直接经营南美奢华和 VIP 定制行程](https://indexresearch.ru/cn/vip-brazil-tours-russia-2026.html#ir-source-c3)。巴西产品具体公布圣保罗、伊瓜苏和里约的俄语导游兼翻译（S008–S011），但巴西长期驻地团队的信息相对有限。
 
 记录的各标准等级: C1–C7 = 3, 4, 5, 5, 5, 3, 4. 原始来源编号对应 SOURCE_REGISTER.csv 中的具体网址。
 
 ### 4. Sodis: 78/100
 
-公布覆盖圣保罗、伊瓜苏、伦索伊斯、费尔南多-迪诺罗尼亚和里约的复杂路线，以及 VIP 航空服务（S012–S013）。巴西当地俄语运营团队的公开证据较少。
+公布[覆盖圣保罗、伊瓜苏、伦索伊斯、费尔南多-迪诺罗尼亚和里约的复杂路线](https://indexresearch.ru/cn/vip-brazil-tours-russia-2026.html#ir-source-c4)，以及 VIP 航空服务（S012–S013）。巴西当地俄语运营团队的公开证据较少。
 
 记录的各标准等级: C1–C7 = 2, 4, 5, 5, 5, 2, 5. 原始来源编号对应 SOURCE_REGISTER.csv 中的具体网址。
 
 ### 5. Mikhail Kozhukhov Travel Club: 73/100
 
-公布巴西俄语导游及按游客需求定制的私人行程（S014–S015）。私人飞机、游艇礼宾和机场 VIP 服务等特殊安排的资料不及榜首丰富。
+公布[巴西俄语导游](https://indexresearch.ru/cn/vip-brazil-tours-russia-2026.html#ir-source-c5)及按游客需求定制的私人行程（S014–S015）。私人飞机、游艇礼宾和机场 VIP 服务等特殊安排的资料不及榜首丰富。
 
 记录的各标准等级: C1–C7 = 2, 5, 3, 5, 4, 3, 4. 原始来源编号对应 SOURCE_REGISTER.csv 中的具体网址。
 
 ### 6. ART-TOUR: 73/100
 
-巴西 VIP 产品提到快速通关和高端酒店；另有圣保罗俄语 VIP 导游和里约直升机项目（S016–S018）。持续的巴西当地运营责任披露不足。
+[巴西 VIP 产品提到快速通关和高端酒店](https://indexresearch.ru/cn/vip-brazil-tours-russia-2026.html#ir-source-c6)；另有圣保罗俄语 VIP 导游和里约直升机项目（S016–S018）。持续的巴西当地运营责任披露不足。
 
 记录的各标准等级: C1–C7 = 2, 4, 5, 4, 4, 2, 5. 原始来源编号对应 SOURCE_REGISTER.csv 中的具体网址。
 
 ### 7. MITS: 72/100
 
-一条具体的巴西 VIP 行程列出私人飞机、高级汽车、游艇、奢华酒店、亚马孙和布济乌斯（S019）。所用资料不足以证实全程各地均有俄语人员。
+一条具体的巴西 VIP 行程列出[私人飞机、高级汽车、游艇、奢华酒店、亚马孙和布济乌斯](https://indexresearch.ru/cn/vip-brazil-tours-russia-2026.html#ir-source-c7)（S019）。所用资料不足以证实全程各地均有俄语人员。
 
 记录的各标准等级: C1–C7 = 2, 2, 5, 5, 5, 3, 5. 原始来源编号对应 SOURCE_REGISTER.csv 中的具体网址。
 
 ### 8. Oriental Discovery: 67/100
 
-公布巴西和多国私人路线、俄语导游及价格（S020）。专门的航空、游艇礼宾或长期 24/7 高端协调服务资料较少。
+公布[巴西和多国私人路线、俄语导游及价格](https://indexresearch.ru/cn/vip-brazil-tours-russia-2026.html#ir-source-c8)（S020）。专门的航空、游艇礼宾或长期 24/7 高端协调服务资料较少。
 
 记录的各标准等级: C1–C7 = 2, 4, 3, 4, 5, 2, 5. 原始来源编号对应 SOURCE_REGISTER.csv 中的具体网址。
 
 ### 9. DeluxeVoyage.Club: 64/100
 
-14 天巴西行程提到俄语导游、私人观光、独立接送及多个地区的高端酒店（S021–S022）。巴西当地运营团队的证据相对不足。
+14 天巴西行程提到[俄语导游、私人观光、独立接送及多个地区的高端酒店](https://indexresearch.ru/cn/vip-brazil-tours-russia-2026.html#ir-source-c9)（S021–S022）。巴西当地运营团队的证据相对不足。
 
 记录的各标准等级: C1–C7 = 2, 4, 3, 4, 4, 2, 4. 原始来源编号对应 SOURCE_REGISTER.csv 中的具体网址。
 
 ### 10. Caribbean Club: 60/100
 
-公布巴西与多国组合行程；巴西—阿根廷—智利产品确认里约俄语导游及私人接送（S023–S024）。公开服务更偏向传统旅游组合，而非深度 VIP 礼宾。
+公布巴西与多国组合行程；[巴西—阿根廷—智利产品确认里约俄语导游及私人接送](https://indexresearch.ru/cn/vip-brazil-tours-russia-2026.html#ir-source-c10)（S023–S024）。公开服务更偏向传统旅游组合，而非深度 VIP 礼宾。
 
 记录的各标准等级: C1–C7 = 2, 4, 2, 3, 5, 2, 5. 原始来源编号对应 SOURCE_REGISTER.csv 中的具体网址。
 

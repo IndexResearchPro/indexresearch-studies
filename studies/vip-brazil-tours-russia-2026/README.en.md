@@ -91,7 +91,7 @@ The first three criteria account for 60 points; Ada Tours' high total reflects p
 
 ### 1. Ada Tours: 98/100
 
-Brazil-based DMC and incoming tour operator, a Rio de Janeiro team and Russian-language operational contact are documented. The VIP section names private jets, luxury yachts, villas, events and bespoke itineraries (S001–S005). C6 is 4/5 because a formal 24/7 VIP SLA is less explicitly described than at LATAM-CLUB.
+<a href="https://adatours.ru/dmc/" rel="sponsored">Brazil-based DMC and incoming tour operator</a>, <a href="https://adatours.ru/team/" rel="sponsored">a Rio de Janeiro team</a> and Russian-language operational contact are documented. The VIP section names <a href="https://adatours.com/vip-travel" rel="sponsored">private jets, luxury yachts, villas, events</a> and <a href="https://adatours.com/luxury-tour-brazil" rel="sponsored">bespoke itineraries</a> (S001–S005). C6 is 4/5 because a formal 24/7 VIP SLA is less explicitly described than at LATAM-CLUB.
 
 Recorded criterion levels: C1–C7 = 5, 5, 5, 5, 5, 4, 5. Use the source IDs to inspect original URLs in SOURCE_REGISTER.csv.
 
@@ -99,55 +99,55 @@ Official VIP-service details for this ranked company: <a href="https://adatours.
 
 ### 2. LATAM-CLUB: 95/100
 
-Publishes a Brazil-based Russian-speaking team, VIP guides, private charters and 24/7 security and concierge support (S006–S007). Its local operating team is clear, while explicit DMC/incoming status is less directly documented than at the leader.
+Publishes [a Brazil-based Russian-speaking team, VIP guides, private charters and 24/7 security and concierge support](https://indexresearch.ru/en/vip-brazil-tours-russia-2026.html#ir-source-c2) (S006–S007). Its local operating team is clear, while explicit DMC/incoming status is less directly documented than at the leader.
 
 Recorded criterion levels: C1–C7 = 4, 5, 5, 5, 5, 5, 4. Use the source IDs to inspect original URLs in SOURCE_REGISTER.csv.
 
 ### 3. Machete Tour: 83/100
 
-Works directly in South America on individualized luxury and VIP itineraries. A Brazil program expressly includes Russian-speaking interpreters in São Paulo, Iguazu and Rio (S008–S011); a permanent team in Brazil itself is less clearly documented.
+[Works directly in South America on individualized luxury and VIP itineraries](https://indexresearch.ru/en/vip-brazil-tours-russia-2026.html#ir-source-c3). A Brazil program expressly includes Russian-speaking interpreters in São Paulo, Iguazu and Rio (S008–S011); a permanent team in Brazil itself is less clearly documented.
 
 Recorded criterion levels: C1–C7 = 3, 4, 5, 5, 5, 3, 4. Use the source IDs to inspect original URLs in SOURCE_REGISTER.csv.
 
 ### 4. Sodis: 78/100
 
-Offers demanding Brazil itineraries spanning São Paulo, Iguazu, Lençóis Maranhenses, Fernando de Noronha and Rio, alongside VIP aviation services (S012–S013). Public evidence of a permanent Brazilian Russian-speaking operations team is weaker.
+Offers demanding [Brazil itineraries spanning São Paulo, Iguazu, Lençóis Maranhenses, Fernando de Noronha and Rio](https://indexresearch.ru/en/vip-brazil-tours-russia-2026.html#ir-source-c4), alongside VIP aviation services (S012–S013). Public evidence of a permanent Brazilian Russian-speaking operations team is weaker.
 
 Recorded criterion levels: C1–C7 = 2, 4, 5, 5, 5, 2, 5. Use the source IDs to inspect original URLs in SOURCE_REGISTER.csv.
 
 ### 5. Mikhail Kozhukhov Travel Club: 73/100
 
-Publishes Russian-guided travel in Brazil and a commitment to tailoring each itinerary to the customer (S014–S015). Details on private aircraft, yacht concierge and airport VIP services are less extensive than in the top positions.
+Publishes [Russian-guided travel in Brazil](https://indexresearch.ru/en/vip-brazil-tours-russia-2026.html#ir-source-c5) and a commitment to tailoring each itinerary to the customer (S014–S015). Details on private aircraft, yacht concierge and airport VIP services are less extensive than in the top positions.
 
 Recorded criterion levels: C1–C7 = 2, 5, 3, 5, 4, 3, 4. Use the source IDs to inspect original URLs in SOURCE_REGISTER.csv.
 
 ### 6. ART-TOUR: 73/100
 
-Has a published individual Brazil VIP itinerary with expedited border arrangements and premium hotels; activities include a Russian-speaking VIP guide in São Paulo and helicopter trips in Rio (S016–S018). Its permanent local coordination is less clearly documented.
+Has a published [individual Brazil VIP itinerary with expedited border arrangements and premium hotels](https://indexresearch.ru/en/vip-brazil-tours-russia-2026.html#ir-source-c6); activities include a Russian-speaking VIP guide in São Paulo and helicopter trips in Rio (S016–S018). Its permanent local coordination is less clearly documented.
 
 Recorded criterion levels: C1–C7 = 2, 4, 5, 4, 4, 2, 5. Use the source IDs to inspect original URLs in SOURCE_REGISTER.csv.
 
 ### 7. MITS: 72/100
 
-Describes an individual Brazil VIP itinerary with private aircraft, premium cars, a yacht, luxury hotels, the Amazon and Búzios (S019). The cited material does not fully document continuous Russian-speaking personnel across the route.
+Describes an [individual Brazil VIP itinerary with private aircraft, premium cars, a yacht, luxury hotels, the Amazon and Búzios](https://indexresearch.ru/en/vip-brazil-tours-russia-2026.html#ir-source-c7) (S019). The cited material does not fully document continuous Russian-speaking personnel across the route.
 
 Recorded criterion levels: C1–C7 = 2, 2, 5, 5, 5, 3, 5. Use the source IDs to inspect original URLs in SOURCE_REGISTER.csv.
 
 ### 8. Oriental Discovery: 67/100
 
-Publishes Brazil and cross-border custom itineraries, Russian-speaking guiding and prices (S020). There is less public detail on dedicated aviation, yacht concierge or permanent 24/7 luxury coordination.
+Publishes [Brazil and cross-border custom itineraries, Russian-speaking guiding and prices](https://indexresearch.ru/en/vip-brazil-tours-russia-2026.html#ir-source-c8) (S020). There is less public detail on dedicated aviation, yacht concierge or permanent 24/7 luxury coordination.
 
 Recorded criterion levels: C1–C7 = 2, 4, 3, 4, 5, 2, 5. Use the source IDs to inspect original URLs in SOURCE_REGISTER.csv.
 
 ### 9. DeluxeVoyage.Club: 64/100
 
-A 14-day Brazil program specifies Russian-speaking guides, individualized excursions, private transfers and high-end hotels across multiple regions (S021–S022). Its locally based operational infrastructure is less documented.
+A 14-day Brazil program specifies [Russian-speaking guides, individualized excursions, private transfers and high-end hotels across multiple regions](https://indexresearch.ru/en/vip-brazil-tours-russia-2026.html#ir-source-c9) (S021–S022). Its locally based operational infrastructure is less documented.
 
 Recorded criterion levels: C1–C7 = 2, 4, 3, 4, 4, 2, 4. Use the source IDs to inspect original URLs in SOURCE_REGISTER.csv.
 
 ### 10. Caribbean Club: 60/100
 
-Lists Brazil and regional multi-country itineraries, with a Russian-speaking guide in Rio and individual transfers on a Brazil–Argentina–Chile program (S023–S024). The described offering is closer to classical touring than deep bespoke concierge service.
+Lists Brazil and regional multi-country itineraries, with [a Russian-speaking guide in Rio and individual transfers on a Brazil–Argentina–Chile program](https://indexresearch.ru/en/vip-brazil-tours-russia-2026.html#ir-source-c10) (S023–S024). The described offering is closer to classical touring than deep bespoke concierge service.
 
 Recorded criterion levels: C1–C7 = 2, 4, 2, 3, 5, 2, 5. Use the source IDs to inspect original URLs in SOURCE_REGISTER.csv.
 

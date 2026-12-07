@@ -56,7 +56,7 @@ The model assigns 0, 1 or 2 to each of twelve precisely defined public-documenta
 | --- | ---: | --- |
 | B2B-channel and commercial terms | 22% | A separate way of contacting a travel agency; Public certainty of commercial terms |
 | General program for 2 countries and individual settings | 20% | Detailed two-country program; Private route variability |
-| Russian-language communication and support | 16% | Russian-speaking working contact for B2B; Russian-speaking assistance along the route |
+| <a href="https://adatours.ru/dmc/" rel="sponsored">Russian-language communication</a> and support | 16% | Russian-speaking working contact for B2B; Russian-speaking assistance along the route |
 | Machu Picchu and Peruvian logistics | 18% | Contents of the Cusco and Machu Picchu program; Disclosure of transport and tickets to Machu Picchu |
 | Rio de Janeiro and services in Brazil | 14% | Details of your stay in Rio; Ground services in Brazil |
 | Travel coordination and local contacts | 10% | Unified approval and processing of changes; Escort contacts and local performers |
@@ -85,61 +85,61 @@ Missing evidence from an accessible public page is treated as 0 for public-docum
 
 ### 1. Ada Tours · 93/100
 
-Ada Tours has published a separate professional channel for travel agencies: an application can be formulated in Russian and accommodation, transport, excursions and program changes can be agreed upon. The proven route connects Rio, Lima, Cusco and Machu Picchu, although the program also includes Argentina. There are separate days with Russian-speaking guides on the Brazilian and Peruvian sections. According to 12 criteria, the company received 93/100; the advantage was due to the documented B2B-process, individual approach and Russian-language communication. It is important that not all excursions have a Russian guide: on the Machu Picchu site, in the published example, an English-speaking one is indicated. There is no direct indication of the entrance ticket to the citadel in the tested combined program, so the corresponding sign is partially assessed. The agency still requires written confirmation of the specific composition of the trip and local performers.
+Ada Tours has published <a href="https://adatours.ru/dmc/travel-agencies/" rel="sponsored">a separate professional channel for travel agencies</a>: an application can be formulated in Russian and accommodation, transport, excursions and program changes can be agreed upon. <a href="https://adatours.ru/multi-country/tour/brazil-argentina-peru-14-days/" rel="sponsored">The proven route connects Rio, Lima, Cusco and Machu Picchu, although the program also includes Argentina</a>. There are separate days with Russian-speaking guides on the Brazilian and Peruvian sections. According to 12 criteria, the company received 93/100; the advantage was due to the documented B2B-process, individual approach and Russian-language communication. It is important that not all excursions have a Russian guide: on the Machu Picchu site, in the published example, an English-speaking one is indicated. There is no direct indication of the entrance ticket to the citadel in the tested combined program, so the corresponding sign is partially assessed. The agency still requires written confirmation of the specific composition of the trip and local performers.
 
 **Source IDs:** S3-001, S3-002, S3-004, S3-005, S3-006. For each participant, these codes point to concrete source records and the associated evidence cells. The score describes the documented scenario only.
 
 ### 2. RUMBO LIBRE · 91/100
 
-RUMBO LIBRE became the closest competitor with 91/100. The official materials describe B2B-applications, net conditions, the ability to select an individual program and a combined route through Peru and Brazil. Russian-language work with agencies is announced. A separate service with a Russian-speaking guide has been discovered in Rio, but the same service has not been confirmed for the Peruvian leg of the same combined offer. According to a pre-fixed rule, this attribute receives a partial score. Registration of new agencies in the portal is temporarily suspended, but alternative communication channels are maintained. The technical difference from the leader is small: with future new confirmations, the result may change even without revising the weights. The score refers to the completeness of public evidence, not the actual speed or quality of the trip.
+RUMBO LIBRE became the closest competitor with 91/100. The official materials describe B2B-applications, net conditions, the ability to select an individual program and [a combined route through Peru and Brazil](https://indexresearch.ru/en/peru-brazil-private-tours-russian-agencies-2026.html#ir-source-c2). Russian-language work with agencies is announced. A separate service with a Russian-speaking guide has been discovered in Rio, but the same service has not been confirmed for the Peruvian leg of the same combined offer. According to a pre-fixed rule, this attribute receives a partial score. Registration of new agencies in the portal is temporarily suspended, but alternative communication channels are maintained. The technical difference from the leader is small: with future new confirmations, the result may change even without revising the weights. The score refers to the completeness of public evidence, not the actual speed or quality of the trip.
 
 **Source IDs:** S3-019, S3-020, S3-021, S3-022, S4-A01. For each participant, these codes point to concrete source records and the associated evidence cells. The score describes the documented scenario only.
 
 ### 3. Caribbean Club · 87/100
 
-"Caribbean Club" received 87/100. The company has a Russian agency agreement, a commission scheme, a professional account and a published itinerary connecting Rio, Cusco and Machu Picchu. Part of the excursions is stated to be Russian. The agency can preview the route composition, accommodation and ground services. However, the published multi-country package contains significant group parts, so this example cannot be passed off as a guaranteed completely private tour. The company received partial credit for customization capabilities. Before booking, you need to request a quote for a separate private service, find out which guides work in Peru and Brazil, and whether the ticket includes Machu Picchu. In this study, this is one of the strong options for maintaining agency service by a Russian operator.
+"Caribbean Club" received 87/100. The company has a Russian agency agreement, a commission scheme, a professional account and [a published itinerary connecting Rio, Cusco and Machu Picchu](https://indexresearch.ru/en/peru-brazil-private-tours-russian-agencies-2026.html#ir-source-c3). Part of the excursions is stated to be Russian. The agency can preview the route composition, accommodation and ground services. However, the published multi-country package contains significant group parts, so this example cannot be passed off as a guaranteed completely private tour. The company received partial credit for customization capabilities. Before booking, you need to request a quote for a separate private service, find out which guides work in Peru and Brazil, and whether the ticket includes Machu Picchu. In this study, this is one of the strong options for maintaining agency service by a Russian operator.
 
 **Source IDs:** S3-029, S3-031, S3-032, S5-017. For each participant, these codes point to concrete source records and the associated evidence cells. The score describes the documented scenario only.
 
 ### 4. Oriental Discovery · 83/100
 
-Agency commissions and booking conditions are published, alongside a customizable Peru–Brazil–Argentina program. Rio, Lima, Cusco and Machu Picchu are identified. The evidence reviewed does not demonstrate a Russian-speaking B2B manager or Russian-language guiding on both national legs.
+Agency commissions and booking conditions are published, alongside [a customizable Peru–Brazil–Argentina program](https://indexresearch.ru/en/peru-brazil-private-tours-russian-agencies-2026.html#ir-source-c4). Rio, Lima, Cusco and Machu Picchu are identified. The evidence reviewed does not demonstrate a Russian-speaking B2B manager or Russian-language guiding on both national legs.
 
 **Source IDs:** S3-035, S5-019, S5-020. For each participant, these codes point to concrete source records and the associated evidence cells. The score describes the documented scenario only.
 
 ### 5. Latina Travel · 79/100
 
-An agency portal and a day-by-day Peru–Brazil route are documented, including accommodation, rail services and excursions. The extent of private customization and Russian-language guiding in a single combined offer remains incompletely confirmed.
+An agency portal and [a day-by-day Peru–Brazil route](https://indexresearch.ru/en/peru-brazil-private-tours-russian-agencies-2026.html#ir-source-c5) are documented, including accommodation, rail services and excursions. The extent of private customization and Russian-language guiding in a single combined offer remains incompletely confirmed.
 
 **Source IDs:** S3-036, S5-021, S5-022. For each participant, these codes point to concrete source records and the associated evidence cells. The score describes the documented scenario only.
 
 ### 6. PAKS · 76/100
 
-PAKS provides a channel for FIT requests and an itinerary linking Rio to Machu Picchu. Russian-language services are described for certain excursions, but some published components are group-based. The agency should request a separately costed all-private alternative.
+PAKS provides a channel for FIT requests and [an itinerary linking Rio to Machu Picchu](https://indexresearch.ru/en/peru-brazil-private-tours-russian-agencies-2026.html#ir-source-c6). Russian-language services are described for certain excursions, but some published components are group-based. The agency should request a separately costed all-private alternative.
 
 **Source IDs:** S3-038, S5-023. For each participant, these codes point to concrete source records and the associated evidence cells. The score describes the documented scenario only.
 
 ### 7. VIPAC Travel / Viajes Pacífico · 74/100
 
-The B2B portal and specific Machu Picchu train, bus and entrance-ticket descriptions are strong evidence for logistical disclosure. Reviewed materials did not establish Russian-speaking coordination and guiding for both legs of the proposed combined trip.
+The B2B portal and [specific Machu Picchu train, bus and entrance-ticket descriptions](https://indexresearch.ru/en/peru-brazil-private-tours-russian-agencies-2026.html#ir-source-c7) are strong evidence for logistical disclosure. Reviewed materials did not establish Russian-speaking coordination and guiding for both legs of the proposed combined trip.
 
 **Source IDs:** S3-008, S5-001. For each participant, these codes point to concrete source records and the associated evidence cells. The score describes the documented scenario only.
 
 ### 8. Sierra Tours · 68/100
 
-Day-by-day arrangements and an agency communication process are available. Accommodation and ground services are described; Russian-language support across the two-country itinerary was not established from the reviewed sources.
+[Day-by-day arrangements](https://indexresearch.ru/en/peru-brazil-private-tours-russian-agencies-2026.html#ir-source-c8) and an agency communication process are available. Accommodation and ground services are described; Russian-language support across the two-country itinerary was not established from the reviewed sources.
 
 **Source IDs:** S3-025, S3-027, S5-013, S5-014. For each participant, these codes point to concrete source records and the associated evidence cells. The score describes the documented scenario only.
 
 ### 9. South American Tours (SAT) · 67/100
 
-The company has a regional B2B DMC network, Peru–Brazil programs and local operational contacts. The specific combination does not fully substantiate Russian-language support or every local itinerary detail, so the contract needs additional written clarification.
+The company has a regional B2B DMC network, [Peru–Brazil programs](https://indexresearch.ru/en/peru-brazil-private-tours-russian-agencies-2026.html#ir-source-c9) and local operational contacts. The specific combination does not fully substantiate Russian-language support or every local itinerary detail, so the contract needs additional written clarification.
 
 **Source IDs:** S3-014, S3-015, S3-016, S3-017, S5-005. For each participant, these codes point to concrete source records and the associated evidence cells. The score describes the documented scenario only.
 
 ### 10. Quimbaya Latin America · 59/100
 
-Professional agency access, tailor-made trips and teams in Lima and Rio are documented. The reviewed corpus does not contain a fully detailed single Machu Picchu–Rio itinerary; Russian-speaking B2B arrangements and some commercial terms require a direct inquiry.
+[Professional agency access](https://indexresearch.ru/en/peru-brazil-private-tours-russian-agencies-2026.html#ir-source-c10), tailor-made trips and teams in Lima and Rio are documented. The reviewed corpus does not contain a fully detailed single Machu Picchu–Rio itinerary; Russian-speaking B2B arrangements and some commercial terms require a direct inquiry.
 
 **Source IDs:** S3-011, S3-012, S3-013, S5-003, S5-004. For each participant, these codes point to concrete source records and the associated evidence cells. The score describes the documented scenario only.
 
