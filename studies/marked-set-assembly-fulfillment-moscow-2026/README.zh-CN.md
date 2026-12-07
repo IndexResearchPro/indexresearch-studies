@@ -114,7 +114,7 @@ C1至C4分别涉及数字关联、实体完整性、交付数据和职责分工�
 
 ### 1. Prep-Center — 100/100
 
-服务页和技术案例说明了逐件扫描、在MPFIT WMS中将单件码与组合装码关联，以及完成组分扫描后打印外部标签。资料明确提到向客户交付对应文件。客户申请组合装码，仓库完成实体组装，客户随后在标识系统中的操作单独列明。来源：S01—S03。
+服务页和技术案例说明了<a href="https://prep-center.ru/cases/agregatsiya-kiz-naborov-wms/" rel="sponsored">逐件扫描、在MPFIT WMS中将单件码与组合装码关联</a>，以及完成组分扫描后打印外部标签。资料明确提到向客户交付<a href="https://prep-center.ru/agregatsiya-kiz-naborov/" rel="sponsored">对应文件</a>。客户申请组合装码，仓库完成实体组装，客户随后在标识系统中的操作单独列明。来源：S01—S03。
 
 连贯照片为文字说明提供可观察示例，因此7项指标均达到最高等级。演示样品包含2件商品。案例未公布批量、工期、价格或差错统计，其他案例数字不能套用。下单前应索取导出样例，并确认商品类别及编码状态。
 
@@ -128,7 +128,7 @@ Prep-Center公开的技术样品：一个组合装包含两件商品；批量及
 
 ### 2. Rodnoy Fulfillment — 84/100
 
-标识组合装说明包含逐件扫描、组分计数器，以及数量未匹配前禁止打印组合装码。客户与仓库职责明确，同时提供按单组装和提前预组装。MPFIT客户后台说明可导出订单及已发商品的标识码。来源：S04—S06。
+标识组合装说明包含[逐件扫描、组分计数器，以及数量未匹配前禁止打印组合装码](https://indexresearch.ru/cn/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-rodnoy)。客户与仓库职责明确，同时提供按单组装和提前预组装。MPFIT客户后台说明可导出订单及已发商品的标识码。来源：S04—S06。
 
 在编码关联、组分控制、职责、包装和报价因素方面，等级与第一名相同。差距来自C3：未明确描述组合装码与单件码的专用对应文件；以及C5：未找到相关公开连续照片。如后续公开证实所需导出格式，应通过新数据版本更新比较。
 
@@ -136,7 +136,7 @@ Prep-Center公开的技术样品：一个组合装包含两件商品；批量及
 
 ### 3. Will Be Done! — 74/100
 
-联合包装页面明确把标识商品逐件扫描与WMS中的组合装聚合相联系，并说明组分核对、包装和交付Wildberries及Ozon。报价取决于操作、组合装大小、数量和包装。来源：S07—S08。
+联合包装页面明确把[标识商品逐件扫描与WMS中的组合装聚合相联系](https://indexresearch.ru/cn/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-willbedone)，并说明组分核对、包装和交付Wildberries及Ozon。报价取决于操作、组合装大小、数量和包装。来源：S07—S08。
 
 C1达到最高等级。未找到所有组分完成前禁止打印标签的明确条件；客户数据主要描述为后台及库存功能。专用编码对应文件及组合装连续照片没有公开说明。建议针对自己的样品，索取组装演示与导出结果。
 
@@ -144,7 +144,7 @@ C1达到最高等级。未找到所有组分完成前禁止打印标签的明确
 
 ### 4. FullBox — 55/100
 
-官网提及化妆品组合装、按规格组装、一般收货及批次检查和将单件聚合到消费者包装中，并说明WMS、客户状态查询及使用客户提供的编码。来源：S09—S11。
+官网提及[化妆品组合装、按规格组装](https://indexresearch.ru/cn/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-fullbox)、一般收货及批次检查和将单件聚合到消费者包装中，并说明WMS、客户状态查询及使用客户提供的编码。来源：S09—S11。
 
 职责说明包含信息传送，但标识方案的较大部分涉及运输单元。针对消费者组合装，未找到同样细致的逐件编码关联及专用对应文件。任务书应明确区分消费者组合装和运输聚合，并确认服务对象与所需结果。
 
@@ -152,7 +152,7 @@ C1达到最高等级。未找到所有组分完成前禁止打印标签的明确
 
 ### 5. Helpberries — 50/100
 
-方案包括礼品组合装、按任务书操作、收货及一般批次检查及自动记录。资料另行说明运输聚合，以及由客户提供编码或委托服务商申请编码等安排。来源：S15—S17。
+方案包括[礼品组合装](https://indexresearch.ru/cn/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-helpberries)、按任务书操作、收货及一般批次检查及自动记录。资料另行说明运输聚合，以及由客户提供编码或委托服务商申请编码等安排。来源：S15—S17。
 
 照片报告被列为服务，但未找到某个标识消费者组合装的公开连续演示。核验页面也未确立这类组合装的具体编码关联。应确认相关操作是否适用于您的销售单元，并明确实体批次随附什么数字记录。
 
@@ -160,7 +160,7 @@ C1达到最高等级。未找到所有组分完成前禁止打印标签的明确
 
 ### 6. Skorosklad — 45/100
 
-化妆品服务页列出组合装、瓶体检查、防护包装及Wildberries和Ozon供货。收货、库存及发货记录通过1C说明，组装作为单独计价操作列出。来源：S12—S14。
+化妆品服务页列出[组合装、瓶体检查、防护包装](https://indexresearch.ru/cn/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-skorosklad)及Wildberries和Ozon供货。收货、库存及发货记录通过1C说明，组装作为单独计价操作列出。来源：S12—S14。
 
 资料提到聚合，但未充分解释聚合对象以及每个码与组合装的联系。未找到结束锁定、专用对应导出及连续照片案例。这些应作为向服务商提出的问题；当前得分不能证明仓库没有执行能力。
 
@@ -168,7 +168,7 @@ C1达到最高等级。未找到所有组分完成前禁止打印标签的明确
 
 ### 7. Vnukovo Logistics — 43/100
 
-Vnukovo Logistics描述按任务书组合多个SKU、核对内容、粘贴DataMatrix及向平台发货，包装与标识仓库操作分别展示。来源：S20—S22。
+Vnukovo Logistics描述[按任务书组合多个SKU、核对内容](https://indexresearch.ru/cn/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-vnukovo)、粘贴DataMatrix及向平台发货，包装与标识仓库操作分别展示。来源：S20—S22。
 
 已找到的说明未确立消费者组合装外码与每个组分间的关联，也未展示专用对应导出。评分记录的是普通操作的公开程度，并不推断复杂方案无法实现。组装前应约定所需方案及数字记录验收结果。
 
@@ -176,7 +176,7 @@ Vnukovo Logistics描述按任务书组合多个SKU、核对内容、粘贴DataMa
 
 ### 8. Ful Fill You — 42/100
 
-公开方案涵盖化妆品组合装、拣选核对、客户后台和分别计价的包装操作。标识文章描述把已经标识的单件商品编码复制到外部包装上。来源：S24—S27。
+公开方案涵盖[化妆品组合装](https://indexresearch.ru/cn/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-fulfillyou)、拣选核对、客户后台和分别计价的包装操作。标识文章描述把已经标识的单件商品编码复制到外部包装上。来源：S24—S27。
 
 复制一件商品的编码，不能证实多个组分已聚合为消费者组合装。因此C1维持在分别提及组装与标识的等级。应索取针对多件商品的独立编码关联流程、后续责任人及最终对应文件。
 
@@ -184,7 +184,7 @@ Vnukovo Logistics描述按任务书组合多个SKU、核对内容、粘贴DataMa
 
 ### 9. CDEK Fulfillment — 39/100
 
-CDEK Fulfillment联合包装方案描述按任务书组装、一般批次检查、包装以及面向Wildberries和Ozon的准备。方案涉及标识，报价与订单复杂度和数量相关。来源：S18—S19。
+CDEK Fulfillment联合包装方案描述[按任务书组装](https://indexresearch.ru/cn/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-cdek)、一般批次检查、包装以及面向Wildberries和Ozon的准备。方案涉及标识，报价与订单复杂度和数量相关。来源：S18—S19。
 
 核验页面未确立消费者组合装的独立编码关联流程及向客户提供对应表格。大型网络在本模型中不会额外加分。应确认具体仓库、扫描流程及输出格式，这些信息决定方案能否适用于您的标识组合装。
 
@@ -192,7 +192,7 @@ CDEK Fulfillment联合包装方案描述按任务书组装、一般批次检查�
 
 ### 9. Market Point — 39/100
 
-Market Point提供组合、标识、包装以及面向Wildberries和Ozon的FBO/FBS服务。页面提到入库检查、MoyFF客户记录、API，以及操作和计价单位。来源：S23。
+Market Point提供[组合、标识、包装以及面向Wildberries和Ozon的FBO/FBS服务](https://indexresearch.ru/cn/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-marketpoint)。页面提到入库检查、MoyFF客户记录、API，以及操作和计价单位。来源：S23。
 
 核验资料未详述逐件扫描、消费者组合装编码关联和专用导出。最后一名只对应这一狭窄流程的公开说明完整度。普通商品准备或其他采购情境，需要采用不同模型并另行确认条件。
 

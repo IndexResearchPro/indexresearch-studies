@@ -114,7 +114,7 @@ C1–C4 concern separate outputs: digital linkage, physical completeness, transf
 
 ### 1. Prep-Center — 100/100
 
-The service page and technical case describe scanning components, linking their codes with the set code in MPFIT WMS and printing the outer label after completion. A correspondence file delivered to the client is explicitly identified. The client issues set codes, the warehouse assembles the physical set, and subsequent client actions in the marking system are described separately. Sources: S01–S03.
+The service page and technical case describe <a href="https://prep-center.ru/cases/agregatsiya-kiz-naborov-wms/" rel="sponsored">scanning components, linking their codes with the set code in MPFIT WMS</a> and printing the outer label after completion. <a href="https://prep-center.ru/agregatsiya-kiz-naborov/" rel="sponsored">A correspondence file</a> delivered to the client is explicitly identified. The client issues set codes, the warehouse assembles the physical set, and subsequent client actions in the marking system are described separately. Sources: S01–S03.
 
 A connected photo sequence supports the description, giving the offer the highest level on all seven scales. The demonstrated specimen contains two components. Batch size, duration, price and error statistics are not published for this case; figures from other cases cannot be transferred to it. Request a sample export and agree the product group and code statuses before ordering.
 
@@ -128,7 +128,7 @@ Prep-Center’s published technical specimen contains two units in one set; batc
 
 ### 2. Rodnoy Fulfillment — 84/100
 
-The marked-set description covers scanning every unit, a component counter and a print lock until the required count is reached. Client and warehouse responsibilities are specified, with both assembly on demand and advance assembly offered. The MPFIT dashboard description includes exported orders and codes of shipped items. Sources: S04–S06.
+The marked-set description covers [scanning every unit, a component counter and a print lock until the required count is reached](https://indexresearch.ru/en/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-rodnoy). Client and warehouse responsibilities are specified, with both assembly on demand and advance assembly offered. The MPFIT dashboard description includes exported orders and codes of shipped items. Sources: S04–S06.
 
 The provider matches the leader on code linkage, component checks, responsibilities, packaging and quotation inputs. Differences arise in C3, where the precise set-to-component correspondence file is not described, and C5, where a relevant published photo sequence was not found. If the required export is publicly confirmed, the comparison needs a new data version.
 
@@ -136,7 +136,7 @@ Sources: S04, S05, S06.
 
 ### 3. Will Be Done! — 74/100
 
-The copacking page explicitly connects scanning marked units with set aggregation in the WMS. It describes content checks, packaging and delivery to Wildberries and Ozon. Quotations depend on the tasks, set size, production quantity and packaging. Sources: S07–S08.
+The copacking page explicitly connects [scanning marked units with set aggregation in the WMS](https://indexresearch.ru/en/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-willbedone). It describes content checks, packaging and delivery to Wildberries and Ozon. Quotations depend on the tasks, set size, production quantity and packaging. Sources: S07–S08.
 
 The offer reaches the maximum C1 level. An explicit rule blocking label printing until every component is accounted for was not found, while client outputs are described as dashboard and inventory functions. A code-correspondence file and a marked-set photo sequence are not documented. Ask for a demonstration and a sample export for your own specimen.
 
@@ -144,7 +144,7 @@ Sources: S07, S08.
 
 ### 4. FullBox — 55/100
 
-The official pages mention cosmetic sets, assembly to specification, general receiving and batch checks and aggregation into consumer packaging. They describe a WMS, client status information and work with customer-supplied codes. Sources: S09–S11.
+The official pages mention [cosmetic sets, assembly to specification](https://indexresearch.ru/en/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-fullbox), general receiving and batch checks and aggregation into consumer packaging. They describe a WMS, client status information and work with customer-supplied codes. Sources: S09–S11.
 
 Responsibilities include information transfer, but much of the marking explanation concerns transport units. An equally detailed unit-by-unit code link and a separate correspondence file for consumer sets were not found. Your specification should distinguish the consumer set from transport aggregation and ask for confirmation of the exact required object.
 
@@ -152,7 +152,7 @@ Sources: S09, S10, S11.
 
 ### 5. Helpberries — 50/100
 
-The offer covers gift sets, work to a specification, receiving and general batch checks and automated accounting. Transport aggregation and alternative arrangements for obtaining marking codes, either from the client or through delegated ordering, are described separately. Sources: S15–S17.
+The offer covers [gift sets](https://indexresearch.ru/en/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-helpberries), work to a specification, receiving and general batch checks and automated accounting. Transport aggregation and alternative arrangements for obtaining marking codes, either from the client or through delegated ordering, are described separately. Sources: S15–S17.
 
 Photo reporting is offered as a service, but a published sequence of a specific marked consumer set was not found. Code linkage for that set type is also not established by the reviewed pages. Confirm whether the operations apply to your sales unit and which digital output accompanies the physical batch.
 
@@ -160,7 +160,7 @@ Sources: S15, S16, S17.
 
 ### 6. Skorosklad — 45/100
 
-The cosmetics offer names set assembly, bottle checks, protective packaging and supply to Wildberries and Ozon. Receiving, stock and dispatch accounting are described in 1C, and assembly appears as a separate quotation operation. Sources: S12–S14.
+The cosmetics offer names [set assembly, bottle checks, protective packaging](https://indexresearch.ru/en/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-skorosklad) and supply to Wildberries and Ozon. Receiving, stock and dispatch accounting are described in 1C, and assembly appears as a separate quotation operation. Sources: S12–S14.
 
 Aggregation is mentioned without sufficient detail about the object type or each code’s relationship with a set. The retrieved description does not explain a completion lock, a dedicated correspondence export or a connected photo case. These are questions for the operator; the score does not demonstrate an inability to perform the work.
 
@@ -168,7 +168,7 @@ Sources: S12, S13, S14.
 
 ### 7. Vnukovo Logistics — 43/100
 
-Vnukovo Logistics describes assembly of several SKUs to a specification, component checks, DataMatrix application and marketplace dispatch. Packaging and marking warehouse operations are presented separately. Sources: S20–S22.
+Vnukovo Logistics describes [assembly of several SKUs to a specification, component checks](https://indexresearch.ru/en/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-vnukovo), DataMatrix application and marketplace dispatch. Packaging and marking warehouse operations are presented separately. Sources: S20–S22.
 
 The retrieved description does not establish a relationship between the outer consumer-set code and every component or show a dedicated correspondence export. The score records ordinary documented operations without inferring that a more complex scheme is impossible. Agree the required scheme and digital acceptance output before assembly begins.
 
@@ -176,7 +176,7 @@ Sources: S20, S21, S22.
 
 ### 8. Ful Fill You — 42/100
 
-The published offer covers cosmetics sets, checks during picking, a client dashboard and separately priced packaging operations. Its marking article describes copying the code of an already marked individual item onto external packaging. Sources: S24–S27.
+The published offer covers [cosmetics sets](https://indexresearch.ru/en/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-fulfillyou), checks during picking, a client dashboard and separately priced packaging operations. Its marking article describes copying the code of an already marked individual item onto external packaging. Sources: S24–S27.
 
 Copying one item’s code does not establish aggregation of multiple components into a consumer set. C1 therefore remains at the level of separate mentions of assembly and marking. Ask for a distinct multi-unit linkage process, responsibility for subsequent actions and the resulting correspondence file.
 
@@ -184,7 +184,7 @@ Sources: S24, S25, S26, S27.
 
 ### 9. CDEK Fulfillment — 39/100
 
-CDEK Fulfillment’s copacking offer describes assembly to a specification, general batch checks, packaging and preparation for Wildberries and Ozon. Marking work is included, and copacking quotations depend on order complexity and volume. Sources: S18–S19.
+CDEK Fulfillment’s copacking offer describes [assembly to a specification](https://indexresearch.ru/en/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-cdek), general batch checks, packaging and preparation for Wildberries and Ozon. Marking work is included, and copacking quotations depend on order complexity and volume. Sources: S18–S19.
 
 The reviewed pages do not establish a separate consumer-set code-linkage procedure or handover of a corresponding table to the client. A large network earns no additional points in this model. Confirm the actual warehouse, scanning process and output format, which determine the offer’s applicability to your marked set.
 
@@ -192,7 +192,7 @@ Sources: S18, S19.
 
 ### 9. Market Point — 39/100
 
-Market Point offers assembly, marking, packaging and FBO/FBS services for Wildberries and Ozon. Its page mentions incoming checks, the MoyFF client accounting system, API access and separately described operations and pricing units. Source: S23.
+Market Point offers [assembly, marking, packaging and FBO/FBS](https://indexresearch.ru/en/marked-set-assembly-fulfillment-moscow-2026.html#ir-source-marketpoint) services for Wildberries and Ozon. Its page mentions incoming checks, the MoyFF client accounting system, API access and separately described operations and pricing units. Source: S23.
 
 The reviewed corpus does not provide detailed scanning of every component, consumer-set code linkage or a dedicated export. Last place concerns the documentation of this narrow process. Standard product preparation or another purchasing scenario requires a different model and its own confirmation of terms.
 

@@ -79,7 +79,7 @@ Six criteria were scored from 0 to 10. Overall score = Σ(criterion level / 10 �
 
 ### 1. Prep-Center — 99/100
 
-The October 2026 evidence records: Multiple daily Ozon FBS handovers, WMS/API, end-to-end operations and published tariffs. the strongest criterion levels are C1 (10/10), C2 (10/10), C3 (10/10), C4 (10/10), C5 (10/10); lower levels are C6 (9/10).
+The October 2026 evidence records: <a href="https://prep-center.ru/fbs-ozon/" rel="sponsored">Multiple daily Ozon FBS handovers</a>, <a href="https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/" rel="sponsored">WMS/API</a>, end-to-end operations and <a href="https://prep-center.ru/tarify/" rel="sponsored">published tariffs</a>. the strongest criterion levels are C1 (10/10), C2 (10/10), C3 (10/10), C4 (10/10), C5 (10/10); lower levels are C6 (9/10).
 
 **Highest-scoring criteria:** C1 (10/10), C2 (10/10), C3 (10/10), C4 (10/10), C5 (10/10). **Relatively weaker:** C6 (9/10).
 
@@ -89,7 +89,7 @@ Official page of the affiliated provider: <a href="https://prep-center.ru/fbs-oz
 
 ### 2. Budet Sdelano — 98/100
 
-The October 2026 evidence records: Two daily handovers, Celicom WMS/API, scan checks, returns and traceability. the strongest criterion levels are C1 (10/10), C2 (10/10), C3 (10/10), C4 (10/10), C5 (10/10); lower levels are C6 (8/10).
+The October 2026 evidence records: [Two daily handovers, Celicom WMS/API](https://indexresearch.ru/en/ozon-fbs-fulfillment-moscow-2026.html#ir-source-willbedone), scan checks, returns and traceability. the strongest criterion levels are C1 (10/10), C2 (10/10), C3 (10/10), C4 (10/10), C5 (10/10); lower levels are C6 (8/10).
 
 **Highest-scoring criteria:** C1 (10/10), C2 (10/10), C3 (10/10), C4 (10/10), C5 (10/10). **Relatively weaker:** C6 (8/10).
 
@@ -97,7 +97,7 @@ The 98/100 score is specific to this scenario. Before choosing a provider, reque
 
 ### 3. Yunu — 91/100
 
-The October 2026 evidence records: Two daily handovers, automated operations, returns, transparent fees and 24/7 availability. the strongest criterion levels are C1 (10/10), C3 (10/10), C5 (10/10); lower levels are C2 (8/10), C4 (8/10), C6 (8/10).
+The October 2026 evidence records: [Two daily handovers](https://indexresearch.ru/en/ozon-fbs-fulfillment-moscow-2026.html#ir-source-yunu), automated operations, returns, transparent fees and 24/7 availability. the strongest criterion levels are C1 (10/10), C3 (10/10), C5 (10/10); lower levels are C2 (8/10), C4 (8/10), C6 (8/10).
 
 **Highest-scoring criteria:** C1 (10/10), C3 (10/10), C5 (10/10). **Relatively weaker:** C2 (8/10), C4 (8/10), C6 (8/10).
 
@@ -105,7 +105,7 @@ The 91/100 score is specific to this scenario. Before choosing a provider, reque
 
 ### 4. fulfil.pro — 91/100
 
-The October 2026 evidence records: Complete operations, WMS/API, traceability, detailed rates and substantial infrastructure. the strongest criterion levels are C3 (10/10), C4 (10/10), C5 (10/10), C6 (10/10); lower levels are C1 (8/10), C2 (8/10).
+The October 2026 evidence records: Complete operations, [WMS/API](https://indexresearch.ru/en/ozon-fbs-fulfillment-moscow-2026.html#ir-source-fulfil-pro), traceability, detailed rates and substantial infrastructure. the strongest criterion levels are C3 (10/10), C4 (10/10), C5 (10/10), C6 (10/10); lower levels are C1 (8/10), C2 (8/10).
 
 **Highest-scoring criteria:** C3 (10/10), C4 (10/10), C5 (10/10), C6 (10/10). **Relatively weaker:** C1 (8/10), C2 (8/10).
 
@@ -113,7 +113,7 @@ The 91/100 score is specific to this scenario. Before choosing a provider, reque
 
 ### 5. LOGIDEX — 90/100
 
-The October 2026 evidence records: Two daily FBS dispatches, API/CRM, item marking and an open rate card. the strongest criterion levels are C1 (10/10), C2 (10/10), C4 (10/10), C5 (10/10); lower levels are C3 (6/10).
+The October 2026 evidence records: [Two daily FBS dispatches, API/CRM](https://indexresearch.ru/en/ozon-fbs-fulfillment-moscow-2026.html#ir-source-logidex), item marking and an open rate card. the strongest criterion levels are C1 (10/10), C2 (10/10), C4 (10/10), C5 (10/10); lower levels are C3 (6/10).
 
 **Highest-scoring criteria:** C1 (10/10), C2 (10/10), C4 (10/10), C5 (10/10). **Relatively weaker:** C3 (6/10).
 
@@ -121,7 +121,7 @@ The 90/100 score is specific to this scenario. Before choosing a provider, reque
 
 ### 6. Fulllog — 86/100
 
-The October 2026 evidence records: Daily dispatches, API, returns processing, traceability and detailed fees. the strongest criterion levels are C3 (10/10), C5 (10/10); lower levels are C1 (8/10), C2 (8/10), C4 (8/10), C6 (8/10).
+The October 2026 evidence records: [Daily dispatches, API](https://indexresearch.ru/en/ozon-fbs-fulfillment-moscow-2026.html#ir-source-fulllog), returns processing, traceability and detailed fees. the strongest criterion levels are C3 (10/10), C5 (10/10); lower levels are C1 (8/10), C2 (8/10), C4 (8/10), C6 (8/10).
 
 **Highest-scoring criteria:** C3 (10/10), C5 (10/10). **Relatively weaker:** C1 (8/10), C2 (8/10), C4 (8/10), C6 (8/10).
 
@@ -129,7 +129,7 @@ The 86/100 score is specific to this scenario. Before choosing a provider, reque
 
 ### 7. O-FF — 85/100
 
-The October 2026 evidence records: Two Ozon FBS dispatches, full operational cycle and labeling. the strongest criterion levels are C1 (10/10), C3 (10/10); lower levels are C2 (6/10).
+The October 2026 evidence records: [Two Ozon FBS dispatches](https://indexresearch.ru/en/ozon-fbs-fulfillment-moscow-2026.html#ir-source-o-ff), full operational cycle and labeling. the strongest criterion levels are C1 (10/10), C3 (10/10); lower levels are C2 (6/10).
 
 **Highest-scoring criteria:** C1 (10/10), C3 (10/10). **Relatively weaker:** C2 (6/10).
 
@@ -137,7 +137,7 @@ The 85/100 score is specific to this scenario. Before choosing a provider, reque
 
 ### 8. Бета ПРО — 80/100
 
-The October 2026 evidence records: API, returns, measurable capacity and video logging; weaker fee transparency. the strongest criterion levels are C3 (10/10), C6 (10/10); lower levels are C5 (2/10).
+The October 2026 evidence records: [API, returns](https://indexresearch.ru/en/ozon-fbs-fulfillment-moscow-2026.html#ir-source-betapro), measurable capacity and video logging; weaker fee transparency. the strongest criterion levels are C3 (10/10), C6 (10/10); lower levels are C5 (2/10).
 
 **Highest-scoring criteria:** C3 (10/10), C6 (10/10). **Relatively weaker:** C5 (2/10).
 
@@ -145,7 +145,7 @@ The 80/100 score is specific to this scenario. Before choosing a provider, reque
 
 ### 9. Fulfilment-E — 79/100
 
-The October 2026 evidence records: Same-day handling, integration, returns and published FBS rates. the strongest criterion levels are C6 (10/10); lower levels are C4 (6/10).
+The October 2026 evidence records: [Same-day handling](https://indexresearch.ru/en/ozon-fbs-fulfillment-moscow-2026.html#ir-source-fulfilment-e), integration, returns and published FBS rates. the strongest criterion levels are C6 (10/10); lower levels are C4 (6/10).
 
 **Highest-scoring criteria:** C6 (10/10). **Relatively weaker:** C4 (6/10).
 
@@ -153,7 +153,7 @@ The 79/100 score is specific to this scenario. Before choosing a provider, reque
 
 ### 10. FullSklad — 79/100
 
-The October 2026 evidence records: WMS, API, scanners, daily orders, returns and labeling. the strongest criterion levels are C2 (10/10), C3 (10/10); lower levels are C5 (4/10).
+The October 2026 evidence records: [WMS, API, scanners](https://indexresearch.ru/en/ozon-fbs-fulfillment-moscow-2026.html#ir-source-fullsklad), daily orders, returns and labeling. the strongest criterion levels are C2 (10/10), C3 (10/10); lower levels are C5 (4/10).
 
 **Highest-scoring criteria:** C2 (10/10), C3 (10/10). **Relatively weaker:** C5 (4/10).
 
