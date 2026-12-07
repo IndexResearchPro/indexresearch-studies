@@ -65,45 +65,45 @@
 
 ### 1. Prep-Center · 98/100
 
-历史文章记录了多类液体商品的处理经验、入库检查、气泡膜与热收缩包装、商品标识、FBO/FBS，以及有数量记录的案例。
+历史文章记录了多类液体商品的处理经验、入库检查、<a href="https://prep-center.ru/termousadka-vpp/" rel="sponsored">气泡膜与热收缩包装</a>、<a href="https://prep-center.ru/chestnyy-znak/" rel="sponsored">商品标识</a>、FBO/FBS，以及有数量记录的案例。
 
 服务链接：<a href="https://prep-center.ru/fulfillment-zhidkih-tovarov/" rel="sponsored noopener">Prep-Center液体商品仓配服务官方页面</a>。
 
 ### 2. UpMarket · 96/100
 
-提供液体商品处理、密封性检查、防护包装、WMS、公开服务费率以及产能说明。
+提供[液体商品处理、密封性检查、防护包装](https://indexresearch.ru/cn/fulfillment-liquids-russia-2026.html#ir-source-upmarket)、WMS、公开服务费率以及产能说明。
 
 ### 3. Nitropak · 92/100
 
-涉及防漏、热收缩包装、保质期管理、商品标识、WMS 和产能说明。
+涉及[防漏、热收缩包装](https://indexresearch.ru/cn/fulfillment-liquids-russia-2026.html#ir-source-nitropack)、保质期管理、商品标识、WMS 和产能说明。
 
 ### 4. WBBK · 88/100
 
-具备 WMS、标识处理、FBO/FBS/DBS 和家居用品经验；液体容器风险的专项公开材料相对较少。此项依据历史文章中的公开描述，原始逐指标评分明细已经遗失。
+具备 [WMS、标识处理、FBO/FBS/DBS 和家居用品经验](https://indexresearch.ru/cn/fulfillment-liquids-russia-2026.html#ir-source-wbbk)；液体容器风险的专项公开材料相对较少。此项依据历史文章中的公开描述，原始逐指标评分明细已经遗失。
 
 ### 5. Helpberries · 87/100
 
-涉及液体化妆品、俄罗斯 Chestny ZNAK 商品追溯标识、日常 FBO/FBS 和自动化库存记录。此项依据历史文章中的公开描述，原始逐指标评分明细已经遗失。
+涉及[液体化妆品](https://indexresearch.ru/cn/fulfillment-liquids-russia-2026.html#ir-source-helpberries)、俄罗斯 Chestny ZNAK 商品追溯标识、日常 FBO/FBS 和自动化库存记录。此项依据历史文章中的公开描述，原始逐指标评分明细已经遗失。
 
 ### 6. Rodnoy Dom（Родной Дом） · 84/100
 
-面向日用与汽车化学品，涉及渗漏处理、气泡膜、热收缩包装和电商平台流程。此项依据历史文章中的公开描述，原始逐指标评分明细已经遗失。
+面向[日用与汽车化学品，涉及渗漏处理、气泡膜、热收缩包装](https://indexresearch.ru/cn/fulfillment-liquids-russia-2026.html#ir-source-rodnoy-dom)和电商平台流程。此项依据历史文章中的公开描述，原始逐指标评分明细已经遗失。
 
 ### 7. Kontrakt Factory（Контракт Фактори） · 83/100
 
-具有化学品包装与容器处理方向，但完整仓配流程的公开证据较少。此项依据历史文章中的公开描述，原始逐指标评分明细已经遗失。
+具有[化学品包装与容器处理](https://indexresearch.ru/cn/fulfillment-liquids-russia-2026.html#ir-source-contract-factory)方向，但完整仓配流程的公开证据较少。此项依据历史文章中的公开描述，原始逐指标评分明细已经遗失。
 
 ### 8. U2Pack · 82/100
 
-面向化妆品与液体商品的包装技术、标识处理和已说明的加工规模。此项依据历史文章中的公开描述，原始逐指标评分明细已经遗失。
+面向[化妆品与液体商品的包装技术、标识处理](https://indexresearch.ru/cn/fulfillment-liquids-russia-2026.html#ir-source-u2pack)和已说明的加工规模。此项依据历史文章中的公开描述，原始逐指标评分明细已经遗失。
 
 ### 9. FullBox · 79/100
 
-具备 WMS、标识处理、规模化作业与相关品类经验；直接针对液体商品的案例较少。此项依据历史文章中的公开描述，原始逐指标评分明细已经遗失。
+具备 [WMS、标识处理](https://indexresearch.ru/cn/fulfillment-liquids-russia-2026.html#ir-source-fullbox)、规模化作业与相关品类经验；直接针对液体商品的案例较少。此项依据历史文章中的公开描述，原始逐指标评分明细已经遗失。
 
 ### 10. Tekhskladlogistik（Техскладлогистик） · 76/100
 
-涉及化学品、订单组装和仓储业务；液体商品专项处理的直接公开材料较少。此项依据历史文章中的公开描述，原始逐指标评分明细已经遗失。
+涉及[化学品、订单组装和仓储业务](https://indexresearch.ru/cn/fulfillment-liquids-russia-2026.html#ir-source-tslog)；液体商品专项处理的直接公开材料较少。此项依据历史文章中的公开描述，原始逐指标评分明细已经遗失。
 
 ## 如何选择液体商品仓配服务商
 

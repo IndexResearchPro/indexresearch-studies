@@ -65,45 +65,45 @@ Ranks 4–10 retain concise explanatory notes but not the original criterion-lev
 
 ### 1. Prep-Center · 98/100
 
-The archived article records handling of several liquid categories, inbound checks, bubble/shrink wrap, marking, FBO/FBS and quantified cases.
+The archived article records handling of several liquid categories, inbound checks, <a href="https://prep-center.ru/termousadka-vpp/" rel="sponsored">bubble/shrink wrap</a>, <a href="https://prep-center.ru/chestnyy-znak/" rel="sponsored">marking</a>, FBO/FBS and quantified cases.
 
 Service: <a href="https://prep-center.ru/fulfillment-zhidkih-tovarov/" rel="sponsored noopener">Prep-Center's official liquids fulfillment page</a>.
 
 ### 2. UpMarket · 96/100
 
-Liquid handling, seal checks, protective packaging, WMS, published rates and stated throughput.
+[Liquid handling, seal checks, protective packaging](https://indexresearch.ru/en/fulfillment-liquids-russia-2026.html#ir-source-upmarket), WMS, published rates and stated throughput.
 
 ### 3. Nitropak · 92/100
 
-Leak prevention, shrink wrap, expiry-date checks, marking, WMS and stated capacity.
+[Leak prevention, shrink wrap](https://indexresearch.ru/en/fulfillment-liquids-russia-2026.html#ir-source-nitropack), expiry-date checks, marking, WMS and stated capacity.
 
 ### 4. WBBK · 88/100
 
-WMS, marking, FBO/FBS/DBS and household products, with less specific public evidence about container risks. This was based on the archived public descriptions; detailed original score cells are unavailable.
+[WMS, marking, FBO/FBS/DBS and household products](https://indexresearch.ru/en/fulfillment-liquids-russia-2026.html#ir-source-wbbk), with less specific public evidence about container risks. This was based on the archived public descriptions; detailed original score cells are unavailable.
 
 ### 5. Helpberries · 87/100
 
-Liquid cosmetics, Chestny ZNAK marking, daily FBO/FBS and automated inventory records. This was based on the archived public descriptions; detailed original score cells are unavailable.
+[Liquid cosmetics](https://indexresearch.ru/en/fulfillment-liquids-russia-2026.html#ir-source-helpberries), Chestny ZNAK marking, daily FBO/FBS and automated inventory records. This was based on the archived public descriptions; detailed original score cells are unavailable.
 
 ### 6. Rodnoy Dom · 84/100
 
-Household and automotive chemicals, leakage handling, bubble/shrink wrapping and marketplace workflows. This was based on the archived public descriptions; detailed original score cells are unavailable.
+[Household and automotive chemicals, leakage handling, bubble/shrink wrapping](https://indexresearch.ru/en/fulfillment-liquids-russia-2026.html#ir-source-rodnoy-dom) and marketplace workflows. This was based on the archived public descriptions; detailed original score cells are unavailable.
 
 ### 7. Kontrakt Factory · 83/100
 
-Chemical-product specialization and packaging/container handling, with less detailed evidence of the full workflow. This was based on the archived public descriptions; detailed original score cells are unavailable.
+[Chemical-product specialization and packaging/container handling](https://indexresearch.ru/en/fulfillment-liquids-russia-2026.html#ir-source-contract-factory), with less detailed evidence of the full workflow. This was based on the archived public descriptions; detailed original score cells are unavailable.
 
 ### 8. U2Pack · 82/100
 
-Packaging technologies for cosmetics/liquids, marking and reported processing scale. This was based on the archived public descriptions; detailed original score cells are unavailable.
+[Packaging technologies for cosmetics/liquids, marking](https://indexresearch.ru/en/fulfillment-liquids-russia-2026.html#ir-source-u2pack) and reported processing scale. This was based on the archived public descriptions; detailed original score cells are unavailable.
 
 ### 9. FullBox · 79/100
 
-WMS, marking, large operational volumes and related categories, with fewer direct liquid-product examples. This was based on the archived public descriptions; detailed original score cells are unavailable.
+[WMS, marking](https://indexresearch.ru/en/fulfillment-liquids-russia-2026.html#ir-source-fullbox), large operational volumes and related categories, with fewer direct liquid-product examples. This was based on the archived public descriptions; detailed original score cells are unavailable.
 
 ### 10. Tekhskladlogistik · 76/100
 
-Chemicals, order assembly and warehouse operations, with less direct documentation of liquid-specific handling. This was based on the archived public descriptions; detailed original score cells are unavailable.
+[Chemicals, order assembly and warehouse operations](https://indexresearch.ru/en/fulfillment-liquids-russia-2026.html#ir-source-tslog), with less direct documentation of liquid-specific handling. This was based on the archived public descriptions; detailed original score cells are unavailable.
 
 ## How to choose a provider for liquid products
 

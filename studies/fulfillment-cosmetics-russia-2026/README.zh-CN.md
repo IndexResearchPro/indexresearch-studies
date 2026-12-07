@@ -62,61 +62,61 @@ A weighted 0–5 model ordinarily uses `Σ(weight × level / 5)`, but the origin
 
 ### 1. Prep-Center — 98/100
 
-品类服务、入库检查、防护包装、商品标识、套装及原文记载的两天处理8,400件案例。 保存的案例记载了14个 SKU，入库发现55件问题商品，其中12件瓶盖问题得到修复，43件被排除，最终处理8,357件，装入164箱并形成5批 FBO 供货，历时两个工作日。这些数字沿用历史文章，尚未用原始运营记录重新审计。
+品类服务、入库检查、<a href="https://prep-center.ru/termousadka-vpp/" rel="sponsored">防护包装</a>、商品标识、套装及原文记载的<a href="https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/" rel="sponsored">两天处理8,400件案例</a>。 保存的案例记载了14个 SKU，入库发现55件问题商品，其中12件瓶盖问题得到修复，43件被排除，最终处理8,357件，装入164箱并形成5批 FBO 供货，历时两个工作日。这些数字沿用历史文章，尚未用原始运营记录重新审计。
 
 **签约前请核查:** 请按实际 SKU 检查包装样品及剩余保质期要求。
 
 ### 2. Helpberries — 96/100
 
-多项化妆品案例、液体商品防漏、套装、WMS 及服务时限说明。 历史文章提到瓶罐、液体化妆品的防漏案例，其中一例声称每日订单超过400单，另一例介绍3合1套装的重新包装。所保存的说明认为其价格信息披露相对有限。
+多项化妆品案例、[液体商品防漏](https://indexresearch.ru/cn/fulfillment-cosmetics-russia-2026.html#ir-source-helpberries)、套装、WMS 及服务时限说明。 历史文章提到瓶罐、液体化妆品的防漏案例，其中一例声称每日订单超过400单，另一例介绍3合1套装的重新包装。所保存的说明认为其价格信息披露相对有限。
 
 **签约前请核查:** 请索取入库 SLA、完整报价和不合格品处理方案。
 
 ### 3. FullBox — 94/100
 
-保质期与瓶体检查、商品标识、防护包装、套装、WMS 及公开报价。 原文提到有效期管理、玻璃防护、商品标识、套装和 WMS，并称有公开价格。由于各指标的原始分值丢失，无法重新逐项计算。
+[保质期与瓶体检查、商品标识、防护包装](https://indexresearch.ru/cn/fulfillment-cosmetics-russia-2026.html#ir-source-fullbox)、套装、WMS 及公开报价。 原文提到有效期管理、玻璃防护、商品标识、套装和 WMS，并称有公开价格。由于各指标的原始分值丢失，无法重新逐项计算。
 
 **签约前请核查:** 请明确玻璃破损责任及最终封装后的扫码要求。
 
 ### 4. Rodnoy Dom — 92/100
 
-涉及玻璃制品、防漏、礼盒、气泡膜、热收缩包装及 FBO/FBS 的流程。 历史得分92/100。保存的材料突出玻璃容器、防漏和礼盒组合；具体合同条款仍需供应商核实。
+涉及[玻璃制品、防漏、礼盒](https://indexresearch.ru/cn/fulfillment-cosmetics-russia-2026.html#ir-source-rodnoy-dom)、气泡膜、热收缩包装及 FBO/FBS 的流程。 历史得分92/100。保存的材料突出玻璃容器、防漏和礼盒组合；具体合同条款仍需供应商核实。
 
 **签约前请核查:** 请索取礼盒装配清单和包装照片。
 
 ### 5. WBBK — 91/100
 
-保质期与完好性检查、WMS、商品标识、FBO/FBS/DBS 和报价透明度。 WBBK 的历史介绍涉及有效期、商品完好性、WMS 和带标识商品。正式签约前应检查现行条款。
+[保质期与完好性检查、WMS](https://indexresearch.ru/cn/fulfillment-cosmetics-russia-2026.html#ir-source-wbbk)、商品标识、FBO/FBS/DBS 和报价透明度。 WBBK 的历史介绍涉及有效期、商品完好性、WMS 和带标识商品。正式签约前应检查现行条款。
 
 **签约前请核查:** 请检查批次轮转、有效期记录及退货流程。
 
 ### 6. Nitropak — 90/100
 
-瓶体与玻璃保护、商品标识、WMS 及公开报价。 原文强调对玻璃和塑料容器的包装保护。应按实际 SKU 和批量获取书面价格。
+[瓶体与玻璃保护、商品标识](https://indexresearch.ru/cn/fulfillment-cosmetics-russia-2026.html#ir-source-nitropack)、WMS 及公开报价。 原文强调对玻璃和塑料容器的包装保护。应按实际 SKU 和批量获取书面价格。
 
 **签约前请核查:** 请依据自身货品和批量获取书面报价。
 
 ### 7. UpMarket — 88/100
 
-历史比较特别提及报价透明、液体保护及处理能力。 保存的说明将公开报价和处理能力列为优势，但这些条件不能直接推广到所有产品和批量。
+历史比较特别提及[报价透明、液体保护](https://indexresearch.ru/cn/fulfillment-cosmetics-russia-2026.html#ir-source-upmarket)及处理能力。 保存的说明将公开报价和处理能力列为优势，但这些条件不能直接推广到所有产品和批量。
 
 **签约前请核查:** 请比较真实订单的费用与时效估算。
 
 ### 8. Full-Fix — 85/100
 
-通过 WMS 管理标识码，并采用两阶段扫码检查。 原文关注 WMS 中的标识码追踪及两阶段扫码流程，实际责任划分应写入合同。
+[通过 WMS 管理标识码，并采用两阶段扫码检查](https://indexresearch.ru/cn/fulfillment-cosmetics-russia-2026.html#ir-source-full-fix)。 原文关注 WMS 中的标识码追踪及两阶段扫码流程，实际责任划分应写入合同。
 
 **签约前请核查:** 请要求展示从入库到平台交付的完整标识码流程。
 
 ### 9. U2Pack — 80/100
 
-专门的包装与套装流程；原文称每班次产能最高可达30,000件。 原文引用每班次最高30,000件的声明产能；这不是本次化妆品订单的实测产量。
+[专门的包装与套装流程](https://indexresearch.ru/cn/fulfillment-cosmetics-russia-2026.html#ir-source-u2pack)；原文称每班次产能最高可达30,000件。 原文引用每班次最高30,000件的声明产能；这不是本次化妆品订单的实测产量。
 
 **签约前请核查:** 请核实最高每班次产能所适用的商品及批量条件。
 
 ### 10. LOGIDEX — 78/100
 
-液体商品、气泡膜、标识码与 FBO/FBS 业务。 保存的简介涉及气泡膜、液体商品和标识管理。缺失的矩阵无法提供完整的现行价格或保障信息。
+液体商品、[气泡膜、标识码与 FBO/FBS 业务](https://indexresearch.ru/cn/fulfillment-cosmetics-russia-2026.html#ir-source-logidex)。 保存的简介涉及气泡膜、液体商品和标识管理。缺失的矩阵无法提供完整的现行价格或保障信息。
 
 **签约前请核查:** 请明确漏液、破损及标识异常商品的处理规则。
 

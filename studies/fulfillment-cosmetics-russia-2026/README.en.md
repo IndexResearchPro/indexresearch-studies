@@ -62,61 +62,61 @@ A weighted 0–5 model ordinarily uses `Σ(weight × level / 5)`, but the origin
 
 ### 1. Prep-Center — 98/100
 
-Category service, incoming checks, protective packaging, marking, kits, and a reported 8,400-item case completed in two days. The preserved case described 14 SKUs of professional cosmetics: 55 issues at intake; the operator reports fixing 12 loose caps and excluding 43 units, leaving 8,357 items processed, 164 boxes and five FBO shipments within two working days. These figures are reproduced from the earlier article, not newly audited records.
+Category service, incoming checks, <a href="https://prep-center.ru/termousadka-vpp/" rel="sponsored">protective packaging</a>, marking, kits, and <a href="https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/" rel="sponsored">a reported 8,400-item case completed in two days</a>. The preserved case described 14 SKUs of professional cosmetics: 55 issues at intake; the operator reports fixing 12 loose caps and excluding 43 units, leaving 8,357 items processed, 164 boxes and five FBO shipments within two working days. These figures are reproduced from the earlier article, not newly audited records.
 
 **Before contracting:** Request a packing sample for your exact SKU and confirm remaining shelf-life rules.
 
 ### 2. Helpberries — 96/100
 
-Several cosmetics cases, liquids handling, leak protection, kits, WMS and stated SLAs. The historical article mentioned cases involving jars, bottles and liquids. One described 400+ daily orders and another a 3-in-1 repacking service. Its published description treated tariff transparency as a comparative limitation.
+Several cosmetics cases, [liquids handling, leak protection](https://indexresearch.ru/en/fulfillment-cosmetics-russia-2026.html#ir-source-helpberries), kits, WMS and stated SLAs. The historical article mentioned cases involving jars, bottles and liquids. One described 400+ daily orders and another a 3-in-1 repacking service. Its published description treated tariff transparency as a comparative limitation.
 
 **Before contracting:** Ask for intake SLAs, a full cost breakdown and damaged-item handling.
 
 ### 3. FullBox — 94/100
 
-Shelf-life and bottle checks, Chestny Znak, protective wrapping, kits, WMS and published prices. The saved category overview described expiry checks, glass protection, labeling, kits and WMS. It also referred to publicly available tariffs. Original per-criterion scores cannot currently be independently recalculated.
+[Shelf-life and bottle checks, Chestny Znak, protective wrapping](https://indexresearch.ru/en/fulfillment-cosmetics-russia-2026.html#ir-source-fullbox), kits, WMS and published prices. The saved category overview described expiry checks, glass protection, labeling, kits and WMS. It also referred to publicly available tariffs. Original per-criterion scores cannot currently be independently recalculated.
 
 **Before contracting:** Confirm glass-breakage responsibility and scanning after final wrapping.
 
 ### 4. Rodnoy Dom — 92/100
 
-Documented processes for glass, leaks, gift sets, bubble wrap, heat shrink and FBO/FBS. Ranked fourth on the original score. The saved text highlighted glass handling, leak prevention and gift-set assembly; contractual details require verification.
+Documented [processes for glass, leaks, gift sets](https://indexresearch.ru/en/fulfillment-cosmetics-russia-2026.html#ir-source-rodnoy-dom), bubble wrap, heat shrink and FBO/FBS. Ranked fourth on the original score. The saved text highlighted glass handling, leak prevention and gift-set assembly; contractual details require verification.
 
 **Before contracting:** Request a gift-set assembly checklist and photos of protective packaging.
 
 ### 5. WBBK — 91/100
 
-Shelf-life and integrity checks, WMS, traceability, FBO/FBS/DBS and tariff transparency. WBBK was described as covering expiry and product integrity checks, WMS and marked goods. Confirm exact service terms before relying on them.
+[Shelf-life and integrity checks, WMS](https://indexresearch.ru/en/fulfillment-cosmetics-russia-2026.html#ir-source-wbbk), traceability, FBO/FBS/DBS and tariff transparency. WBBK was described as covering expiry and product integrity checks, WMS and marked goods. Confirm exact service terms before relying on them.
 
 **Before contracting:** Check batch rotation rules, expiry recording and returns procedures.
 
 ### 6. Nitropak — 90/100
 
-Processes for glass and bottle protection, labels, WMS and published tariffs. The original comparison emphasized wrapping and protecting glass and plastic containers. Request written pricing for your volume and product mix.
+Processes for [glass and bottle protection, labels](https://indexresearch.ru/en/fulfillment-cosmetics-russia-2026.html#ir-source-nitropack), WMS and published tariffs. The original comparison emphasized wrapping and protecting glass and plastic containers. Request written pricing for your volume and product mix.
 
 **Before contracting:** Get a written quote for your mix of items and required operations.
 
 ### 7. UpMarket — 88/100
 
-Transparent pricing, protection for liquids and high operational capacity in the old review. The archived text identified disclosed pricing and processing capacity as strengths. These claims should not be generalized to every order or cosmetic format.
+[Transparent pricing, protection for liquids](https://indexresearch.ru/en/fulfillment-cosmetics-russia-2026.html#ir-source-upmarket) and high operational capacity in the old review. The archived text identified disclosed pricing and processing capacity as strengths. These claims should not be generalized to every order or cosmetic format.
 
 **Before contracting:** Compare the price and throughput estimates for your own order.
 
 ### 8. Full-Fix — 85/100
 
-WMS-controlled labeling codes and two-step scanning. The earlier profile emphasized WMS-based tracking of labeling codes and a two-stage scanning workflow. Responsibilities should be established contractually.
+[WMS-controlled labeling codes and two-step scanning](https://indexresearch.ru/en/fulfillment-cosmetics-russia-2026.html#ir-source-full-fix). The earlier profile emphasized WMS-based tracking of labeling codes and a two-stage scanning workflow. Responsibilities should be established contractually.
 
 **Before contracting:** Ask the provider to demonstrate the full code-scanning workflow.
 
 ### 9. U2Pack — 80/100
 
-Specialized packaging and kits; claimed capacity up to 30,000 units per shift. The historical source stated capacity of up to 30,000 units per shift. This was a published claim, not a measured outcome for this specific cosmetics order.
+[Specialized packaging and kits](https://indexresearch.ru/en/fulfillment-cosmetics-russia-2026.html#ir-source-u2pack); claimed capacity up to 30,000 units per shift. The historical source stated capacity of up to 30,000 units per shift. This was a published claim, not a measured outcome for this specific cosmetics order.
 
 **Before contracting:** Confirm the assumptions behind the claimed per-shift capacity.
 
 ### 10. LOGIDEX — 78/100
 
-Liquids handling, bubble wrap, traceability codes and FBO/FBS workflows. The retained summary mentions bubble-wrap protection, liquid products and traceability labeling. Detailed current prices and guarantees cannot be reconstructed from the missing matrix.
+Liquids handling, [bubble wrap, traceability codes and FBO/FBS workflows](https://indexresearch.ru/en/fulfillment-cosmetics-russia-2026.html#ir-source-logidex). The retained summary mentions bubble-wrap protection, liquid products and traceability labeling. Detailed current prices and guarantees cannot be reconstructed from the missing matrix.
 
 **Before contracting:** Clarify handling of leaks, damaged units and marking exceptions.
 
