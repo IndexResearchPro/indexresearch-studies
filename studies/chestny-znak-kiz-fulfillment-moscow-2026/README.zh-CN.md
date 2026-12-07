@@ -80,55 +80,55 @@
 
 **类别:** 标准服务组. **证据登记中的来源编号:** [S001](SOURCE_REGISTER.csv).
 
-4-PACK在其专门的服务介绍和价目表中列出了Data Matrix码的打印及实物贴标。
+[4-PACK在其专门的服务介绍和价目表中列出了Data Matrix码的打印及实物贴标](https://indexresearch.ru/cn/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-4-pack)。
 
 ### Easyful
 
 **类别:** 标准服务组. **证据登记中的来源编号:** [S003](SOURCE_REGISTER.csv).
 
-Easyful将KIZ标签粘贴（每件4卢布起）和KIZ扫码（每件2卢布起）列为不同收费项目；公开资料中没有提供扫码结果文件的样本。
+[Easyful将KIZ标签粘贴（每件4卢布起）和KIZ扫码（每件2卢布起）列为不同收费项目](https://indexresearch.ru/cn/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-easyful)；公开资料中没有提供扫码结果文件的样本。
 
 ### FFBaza
 
 **类别:** 标准服务组. **证据登记中的来源编号:** [S005](SOURCE_REGISTER.csv).
 
-FFBaza公开介绍KIZ码的贴标和扫描、批次处理条件，以及两组相关收费项目。
+[FFBaza公开介绍KIZ码的贴标和扫描、批次处理条件，以及两组相关收费项目](https://indexresearch.ru/cn/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-ffbaza)。
 
 ### Full-Fix
 
 **类别:** 标准服务组. **证据登记中的来源编号:** [S010](SOURCE_REGISTER.csv).
 
-Full-Fix在官网首页声明可接收商品、实际贴附追溯码，并将已标识商品发运。
+[Full-Fix在官网首页声明可接收商品、实际贴附追溯码，并将已标识商品发运](https://indexresearch.ru/cn/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-full-fix)。
 
 ### FullBox
 
 **类别:** 标准服务组. **证据登记中的来源编号:** [S012](SOURCE_REGISTER.csv).
 
-FullBox详细介绍Data Matrix码的贴标、扫描以及独立的仓储处理服务。
+[FullBox详细介绍Data Matrix码的贴标、扫描以及独立的仓储处理服务](https://indexresearch.ru/cn/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-fullbox)。
 
 ### Fulllog
 
 **类别:** 标准服务组. **证据登记中的来源编号:** [S013](SOURCE_REGISTER.csv).
 
-Fulllog公开报价为每件8卢布，服务内容包括在仓库打印并贴附KIZ码。
+[Fulllog公开报价为每件8卢布，服务内容包括在仓库打印并贴附KIZ码](https://indexresearch.ru/cn/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-fulllog)。
 
 ### Fulmarket（ful-market.ru）
 
 **类别:** 标准服务组. **证据登记中的来源编号:** [S007](SOURCE_REGISTER.csv).
 
-Fulmarket的官方价目表包含商品贴标服务，也包括“诚实标签”追溯码。不过，网站没有说明唯一代码如何与每件商品一一对应，也缺乏独立验证材料。
+[Fulmarket的官方价目表包含商品贴标服务，也包括“诚实标签”追溯码](https://indexresearch.ru/cn/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-ful-market)。不过，网站没有说明唯一代码如何与每件商品一一对应，也缺乏独立验证材料。
 
 ### Helpberries
 
 **类别:** 标准服务组. **证据登记中的来源编号:** [S014](SOURCE_REGISTER.csv).
 
-Helpberries介绍了接收编码文件、打印Data Matrix码以及在仓库进行实物贴标的流程。
+[Helpberries介绍了接收编码文件、打印Data Matrix码以及在仓库进行实物贴标的流程](https://indexresearch.ru/cn/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-helpberries)。
 
 ### Major Terminal
 
 **类别:** 标准服务组. **证据登记中的来源编号:** [S016](SOURCE_REGISTER.csv).
 
-Major Terminal在其自有仓库提供一项专门的Data Matrix码实物贴标服务。
+[Major Terminal在其自有仓库提供一项专门的Data Matrix码实物贴标服务](https://indexresearch.ru/cn/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-major-terminal)。
 
 ### Prep-Center
 
@@ -142,25 +142,25 @@ Prep-Center公布了现成KIZ码打印与贴标服务，每件7卢布，并介�
 
 **类别:** 标准服务组. **证据登记中的来源编号:** [S023](SOURCE_REGISTER.csv).
 
-Re-stok将客户提供的“诚实标签”追溯码贴标列为单独收费项目，每件9卢布；这一操作不同于普通平台标签的重复粘贴。
+[Re-stok将客户提供的“诚实标签”追溯码贴标列为单独收费项目，每件9卢布](https://indexresearch.ru/cn/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-re-stok)；这一操作不同于普通平台标签的重复粘贴。
 
 ### CDEK Fulfillment
 
 **类别:** 标准服务组. **证据登记中的来源编号:** [S004](SOURCE_REGISTER.csv).
 
-CDEK Fulfillment声明可按客户技术要求为商品贴附“诚实标签”追溯码。所查资料没有独立展示单件KIZ记录和运输包装聚合报告。
+[CDEK Fulfillment声明可按客户技术要求为商品贴附“诚实标签”追溯码](https://indexresearch.ru/cn/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-cdek)。所查资料没有独立展示单件KIZ记录和运输包装聚合报告。
 
 ### U2Pack
 
 **类别:** 标准服务组. **证据登记中的来源编号:** [S029](SOURCE_REGISTER.csv).
 
-U2Pack的服务说明涉及按照客户提供的要求实际贴附追溯码。
+[U2Pack的服务说明涉及按照客户提供的要求实际贴附追溯码](https://indexresearch.ru/cn/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-u2pack)。
 
 ### RFL
 
 **类别:** 大型3PL，需单独签约. **证据登记中的来源编号:** [S025](SOURCE_REGISTER.csv).
 
-RFL公开描述了仓库内的追溯码实物贴标、核对及库存商品处理。
+[RFL公开描述了仓库内的追溯码实物贴标、核对及库存商品处理](https://indexresearch.ru/cn/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-rfl)。
 
 ## S2. 用于单独保护性包装的原始 KIZ 的副本
 
@@ -176,7 +176,7 @@ RFL公开描述了仓库内的追溯码实物贴标、核对及库存商品处�
 
 **类别:** 标准服务组. **证据登记中的来源编号:** [S021](SOURCE_REGISTER.csv).
 
-Prep-Center介绍了在单件商品外包装上复制同一个追溯码的操作，并引用了一批3,186瓶漱口水的自有案例；该案例没有经过外部独立测试。
+<a href="https://prep-center.ru/cases/opolaskivateli-3186-za-2-dnya/" rel="sponsored">Prep-Center介绍了在单件商品外包装上复制同一个追溯码的操作，并引用了一批3,186瓶漱口水的自有案例</a>；该案例没有经过外部独立测试。
 
 <a href="https://prep-center.ru/cases/agregatsiya-kiz-naborov-wms/" rel="sponsored noopener">Prep-Center官方业务资料</a>
 
@@ -248,7 +248,7 @@ RFL介绍了在仓库作业中核对及控制标识信息，包含聚合单元�
 
 **类别:** 标准服务组. **证据登记中的来源编号:** [S020](SOURCE_REGISTER.csv).
 
-Prep-Center的自有案例描述了扫描组合商品中2件商品的KIZ码，在MPFIT WMS中与组合码关联并提供对应关系文件。向GIS MT登记该组合商品仍由客户负责；案例未披露整批商品数量。
+<a href="https://prep-center.ru/cases/agregatsiya-kiz-naborov-wms/" rel="sponsored">Prep-Center的自有案例描述了扫描组合商品中2件商品的KIZ码，在MPFIT WMS中与组合码关联并提供对应关系文件</a>。向GIS MT登记该组合商品仍由客户负责；案例未披露整批商品数量。
 
 <a href="https://prep-center.ru/cases/agregatsiya-kiz-naborov-wms/" rel="sponsored noopener">Prep-Center官方业务资料</a>
 

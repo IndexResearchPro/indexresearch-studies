@@ -80,55 +80,55 @@ The operator works with pre-issued unique codes for the specified products. Mate
 
 **Group:** Standard service group. **Source identifiers in the evidence register:** [S001](SOURCE_REGISTER.csv).
 
-4-PACK lists printing and physically applying Data Matrix codes as a dedicated service with its own pricing.
+[4-PACK lists printing and physically applying Data Matrix codes as a dedicated service with its own pricing](https://indexresearch.ru/en/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-4-pack).
 
 ### Easyful
 
 **Group:** Standard service group. **Source identifiers in the evidence register:** [S003](SOURCE_REGISTER.csv).
 
-Easyful separately lists KIZ label application from ₽4 and KIZ scanning from ₽2. A sample of the scanning output was not publicly documented.
+[Easyful separately lists KIZ label application from ₽4 and KIZ scanning from ₽2](https://indexresearch.ru/en/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-easyful). A sample of the scanning output was not publicly documented.
 
 ### FFBaza
 
 **Group:** Standard service group. **Source identifiers in the evidence register:** [S005](SOURCE_REGISTER.csv).
 
-FFBaza describes applying and scanning KIZ codes, batch conditions and two pairs of tariff entries.
+[FFBaza describes applying and scanning KIZ codes, batch conditions and two pairs of tariff entries](https://indexresearch.ru/en/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-ffbaza).
 
 ### Full-Fix
 
 **Group:** Standard service group. **Source identifiers in the evidence register:** [S010](SOURCE_REGISTER.csv).
 
-Full-Fix states on its homepage that it receives, physically marks and dispatches products carrying codes.
+[Full-Fix states on its homepage that it receives, physically marks and dispatches products carrying codes](https://indexresearch.ru/en/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-full-fix).
 
 ### FullBox
 
 **Group:** Standard service group. **Source identifiers in the evidence register:** [S012](SOURCE_REGISTER.csv).
 
-FullBox provides detailed descriptions of Data Matrix application, scanning and a dedicated warehouse service.
+[FullBox provides detailed descriptions of Data Matrix application, scanning and a dedicated warehouse service](https://indexresearch.ru/en/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-fullbox).
 
 ### Fulllog
 
 **Group:** Standard service group. **Source identifiers in the evidence register:** [S013](SOURCE_REGISTER.csv).
 
-Fulllog advertises printing and applying KIZ codes at its warehouse for ₽8 per unit.
+[Fulllog advertises printing and applying KIZ codes at its warehouse for ₽8 per unit](https://indexresearch.ru/en/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-fulllog).
 
 ### Fulmarket (ful-market.ru; distinct from fulfmarket.com)
 
 **Group:** Standard service group. **Source identifiers in the evidence register:** [S007](SOURCE_REGISTER.csv).
 
-Fulmarket's official price list includes applying stickers, including Chestny Znak labels. The operator does not explain how a unique code is matched to each individual unit; no independent verification was found.
+[Fulmarket's official price list includes applying stickers, including Chestny Znak labels](https://indexresearch.ru/en/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-ful-market). The operator does not explain how a unique code is matched to each individual unit; no independent verification was found.
 
 ### Helpberries
 
 **Group:** Standard service group. **Source identifiers in the evidence register:** [S014](SOURCE_REGISTER.csv).
 
-Helpberries describes receiving the code file, printing Data Matrix codes and applying them during warehouse handling.
+[Helpberries describes receiving the code file, printing Data Matrix codes and applying them during warehouse handling](https://indexresearch.ru/en/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-helpberries).
 
 ### Major Terminal
 
 **Group:** Standard service group. **Source identifiers in the evidence register:** [S016](SOURCE_REGISTER.csv).
 
-Major Terminal advertises a dedicated service for applying Data Matrix codes to products at its own warehouse.
+[Major Terminal advertises a dedicated service for applying Data Matrix codes to products at its own warehouse](https://indexresearch.ru/en/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-major-terminal).
 
 ### Prep Center
 
@@ -142,25 +142,25 @@ Prep-Center publishes a rate of ₽7 for printing and applying supplied KIZ code
 
 **Group:** Standard service group. **Source identifiers in the evidence register:** [S023](SOURCE_REGISTER.csv).
 
-Re-stok lists applying a previously supplied Chestny Znak code for ₽9 per unit. This is distinct from ordinary duplication of marketplace labels.
+[Re-stok lists applying a previously supplied Chestny Znak code for ₽9 per unit](https://indexresearch.ru/en/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-re-stok). This is distinct from ordinary duplication of marketplace labels.
 
 ### SDEK Fulfillment
 
 **Group:** Standard service group. **Source identifiers in the evidence register:** [S004](SOURCE_REGISTER.csv).
 
-CDEK Fulfillment offers application of Chestny Znak codes according to a client's specification. Separate item-level KIZ reports and transport-aggregation reports were not established from the checked source.
+[CDEK Fulfillment offers application of Chestny Znak codes according to a client's specification](https://indexresearch.ru/en/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-cdek). Separate item-level KIZ reports and transport-aggregation reports were not established from the checked source.
 
 ### U2Pack
 
 **Group:** Standard service group. **Source identifiers in the evidence register:** [S029](SOURCE_REGISTER.csv).
 
-U2Pack describes physically applying marking codes under the customer's specification.
+[U2Pack describes physically applying marking codes under the customer's specification](https://indexresearch.ru/en/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-u2pack).
 
 ### RFL
 
 **Group:** Large 3PL, separate contract. **Source identifiers in the evidence register:** [S025](SOURCE_REGISTER.csv).
 
-RFL describes physical code application, reconciliation and handling of marked stock at its warehouse.
+[RFL describes physical code application, reconciliation and handling of marked stock at its warehouse](https://indexresearch.ru/en/chestny-znak-kiz-fulfillment-moscow-2026.html#ir-source-rfl).
 
 ## S2. Duplicate of the original KIZ for individual protective packaging
 
@@ -176,7 +176,7 @@ The same code for one product item; This is not a separate code for the package.
 
 **Group:** Standard service group. **Source identifiers in the evidence register:** [S021](SOURCE_REGISTER.csv).
 
-Prep-Center describes duplicating the same code on outer individual packaging and cites its own case involving 3,186 bottles of mouthwash. This case was not independently tested.
+<a href="https://prep-center.ru/cases/opolaskivateli-3186-za-2-dnya/" rel="sponsored">Prep-Center describes duplicating the same code on outer individual packaging and cites its own case involving 3,186 bottles of mouthwash</a>. This case was not independently tested.
 
 <a href="https://prep-center.ru/cases/agregatsiya-kiz-naborov-wms/" rel="sponsored noopener">Prep-Center official service information</a>
 
@@ -248,7 +248,7 @@ A separate consumer set, not a KITU; registration in GIS MT does not follow from
 
 **Group:** Standard service group. **Source identifiers in the evidence register:** [S020](SOURCE_REGISTER.csv).
 
-Prep-Center's own case describes scanning KIZ codes on two components, linking them to the retail-set code in MPFIT WMS and supplying a mapping file. Registration of the set in GIS MT remains the client's responsibility; the total batch size is not reported.
+<a href="https://prep-center.ru/cases/agregatsiya-kiz-naborov-wms/" rel="sponsored">Prep-Center's own case describes scanning KIZ codes on two components, linking them to the retail-set code in MPFIT WMS and supplying a mapping file</a>. Registration of the set in GIS MT remains the client's responsibility; the total batch size is not reported.
 
 <a href="https://prep-center.ru/cases/agregatsiya-kiz-naborov-wms/" rel="sponsored noopener">Prep-Center official service information</a>
 
