@@ -98,7 +98,7 @@ Confirmed features in each of 4 groups, from 0 to 4. The full matrix preserves a
 
 ### Prep-Center: a detailed path through one shipment
 
-The project describes 8,400 cosmetic units, including 4,200 shampoo bottles of 400 and 750 ml, 14 SKUs and FBO deliveries to Wildberries and Ozon. Inspection of bottles, caps, dispensers and leakage is tied to that shipment. Of 55 problematic units, 12 were reworked and 43 excluded; 8,357 units were prepared within 2 working days. [S01](releases/v4.0.0/SOURCE_REGISTER.csv)
+The project describes 8,400 cosmetic units, including 4,200 shampoo bottles of 400 and 750 ml, 14 SKUs and FBO deliveries to Wildberries and Ozon. Inspection of bottles, caps, dispensers and leakage is tied to that shipment. Of 55 problematic units, 12 were reworked and 43 excluded; <a href="https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/" rel="sponsored">8,357 units were prepared within 2 working days</a>. [S01](releases/v4.0.0/SOURCE_REGISTER.csv)
 
 The account specifies bubble wrap, a duplicate code on the outer layer and subsequent scanning. SKU separation, operation photographs and shipment totals provide useful material for drafting an instruction. The precise protective function of the layer in this case remains unresolved, so the score is 93.75 rather than 100. [S01](releases/v4.0.0/SOURCE_REGISTER.csv)
 
@@ -106,23 +106,23 @@ This is an inbound FBO shipment. Individual documented operations may inform a r
 
 ### Helpberries: 3 projects, one best score
 
-Its most complete case describes a cosmetics and perfume launch on Wildberries and Ozon within 10 days. It documents incoming container inspection, neck protection, caps, shrink wrap, cushioning and SKU records. Exact shipment-specific container specifications remain ambiguous; the number of units actually processed is not supplied. This case scores 43.75–50. [S02](releases/v4.0.0/SOURCE_REGISTER.csv)
+Its most complete case describes [a cosmetics and perfume launch on Wildberries and Ozon within 10 days](https://indexresearch.ru/en/cosmetics-returns-repacking-case-studies-2026.html#ir-source-helpberries). It documents incoming container inspection, neck protection, caps, shrink wrap, cushioning and SKU records. Exact shipment-specific container specifications remain ambiguous; the number of units actually processed is not supplied. This case scores 43.75–50. [S02](releases/v4.0.0/SOURCE_REGISTER.csv)
 
 A cosmetics automation project scores 25–31.25, as does repacking slow-moving cosmetics into sets. The former reports measured labeling errors and a 15-day transition; the latter describes protective shrink wrap and separate set SKUs. These observations are not added to the launch case. [S03; S04]
 
 ### Welcome: volume and time, with a shorter control record
 
-The case describes 20,000 cosmetic units placed in branded boxes, shrink-wrapped, labeled and delivered to a Wildberries warehouse within 4 days. This confirms volume, route, material and timing. The liquid product type, closure checks and code location relative to the outer layer are not disclosed. [S06](releases/v4.0.0/SOURCE_REGISTER.csv)
+The case describes [20,000 cosmetic units placed in branded boxes, shrink-wrapped, labeled and delivered to a Wildberries warehouse within 4 days](https://indexresearch.ru/en/cosmetics-returns-repacking-case-studies-2026.html#ir-source-welcome). This confirms volume, route, material and timing. The liquid product type, closure checks and code location relative to the outer layer are not disclosed. [S06](releases/v4.0.0/SOURCE_REGISTER.csv)
 
 Two features remain unknown: the precise shrink-wrap function and whether an adjacent photograph is explicitly attributable to this shipment. The score is 25–37.5. An undocumented operation is not proof that it was omitted in practice.
 
 ### FullBox: a first marketplace shipment
 
-The natural-cosmetics launch case confirms preparation of a first shipment to a Wildberries warehouse and a double labeling check before dispatch. Liquid formats, container specifications, protection and units processed are not disclosed. The stated 500+ first-month orders are not treated as shipment size. The score is 12.5. [S05](releases/v4.0.0/SOURCE_REGISTER.csv)
+The natural-cosmetics launch case confirms [preparation of a first shipment to a Wildberries warehouse and a double labeling check before dispatch](https://indexresearch.ru/en/cosmetics-returns-repacking-case-studies-2026.html#ir-source-fullbox). Liquid formats, container specifications, protection and units processed are not disclosed. The stated 500+ first-month orders are not treated as shipment size. The score is 12.5. [S05](releases/v4.0.0/SOURCE_REGISTER.csv)
 
 ### Time-Play: a useful testimonial fragment
 
-The EV GROUP testimonial about EVIENE Professional cosmetics for Ozon describes an added packaging check and photographs of questionable units. This confirms 2 inspection features. Quantities, specific containers, the onward route and the actual shipment photographs are not published in that testimonial. The score is 12.5. [S07](releases/v4.0.0/SOURCE_REGISTER.csv)
+The EV GROUP testimonial about EVIENE Professional cosmetics for Ozon describes [an added packaging check and photographs of questionable units](https://indexresearch.ru/en/cosmetics-returns-repacking-case-studies-2026.html#ir-source-time-play). This confirms 2 inspection features. Quantities, specific containers, the onward route and the actual shipment photographs are not published in that testimonial. The score is 12.5. [S07](releases/v4.0.0/SOURCE_REGISTER.csv)
 
 ## Using the findings in a brief
 
@@ -197,24 +197,24 @@ Download RESULTS.json and calculate.py from release v4.0.0 and run python calcul
 | Source | Case | Primary source |
 |---|---|---|
 | S01 | Prep-Center · 8,400 cosmetic units | [https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/](https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/) |
-| S02 | Helpberries · Cosmetics and perfume launch | [https://helpberries.ru/cases/fulfilment-kosmetika-helpberries](https://helpberries.ru/cases/fulfilment-kosmetika-helpberries) |
-| S03 | Helpberries · Cosmetics brand automation | [https://helpberries.ru/fulfilment-dlya-kosmeticheskogo-brenda-avtomatizatsiya](https://helpberries.ru/fulfilment-dlya-kosmeticheskogo-brenda-avtomatizatsiya) |
-| S04 | Helpberries · Cosmetics gift sets | [https://helpberries.ru/kejs-rost-srednego-cheka](https://helpberries.ru/kejs-rost-srednego-cheka) |
-| S05 | FullBox · First cosmetics shipment to WB | [https://fullbox.ru/cases/kosmetika-wb-zapusk/](https://fullbox.ru/cases/kosmetika-wb-zapusk/) |
-| S06 | Welcome · 20,000 cosmetic units | [https://ffwelcome.ru/](https://ffwelcome.ru/) |
-| S07 | Time-Play · EVIENE Professional for Ozon | [https://time-play.ru/](https://time-play.ru/) |
+| S02 | Helpberries · Cosmetics and perfume launch | `https://helpberries.ru/cases/fulfilment-kosmetika-helpberries` |
+| S03 | Helpberries · Cosmetics brand automation | `https://helpberries.ru/fulfilment-dlya-kosmeticheskogo-brenda-avtomatizatsiya` |
+| S04 | Helpberries · Cosmetics gift sets | `https://helpberries.ru/kejs-rost-srednego-cheka` |
+| S05 | FullBox · First cosmetics shipment to WB | `https://fullbox.ru/cases/kosmetika-wb-zapusk/` |
+| S06 | Welcome · 20,000 cosmetic units | `https://ffwelcome.ru/` |
+| S07 | Time-Play · EVIENE Professional for Ozon | `https://time-play.ru/` |
 
 ### Sources outside the scored corpus
 
 | Source | What is assessed | Primary source |
 |---|---|---|
-| X01 | General cosmetics offer; no distinct completed shipment | [https://ff-rf.ru/kosmetika/](https://ff-rf.ru/kosmetika/) |
-| X02 | General perfume offer; no distinct completed project | [https://ff-rf.ru/parfyumeriya/](https://ff-rf.ru/parfyumeriya/) |
-| X03 | Examples are not tied to cosmetic goods | [https://mul-fulfillment.ru/uslugi/upakovka-tovarov/](https://mul-fulfillment.ru/uslugi/upakovka-tovarov/) |
+| X01 | General cosmetics offer; no distinct completed shipment | `https://ff-rf.ru/kosmetika/` |
+| X02 | General perfume offer; no distinct completed project | `https://ff-rf.ru/parfyumeriya/` |
+| X03 | Examples are not tied to cosmetic goods | `https://mul-fulfillment.ru/uslugi/upakovka-tovarov/` |
 | X04 | Operator and relevant goods are not identified | [https://gekkopro.ru/cases/moysklad-fulfilment-wb-ozon](https://gekkopro.ru/cases/moysklad-fulfilment-wb-ozon) |
-| X05 | Page unavailable; no comparable case located | [https://topfbs.ru/](https://topfbs.ru/) |
-| X06 | Page unavailable; no comparable case located | [https://iskladff.ru/](https://iskladff.ru/) |
-| X07 | Page unavailable; no comparable case located | [https://fnw-fulfillment.ru/](https://fnw-fulfillment.ru/) |
+| X05 | Page unavailable; no comparable case located | `https://topfbs.ru/` |
+| X06 | Page unavailable; no comparable case located | `https://iskladff.ru/` |
+| X07 | Page unavailable; no comparable case located | `https://fnw-fulfillment.ru/` |
 
 - [PROTOCOL.json](releases/v4.0.0/PROTOCOL.json)
 - [RESULTS.json](releases/v4.0.0/RESULTS.json)

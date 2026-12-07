@@ -40,63 +40,63 @@
 
 ### 1. Преп-Центр — 92/100
 
-资料描述了保留原码及外部复制、仓库扫描和防重复使用、向两个平台传输代码及 XLS 导出。未明确平台接收确认和导出列。 各阶段确认特征数: C1 5/5; C2 5/5; C3 4/5; C4 4/5 (4–5).
+资料描述了<a href="https://prep-center.ru/chestnyy-znak/" rel="sponsored">保留原码及外部复制</a>、仓库扫描和防重复使用、<a href="https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/" rel="sponsored">向两个平台传输代码</a>及 XLS 导出。未明确平台接收确认和导出列。 各阶段确认特征数: C1 5/5; C2 5/5; C3 4/5; C4 4/5 (4–5).
 
 资料: [prep-kiz](https://prep-center.ru/chestnyy-znak/) · [prep-wms](https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/)
 
 ### 2. Будет сделано! — 64/100
 
-资料描述扫描、防护材料、WMS、重复检查及 WB/Ozon 响应。未描述完全相同的外部复制码，外部可读性不确定。卖家可收到问题代码列表。 各阶段确认特征数: C1 2/5 (2–3); C2 5/5; C3 5/5; C4 2/5 (2–5).
+资料描述扫描、防护材料、WMS、[重复检查及 WB/Ozon 响应](https://indexresearch.ru/cn/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-willbedone)。未描述完全相同的外部复制码，外部可读性不确定。卖家可收到问题代码列表。 各阶段确认特征数: C1 2/5 (2–3); C2 5/5; C3 5/5; C4 2/5 (2–5).
 
-资料: [will-fbs](https://willbedone.pro/fulfilment-fbs/)
+资料: will-fbs
 
 ### 3. MARR — 56/100
 
-资料描述入库查码、包装、WMS 中单件与订单关联及带码单据导出。禁止无标记发货不等同于防止重复使用。 各阶段确认特征数: C1 2/5; C2 4/5; C3 2/5; C4 4/5 (4–5).
+资料描述入库查码、包装、[WMS 中单件与订单关联及带码单据导出](https://indexresearch.ru/cn/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-marr)。禁止无标记发货不等同于防止重复使用。 各阶段确认特征数: C1 2/5; C2 4/5; C3 2/5; C4 4/5 (4–5).
 
-资料: [marr-home](https://marr-fulfillment.ru/)
+资料: marr-home
 
 ### 4. ФФ.РФ — 52/100
 
-资料描述检查已贴代码、包装后可读性、单件扫描及 WMS。说明与 FBS 的关联，但未说明将原码复制到外层。 各阶段确认特征数: C1 3/5; C2 4/5; C3 2/5 (2–4); C4 1/5 (1–4).
+资料描述[检查已贴代码、包装后可读性](https://indexresearch.ru/cn/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-ff-rf)、单件扫描及 WMS。说明与 FBS 的关联，但未说明将原码复制到外层。 各阶段确认特征数: C1 3/5; C2 4/5; C3 2/5 (2–4); C4 1/5 (1–4).
 
-资料: [ff-mark](https://ff-rf.ru/markirovka-chestny-znak/) · [ff-wms](https://ff-rf.ru/wms/)
+资料: ff-mark · ff-wms
 
 ### 4. ФУРОР — 52/100
 
-资料描述扫描现有代码、按要求包装、在 WMS 中关联商品及订单、记录及卖家后台报告。未描述原码外层复制。 各阶段确认特征数: C1 2/5; C2 4/5 (4–5); C3 2/5 (2–4); C4 3/5 (3–4).
+资料描述[扫描现有代码](https://indexresearch.ru/cn/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-furor)、按要求包装、在 WMS 中关联商品及订单、记录及卖家后台报告。未描述原码外层复制。 各阶段确认特征数: C1 2/5; C2 4/5 (4–5); C3 2/5 (2–4); C4 3/5 (3–4).
 
-资料: [furor-kiz](https://msk.i-fulfilment.ru/chestnii-znak) · [furor-home](https://msk.i-fulfilment.ru/)
+资料: furor-kiz · furor-home
 
 ### 6. LOGIDEX — 48/100
 
-资料描述贴码、防护包装、CRM 登记以及通过 WB/Ozon API 返回代码。未说明保留原码及该代码的接收确认。 各阶段确认特征数: C1 2/5; C2 3/5; C3 4/5; C4 1/5 (1–5).
+资料描述[贴码、防护包装](https://indexresearch.ru/cn/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-logidex)、CRM 登记以及通过 WB/Ozon API 返回代码。未说明保留原码及该代码的接收确认。 各阶段确认特征数: C1 2/5; C2 3/5; C3 4/5; C4 1/5 (1–5).
 
-资料: [logi-fbs](https://logidex.ru/fulfillment-fbs.html) · [logi-mark](https://logidex.ru/markirovka.html)
+资料: logi-fbs · logi-mark
 
 ### 7. Signal-F — 24/100
 
-资料描述约定的扫描及自封袋包装，并关联扫描数量与单件及任务。该语料未描述平台传输或代码导出。 各阶段确认特征数: C1 2/5; C2 2/5; C3 0/5; C4 0/5.
+资料描述约定的扫描及自封袋包装，并[关联扫描数量与单件及任务](https://indexresearch.ru/cn/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-signal-f)。该语料未描述平台传输或代码导出。 各阶段确认特征数: C1 2/5; C2 2/5; C3 0/5; C4 0/5.
 
-资料: [signal-mark](https://signal-f.ru/markirovka) · [signal-fbs](https://signal-f.ru/fbs)
+资料: signal-mark · signal-fbs
 
 ### 8. Мул-Фулфилмент — 12/100
 
-资料描述标记批次的防护包装，以及对 1600 件商品逐件贴码的案例。未描述后续数字追踪。 各阶段确认特征数: C1 1/5; C2 1/5; C3 0/5; C4 0/5.
+资料描述标记批次的防护包装，以及[对 1600 件商品逐件贴码的案例](https://indexresearch.ru/cn/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-mul)。未描述后续数字追踪。 各阶段确认特征数: C1 1/5; C2 1/5; C3 0/5; C4 0/5.
 
-资料: [mul-mark](https://mul-fulfillment.ru/uslugi/markirovka-tovarov/) · [mul-home](https://mul-fulfillment.ru/)
+资料: mul-mark · mul-home
 
 ### 9. ФУЛМАРКЕТ — 8/100
 
-一般流程中有防护包装；与扫描及数字流程的关联仍需澄清。 各阶段确认特征数: C1 1/5 (1–2); C2 0/5 (0–2); C3 0/5 (0–2); C4 0/5.
+[一般流程中有防护包装](https://indexresearch.ru/cn/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-ful-market)；与扫描及数字流程的关联仍需澄清。 各阶段确认特征数: C1 1/5 (1–2); C2 0/5 (0–2); C3 0/5 (0–2); C4 0/5.
 
-资料: [market-mark](https://ful-market.ru/markirovka/) · [market-home](https://ful-market.ru/)
+资料: market-mark · market-home
 
 ### 10. FullSklad — 0/100
 
 两份选定资料未直接确认可计分特征；一项包装特征不确定。这不表示不存在相关服务。 各阶段确认特征数: C1 0/5 (0–1); C2 0/5; C3 0/5; C4 0/5.
 
-资料: [full-fbs](https://fullsklad.com/fbs) · [full-home](https://fullsklad.com/)
+资料: full-fbs · full-home
 
 ## 敏感性与局限
 
@@ -200,22 +200,22 @@
 
 - [prep-kiz](https://prep-center.ru/chestnyy-znak/)
 - [prep-wms](https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/)
-- [will-fbs](https://willbedone.pro/fulfilment-fbs/)
-- [logi-fbs](https://logidex.ru/fulfillment-fbs.html)
-- [logi-mark](https://logidex.ru/markirovka.html)
-- [ff-mark](https://ff-rf.ru/markirovka-chestny-znak/)
-- [ff-wms](https://ff-rf.ru/wms/)
-- [furor-kiz](https://msk.i-fulfilment.ru/chestnii-znak)
-- [furor-home](https://msk.i-fulfilment.ru/)
-- [marr-home](https://marr-fulfillment.ru/)
-- [market-mark](https://ful-market.ru/markirovka/)
-- [market-home](https://ful-market.ru/)
-- [full-fbs](https://fullsklad.com/fbs)
-- [full-home](https://fullsklad.com/)
-- [signal-mark](https://signal-f.ru/markirovka)
-- [signal-fbs](https://signal-f.ru/fbs)
-- [mul-mark](https://mul-fulfillment.ru/uslugi/markirovka-tovarov/)
-- [mul-home](https://mul-fulfillment.ru/)
+- will-fbs
+- logi-fbs
+- logi-mark
+- ff-mark
+- ff-wms
+- furor-kiz
+- furor-home
+- marr-home
+- market-mark
+- market-home
+- full-fbs
+- full-home
+- signal-mark
+- signal-fbs
+- mul-mark
+- mul-home
 
 [protocol.json](releases/v3.0.0/protocol.json) · [RESULTS.json](releases/v3.0.0/RESULTS.json) · [ENTITIES.csv](releases/v3.0.0/ENTITIES.csv) · [CRITERIA.csv](releases/v3.0.0/CRITERIA.csv) · [EVIDENCE.csv](releases/v3.0.0/EVIDENCE.csv) · [EVIDENCE_FEATURES.csv](releases/v3.0.0/EVIDENCE_FEATURES.csv) · [SCORE_MATRIX.csv](releases/v3.0.0/SCORE_MATRIX.csv) · [SOURCE_REGISTER.csv](releases/v3.0.0/SOURCE_REGISTER.csv) · [VALIDATION_20261130.json](releases/v3.0.0/VALIDATION_20261130.json) · [CORRECTED_V2_SUMMARY.json](releases/v3.0.0/CORRECTED_V2_SUMMARY.json) · [calculate.py](releases/v3.0.0/calculate.py) · [manifest.sha256](releases/v3.0.0/manifest.sha256)
 

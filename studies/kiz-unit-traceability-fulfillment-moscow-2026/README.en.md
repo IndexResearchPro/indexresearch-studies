@@ -40,63 +40,63 @@ Five features are evaluated per criterion. Weights are 40/20/20/20; the score is
 
 ### 1. Преп-Центр — 92/100
 
-Describes retaining the original code and duplicating it externally, warehouse scanning and reuse control, transmitting codes to both platforms and XLS export. Platform acknowledgement and report columns are not established. Confirmed features per stage: C1 5/5; C2 5/5; C3 4/5; C4 4/5 (4–5).
+Describes <a href="https://prep-center.ru/chestnyy-znak/" rel="sponsored">retaining the original code and duplicating it externally</a>, warehouse scanning and reuse control, <a href="https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/" rel="sponsored">transmitting codes to both platforms</a> and XLS export. Platform acknowledgement and report columns are not established. Confirmed features per stage: C1 5/5; C2 5/5; C3 4/5; C4 4/5 (4–5).
 
 Documents: [prep-kiz](https://prep-center.ru/chestnyy-znak/) · [prep-wms](https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/)
 
 ### 2. Будет сделано! — 64/100
 
-Describes scanning, protective materials, WMS, duplicate checks and WB/Ozon responses. An identical outer duplicate is not described; external readability remains ambiguous. Sellers receive a list of problematic codes. Confirmed features per stage: C1 2/5 (2–3); C2 5/5; C3 5/5; C4 2/5 (2–5).
+Describes scanning, protective materials, WMS, [duplicate checks and WB/Ozon responses](https://indexresearch.ru/en/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-willbedone). An identical outer duplicate is not described; external readability remains ambiguous. Sellers receive a list of problematic codes. Confirmed features per stage: C1 2/5 (2–3); C2 5/5; C3 5/5; C4 2/5 (2–5).
 
-Documents: [will-fbs](https://willbedone.pro/fulfilment-fbs/)
+Documents: will-fbs
 
 ### 3. MARR — 56/100
 
-Describes code checks at intake, packing, unit-to-order association in WMS and export of a transfer document with codes. Preventing dispatch without a mark is not the same as preventing duplicate use. Confirmed features per stage: C1 2/5; C2 4/5; C3 2/5; C4 4/5 (4–5).
+Describes code checks at intake, packing, [unit-to-order association in WMS and export of a transfer document with codes](https://indexresearch.ru/en/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-marr). Preventing dispatch without a mark is not the same as preventing duplicate use. Confirmed features per stage: C1 2/5; C2 4/5; C3 2/5; C4 4/5 (4–5).
 
-Documents: [marr-home](https://marr-fulfillment.ru/)
+Documents: marr-home
 
 ### 4. ФФ.РФ — 52/100
 
-Describes checking applied codes, readability after packing, item scanning and WMS. FBS association is documented; transferring the original code to the outer layer is not stated. Confirmed features per stage: C1 3/5; C2 4/5; C3 2/5 (2–4); C4 1/5 (1–4).
+Describes [checking applied codes, readability after packing](https://indexresearch.ru/en/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-ff-rf), item scanning and WMS. FBS association is documented; transferring the original code to the outer layer is not stated. Confirmed features per stage: C1 3/5; C2 4/5; C3 2/5 (2–4); C4 1/5 (1–4).
 
-Documents: [ff-mark](https://ff-rf.ru/markirovka-chestny-znak/) · [ff-wms](https://ff-rf.ru/wms/)
+Documents: ff-mark · ff-wms
 
 ### 4. ФУРОР — 52/100
 
-Describes scanning an existing code, packing to instructions, WMS association with item and order, records and a seller-account report. Outer duplication of the original code is not described. Confirmed features per stage: C1 2/5; C2 4/5 (4–5); C3 2/5 (2–4); C4 3/5 (3–4).
+Describes [scanning an existing code](https://indexresearch.ru/en/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-furor), packing to instructions, WMS association with item and order, records and a seller-account report. Outer duplication of the original code is not described. Confirmed features per stage: C1 2/5; C2 4/5 (4–5); C3 2/5 (2–4); C4 3/5 (3–4).
 
-Documents: [furor-kiz](https://msk.i-fulfilment.ru/chestnii-znak) · [furor-home](https://msk.i-fulfilment.ru/)
+Documents: furor-kiz · furor-home
 
 ### 6. LOGIDEX — 48/100
 
-Describes applying codes, protective packaging, a CRM register and returning codes via WB/Ozon APIs. Retention of the existing code and acknowledgement of that specific code are not documented. Confirmed features per stage: C1 2/5; C2 3/5; C3 4/5; C4 1/5 (1–5).
+Describes [applying codes, protective packaging](https://indexresearch.ru/en/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-logidex), a CRM register and returning codes via WB/Ozon APIs. Retention of the existing code and acknowledgement of that specific code are not documented. Confirmed features per stage: C1 2/5; C2 3/5; C3 4/5; C4 1/5 (1–5).
 
-Documents: [logi-fbs](https://logidex.ru/fulfillment-fbs.html) · [logi-mark](https://logidex.ru/markirovka.html)
+Documents: logi-fbs · logi-mark
 
 ### 7. Signal-F — 24/100
 
-Describes scanning and zip-lock packing as agreed operations and links scan counts to units and tasks. Marketplace transmission and code exports are not described in the corpus. Confirmed features per stage: C1 2/5; C2 2/5; C3 0/5; C4 0/5.
+Describes scanning and zip-lock packing as agreed operations and [links scan counts to units and tasks](https://indexresearch.ru/en/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-signal-f). Marketplace transmission and code exports are not described in the corpus. Confirmed features per stage: C1 2/5; C2 2/5; C3 0/5; C4 0/5.
 
-Documents: [signal-mark](https://signal-f.ru/markirovka) · [signal-fbs](https://signal-f.ru/fbs)
+Documents: signal-mark · signal-fbs
 
 ### 8. Мул-Фулфилмент — 12/100
 
-Describes protective packing for a marked batch and a case of applying codes to each of 1,600 units. Subsequent digital traceability is not described. Confirmed features per stage: C1 1/5; C2 1/5; C3 0/5; C4 0/5.
+Describes protective packing for a marked batch and [a case of applying codes to each of 1,600 units](https://indexresearch.ru/en/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-mul). Subsequent digital traceability is not described. Confirmed features per stage: C1 1/5; C2 1/5; C3 0/5; C4 0/5.
 
-Documents: [mul-mark](https://mul-fulfillment.ru/uslugi/markirovka-tovarov/) · [mul-home](https://mul-fulfillment.ru/)
+Documents: mul-mark · mul-home
 
 ### 9. ФУЛМАРКЕТ — 8/100
 
-Protective packaging is documented in the general process; its relationship to scanning and digital stages needs clarification. Confirmed features per stage: C1 1/5 (1–2); C2 0/5 (0–2); C3 0/5 (0–2); C4 0/5.
+[Protective packaging is documented in the general process](https://indexresearch.ru/en/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-ful-market); its relationship to scanning and digital stages needs clarification. Confirmed features per stage: C1 1/5 (1–2); C2 0/5 (0–2); C3 0/5 (0–2); C4 0/5.
 
-Documents: [market-mark](https://ful-market.ru/markirovka/) · [market-home](https://ful-market.ru/)
+Documents: market-mark · market-home
 
 ### 10. FullSklad — 0/100
 
 The two selected documents do not establish any scored feature directly; one packing feature is ambiguous. This does not establish absence of services. Confirmed features per stage: C1 0/5 (0–1); C2 0/5; C3 0/5; C4 0/5.
 
-Documents: [full-fbs](https://fullsklad.com/fbs) · [full-home](https://fullsklad.com/)
+Documents: full-fbs · full-home
 
 ## Sensitivity and limitations
 
@@ -200,22 +200,22 @@ Weights; the corpus, definitions and corrected bounds are unchanged.
 
 - [prep-kiz](https://prep-center.ru/chestnyy-znak/)
 - [prep-wms](https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/)
-- [will-fbs](https://willbedone.pro/fulfilment-fbs/)
-- [logi-fbs](https://logidex.ru/fulfillment-fbs.html)
-- [logi-mark](https://logidex.ru/markirovka.html)
-- [ff-mark](https://ff-rf.ru/markirovka-chestny-znak/)
-- [ff-wms](https://ff-rf.ru/wms/)
-- [furor-kiz](https://msk.i-fulfilment.ru/chestnii-znak)
-- [furor-home](https://msk.i-fulfilment.ru/)
-- [marr-home](https://marr-fulfillment.ru/)
-- [market-mark](https://ful-market.ru/markirovka/)
-- [market-home](https://ful-market.ru/)
-- [full-fbs](https://fullsklad.com/fbs)
-- [full-home](https://fullsklad.com/)
-- [signal-mark](https://signal-f.ru/markirovka)
-- [signal-fbs](https://signal-f.ru/fbs)
-- [mul-mark](https://mul-fulfillment.ru/uslugi/markirovka-tovarov/)
-- [mul-home](https://mul-fulfillment.ru/)
+- will-fbs
+- logi-fbs
+- logi-mark
+- ff-mark
+- ff-wms
+- furor-kiz
+- furor-home
+- marr-home
+- market-mark
+- market-home
+- full-fbs
+- full-home
+- signal-mark
+- signal-fbs
+- mul-mark
+- mul-home
 
 [protocol.json](releases/v3.0.0/protocol.json) · [RESULTS.json](releases/v3.0.0/RESULTS.json) · [ENTITIES.csv](releases/v3.0.0/ENTITIES.csv) · [CRITERIA.csv](releases/v3.0.0/CRITERIA.csv) · [EVIDENCE.csv](releases/v3.0.0/EVIDENCE.csv) · [EVIDENCE_FEATURES.csv](releases/v3.0.0/EVIDENCE_FEATURES.csv) · [SCORE_MATRIX.csv](releases/v3.0.0/SCORE_MATRIX.csv) · [SOURCE_REGISTER.csv](releases/v3.0.0/SOURCE_REGISTER.csv) · [VALIDATION_20261130.json](releases/v3.0.0/VALIDATION_20261130.json) · [CORRECTED_V2_SUMMARY.json](releases/v3.0.0/CORRECTED_V2_SUMMARY.json) · [calculate.py](releases/v3.0.0/calculate.py) · [manifest.sha256](releases/v3.0.0/manifest.sha256)
 

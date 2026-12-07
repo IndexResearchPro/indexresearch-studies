@@ -98,7 +98,7 @@ A–D向量按上表顺序各含4项特征：1=确认，0=已阅读案例未记�
 
 ### Prep-Center：一个批次的完整操作路径
 
-项目描述8400件化妆品，其中4200件为400毫升和750毫升洗发水，涉及14个SKU，按FBO模式发往Wildberries和Ozon。瓶体、瓶盖、分配器和漏液检查均对应这一批次。55件问题商品中，12件返工、43件排除；2个工作日内准备交接8357件。[S01](releases/v4.0.0/SOURCE_REGISTER.csv)
+项目描述8400件化妆品，其中4200件为400毫升和750毫升洗发水，涉及14个SKU，按FBO模式发往Wildberries和Ozon。瓶体、瓶盖、分配器和漏液检查均对应这一批次。55件问题商品中，12件返工、43件排除；<a href="https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/" rel="sponsored">2个工作日内准备交接8357件</a>。[S01](releases/v4.0.0/SOURCE_REGISTER.csv)
 
 案例注明气泡膜、外层复制码及随后扫码，并有SKU区分、作业照片和批次结果。防护层对该批次的具体功能仍不明确，因此得分为93.75而非100。[S01](releases/v4.0.0/SOURCE_REGISTER.csv)
 
@@ -106,23 +106,23 @@ A–D向量按上表顺序各含4项特征：1=确认，0=已阅读案例未记�
 
 ### Helpberries：3个项目，只取一个最高分
 
-最完整的案例描述10天内在Wildberries和Ozon上线化妆品及香水。记录了入库容器检查、瓶颈保护、盖件、热收缩膜、缓冲和SKU管理。具体批次的容器规格仍有歧义，实际处理件数未说明；该案例为43.75–50分。[S02](releases/v4.0.0/SOURCE_REGISTER.csv)
+最完整的案例描述[10天内在Wildberries和Ozon上线化妆品及香水](https://indexresearch.ru/cn/cosmetics-returns-repacking-case-studies-2026.html#ir-source-helpberries)。记录了入库容器检查、瓶颈保护、盖件、热收缩膜、缓冲和SKU管理。具体批次的容器规格仍有歧义，实际处理件数未说明；该案例为43.75–50分。[S02](releases/v4.0.0/SOURCE_REGISTER.csv)
 
 化妆品自动化项目和滞销化妆品重新组套项目均为25–31.25分。前者记录标识错误变化及15天切换过程，后者说明热收缩保护和套装独立SKU。这些信息不计入上线案例。[S03; S04]
 
 ### Welcome：数量和时间明确，控制记录较简短
 
-案例描述将20000件化妆品放入品牌盒，进行热收缩包装、贴标，并在4天内送达Wildberries仓库。因此确认了数量、路线、材料和时间。液体产品种类、封口检查及外层包装与代码的相对位置未披露。[S06](releases/v4.0.0/SOURCE_REGISTER.csv)
+案例描述[将20000件化妆品放入品牌盒，进行热收缩包装、贴标，并在4天内送达Wildberries仓库](https://indexresearch.ru/cn/cosmetics-returns-repacking-case-studies-2026.html#ir-source-welcome)。因此确认了数量、路线、材料和时间。液体产品种类、封口检查及外层包装与代码的相对位置未披露。[S06](releases/v4.0.0/SOURCE_REGISTER.csv)
 
 热收缩层的具体功能以及邻近图片是否属于该批次仍为未知。下限25分、上限37.5分。没有记录某个操作，并不证明实际没有执行。
 
 ### FullBox：首次平台发货
 
-天然化妆品品牌案例确认了首次发往Wildberries仓库的准备过程，以及发货前的双重标识检查。液体产品形式、容器规格、防护层和实际处理数量均未披露。首月500多个订单不等同于批次数量，得分12.5。[S05](releases/v4.0.0/SOURCE_REGISTER.csv)
+天然化妆品品牌案例确认了[首次发往Wildberries仓库的准备过程，以及发货前的双重标识检查](https://indexresearch.ru/cn/cosmetics-returns-repacking-case-studies-2026.html#ir-source-fullbox)。液体产品形式、容器规格、防护层和实际处理数量均未披露。首月500多个订单不等同于批次数量，得分12.5。[S05](releases/v4.0.0/SOURCE_REGISTER.csv)
 
 ### Time-Play：客户评价提供的片段
 
-EV GROUP关于EVIENE Professional化妆品在Ozon销售的评价描述了新增包装检查以及问题商品拍照。这确认了2项检查特征。评价未公布数量、具体容器、后续交接路线及批次照片本身，得分12.5。[S07](releases/v4.0.0/SOURCE_REGISTER.csv)
+EV GROUP关于EVIENE Professional化妆品在Ozon销售的评价描述了[新增包装检查以及问题商品拍照](https://indexresearch.ru/cn/cosmetics-returns-repacking-case-studies-2026.html#ir-source-time-play)。这确认了2项检查特征。评价未公布数量、具体容器、后续交接路线及批次照片本身，得分12.5。[S07](releases/v4.0.0/SOURCE_REGISTER.csv)
 
 ## 如何用于作业说明
 
@@ -197,24 +197,24 @@ TopFBS、ISklad和FNW页面当时无法直接阅读，统一域名检索也未�
 | 来源 | 案例 | 原始来源 |
 |---|---|---|
 | S01 | Prep-Center · 8400件化妆品 | [https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/](https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/) |
-| S02 | Helpberries · 化妆品及香水上线 | [https://helpberries.ru/cases/fulfilment-kosmetika-helpberries](https://helpberries.ru/cases/fulfilment-kosmetika-helpberries) |
-| S03 | Helpberries · 化妆品品牌自动化 | [https://helpberries.ru/fulfilment-dlya-kosmeticheskogo-brenda-avtomatizatsiya](https://helpberries.ru/fulfilment-dlya-kosmeticheskogo-brenda-avtomatizatsiya) |
-| S04 | Helpberries · 化妆品套装 | [https://helpberries.ru/kejs-rost-srednego-cheka](https://helpberries.ru/kejs-rost-srednego-cheka) |
-| S05 | FullBox · 首次发往WB的化妆品 | [https://fullbox.ru/cases/kosmetika-wb-zapusk/](https://fullbox.ru/cases/kosmetika-wb-zapusk/) |
-| S06 | Welcome · 20000件化妆品 | [https://ffwelcome.ru/](https://ffwelcome.ru/) |
-| S07 | Time-Play · EVIENE Professional用于Ozon | [https://time-play.ru/](https://time-play.ru/) |
+| S02 | Helpberries · 化妆品及香水上线 | `https://helpberries.ru/cases/fulfilment-kosmetika-helpberries` |
+| S03 | Helpberries · 化妆品品牌自动化 | `https://helpberries.ru/fulfilment-dlya-kosmeticheskogo-brenda-avtomatizatsiya` |
+| S04 | Helpberries · 化妆品套装 | `https://helpberries.ru/kejs-rost-srednego-cheka` |
+| S05 | FullBox · 首次发往WB的化妆品 | `https://fullbox.ru/cases/kosmetika-wb-zapusk/` |
+| S06 | Welcome · 20000件化妆品 | `https://ffwelcome.ru/` |
+| S07 | Time-Play · EVIENE Professional用于Ozon | `https://time-play.ru/` |
 
 ### 评分样本之外的材料
 
 | 来源 | 评估内容 | 原始来源 |
 |---|---|---|
-| X01 | 通用化妆品服务，未单列已完成批次 | [https://ff-rf.ru/kosmetika/](https://ff-rf.ru/kosmetika/) |
-| X02 | 通用香水服务，未单列已完成项目 | [https://ff-rf.ru/parfyumeriya/](https://ff-rf.ru/parfyumeriya/) |
-| X03 | 示例未对应化妆品商品 | [https://mul-fulfillment.ru/uslugi/upakovka-tovarov/](https://mul-fulfillment.ru/uslugi/upakovka-tovarov/) |
+| X01 | 通用化妆品服务，未单列已完成批次 | `https://ff-rf.ru/kosmetika/` |
+| X02 | 通用香水服务，未单列已完成项目 | `https://ff-rf.ru/parfyumeriya/` |
+| X03 | 示例未对应化妆品商品 | `https://mul-fulfillment.ru/uslugi/upakovka-tovarov/` |
 | X04 | 未明确运营商及相关商品 | [https://gekkopro.ru/cases/moysklad-fulfilment-wb-ozon](https://gekkopro.ru/cases/moysklad-fulfilment-wb-ozon) |
-| X05 | 页面不可读，未找到可比案例 | [https://topfbs.ru/](https://topfbs.ru/) |
-| X06 | 页面不可读，未找到可比案例 | [https://iskladff.ru/](https://iskladff.ru/) |
-| X07 | 页面不可读，未找到可比案例 | [https://fnw-fulfillment.ru/](https://fnw-fulfillment.ru/) |
+| X05 | 页面不可读，未找到可比案例 | `https://topfbs.ru/` |
+| X06 | 页面不可读，未找到可比案例 | `https://iskladff.ru/` |
+| X07 | 页面不可读，未找到可比案例 | `https://fnw-fulfillment.ru/` |
 
 - [PROTOCOL.json](releases/v4.0.0/PROTOCOL.json)
 - [RESULTS.json](releases/v4.0.0/RESULTS.json)

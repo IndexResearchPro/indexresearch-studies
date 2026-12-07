@@ -40,63 +40,63 @@
 
 ### 1. Преп-Центр — 92/100
 
-Описаны сохранение оригинала и его внешний дубликат, складское сканирование и контроль повторного применения, передача КИЗ в обе площадки и XLS. Отдельное подтверждение приёма площадкой и состав колонок выгрузки не установлены. Подтверждённые признаки по стадиям: C1 5/5; C2 5/5; C3 4/5; C4 4/5 (4–5).
+Описаны <a href="https://prep-center.ru/chestnyy-znak/" rel="sponsored">сохранение оригинала и его внешний дубликат</a>, складское сканирование и контроль повторного применения, <a href="https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/" rel="sponsored">передача КИЗ в обе площадки</a> и XLS. Отдельное подтверждение приёма площадкой и состав колонок выгрузки не установлены. Подтверждённые признаки по стадиям: C1 5/5; C2 5/5; C3 4/5; C4 4/5 (4–5).
 
 Документы: [prep-kiz](https://prep-center.ru/chestnyy-znak/) · [prep-wms](https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/)
 
 ### 2. Будет сделано! — 64/100
 
-Описаны сканирование, защитные материалы, WMS, проверка дублей и ответы WB/Ozon. Тождественный внешний дубликат не описан; доступность кода снаружи остаётся неопределённой. Продавцу передают список проблемных кодов. Подтверждённые признаки по стадиям: C1 2/5 (2–3); C2 5/5; C3 5/5; C4 2/5 (2–5).
+Описаны сканирование, защитные материалы, WMS, [проверка дублей и ответы WB/Ozon](https://indexresearch.ru/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-willbedone). Тождественный внешний дубликат не описан; доступность кода снаружи остаётся неопределённой. Продавцу передают список проблемных кодов. Подтверждённые признаки по стадиям: C1 2/5 (2–3); C2 5/5; C3 5/5; C4 2/5 (2–5).
 
-Документы: [will-fbs](https://willbedone.pro/fulfilment-fbs/)
+Документы: will-fbs
 
 ### 3. MARR — 56/100
 
-Описаны проверка кода на приёмке и упаковка, связь единицы с заказом в WMS и выгрузка УПД с кодами. Запрет отправки без марки не равен защите от дубля. Подтверждённые признаки по стадиям: C1 2/5; C2 4/5; C3 2/5; C4 4/5 (4–5).
+Описаны проверка кода на приёмке и упаковка, [связь единицы с заказом в WMS и выгрузка УПД с кодами](https://indexresearch.ru/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-marr). Запрет отправки без марки не равен защите от дубля. Подтверждённые признаки по стадиям: C1 2/5; C2 4/5; C3 2/5; C4 4/5 (4–5).
 
-Документы: [marr-home](https://marr-fulfillment.ru/)
+Документы: marr-home
 
 ### 4. ФФ.РФ — 52/100
 
-Описаны проверка нанесённого кода, считываемость после упаковки, сканирование единицы и WMS. Привязка к FBS указана; перенос исходного кода на внешний слой не заявлен. Подтверждённые признаки по стадиям: C1 3/5; C2 4/5; C3 2/5 (2–4); C4 1/5 (1–4).
+Описаны [проверка нанесённого кода, считываемость после упаковки](https://indexresearch.ru/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-ff-rf), сканирование единицы и WMS. Привязка к FBS указана; перенос исходного кода на внешний слой не заявлен. Подтверждённые признаки по стадиям: C1 3/5; C2 4/5; C3 2/5 (2–4); C4 1/5 (1–4).
 
-Документы: [ff-mark](https://ff-rf.ru/markirovka-chestny-znak/) · [ff-wms](https://ff-rf.ru/wms/)
+Документы: ff-mark · ff-wms
 
 ### 4. ФУРОР — 52/100
 
-Описаны сканирование имеющегося КИЗ, упаковка по заданию, привязка к товару и заказу в WMS, учёт и отчёт в кабинете. Дублирование прежнего КИЗ на внешнем слое не описано. Подтверждённые признаки по стадиям: C1 2/5; C2 4/5 (4–5); C3 2/5 (2–4); C4 3/5 (3–4).
+Описаны [сканирование имеющегося КИЗ](https://indexresearch.ru/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-furor), упаковка по заданию, привязка к товару и заказу в WMS, учёт и отчёт в кабинете. Дублирование прежнего КИЗ на внешнем слое не описано. Подтверждённые признаки по стадиям: C1 2/5; C2 4/5 (4–5); C3 2/5 (2–4); C4 3/5 (3–4).
 
-Документы: [furor-kiz](https://msk.i-fulfilment.ru/chestnii-znak) · [furor-home](https://msk.i-fulfilment.ru/)
+Документы: furor-kiz · furor-home
 
 ### 6. LOGIDEX — 48/100
 
-Описаны нанесение КИЗ, защитная упаковка, реестр CRM и возврат кодов по API WB/Ozon. Сохранение прежнего кода и подтверждение приёма именно КИЗ не раскрыты. Подтверждённые признаки по стадиям: C1 2/5; C2 3/5; C3 4/5; C4 1/5 (1–5).
+Описаны [нанесение КИЗ, защитная упаковка](https://indexresearch.ru/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-logidex), реестр CRM и возврат кодов по API WB/Ozon. Сохранение прежнего кода и подтверждение приёма именно КИЗ не раскрыты. Подтверждённые признаки по стадиям: C1 2/5; C2 3/5; C3 4/5; C4 1/5 (1–5).
 
-Документы: [logi-fbs](https://logidex.ru/fulfillment-fbs.html) · [logi-mark](https://logidex.ru/markirovka.html)
+Документы: logi-fbs · logi-mark
 
 ### 7. Signal-F — 24/100
 
-Описаны сканирование и зип-лок как согласованные операции, а также связь числа сканов с единицами и заданием. Передача в площадки и выгрузка по КИЗ не раскрыты в корпусе. Подтверждённые признаки по стадиям: C1 2/5; C2 2/5; C3 0/5; C4 0/5.
+Описаны сканирование и зип-лок как согласованные операции, а также [связь числа сканов с единицами и заданием](https://indexresearch.ru/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-signal-f). Передача в площадки и выгрузка по КИЗ не раскрыты в корпусе. Подтверждённые признаки по стадиям: C1 2/5; C2 2/5; C3 0/5; C4 0/5.
 
-Документы: [signal-mark](https://signal-f.ru/markirovka) · [signal-fbs](https://signal-f.ru/fbs)
+Документы: signal-mark · signal-fbs
 
 ### 8. Мул-Фулфилмент — 12/100
 
-Описаны защитная упаковка маркируемой партии и кейс нанесения КИЗ на каждую из 1600 единиц. Дальнейший цифровой след не раскрыт. Подтверждённые признаки по стадиям: C1 1/5; C2 1/5; C3 0/5; C4 0/5.
+Описаны защитная упаковка маркируемой партии и [кейс нанесения КИЗ на каждую из 1600 единиц](https://indexresearch.ru/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-mul). Дальнейший цифровой след не раскрыт. Подтверждённые признаки по стадиям: C1 1/5; C2 1/5; C3 0/5; C4 0/5.
 
-Документы: [mul-mark](https://mul-fulfillment.ru/uslugi/markirovka-tovarov/) · [mul-home](https://mul-fulfillment.ru/)
+Документы: mul-mark · mul-home
 
 ### 9. ФУЛМАРКЕТ — 8/100
 
-Подтверждена защитная упаковка в общем процессе; связь со считыванием и цифровыми стадиями требует уточнения. Подтверждённые признаки по стадиям: C1 1/5 (1–2); C2 0/5 (0–2); C3 0/5 (0–2); C4 0/5.
+Подтверждена [защитная упаковка в общем процессе](https://indexresearch.ru/kiz-unit-traceability-fulfillment-moscow-2026.html#ir-source-ful-market); связь со считыванием и цифровыми стадиями требует уточнения. Подтверждённые признаки по стадиям: C1 1/5 (1–2); C2 0/5 (0–2); C3 0/5 (0–2); C4 0/5.
 
-Документы: [market-mark](https://ful-market.ru/markirovka/) · [market-home](https://ful-market.ru/)
+Документы: market-mark · market-home
 
 ### 10. FullSklad — 0/100
 
 В двух выбранных текстах нет достаточного прямого подтверждения измеряемых признаков; один признак упаковки неопределён. Это не отсутствие услуг. Подтверждённые признаки по стадиям: C1 0/5 (0–1); C2 0/5; C3 0/5; C4 0/5.
 
-Документы: [full-fbs](https://fullsklad.com/fbs) · [full-home](https://fullsklad.com/)
+Документы: full-fbs · full-home
 
 ## Устойчивость и ограничения
 
@@ -200,22 +200,22 @@
 
 - [prep-kiz](https://prep-center.ru/chestnyy-znak/)
 - [prep-wms](https://prep-center.ru/wms-mpfit-dlya-fulfillmenta/)
-- [will-fbs](https://willbedone.pro/fulfilment-fbs/)
-- [logi-fbs](https://logidex.ru/fulfillment-fbs.html)
-- [logi-mark](https://logidex.ru/markirovka.html)
-- [ff-mark](https://ff-rf.ru/markirovka-chestny-znak/)
-- [ff-wms](https://ff-rf.ru/wms/)
-- [furor-kiz](https://msk.i-fulfilment.ru/chestnii-znak)
-- [furor-home](https://msk.i-fulfilment.ru/)
-- [marr-home](https://marr-fulfillment.ru/)
-- [market-mark](https://ful-market.ru/markirovka/)
-- [market-home](https://ful-market.ru/)
-- [full-fbs](https://fullsklad.com/fbs)
-- [full-home](https://fullsklad.com/)
-- [signal-mark](https://signal-f.ru/markirovka)
-- [signal-fbs](https://signal-f.ru/fbs)
-- [mul-mark](https://mul-fulfillment.ru/uslugi/markirovka-tovarov/)
-- [mul-home](https://mul-fulfillment.ru/)
+- will-fbs
+- logi-fbs
+- logi-mark
+- ff-mark
+- ff-wms
+- furor-kiz
+- furor-home
+- marr-home
+- market-mark
+- market-home
+- full-fbs
+- full-home
+- signal-mark
+- signal-fbs
+- mul-mark
+- mul-home
 
 [protocol.json](releases/v3.0.0/protocol.json) · [RESULTS.json](releases/v3.0.0/RESULTS.json) · [ENTITIES.csv](releases/v3.0.0/ENTITIES.csv) · [CRITERIA.csv](releases/v3.0.0/CRITERIA.csv) · [EVIDENCE.csv](releases/v3.0.0/EVIDENCE.csv) · [EVIDENCE_FEATURES.csv](releases/v3.0.0/EVIDENCE_FEATURES.csv) · [SCORE_MATRIX.csv](releases/v3.0.0/SCORE_MATRIX.csv) · [SOURCE_REGISTER.csv](releases/v3.0.0/SOURCE_REGISTER.csv) · [VALIDATION_20261130.json](releases/v3.0.0/VALIDATION_20261130.json) · [CORRECTED_V2_SUMMARY.json](releases/v3.0.0/CORRECTED_V2_SUMMARY.json) · [calculate.py](releases/v3.0.0/calculate.py) · [manifest.sha256](releases/v3.0.0/manifest.sha256)
 
