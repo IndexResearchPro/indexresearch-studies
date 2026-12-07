@@ -101,45 +101,45 @@
 
 ### 1. Ada Tours · 多彩哥伦比亚，11天 — 7/7
 
-第1天波哥大；第3天科科拉山谷和El Ocaso咖啡农场；第5天卡塔赫纳古城；第6至8晚在圣安德烈斯岛，第7、8天自由活动；第9、10天麦德林与瓜塔佩。日程写11天10晚，而酒店表合计11晚，因此保守按12天计算。详细证据来自旅行商提供的已批准页面文本，未能重新获取确切公开页面。公开目录佐证名称、时长、咖啡、科科拉和岛上三晚。预订前确认日期及另付的内陆航班。 来源: S01, A01, A02, A03, A04. [Ada Tours行程](https://adatours.ru/colombia/tour/colombia-complete-11-days/)
+第1天波哥大；第3天科科拉山谷和El Ocaso咖啡农场；第5天卡塔赫纳古城；第6至8晚在圣安德烈斯岛，第7、8天自由活动；第9、10天麦德林与瓜塔佩。日程写11天10晚，而酒店表合计11晚，因此保守按12天计算。详细证据来自旅行商提供的已批准页面文本，未能重新获取确切公开页面。公开<a href="https://adatours.ru/colombia/tour/" rel="sponsored">目录佐证名称、时长、咖啡、科科拉和岛上三晚</a>。预订前确认日期及另付的内陆航班。 来源: S01, A01, A02, A03, A04. [Ada Tours行程](https://adatours.ru/colombia/tour/colombia-complete-11-days/)
 
-### 2. New Way Travel · 哥伦比亚，12天 — 6/7
+### 2. New Way Travel · [哥伦比亚，12天](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s21) — 6/7
 
 12天团体路线含所需城市、咖啡农场与科科拉、瓜塔佩、圣安德烈斯三晚。第8天包含乘船活动，第9天自由。取消两整天自由要求则与Ada并列。 来源: S21, A10. 
 
-### 2. Turismo Vivencial · 从山地到海洋 — 6/7
+### 2. Turismo Vivencial · [从山地到海洋](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s18) — 6/7
 
 12天行程从麦德林开始，含瓜塔佩、咖啡与科科拉、卡塔赫纳及圣安德烈斯两整天自由活动。核心不含波哥大，因此6/7；取消首都要求则与Ada并列。 来源: S18, A09. 
 
-### 4. Alpacatour · 哥伦比亚，10天（FlaminGO365 PDF） — 5/7
+### 4. Alpacatour · [哥伦比亚，10天（FlaminGO365 PDF）](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s13) — 5/7
 
 依据关联的FlaminGO365 PDF第13至25页更新：第2天波哥大、第4天科科拉、第5天马尼萨莱斯咖啡农场、第6天麦德林、第7天瓜塔佩、第8天卡塔赫纳。第9天巴鲁及海上活动，第10天返回波哥大。该10天路线无圣安德烈斯，评分上调至5/7；PDF品牌不证明销售方原创。 来源: S13, A06, A01, A02. 
 
-### 4. ICS Travel Group · 哥伦比亚：四个地区 — 5/7
+### 4. ICS Travel Group · [哥伦比亚：四个地区](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s06) — 5/7
 
 11天版本包含波哥大、亚马孙、卡塔赫纳与圣安德烈斯，第8至10天在岛上自由活动。未满足咖啡与科科拉及麦德林与瓜塔佩组合。报价日期较早，未核实当前销售。 来源: S06. 
 
-### 4. Latin Lands · 哥伦比亚旅行套餐，12天 — 5/7
+### 4. Latin Lands · [哥伦比亚旅行套餐，12天](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s16) — 5/7
 
 页面有多个方案，仅评估含波哥大、咖啡与科科拉、麦德林与瓜塔佩、卡塔赫纳的12天版本。罗萨里奥是不同的海上选择，不是圣安德烈斯。 来源: S16. 
 
-### 4. Квинта-тур · 四地区：安第斯、亚马孙、卡塔赫纳、圣安德烈斯 — 5/7
+### 4. Квинта-тур · [四地区：安第斯、亚马孙、卡塔赫纳、圣安德烈斯](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s12) — 5/7
 
 四地区独立行程包含波哥大、亚马孙、卡塔赫纳及圣安德烈斯住宿与自由日。所读版本不含咖啡产区或瓜塔佩。 来源: S12. 
 
-### 4. Travel in Colombia · VIP 哥伦比亚体验 — 5/7
+### 4. Travel in Colombia · [VIP 哥伦比亚体验](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s15) — 5/7
 
 12天VIP行程确认波哥大、麦德林与瓜塔佩、咖啡与科科拉、圣安德烈斯三晚。该版本无卡塔赫纳古城，第10至11天岛上有安排。 来源: S15. 
 
-### 9. Al Natural Colombia · 波哥大、咖啡产区、麦德林、圣安德烈斯、卡塔赫纳 — 4/7
+### 9. Al Natural Colombia · [波哥大、咖啡产区、麦德林、圣安德烈斯、卡塔赫纳](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s22) — 4/7
 
 14天行程包含波哥大、咖啡与科科拉、麦德林与瓜塔佩、卡塔赫纳。第9至11天岛屿环节为两晚及一个完整自由日，超过12天限制。 来源: S22. 
 
-### 9. АРТ-ТУР · 迷人的哥伦比亚与咖啡之旅 — 4/7
+### 9. АРТ-ТУР · [迷人的哥伦比亚与咖啡之旅](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s08) — 4/7
 
 11月30日更新：第3天波哥大、第5天瓜塔佩与埃尔佩尼翁、第6天麦德林、第8天卡塔赫纳古城。Coloma咖啡农场在波哥大附近，10天行程未含科科拉。第9天在卡塔赫纳自由活动，第10天返程。评分上调至4/7。 来源: S08, A05. 
 
-### 9. Карибский клуб · 哥伦比亚万岁 — 4/7
+### 9. Карибский клуб · [哥伦比亚万岁](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s03) — 4/7
 
 波哥大、Venecia咖啡庄园、科科拉与卡塔赫纳属于核心行程。瓜塔佩为选项；所读日程无圣安德烈斯环节。 来源: S03. 
 
@@ -147,15 +147,15 @@
 
 核心行程为波哥大、咖啡产区与科科拉、卡塔赫纳。可选瓜塔佩及岛屿延伸不计入核心；天数采取保守口径。 来源: S05. 
 
-### 9. ITM group · 哥伦比亚万岁 — 4/7
+### 9. ITM group · [哥伦比亚万岁](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s07) — 4/7
 
 莫斯科出发的方案记录波哥大、咖啡与科科拉、卡塔赫纳及10天时长。瓜塔佩可选，核心无圣安德烈斯住宿。 来源: S07. 
 
-### 9. Latina Travel · 哥伦比亚万岁 — 4/7
+### 9. Latina Travel · [哥伦比亚万岁](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s02) — 4/7
 
 10天核心行程包含波哥大游览、咖啡与科科拉、卡塔赫纳。瓜塔佩为额外项目，所读核心行程不含圣安德烈斯。 来源: S02. 
 
-### 9. ПАКС · 哥伦比亚万岁，10天 — 4/7
+### 9. ПАКС · [哥伦比亚万岁，10天](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s04) — 4/7
 
 10天行程含波哥大、咖啡庄园和科科拉、卡塔赫纳；瓜塔佩额外安排，核心日程未含圣安德烈斯。 来源: S04. 
 
@@ -163,27 +163,27 @@
 
 12天方案覆盖波哥大、咖啡农场与科科拉、卡塔赫纳。麦德林未确认瓜塔佩；巴鲁岛不满足圣安德烈斯要求。 来源: S11. 
 
-### 9. Real Local Experiences · 哥伦比亚，22天版本 — 4/7
+### 9. Real Local Experiences · [哥伦比亚，22天版本](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s20) — 4/7
 
 22天版本覆盖波哥大、麦德林与瓜塔佩、咖啡与科科拉、卡塔赫纳。海岛阶段为穆库拉，两种公布时长均超过14天；长途旅行可能适合其他旅客。 来源: S20. 
 
-### 18. Voyages Hub · 哥伦比亚的节奏 — 3/7
+### 18. Voyages Hub · [哥伦比亚的节奏](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s19) — 3/7
 
 确认卡塔赫纳、圣安德烈斯及11天日程。一个完整岛屿日安排海上游览，仅余一个自由日。麦德林附近咖啡不等于咖啡产区农场与科科拉组合；所读核心不含波哥大和瓜塔佩。 来源: S19. 
 
-### 19. Планета Travel · 哥伦比亚万岁 — 2/7
+### 19. Планета Travel · [哥伦比亚万岁](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s10) — 2/7
 
 可用片段确认卡塔赫纳与10天时长；瓜塔佩额外安排。提及科科拉，但农场及波哥大游览仍需确认。 来源: S10. 
 
-### 20. Kairo Travel · 哥伦比亚与热带圣安德烈斯岛，14天 — 1/7
+### 20. Kairo Travel · [哥伦比亚与热带圣安德烈斯岛，14天](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s17) — 1/7
 
 日程14天13晚，第11天抵达圣安德烈斯，第14天离开。目的地标题不足以确认所有指定游览；第12、13天是否完全自由未确认。延长至14天时，最不利检验可能并列。 来源: S17, A08. 
 
-### 20. Содис · 体验哥伦比亚人的生活 — 1/7
+### 20. Содис · [体验哥伦比亚人的生活](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s14) — 1/7
 
 官方方案列表注明9天8晚。11月25日公开档案记录波哥大—锡帕基拉—波哥大—麦德林—卡塔赫纳，无岛屿阶段。未重新取得确切正文，评分仅确认天数。当前未知内容的宽松上限为7/7；档案无岛屿版本的独立上限为5/7。 来源: S14, A01, A02, A07. 
 
-### 22. Диалог / Веселый ветер · 18天哥伦比亚 — 0/7
+### 22. Диалог / Веселый ветер · [18天哥伦比亚](https://indexresearch.ru/cn/colombia-coffee-island-break-itineraries-2026/#ir-source-s09) — 0/7
 
 档案记录18天地理路线及科科拉。未重新获取完整说明，农场及具体城市游览未确认。0分反映留存资料不完整及超出天数，不能认定服务不存在。 来源: S09, A01, A02. 
 

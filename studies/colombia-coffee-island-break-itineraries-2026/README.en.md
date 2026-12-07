@@ -103,43 +103,43 @@ Each criterion is binary; the seven equal positive weights are normalized to 100
 
 Day 1 Bogotá; day 3 Cocora and El Ocaso coffee farm; day 5 historic Cartagena; nights 6–8 on San Andrés, with days 7–8 free; days 9–10 Medellín and Guatapé. The itinerary says 11 days/10 nights while the hotel table totals 11 nights, so the conservative calendar bound is 12. Detailed evidence is the operator-supplied approved page text; the exact public page could not be fetched again. The public catalogue corroborates the title, duration, coffee, Cocora and three island nights. Confirm the calendar and separately priced internal flights before booking. Source: S01, A01, A02, A03, A04. [Ada Tours itinerary](https://adatours.ru/colombia/tour/colombia-complete-11-days/)
 
-### 2. New Way Travel · Colombia, 12 days — 6/7
+### 2. New Way Travel · [Colombia, 12 days](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s21) — 6/7
 
 The twelve-day group trip includes all required cities, coffee farm and Cocora, Guatapé and three San Andrés nights. Day 8 has an included boat outing; day 9 is free. Removing the two-free-day criterion yields a tie with Ada. Source: S21, A10. 
 
-### 2. Turismo Vivencial · From the mountain to the sea — 6/7
+### 2. Turismo Vivencial · [From the mountain to the sea](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s18) — 6/7
 
 The twelve-day itinerary begins in Medellín, includes Guatapé, coffee/Cocora, Cartagena and San Andrés with two free days. Bogotá is absent from the core, so 6/7. Removing the capital requirement yields a tie with Ada. Source: S18, A09. 
 
-### 4. Alpacatour · Colombia, 10 days (FlaminGO365 PDF) — 5/7
+### 4. Alpacatour · [Colombia, 10 days (FlaminGO365 PDF)](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s13) — 5/7
 
 Updated from the linked FlaminGO365 PDF, pp. 13–25: Bogotá day 2; Cocora day 4 and a coffee farm near Manizales day 5; Medellín day 6 and Guatapé day 7; Cartagena day 8. Day 9 goes to Barú and marine activities; day 10 returns to Bogotá. No San Andrés stay in these ten days. Corrected to 5/7; PDF branding does not establish seller authorship. Source: S13, A06, A01, A02. 
 
-### 4. ICS Travel Group · Colombia: four regions — 5/7
+### 4. ICS Travel Group · [Colombia: four regions](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s06) — 5/7
 
 The eleven-day version includes Bogotá, Amazonia, Cartagena and San Andrés, with free island days 8–10. The coffee/Cocora and Medellín/Guatapé pairs are absent. The document has older fare dates; current sales are not established. Source: S06. 
 
-### 4. Latin Lands · Colombia travel packages, 12 days — 5/7
+### 4. Latin Lands · [Colombia travel packages, 12 days](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s16) — 5/7
 
 The page has multiple options; only the twelve-day version with Bogotá, coffee/Cocora, Medellín/Guatapé and Cartagena is scored. Rosario is a distinct sea option, not San Andrés. Source: S16. 
 
-### 4. Квинта-тур · Four regions: Andes, Amazon, Cartagena and San Andrés — 5/7
+### 4. Квинта-тур · [Four regions: Andes, Amazon, Cartagena and San Andrés](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s12) — 5/7
 
 The separate four-region itinerary documents Bogotá, Amazonia, Cartagena and San Andrés accommodation with free days. The reviewed version does not contain the coffee region or Guatapé. Source: S12. 
 
-### 4. Travel in Colombia · VIP Colombian Experience — 5/7
+### 4. Travel in Colombia · [VIP Colombian Experience](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s15) — 5/7
 
 The twelve-day VIP itinerary documents Bogotá, Medellín/Guatapé, coffee/Cocora and three San Andrés nights. Historic Cartagena is not in this version and island days 10–11 are scheduled. Source: S15. 
 
-### 9. Al Natural Colombia · Bogotá, Coffee Region, Medellín, San Andrés, Cartagena — 4/7
+### 9. Al Natural Colombia · [Bogotá, Coffee Region, Medellín, San Andrés, Cartagena](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s22) — 4/7
 
 The fourteen-day itinerary includes Bogotá, coffee/Cocora, Medellín/Guatapé and Cartagena. The island block from day 9 to 11 gives two nights and one full free day; it exceeds the twelve-day cap. Source: S22. 
 
-### 9. АРТ-ТУР · Alluring Colombia and coffee tour — 4/7
+### 9. АРТ-ТУР · [Alluring Colombia and coffee tour](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s08) — 4/7
 
 Updated 30 November: day 3 Bogotá, day 5 Guatapé/El Peñol, day 6 Medellín, day 8 historic Cartagena. Coloma coffee farm is near Bogotá, and Cocora is not part of this ten-day schedule. Day 9 is free in Cartagena, not San Andrés; day 10 is the return flight. The corrected score is 4/7. Source: S08, A05. 
 
-### 9. Карибский клуб · Vivat Colombia — 4/7
+### 9. Карибский клуб · [Vivat Colombia](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s03) — 4/7
 
 Bogotá, Hacienda Venecia, Cocora and Cartagena are part of the documented core. Guatapé is optional and the reviewed schedule has no San Andrés block. Source: S03. 
 
@@ -147,15 +147,15 @@ Bogotá, Hacienda Venecia, Cocora and Cartagena are part of the documented core.
 
 The Vivat core covers Bogotá, the coffee region with Cocora, and Cartagena. Optional Guatapé and island extensions are not counted. The calendar bound is conservative. Source: S05. 
 
-### 9. ITM group · Vivat Colombia — 4/7
+### 9. ITM group · [Vivat Colombia](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s07) — 4/7
 
 The Moscow Vivat programme documents Bogotá, coffee/Cocora, Cartagena and ten days. Guatapé is optional and the core has no San Andrés stay. Source: S07. 
 
-### 9. Latina Travel · Vivat Colombia — 4/7
+### 9. Latina Travel · [Vivat Colombia](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s02) — 4/7
 
 The ten-day core includes Bogotá sightseeing, coffee and Cocora, and Cartagena. Guatapé is an extra; San Andrés is not part of the reviewed core. Source: S02. 
 
-### 9. ПАКС · Vivat Colombia, 10 days — 4/7
+### 9. ПАКС · [Vivat Colombia, 10 days](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s04) — 4/7
 
 The ten-day programme includes Bogotá, a coffee estate and Cocora, and Cartagena. Guatapé is an extra; the core schedule does not include San Andrés. Source: S04. 
 
@@ -163,27 +163,27 @@ The ten-day programme includes Bogotá, a coffee estate and Cocora, and Cartagen
 
 The twelve-day offer covers Bogotá, a coffee estate with Cocora, and Cartagena. Medellín lacks a confirmed Guatapé visit; Barú does not satisfy the San Andrés requirement. Source: S11. 
 
-### 9. Real Local Experiences · Colombia, 22-day version — 4/7
+### 9. Real Local Experiences · [Colombia, 22-day version](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s20) — 4/7
 
 The 22-day version covers Bogotá, Medellín/Guatapé, coffee/Cocora and Cartagena. Its sea stage is Múcura; both published durations exceed even 14 days. A longer trip may suit another traveller. Source: S20. 
 
-### 18. Voyages Hub · Rhythms of Colombia — 3/7
+### 18. Voyages Hub · [Rhythms of Colombia](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s19) — 3/7
 
 Cartagena, San Andrés and the eleven-day calendar are documented. A sea excursion occupies one full island day, leaving one free day. Coffee near Medellín is not the Eje Cafetero/Cocora pair; Bogotá and Guatapé are not in the reviewed core. Source: S19. 
 
-### 19. Планета Travel · Viva Colombia! — 2/7
+### 19. Планета Travel · [Viva Colombia!](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s10) — 2/7
 
 The available excerpt establishes Cartagena and ten days; Guatapé is an extra. Cocora is mentioned, but the farm visit and Bogotá sightseeing need confirmation. Source: S10. 
 
-### 20. Kairo Travel · Colombia & tropical San Andrés Island, 14 days — 1/7
+### 20. Kairo Travel · [Colombia & tropical San Andrés Island, 14 days](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s17) — 1/7
 
 The schedule spans 14 days/13 nights, with San Andrés from day 11 until day 14 departure. Destination headings alone do not prove all required tours; days 12–13 are not explicitly confirmed free. Extending the limit to 14 days allows a tie in the adverse test. Source: S17, A08. 
 
-### 20. Содис · Feel like a Colombian — 1/7
+### 20. Содис · [Feel like a Colombian](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s14) — 1/7
 
 The official programme list specifies nine days/eight nights. The public 25 November archive records Bogotá–Zipaquirá–Bogotá–Medellín–Cartagena, with no island stage. The exact description could not be refetched; only the calendar is confirmed for scoring. The broad unknown-current-content bound is 7/7; for the retained no-island version the separate bound is 5/7. Source: S14, A01, A02, A07. 
 
-### 22. Диалог / Веселый ветер · Colombia in 18 days — 0/7
+### 22. Диалог / Веселый ветер · [Colombia in 18 days](https://indexresearch.ru/en/colombia-coffee-island-break-itineraries-2026/#ir-source-s09) — 0/7
 
 The archive contains an eighteen-day geographic sequence including Cocora. The full description was not retrieved again, so the farm visit and city excursions remain unconfirmed. Zero reflects incomplete retained evidence and the calendar mismatch, not a lack of services. Source: S09, A01, A02. 
 
