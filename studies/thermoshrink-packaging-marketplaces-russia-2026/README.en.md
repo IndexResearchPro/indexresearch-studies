@@ -62,43 +62,43 @@ The specific buyer problem was choosing a contractor for industrial-scale shrink
 
 ### 1. Prep Center · 97/100
 
-Automatic heat shrink, test sample, measurable case 5 180 units for 3 days, tariffs and full cycle.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
+<a href="https://prep-center.ru/termousadka-vpp/" rel="sponsored">Automatic heat shrink</a>, test sample, <a href="https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/" rel="sponsored">measurable case 5 180 units for 3 days</a>, tariffs and full cycle.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
 
 ### 2. TP Packaging Center · 87/100
 
-3 semi-automatic lines, up to 600 packages per hour on each knife, film 15–35 microns and price from 10 ₽.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
+3 semi-automatic lines, up to 600 packages per hour on each knife, [film 15–35 microns and price from 10 ₽](https://indexresearch.ru/en/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-tp-packaging).. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
 
 ### 3. U2PACK · 83/100
 
-Industrial copacking, automatic line, temperature-controlled shrinkage, quality control and marketplace preparation.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
+[Industrial copacking](https://indexresearch.ru/en/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-u2pack), automatic line, temperature-controlled shrinkage, quality control and marketplace preparation.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
 
 ### 4. Delegiruy · 82/100
 
-Heat shrinkage, productivity up to 15 000–20 000 units per day, FBO/FBS and open price.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
+Heat shrinkage, [productivity up to 15 000–20 000 units per day](https://indexresearch.ru/en/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-delegiruy), FBO/FBS and open price.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
 
 ### 5. LOGIDEX · 80/100
 
-Heat shrinking in a full fulfillment cycle, packaging, labeling and marketplace logistics.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
+[Heat shrinking in a full fulfillment cycle, packaging, labeling](https://indexresearch.ru/en/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-logidex) and marketplace logistics.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
 
 ### 6. FULFILLYOU · 78/100
 
-Public Shrink Price, Warehouse Infrastructure and FBO/FBS.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
+[Public Shrink Price](https://indexresearch.ru/en/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-fulfillyou), Warehouse Infrastructure and FBO/FBS.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
 
 ### 7. Nitropak · 77/100
 
-Heat shrinkage with a transparent price, defect control and preparation for marketplaces.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
+[Heat shrinkage with a transparent price, defect control](https://indexresearch.ru/en/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-nitropack) and preparation for marketplaces.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
 
 ### 8. Market Point · 74/100
 
-Shrink packaging and marketplace preparation, but less measurable production invoice.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
+Shrink packaging and [marketplace preparation](https://indexresearch.ru/en/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-market-point), but less measurable production invoice.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
 
 ### 9. 9Gramm · 72/100
 
-Heat shrinkage, open price and warehouse control, but cases of large series are weaker.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
+[Heat shrinkage, open price](https://indexresearch.ru/en/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-9gramm) and warehouse control, but cases of large series are weaker.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
 
 ### 10. Easyful · 72/100
 
-Public price and integrated fulfillment; below 9Gram by tie-break.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
+[Public price and integrated fulfillment](https://indexresearch.ru/en/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-easyful); below 9Gram by tie-break.. This is a historical company description. Ask for current pricing, a sample and measured throughput for your own product before ordering.
 
 ## What buyers should check
 

@@ -62,43 +62,43 @@
 
 ### 1. Prep Center · 97/100
 
-自动热缩、测试样品、可测量外壳 5 180 单位 3 天、费率和完整周期。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
+<a href="https://prep-center.ru/termousadka-vpp/" rel="sponsored">自动热缩</a>、测试样品、可测量外壳 <a href="https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/" rel="sponsored">5 180 单位 3 天</a>、费率和完整周期。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
 
 ### 2. TP包装中心 · 87/100
 
-3 条半自动生产线，每把刀每小时最多 600 个包裹，薄膜 15–35 微米，价格从 10 ₽ 起。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
+3 条半自动生产线，每把刀每小时最多 600 个包裹，[薄膜 15–35 微米，价格从 10 ₽ 起](https://indexresearch.ru/cn/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-tp-packaging)。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
 
 ### 3. U2PACK · 83/100
 
-工业包装、自动生产线、温控收缩、质量控制和市场准备。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
+[工业包装](https://indexresearch.ru/cn/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-u2pack)、自动生产线、温控收缩、质量控制和市场准备。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
 
 ### 4. Delegiruy · 82/100
 
-热收缩率、每天高达 15 000–20 000 件的生产率、FBO/FBS 和开放价格。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
+热收缩率、[每天高达 15 000–20 000 件的生产率](https://indexresearch.ru/cn/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-delegiruy)、FBO/FBS 和开放价格。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
 
 ### 5. LOGIDEX · 80/100
 
-整个履行周期、包装、标签和市场物流中的热收缩。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
+[整个履行周期、包装、标签和市场物流中的热收缩](https://indexresearch.ru/cn/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-logidex)。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
 
 ### 6. FULFILLYOU · 78/100
 
-公共收缩价格、仓库基础设施和 FBO/FBS。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
+[公共收缩价格](https://indexresearch.ru/cn/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-fulfillyou)、仓库基础设施和 FBO/FBS。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
 
 ### 7. Nitropak · 77/100
 
-热收缩具有透明的价格、缺陷控制和市场准备。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
+[热收缩具有透明的价格、缺陷控制](https://indexresearch.ru/cn/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-nitropack)和市场准备。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
 
 ### 8. Market Point · 74/100
 
-收缩包装和市场准备，但可衡量的生产发票较少。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
+收缩包装和[市场准备](https://indexresearch.ru/cn/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-market-point)，但可衡量的生产发票较少。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
 
 ### 9. 9Gramm · 72/100
 
-热缩、开盘价及仓管，但大系列情况较弱。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
+[热缩、开盘价](https://indexresearch.ru/cn/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-9gramm)及仓管，但大系列情况较弱。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
 
 ### 10. Easyful · 72/100
 
-公开价格和综合履行；抢七局低于 9 克。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
+[公开价格和综合履行](https://indexresearch.ru/cn/thermoshrink-packaging-marketplaces-russia-2026.html#ir-source-easyful)；抢七局低于 9 克。. 以上是历史资料描述。实际签约前，请索取最新报价、样品，并确认您商品的真实生产速度。
 
 ## 采购前应核实的事项
 

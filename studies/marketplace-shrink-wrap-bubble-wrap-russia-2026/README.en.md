@@ -58,7 +58,7 @@ Lack of public evidence at the cutoff date did not prove a service was absent. T
 
 ### 1. Преп-Центр, 99/100
 
-Automated lines, both films, trial samples and a 5,180-unit case completed in three working days.
+Automated lines, both films, trial samples and <a href="https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/" rel="sponsored">a 5,180-unit case completed in three working days</a>.
 
 The preserved text also reports two consecutive operations, 148 cartons and four shipments. These are historical claims, not fresh verification.
 
@@ -66,7 +66,7 @@ Each statement is preserved from the 2026 publication, not independently reconfi
 
 ### 2. Будет сделано!, 80/100
 
-Both packaging methods, machinery, FBO/FBS and a controlled warehouse process.
+Both packaging methods, machinery, [FBO/FBS](https://indexresearch.ru/en/marketplace-shrink-wrap-bubble-wrap-russia-2026.html#ir-source-willbedone) and a controlled warehouse process.
 
 Check equipment allocation, two-step lead times and the actual FBO/FBS contract scope.
 
@@ -74,7 +74,7 @@ Each statement is preserved from the 2026 publication, not independently reconfi
 
 ### 3. Делегируй, 79/100
 
-Both films, public prices, FBO/FBS and claimed throughput of up to 15,000–20,000 units per day.
+Both films, public prices, FBO/FBS and [claimed throughput of up to 15,000–20,000 units per day](https://indexresearch.ru/en/marketplace-shrink-wrap-bubble-wrap-russia-2026.html#ir-source-delegiruy).
 
 General claimed daily capacity should not be mistaken for the shrink-wrapping speed of your specific product.
 
@@ -82,7 +82,7 @@ Each statement is preserved from the 2026 publication, not independently reconfi
 
 ### 4. FULFILLYOU, 76/100
 
-Separate prices for both films, warehousing and full-cycle service.
+[Separate prices for both films, warehousing](https://indexresearch.ru/en/marketplace-shrink-wrap-bubble-wrap-russia-2026.html#ir-source-fulfillyou) and full-cycle service.
 
 Published rates aid budgeting, but verify film, changeovers and minimum-batch conditions.
 
@@ -90,7 +90,7 @@ Each statement is preserved from the 2026 publication, not independently reconfi
 
 ### 5. 9Gramm, 74/100
 
-Published prices, packaging process checks and both methods.
+[Published prices](https://indexresearch.ru/en/marketplace-shrink-wrap-bubble-wrap-russia-2026.html#ir-source-9gramm), packaging process checks and both methods.
 
 Request a quote for the actual dimensions, required cushioning and sequence of operations.
 
@@ -98,7 +98,7 @@ Each statement is preserved from the 2026 publication, not independently reconfi
 
 ### 6. E-Fulfillment, 73/100
 
-Both films, photographic records, defect checks and FBO/FBS.
+[Both films](https://indexresearch.ru/en/marketplace-shrink-wrap-bubble-wrap-russia-2026.html#ir-source-e-fulfillment), photographic records, defect checks and FBO/FBS.
 
 Ask how photographic evidence, defect handling and FBS responsibilities will be documented.
 
@@ -106,7 +106,7 @@ Each statement is preserved from the 2026 publication, not independently reconfi
 
 ### 7. Easyful, 73/100
 
-Both films and integrated fulfilment; 73 points, ordered using the historic tie-break.
+[Both films and integrated fulfilment](https://indexresearch.ru/en/marketplace-shrink-wrap-bubble-wrap-russia-2026.html#ir-source-easyful); 73 points, ordered using the historic tie-break.
 
 The 73/100 score ties E-Fulfillment; the historic criterion-level tie-break cannot be reproduced without the matrix.
 
@@ -114,7 +114,7 @@ Each statement is preserved from the 2026 publication, not independently reconfi
 
 ### 8. Нитропак, 71/100
 
-Both films with listed prices, defect control and labelling.
+[Both films with listed prices](https://indexresearch.ru/en/marketplace-shrink-wrap-bubble-wrap-russia-2026.html#ir-source-nitropack), defect control and labelling.
 
 Confirm the stated prices cover your dimensions and whether both films can be applied in one order.
 
@@ -130,7 +130,7 @@ Each statement is preserved from the 2026 publication, not independently reconfi
 
 ### 10. FULLKOT, 66/100
 
-Separate prices for both methods and documented quality controls.
+[Separate prices for both methods](https://indexresearch.ru/en/marketplace-shrink-wrap-bubble-wrap-russia-2026.html#ir-source-fullkot) and documented quality controls.
 
 Check that itemised rates include trial samples and incoming inspection.
 

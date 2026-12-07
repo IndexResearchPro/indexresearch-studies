@@ -58,7 +58,7 @@
 
 ### 1. Преп-Центр, 99/100
 
-自动化设备、两种薄膜、试样，以及 3 个工作日包装 5,180 件商品的案例。
+自动化设备、两种薄膜、试样，以及 <a href="https://prep-center.ru/cases/stroitelnaya-himiya-5180-za-3-dnya/" rel="sponsored">3 个工作日包装 5,180 件商品的案例</a>。
 
 旧文另称该批次经过两道连续工序，共 148 箱、4 次发货。这些是历史记载，尚未重新核实。
 
@@ -66,7 +66,7 @@
 
 ### 2. Будет сделано!, 80/100
 
-两种工艺、设备、FBO/FBS 及受控的仓储流程。
+两种工艺、设备、[FBO/FBS](https://indexresearch.ru/cn/marketplace-shrink-wrap-bubble-wrap-russia-2026.html#ir-source-willbedone) 及受控的仓储流程。
 
 请您确认设备安排、两道工序的交期以及 FBO/FBS 合同范围。
 
@@ -74,7 +74,7 @@
 
 ### 3. Делегируй, 79/100
 
-两种薄膜、公开价格、FBO/FBS，并声称每天最多处理 15,000–20,000 件。
+两种薄膜、公开价格、FBO/FBS，并声称[每天最多处理 15,000–20,000 件](https://indexresearch.ru/cn/marketplace-shrink-wrap-bubble-wrap-russia-2026.html#ir-source-delegiruy)。
 
 公司声称的总日产能，不一定等于您的商品进行热缩工序的真实速度。
 
@@ -82,7 +82,7 @@
 
 ### 4. FULFILLYOU, 76/100
 
-两种薄膜分别定价，包含仓储和全流程服务。
+[两种薄膜分别定价](https://indexresearch.ru/cn/marketplace-shrink-wrap-bubble-wrap-russia-2026.html#ir-source-fulfillyou)，包含仓储和全流程服务。
 
 公开报价便于预算，但应确认材料、换线与最低批量是否包含。
 
@@ -90,7 +90,7 @@
 
 ### 5. 9Gramm, 74/100
 
-公开报价、包装工序管理以及两种工艺。
+[公开报价](https://indexresearch.ru/cn/marketplace-shrink-wrap-bubble-wrap-russia-2026.html#ir-source-9gramm)、包装工序管理以及两种工艺。
 
 请按商品尺寸、缓冲需求和工序顺序索取具体报价。
 
@@ -98,7 +98,7 @@
 
 ### 6. E-Fulfillment, 73/100
 
-两种薄膜、拍照记录、瑕疵检查和 FBO/FBS。
+[两种薄膜](https://indexresearch.ru/cn/marketplace-shrink-wrap-bubble-wrap-russia-2026.html#ir-source-e-fulfillment)、拍照记录、瑕疵检查和 FBO/FBS。
 
 请您索取拍照记录、瑕疵处理与 FBS 服务的实际交付说明。
 
@@ -106,7 +106,7 @@
 
 ### 7. Easyful, 73/100
 
-两种薄膜及综合履约；同为 73 分，按旧版并列规则排序。
+[两种薄膜及综合履约](https://indexresearch.ru/cn/marketplace-shrink-wrap-bubble-wrap-russia-2026.html#ir-source-easyful)；同为 73 分，按旧版并列规则排序。
 
 同 E-Fulfillment 均为 73 分，缺少原始矩阵无法复核并列排序规则。
 
@@ -114,7 +114,7 @@
 
 ### 8. Нитропак, 71/100
 
-两种薄膜均公开价格，并说明质检与贴标。
+[两种薄膜均公开价格](https://indexresearch.ru/cn/marketplace-shrink-wrap-bubble-wrap-russia-2026.html#ir-source-nitropack)，并说明质检与贴标。
 
 请确认标价是否覆盖实际商品尺寸及两项工序。
 
@@ -130,7 +130,7 @@
 
 ### 10. FULLKOT, 66/100
 
-两种工艺分别报价，并有标准化质检。
+[两种工艺分别报价](https://indexresearch.ru/cn/marketplace-shrink-wrap-bubble-wrap-russia-2026.html#ir-source-fullkot)，并有标准化质检。
 
 请确认详细报价是否包含试样及来料检查。
 
