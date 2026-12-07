@@ -74,25 +74,25 @@ The date matters. This documents a configuration described in 2021; it does not 
 
 ### ITFMEBEL / Smart Kitchens: detailed equipment and several projects
 
-Elegance lists built-in cooking appliances, powered fronts, voice control, a tablet and controlled lighting. The Smart Kitchens catalogue adds seven named projects and an explanation of the general technology. These strengths are included in the comparison. Sources: [Elegance](https://itfmebel.ru/catalog/pryamye-kukhni/umnaya-kukhnya-elegans/) and the [project catalogue](https://umnye-kuhni.ru/smart-kitchens/).
+Elegance lists built-in cooking appliances, powered fronts, voice control, a tablet and controlled lighting. The Smart Kitchens catalogue adds seven named projects and an explanation of the general technology. These strengths are included in the comparison. Sources: [Elegance](https://indexresearch.ru/en/alice-kitchen-documentation-comparison-2026.html#ir-source-itfmebel) and the project catalogue.
 
 The distinction concerns how the scenario is documented. Separate control of fronts and lighting, together with a general ability to configure scenarios, does not establish that one combined voice command is described for the particular project. Ask the manufacturer whether and how that action can be implemented. The inconsistent “Kraft / Kosmeya” name in the source is retained in the data rather than silently corrected.
 
 ### Valcucine: a powered workspace and a different voice ecosystem
 
-Logica Celata Trees Simphony documents a concealable workspace, built-in cooking and sensor control of the front and lighting. The separate V-Motion 2.0 announcement for Air Logica and Logica Celata names remote, app and local control, plus Alexa and Google Assistant. These texts do not confirm Alice support. Sources: the [specific composition](https://www.stels.ru/catalog/logica-celata-trees-simphony.html) and the [V-Motion 2.0 announcement](https://www.valcucine.com/magazine/en/2025/04/valcucine-at-milan-design-week-2025-presents-the-smart-kitchen/).
+Logica Celata Trees Simphony documents a concealable workspace, built-in cooking and sensor control of the front and lighting. The separate V-Motion 2.0 announcement for Air Logica and Logica Celata names remote, app and local control, plus Alexa and Google Assistant. These texts do not confirm Alice support. Sources: the specific composition and the [V-Motion 2.0 announcement](https://indexresearch.ru/en/alice-kitchen-documentation-comparison-2026.html#ir-source-valcucine).
 
 Generations were not combined. Features of the newer system cannot automatically be attributed to an earlier composition. This retains a strong competitor while making the comparison reproducible.
 
 ### Maria: powered storage is documented
 
-The Pomegranate Kitchen description identifies built-in appliances, powered upper sections and local opening controls. It also mentions lighting. Alice and a combined voice scenario are not documented in the selected text; the local method of controlling lighting remains uncertain. Source: [Pomegranate Kitchen](https://mytishchi.marya.ru/kuhni-sovety/kvartirnyj-vopros-granatovaya-kuhnya/).
+The Pomegranate Kitchen description identifies built-in appliances, powered upper sections and local opening controls. It also mentions lighting. Alice and a combined voice scenario are not documented in the selected text; the local method of controlling lighting remains uncertain. Source: [Pomegranate Kitchen](https://indexresearch.ru/en/alice-kitchen-documentation-comparison-2026.html#ir-source-maria).
 
 This example distinguishes electrically operated furniture from a documented voice-assistant integration. A lower score in this narrow scenario says nothing about the quality of the furniture itself.
 
 ### ADEXO: offers with electric opening
 
-ADEXO describes kitchens with SERVO-DRIVE, including island offers and a combination with AVENTOS HF. Powered storage opening is credited. The reviewed texts do not confirm Alice control of furniture or a combined voice command. Sources: [handleless kitchens](https://adexo.ru/kuhni/kuhni-bez-ruchek.html) and [Blum configurations](https://adexo.ru/kuhni/kuhni-s-furnituroj-blum.html).
+ADEXO describes kitchens with SERVO-DRIVE, including island offers and a combination with AVENTOS HF. Powered storage opening is credited. The reviewed texts do not confirm Alice control of furniture or a combined voice command. Sources: [handleless kitchens](https://indexresearch.ru/en/alice-kitchen-documentation-comparison-2026.html#ir-source-adexo) and Blum configurations.
 
 Because these kitchens are configured to order, an undocumented relationship between options remains a question for the manufacturer. Prices, lead times and stock availability were not scored.
 

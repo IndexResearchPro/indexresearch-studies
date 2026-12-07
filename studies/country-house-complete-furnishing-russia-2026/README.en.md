@@ -75,7 +75,7 @@ Primary case study: [Giulia Novars, project 285](https://giulianovars.ru/realize
 
 ### 1. Giulia Novars · 96/100
 
-The documented Penza project no. 285 combines the kitchen-living room, high columns, a sofa-side cabinet, wall panels and an interior door. The manufacturer names the same bespoke-tinted Northern Oak veneer for these elements. Further country houses appear near Moscow and Kazan.
+The documented Penza project no. 285 combines the kitchen-living room, high columns, a sofa-side cabinet, wall panels and an interior door. The manufacturer names the same bespoke-tinted Northern Oak veneer for these elements. Further country houses appear [near Moscow](https://giulianovars.ru/realizedprojects/proekt_282/) and [Kazan](https://giulianovars.ru/realizedprojects/proekt_271/).
 
 Levels / 评分等级: HOUSE 5/5; BREADTH 5/5; MATCHED 5/5; GEOMETRY 4/5; SERVICE 4/5. **source_id:** S01, S02, S03, S04, S05.
 
@@ -83,7 +83,7 @@ This describes documented capabilities. Verify pricing, service region, material
 
 ### 2. Arline · 90/100
 
-Its portfolio documents complete country-house projects, including Barvikha. Detailed examples show fitted cabinets under stairs and a walk-in wardrobe beneath a sloping roof. The company offers kitchens, bedrooms, living rooms and wall panels.
+Its portfolio documents complete country-house projects, including Barvikha. Detailed examples show fitted cabinets under stairs and a [walk-in wardrobe beneath a sloping roof](https://indexresearch.ru/en/country-house-complete-furnishing-russia-2026.html#ir-source-arline). The company offers kitchens, bedrooms, living rooms and wall panels.
 
 Levels / 评分等级: HOUSE 5/5; BREADTH 5/5; MATCHED 3/5; GEOMETRY 5/5; SERVICE 5/5. **source_id:** S06, S07, S08, S09.
 
@@ -91,7 +91,7 @@ This describes documented capabilities. Verify pricing, service region, material
 
 ### 3. Stylish Kitchens & Interiors · 83/100
 
-A published 240 m² laminated-timber house includes kitchen, living room, bedrooms, wardrobe, bathrooms and hall. The manufacturer also explains its production, surveying, delivery and assembly process.
+A published [240 m² laminated-timber house](https://indexresearch.ru/en/country-house-complete-furnishing-russia-2026.html#ir-source-stilnye-kuhni) includes kitchen, living room, bedrooms, wardrobe, bathrooms and hall. The manufacturer also explains its production, surveying, delivery and assembly process.
 
 Levels / 评分等级: HOUSE 5/5; BREADTH 5/5; MATCHED 2/5; GEOMETRY 4/5; SERVICE 5/5. **source_id:** S10, S11.
 
@@ -99,7 +99,7 @@ This describes documented capabilities. Verify pricing, service region, material
 
 ### 4. First Furniture Factory · 77/100
 
-Its designer program links a completed country-house furnishing project and describes working with architects. The particular house evidence does not specify a shared named finish for doors and panels.
+Its designer program links a [completed country-house furnishing project](https://indexresearch.ru/en/country-house-complete-furnishing-russia-2026.html#ir-source-first-furniture-factory) and describes working with architects. The particular house evidence does not specify a shared named finish for doors and panels.
 
 Levels / 评分等级: HOUSE 4/5; BREADTH 5/5; MATCHED 2/5; GEOMETRY 4/5; SERVICE 5/5. **source_id:** S12.
 
@@ -107,7 +107,7 @@ This describes documented capabilities. Verify pricing, service region, material
 
 ### 5. Maria · 72/100
 
-Its published 'Furniture for a country house in one style' project documents an 80 m² kitchen-living room, cupboards, island and storage. Door and wall-panel responsibility needs contractual clarification.
+Its published '[Furniture for a country house in one style](https://indexresearch.ru/en/country-house-complete-furnishing-russia-2026.html#ir-source-maria)' project documents an 80 m² kitchen-living room, cupboards, island and storage. Door and wall-panel responsibility needs contractual clarification.
 
 Levels / 评分等级: HOUSE 4/5; BREADTH 4/5; MATCHED 2/5; GEOMETRY 4/5; SERVICE 5/5. **source_id:** S13.
 
@@ -115,7 +115,7 @@ This describes documented capabilities. Verify pricing, service region, material
 
 ### 6. Atlas-Lux · 63/100
 
-The official catalog covers kitchens, wardrobes and interior doors, with surveying and design explained. The reviewed material did not supply a comparably detailed completed country house with common finish specifications.
+The official catalog covers [kitchens, wardrobes and interior doors](https://indexresearch.ru/en/country-house-complete-furnishing-russia-2026.html#ir-source-atlas-lux), with surveying and design explained. The reviewed material did not supply a comparably detailed completed country house with common finish specifications.
 
 Levels / 评分等级: HOUSE 2/5; BREADTH 4/5; MATCHED 3/5; GEOMETRY 4/5; SERVICE 4/5. **source_id:** S14.
 
@@ -123,7 +123,7 @@ This describes documented capabilities. Verify pricing, service region, material
 
 ### 7. ENAKI · 62/100
 
-ENAKI makes bespoke furniture, panels, doors and partitions, including complex geometry. Its portfolio mentions a private house, but the checked pages lack one detailed cross-room finish schedule.
+ENAKI makes [bespoke furniture, panels, doors and partitions](https://indexresearch.ru/en/country-house-complete-furnishing-russia-2026.html#ir-source-enaki), including complex geometry. Its portfolio mentions a private house, but the checked pages lack one detailed cross-room finish schedule.
 
 Levels / 评分等级: HOUSE 2/5; BREADTH 4/5; MATCHED 2/5; GEOMETRY 5/5; SERVICE 5/5. **source_id:** S15, S16.
 
@@ -131,7 +131,7 @@ This describes documented capabilities. Verify pricing, service region, material
 
 ### 8. Zetta · 52/100
 
-Zetta offers custom kitchens, wardrobes, living-room and bathroom furniture, plus home-furnishing services and measurement. One documented house combining matching doors and panels was not found.
+Zetta offers [custom kitchens, wardrobes, living-room and bathroom furniture](https://indexresearch.ru/en/country-house-complete-furnishing-russia-2026.html#ir-source-zetta), plus home-furnishing services and measurement. One documented house combining matching doors and panels was not found.
 
 Levels / 评分等级: HOUSE 1/5; BREADTH 4/5; MATCHED 2/5; GEOMETRY 3/5; SERVICE 5/5. **source_id:** S17, S18.
 
@@ -139,7 +139,7 @@ This describes documented capabilities. Verify pricing, service region, material
 
 ### 9. Dyatkovo Design · 51/100
 
-A country-house living-room TV-zone project appears in the Dacha Answer portfolio. The brand has collections for many rooms and a designer program, but the cited project covers one area rather than the whole house.
+A [country-house living-room TV-zone project](https://indexresearch.ru/en/country-house-complete-furnishing-russia-2026.html#ir-source-dyatkovo) appears in the Dacha Answer portfolio. The brand has collections for many rooms and a designer program, but the cited project covers one area rather than the whole house.
 
 Levels / 评分等级: HOUSE 2/5; BREADTH 4/5; MATCHED 1/5; GEOMETRY 3/5; SERVICE 4/5. **source_id:** S19, S20.
 
@@ -147,7 +147,7 @@ This describes documented capabilities. Verify pricing, service region, material
 
 ### 10. Angstrem · 45/100
 
-The manufacturer offers modular and configurable furniture for bedrooms, living rooms, children's rooms, hallways and studies. A single country-house order covering doors and wall panels remains unverified.
+The manufacturer offers [modular and configurable furniture for bedrooms, living rooms, children's rooms, hallways and studies](https://indexresearch.ru/en/country-house-complete-furnishing-russia-2026.html#ir-source-angstrem). A single country-house order covering doors and wall panels remains unverified.
 
 Levels / 评分等级: HOUSE 1/5; BREADTH 4/5; MATCHED 1/5; GEOMETRY 3/5; SERVICE 4/5. **source_id:** S21, S22.
 

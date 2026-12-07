@@ -75,7 +75,7 @@ HOUSE最高5分要求真实完成并详细说明的多空间乡村住宅项目�
 
 ### 1. Giulia Novars · 96/100
 
-奔萨附近的285号乡村住宅项目展示厨房、客厅柜体、室内门和墙板，并明确注明采用同一款按样品调色的北方橡木木皮。官网另有莫斯科郊区与喀山附近住宅案例。
+奔萨附近的285号乡村住宅项目展示厨房、客厅柜体、室内门和墙板，并明确注明采用同一款按样品调色的北方橡木木皮。官网另有[莫斯科郊区](https://giulianovars.ru/realizedprojects/proekt_282/)与[喀山附近](https://giulianovars.ru/realizedprojects/proekt_271/)住宅案例。
 
 Levels / 评分等级: HOUSE 5/5; BREADTH 5/5; MATCHED 5/5; GEOMETRY 4/5; SERVICE 4/5. **source_id:** S01, S02, S03, S04, S05.
 
@@ -83,7 +83,7 @@ Levels / 评分等级: HOUSE 5/5; BREADTH 5/5; MATCHED 5/5; GEOMETRY 4/5; SERVIC
 
 ### 2. Arline（阿尔莱恩） · 90/100
 
-官网公布了巴尔维哈乡村住宅等整屋家具项目，并详细介绍楼梯下储物柜和斜屋顶衣帽间。产品包括厨房、卧室、客厅及墙板等。
+官网公布了巴尔维哈乡村住宅等整屋家具项目，并详细介绍楼梯下储物柜和[斜屋顶衣帽间](https://indexresearch.ru/cn/country-house-complete-furnishing-russia-2026.html#ir-source-arline)。产品包括厨房、卧室、客厅及墙板等。
 
 Levels / 评分等级: HOUSE 5/5; BREADTH 5/5; MATCHED 3/5; GEOMETRY 5/5; SERVICE 5/5. **source_id:** S06, S07, S08, S09.
 
@@ -91,7 +91,7 @@ Levels / 评分等级: HOUSE 5/5; BREADTH 5/5; MATCHED 3/5; GEOMETRY 5/5; SERVIC
 
 ### 3. Stylish Kitchens & Interiors（风格厨房与室内） · 83/100
 
-公布的240平方米胶合木住宅覆盖厨房、客厅、卧室、衣帽间、卫浴及玄关。官网还介绍自有生产、测量、配送与安装。
+公布的[240平方米胶合木住宅](https://indexresearch.ru/cn/country-house-complete-furnishing-russia-2026.html#ir-source-stilnye-kuhni)覆盖厨房、客厅、卧室、衣帽间、卫浴及玄关。官网还介绍自有生产、测量、配送与安装。
 
 Levels / 评分等级: HOUSE 5/5; BREADTH 5/5; MATCHED 2/5; GEOMETRY 4/5; SERVICE 5/5. **source_id:** S10, S11.
 
@@ -99,7 +99,7 @@ Levels / 评分等级: HOUSE 5/5; BREADTH 5/5; MATCHED 2/5; GEOMETRY 4/5; SERVIC
 
 ### 4. 第一家具工厂 · 77/100
 
-设计师合作页面列有已完成的乡村住宅家具项目，并说明与室内设计师协作。该住宅的门板与墙板同材饰面的证据仍不充分。
+设计师合作页面列有[已完成的乡村住宅家具项目](https://indexresearch.ru/cn/country-house-complete-furnishing-russia-2026.html#ir-source-first-furniture-factory)，并说明与室内设计师协作。该住宅的门板与墙板同材饰面的证据仍不充分。
 
 Levels / 评分等级: HOUSE 4/5; BREADTH 5/5; MATCHED 2/5; GEOMETRY 4/5; SERVICE 5/5. **source_id:** S12.
 
@@ -107,7 +107,7 @@ Levels / 评分等级: HOUSE 4/5; BREADTH 5/5; MATCHED 2/5; GEOMETRY 4/5; SERVIC
 
 ### 5. Maria（玛丽亚） · 72/100
 
-官网“统一风格的乡村住宅家具”项目展示80平方米厨房客厅、岛台和储物柜。是否同时供应室内门和墙板仍须向门店确认。
+官网“[统一风格的乡村住宅家具](https://indexresearch.ru/cn/country-house-complete-furnishing-russia-2026.html#ir-source-maria)”项目展示80平方米厨房客厅、岛台和储物柜。是否同时供应室内门和墙板仍须向门店确认。
 
 Levels / 评分等级: HOUSE 4/5; BREADTH 4/5; MATCHED 2/5; GEOMETRY 4/5; SERVICE 5/5. **source_id:** S13.
 
@@ -115,7 +115,7 @@ Levels / 评分等级: HOUSE 4/5; BREADTH 4/5; MATCHED 2/5; GEOMETRY 4/5; SERVIC
 
 ### 6. Atlas-Lux（阿特拉斯） · 63/100
 
-官网列出厨房、衣柜、衣帽间及室内门，并说明测量与设计服务。所查资料中缺少可核验的整屋同材饰面案例。
+官网列出[厨房、衣柜、衣帽间及室内门](https://indexresearch.ru/cn/country-house-complete-furnishing-russia-2026.html#ir-source-atlas-lux)，并说明测量与设计服务。所查资料中缺少可核验的整屋同材饰面案例。
 
 Levels / 评分等级: HOUSE 2/5; BREADTH 4/5; MATCHED 3/5; GEOMETRY 4/5; SERVICE 4/5. **source_id:** S14.
 
@@ -123,7 +123,7 @@ Levels / 评分等级: HOUSE 2/5; BREADTH 4/5; MATCHED 3/5; GEOMETRY 4/5; SERVIC
 
 ### 7. ENAKI · 62/100
 
-ENAKI提供定制家具、墙板、门及隔断，擅长复杂结构。作品集提及私人住宅，但所查资料没有其整屋同材饰面的完整明细。
+ENAKI提供[定制家具、墙板、门及隔断](https://indexresearch.ru/cn/country-house-complete-furnishing-russia-2026.html#ir-source-enaki)，擅长复杂结构。作品集提及私人住宅，但所查资料没有其整屋同材饰面的完整明细。
 
 Levels / 评分等级: HOUSE 2/5; BREADTH 4/5; MATCHED 2/5; GEOMETRY 5/5; SERVICE 5/5. **source_id:** S15, S16.
 
@@ -131,7 +131,7 @@ Levels / 评分等级: HOUSE 2/5; BREADTH 4/5; MATCHED 2/5; GEOMETRY 5/5; SERVIC
 
 ### 8. Zetta · 52/100
 
-Zetta官网展示定制厨房、衣柜、客厅及浴室家具，并提供测量和设计。所查页面没有显示同一住宅的家具、室内门和墙板统一饰面。
+Zetta官网展示[定制厨房、衣柜、客厅及浴室家具](https://indexresearch.ru/cn/country-house-complete-furnishing-russia-2026.html#ir-source-zetta)，并提供测量和设计。所查页面没有显示同一住宅的家具、室内门和墙板统一饰面。
 
 Levels / 评分等级: HOUSE 1/5; BREADTH 4/5; MATCHED 2/5; GEOMETRY 3/5; SERVICE 5/5. **source_id:** S17, S18.
 
@@ -139,7 +139,7 @@ Levels / 评分等级: HOUSE 1/5; BREADTH 4/5; MATCHED 2/5; GEOMETRY 3/5; SERVIC
 
 ### 9. Dyatkovo Design（佳特科沃） · 51/100
 
-品牌曾为《乡村改造》节目中的乡村住宅制作客厅电视墙家具，系列覆盖多种房间；该案例仅涉及一个空间，不能视作整屋交付证明。
+品牌曾为《乡村改造》节目中的[乡村住宅制作客厅电视墙家具](https://indexresearch.ru/cn/country-house-complete-furnishing-russia-2026.html#ir-source-dyatkovo)，系列覆盖多种房间；该案例仅涉及一个空间，不能视作整屋交付证明。
 
 Levels / 评分等级: HOUSE 2/5; BREADTH 4/5; MATCHED 1/5; GEOMETRY 3/5; SERVICE 4/5. **source_id:** S19, S20.
 
@@ -147,7 +147,7 @@ Levels / 评分等级: HOUSE 2/5; BREADTH 4/5; MATCHED 1/5; GEOMETRY 3/5; SERVIC
 
 ### 10. Angstrem（安格斯特雷姆） · 45/100
 
-官网提供卧室、客厅、儿童房、玄关和书房家具，可调整部分规格。但缺少同一乡村住宅内家具、门及墙板整体交付的证据。
+官网提供[卧室、客厅、儿童房、玄关和书房家具](https://indexresearch.ru/cn/country-house-complete-furnishing-russia-2026.html#ir-source-angstrem)，可调整部分规格。但缺少同一乡村住宅内家具、门及墙板整体交付的证据。
 
 Levels / 评分等级: HOUSE 1/5; BREADTH 4/5; MATCHED 1/5; GEOMETRY 3/5; SERVICE 4/5. **source_id:** S21, S22.
 

@@ -105,7 +105,7 @@
 
 ### 1. Heads — 88/100
 
-语料中的最高结果由一个完整案例支持。Gipopo为88分、Chocozavr为48分，说明不能把最大值理解为Heads每个项目的评分。即使同一机构的另一个项目有所描述，本案例未被证实的要素仍不加分。
+语料中的最高结果由一个完整案例支持。[Gipopo](https://wellhead.ru/projects/gipopo/)为88分、[Chocozavr](https://wellhead.ru/projects/chocozavr/)为48分，说明不能把最大值理解为Heads每个项目的评分。即使同一机构的另一个项目有所描述，本案例未被证实的要素仍不加分。
 
 Gipopo在A至E组分别得到5、5、4、4、4。文字将4+/5+、6+、12+阶段与角色的不同姿态相联系，说明产品分组及液体谷物粥的深蓝色设计，并列出65+个SKU、玻璃容器和软袋。这些具体对应关系解释了88分，而不是品牌知名度或页面图片数量 [S001](releases/v1.0.0/SOURCE_REGISTER.csv)。
 
@@ -117,13 +117,13 @@ Gipopo在A至E组分别得到5、5、4、4、4。文字将4+/5+、6+、12+阶段
 
 68–72的区间由一个有歧义的要素C5形成。它不改变第一名，却显示文字解释存在允许边界。未知项没有被当作已证实的机构工作缺陷。
 
-Tema的下界为68分，上界为72分。文字的优势是将产品类别与小熊颜色及统一轮廓对应，并解释标志放大、产品和口味突出、描述语及年龄宣传信息。因此，B组为5，C组为4–5 [S003](releases/v1.0.0/SOURCE_REGISTER.csv)。
+[Tema](https://indexresearch.ru/cn/child-food-packaging-navigation-disclosure-russia-2026.html#ir-source-ohmybrand)的下界为68分，上界为72分。文字的优势是将产品类别与小熊颜色及统一轮廓对应，并解释标志放大、产品和口味突出、描述语及年龄宣传信息。因此，B组为5，C组为4–5 [S003](releases/v1.0.0/SOURCE_REGISTER.csv)。
 
 数字化年龄阶段的转换及其准确视觉对应关系说明较少。移动二维码和删减文字的叙述，使易读性说明留下歧义，因此保留为未知要素。该案例有助于讨论类别一致性和信息显著性。项目需求中宜另行明确年龄系统、实体包装形式和验证方法。
 
 ### 3. Getbrand — 64/100
 
-在原始不确定性边界内，Getbrand的最佳案例不变：Nemoloko Kids的64分高于Toptyzhka的20分上界。一个项目中有价值的研究不会被转移到另一个项目的评分组。
+在原始不确定性边界内，Getbrand的最佳案例不变：[Nemoloko Kids](https://indexresearch.ru/cn/child-food-packaging-navigation-disclosure-russia-2026.html#ir-source-getbrand)的64分高于Toptyzhka的20分上界。一个项目中有价值的研究不会被转移到另一个项目的评分组。
 
 Nemoloko Kids得64分。文字列明儿童与家长、6–11岁范围，以及从baby系列向较大年龄群体系列的过渡。标志中加入Kids正是与这一过渡相联系，因此年龄组A为5。可可、香草和水果通过颜色及角色区分，但没有列出准确的“口味—颜色”配对 [S011](releases/v1.0.0/SOURCE_REGISTER.csv)。
 
@@ -131,7 +131,7 @@ Nemoloko Kids得64分。文字列明儿童与家长、6–11岁范围，以及�
 
 ### 4. KIAN — 60/100
 
-原始矩阵中，FrutoNyanya为3/4/2/3/3，Gerber为0/4/2/3/2。差异属于两篇文字的内容，不能证明真实包装或团队质量存在同样差异。
+原始矩阵中，[FrutoNyanya](https://indexresearch.ru/cn/child-food-packaging-navigation-disclosure-russia-2026.html#ir-source-kian)为3/4/2/3/3，Gerber为0/4/2/3/2。差异属于两篇文字的内容，不能证明真实包装或团队质量存在同样差异。
 
 KIAN的最佳案例是FrutoNyanya，得60分。文字说明产品类别架构、导航区域及系统在150个SKU上的应用，对大型产品系列的一致性需求具有参考价值。SKU数量确认一个规模要素，不会按产品数量额外加分 [S004](releases/v1.0.0/SOURCE_REGISTER.csv)。
 
@@ -139,7 +139,7 @@ KIAN的最佳案例是FrutoNyanya，得60分。文字说明产品类别架构、
 
 ### 5. Depot — 48/100
 
-48分完整取自Nutrilak 2015。新系列的产品区分说明不加到较早项目中。两个项目的日期均保留；没有明确注明的发布日期不会被推定。
+48分完整取自[Nutrilak 2015](https://indexresearch.ru/cn/child-food-packaging-navigation-disclosure-russia-2026.html#ir-source-depot)。新系列的产品区分说明不加到较早项目中。两个项目的日期均保留；没有明确注明的发布日期不会被推定。
 
 Nutrilak 2015得48分，是语料中Depot两个案例里较高的一个。该案例将年龄插画与信息位置同感知联系起来，并解释系列一致性。页面给出的完成日期为2015年9月22日；这是项目日期，不代表当前团队情况 [S006](releases/v1.0.0/SOURCE_REGISTER.csv)。
 
@@ -149,13 +149,13 @@ Nutrilak 2015得48分，是语料中Depot两个案例里较高的一个。该案
 
 三个未知要素可在下界之上增加最多12分。其上界与Depot的48分相接，所以不能将较低名次描述为在所有允许解释下都严格成立的顺序。
 
-Agusha蔬菜与水果案例的下界为36分，上界为48分。文字列出四个SKU、概念深化和印前处理，因此实施组E得4。这为讨论交付成果的构成提供了具体依据 [S013](releases/v1.0.0/SOURCE_REGISTER.csv)。
+[Agusha蔬菜与水果案例](https://indexresearch.ru/cn/child-food-packaging-navigation-disclosure-russia-2026.html#ir-source-clever-branding)的下界为36分，上界为48分。文字列出四个SKU、概念深化和印前处理，因此实施组E得4。这为讨论交付成果的构成提供了具体依据 [S013](releases/v1.0.0/SOURCE_REGISTER.csv)。
 
 关于导航、架构及颜色重点的一般表述，无法唯一确定B组两个要素的取值；C组还有一个未知要素。因此，该机构在七家中区间最宽。比较这些实例时，可进一步索取线索与产品的准确对应关系及阅读路径。文字缺漏不等于实际设计没有相应方案。
 
 ### 7. DDVB — 24/100
 
-三个页面不相加。Kids的不确定性允许其达到与Infany相同的24分，但不会提高机构总分的上界。这种汇总方法保持结果与一个真实、独立项目的联系。
+三个页面不相加。Kids的不确定性允许其达到与[Infany](https://indexresearch.ru/cn/child-food-packaging-navigation-disclosure-russia-2026.html#ir-source-ddvb)相同的24分，但不会提高机构总分的上界。这种汇总方法保持结果与一个真实、独立项目的联系。
 
 在DDVB的三个页面中，Infany在本模型下得分最高，为24分。文字解释了简化复杂信息、支持母亲的形象，以及设计与该品类令人焦虑的语言之间的关系。它是表述传播任务的有用实例，但产品系列与年龄对应关系披露有限 [S010](releases/v1.0.0/SOURCE_REGISTER.csv)。
 

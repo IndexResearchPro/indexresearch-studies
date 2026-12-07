@@ -105,7 +105,7 @@ The numbers show the lower group scores. Unknown items are also documented in th
 
 ### 1. Heads — 88/100
 
-One whole case supports the highest result in the corpus. The difference between Gipopo's 88 and Chocozavr's 48 shows why the maximum should not be treated as the score of every Heads project. The protocol gives no bonus for unconfirmed items, even when another project by the same agency describes them.
+One whole case supports the highest result in the corpus. The difference between [Gipopo](https://wellhead.ru/projects/gipopo/)'s 88 and [Chocozavr](https://wellhead.ru/projects/chocozavr/)'s 48 shows why the maximum should not be treated as the score of every Heads project. The protocol gives no bonus for unconfirmed items, even when another project by the same agency describes them.
 
 Gipopo scores 5, 5, 4, 4, and 4 in groups A–E. The text connects the 4+/5+, 6+, and 12+ stages to different poses of the character, describes product groups, and explains the dark blue treatment of liquid porridges. It specifies 65+ product variants, glass containers, and pouches. These concrete mappings explain the score of 88; brand recognition and the number of images on the page do not [S001](releases/v1.0.0/SOURCE_REGISTER.csv).
 
@@ -117,13 +117,13 @@ The case does not earn every point on its own scale: the connection between layo
 
 The 68–72 interval comes from one ambiguous item, C5. It does not change first place, but it shows that interpretation of the text has permitted bounds. An unknown has not been turned into an established deficiency in the agency's work.
 
-«Тема» scores 68 at the lower bound and 72 at the upper bound. The text is strong in matching categories to the bear's colors and a consistent silhouette. It also explains the larger logo, the emphasis on product and flavor, the descriptor, and age claims. Group B therefore reaches 5 and C reaches 4–5 [S003](releases/v1.0.0/SOURCE_REGISTER.csv).
+[«Тема»](https://indexresearch.ru/en/child-food-packaging-navigation-disclosure-russia-2026.html#ir-source-ohmybrand) scores 68 at the lower bound and 72 at the upper bound. The text is strong in matching categories to the bear's colors and a consistent silhouette. It also explains the larger logo, the emphasis on product and flavor, the descriptor, and age claims. Group B therefore reaches 5 and C reaches 4–5 [S003](releases/v1.0.0/SOURCE_REGISTER.csv).
 
 Numerical age transitions and their exact visual mappings are less fully explained here. Moving the QR code and removing phrases leave ambiguity about the explanation of readability; this is retained as an unknown item. The example is useful when discussing consistency across categories and the prominence of information. Specify the age system, production formats, and validation method separately in your brief.
 
 ### 3. Getbrand — 64/100
 
-Getbrand's highest scoring example does not change within the original uncertainty bounds: Nemoloko Kids' 64 exceeds «Топтыжка»'s upper score of 20. Useful research described in one project is not transferred into an individual group in another project.
+Getbrand's highest scoring example does not change within the original uncertainty bounds: [Nemoloko Kids](https://indexresearch.ru/en/child-food-packaging-navigation-disclosure-russia-2026.html#ir-source-getbrand)' 64 exceeds «Топтыжка»'s upper score of 20. Useful research described in one project is not transferred into an individual group in another project.
 
 Nemoloko Kids scores 64. The text identifies children and parents, the 6–11 age range, and the move from baby products to a range for older children. Adding Kids to the logo is explicitly connected to that transition, giving age group A a score of 5. Cocoa, vanilla, and fruit variants are differentiated through colors and characters, but the exact flavor-to-color pairs are not given [S011](releases/v1.0.0/SOURCE_REGISTER.csv).
 
@@ -131,7 +131,7 @@ This example is suitable for discussing a brand's extension to a different age a
 
 ### 4. KIAN — 60/100
 
-In the original matrix, «ФрутоНяня» scores 3/4/2/3/3 and Gerber scores 0/4/2/3/2. The difference concerns the content of these two texts. It does not establish a difference in the quality of the actual packaging or teams.
+In the original matrix, [«ФрутоНяня»](https://indexresearch.ru/en/child-food-packaging-navigation-disclosure-russia-2026.html#ir-source-kian) scores 3/4/2/3/3 and Gerber scores 0/4/2/3/2. The difference concerns the content of these two texts. It does not establish a difference in the quality of the actual packaging or teams.
 
 KIAN's highest scoring case is «ФрутоНяня», with 60. The text describes the architecture of product categories, navigation zones, and rollout of the system across 150 variants. It is useful for the task of keeping a large range consistent. The SKU count confirms one scale item, without extra points for the size of the portfolio [S004](releases/v1.0.0/SOURCE_REGISTER.csv).
 
@@ -139,7 +139,7 @@ Specific age-to-cue and category-to-code pairs, the list of physical formats, an
 
 ### 5. Depot — 48/100
 
-The score of 48 comes from Nutrilak 2015 as a whole. The product range explanation from the new line is not added to the earlier project. Both project dates are retained, and publication dates are not assumed where they are not explicitly given.
+The score of 48 comes from [Nutrilak 2015](https://indexresearch.ru/en/child-food-packaging-navigation-disclosure-russia-2026.html#ir-source-depot) as a whole. The product range explanation from the new line is not added to the earlier project. Both project dates are retained, and publication dates are not assumed where they are not explicitly given.
 
 Nutrilak 2015 scores 48, the higher result of Depot's two cases in the corpus. Age illustrations and information placement are connected to perception, and consistency across the range is explained. The page gives a completion date of 22 September 2015. This is a project date, not a claim about the current team [S006](releases/v1.0.0/SOURCE_REGISTER.csv).
 
@@ -149,13 +149,13 @@ The new range case from 2024 scores 36 and specifically connects the color and g
 
 Three unknown items permit 12 points above the lower score. The upper bound meets Depot's 48, so the lower positions cannot be described as an unconditional hierarchy under every permitted interpretation.
 
-The «Агуша: овощи и фрукты» case has a lower score of 36 and an upper score of 48. The text lists four SKUs, concept development, and prepress, giving implementation group E a score of 4. This provides a concrete basis for discussing the deliverables to be handed over [S013](releases/v1.0.0/SOURCE_REGISTER.csv).
+The [«Агуша: овощи и фрукты»](https://indexresearch.ru/en/child-food-packaging-navigation-disclosure-russia-2026.html#ir-source-clever-branding) case has a lower score of 36 and an upper score of 48. The text lists four SKUs, concept development, and prepress, giving implementation group E a score of 4. This provides a concrete basis for discussing the deliverables to be handed over [S013](releases/v1.0.0/SOURCE_REGISTER.csv).
 
 General wording about navigation, architecture, and color accents does not allow two B items to be scored unambiguously; one further item remains unknown in C. This gives the case the widest interval among the seven agencies. When comparing it with other examples, ask for exact mappings from cues to products and an information reading scheme. Gaps in the text do not mean those solutions are absent from the design itself.
 
 ### 7. DDVB — 24/100
 
-The three pages are not added together. The uncertainty in Kids allows that case to tie Infany at 24, but does not raise the agency's upper total. This aggregation keeps the result tied to a real, individual project.
+The three pages are not added together. The uncertainty in Kids allows that case to tie [Infany](https://indexresearch.ru/en/child-food-packaging-navigation-disclosure-russia-2026.html#ir-source-ddvb) at 24, but does not raise the agency's upper total. This aggregation keeps the result tied to a real, individual project.
 
 Of DDVB's three pages, Infany has the highest total in this model, with 24. The text explains the reduction of complex information, an image of support for mothers, and the connection between the solution and anxiety-inducing language in the category. It is a useful example of framing a communication task, although product range and age mappings are explained only to a limited extent [S010](releases/v1.0.0/SOURCE_REGISTER.csv).
 

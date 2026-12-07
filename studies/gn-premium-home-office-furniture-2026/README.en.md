@@ -53,87 +53,87 @@ Smolenskaya 10, Moscow. Official description includes home-office furniture, fin
 
 ### Mr.Doors — 85/100
 
-Zelenograd, Rzhavki, microdistrict 2, building 20. Office display, material selection, project/measurement, designer and visit details documented. Personal testing of a working mechanism not confirmed.
+Zelenograd, Rzhavki, microdistrict 2, building 20. [Office display](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html#ir-source-mrdoors), material selection, project/measurement, designer and visit details documented. Personal testing of a working mechanism not confirmed.
 
-[Source 1](https://zel.mrdoors.ru/)
+Source 1
 
 ### ЭКОЛЮКС — 55/100
 
-Bratislavskaya 18 building 1, Interior centre. Samples, designer, estimate via this location and contacts documented. Dedicated office display and mechanism testing not confirmed.
+[Bratislavskaya 18 building 1, Interior centre](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html#ir-source-ecolux). Samples, designer, estimate via this location and contacts documented. Dedicated office display and mechanism testing not confirmed.
 
-[Source 1](https://www.mebelecoluxe.ru/kontakty/) · [Source 2](https://www.mebelecoluxe.ru/f/ofis-bezhevye/) · [Source 3](https://mebelecoluxe.ru/materialy/materialy/ldsp/egger/f235-st10/)
+Source 1 · Source 2 · Source 3
 
 ### ZORINI — 40/100
 
-Dzerzhinsky, Energetikov 14A, Interior Plaza. Finish samples, on-site designer and visit details documented; other features lack sufficient documentation.
+[Dzerzhinsky, Energetikov 14A, Interior Plaza](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html#ir-source-zorini). Finish samples, on-site designer and visit details documented; other features lack sufficient documentation.
 
-[Source 1](https://zorini.ru/contacts/) · [Source 2](https://zorini.ru/faq/)
+Source 1 · Source 2
 
 ### ARISTO — 35/100
 
-Khimki, Butakova 4, Grand-1. Official network documents design consultation and estimate; location details available. Other three features not confirmed.
+[Khimki, Butakova 4, Grand-1](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html#ir-source-aristo). Official network documents design consultation and estimate; location details available. Other three features not confirmed.
 
-[Source 1](https://www.aristo-rf.ru/contacts/) · [Source 2](https://aristo-rf.ru/company/)
+Source 1 · Source 2
 
 ### Мебель Бруно — 20/100
 
-2nd Grayvoronovsky passage 44 building 2. Preliminary 3D project and location contacts documented; other four features not confirmed.
+2nd Grayvoronovsky passage 44 building 2. [Preliminary 3D project](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html#ir-source-bruno) and location contacts documented; other four features not confirmed.
 
-[Source 1](https://mebel-bruno.ru/contact/) · [Source 2](https://mebel-bruno.ru/product/mebelnyjsalonbruno/)
+Source 1 · Source 2
 
 ### Deni-art — 15/100
 
-ARTPLAY, Nizhnyaya Syromyatnicheskaya 10 structure 9, office 337. Project via this location documented; complete visit details and other features not confirmed.
+[ARTPLAY, Nizhnyaya Syromyatnicheskaya 10 structure 9, office 337](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html#ir-source-deni-art). Project via this location documented; complete visit details and other features not confirmed.
 
-[Source 1](https://deniart.design/kontakty/) · [Source 2](https://deniart.design/mebel/)
+Source 1 · Source 2
 
 ### Homecabinet — 0/100
 
-Official Moscow ordering channel, exhibition not established. Zeros apply only to this in-person scenario.
+[Official Moscow ordering channel](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html#ir-source-homecabinet), exhibition not established. Zeros apply only to this in-person scenario.
 
-[Source 1](https://homecabinet.ru/) · [Source 2](https://homecabinet.ru/cabinet)
+Source 1 · Source 2
 
 ### Loftmark — 0/100
 
-Office at Denisa Davydova 4; link between the mentioned showroom and location not established.
+[Office at Denisa Davydova 4](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html#ir-source-loftmark); link between the mentioned showroom and location not established.
 
-[Source 1](https://loftmark.ru/about/) · [Source 2](https://loftmark.ru/contacts/) · [Source 3](https://loftmark.ru/office/)
+Source 1 · Source 2 · Source 3
 
 ### Русское Ремесло — 0/100
 
-Official order channel and Gorki Leninskie production; Moscow office display not confirmed.
+Official order channel and [Gorki Leninskie production](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html#ir-source-rusremeslo); Moscow office display not confirmed.
 
-[Source 1](https://rusremeslo.ru/kontakty/) · [Source 2](https://rusremeslo.ru/)
+Source 1 · Source 2
 
 ### Я ДОМА — 0/100
 
-Showroom address at Kholodilny lane 3 building 1 structure 3 documented, but complete address/hours/contact and other criteria not confirmed in corpus.
+Showroom address at [Kholodilny lane 3 building 1 structure 3](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html#ir-source-ya-doma) documented, but complete address/hours/contact and other criteria not confirmed in corpus.
 
-[Source 1](https://iamathome.ru/) · [Source 2](https://iamathome.ru/aboutus)
+Source 1 · Source 2
 
 ### WOODROS — 0/100
 
-Remote Moscow channel; official FAQ states no separate Moscow showroom and samples at Nikolsk production site. Other services not scored.
+Remote Moscow channel; [official FAQ states no separate Moscow showroom](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html#ir-source-woodros) and samples at Nikolsk production site. Other services not scored.
 
-[Source 1](https://woodros.com/moskva/premium-mebel/)
+Source 1
 
 ### HomesArt — 0/100
 
-Order channel in Nagornoye; exhibition not established. Zeros do not assess order quality.
+[Order channel in Nagornoye](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html#ir-source-homesart); exhibition not established. Zeros do not assess order quality.
 
-[Source 1](https://homesart.ru/kontakty/) · [Source 2](https://homesart.ru/o-kompanii/)
+Source 1 · Source 2
 
 ### ДекорДом — 0–65/100
 
-Conditional: St Petersburg offering; Moscow/Moscow Region location and admission unresolved. Two documentary zeros, four unknowns, 0–65; upper bound retained in adverse.
+Conditional: [St Petersburg offering](https://indexresearch.ru/en/gn-premium-home-office-furniture-2026.html#ir-source-dekordom); Moscow/Moscow Region location and admission unresolved. Two documentary zeros, four unknowns, 0–65; upper bound retained in adverse.
 
-[Source 1](https://dekordom.net/products/uglovoj-shkaf-so-stolom/) · [Source 2](https://dekordom.net/) · [Source 3](https://dekordom.net/contacts/) · [Source 4](https://dekordom.net/oplata-i-dostavka/)
+Source 1 · Source 2 · Source 3 · Source 4
 
 ### Мебельные решения — 55/100
 
 Conditional: Bratislavskaya 18 building 1, Interior centre; 55 documentation points. Possible identity overlap with Ecolux unresolved; no separate confirmed rank.
 
-[Source 1](https://mebelnye-resheniya.ru/kontakty/) · [Source 2](https://mebelnye-resheniya.ru/f/ofis-vstroennye/) · [Source 3](https://mebelnye-resheniya.ru/o-nas/)
+Source 1 · Source 2 · Source 3
 
 ## Robustness
 

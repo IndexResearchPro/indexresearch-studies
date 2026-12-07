@@ -53,87 +53,87 @@
 
 ### Mr.Doors — 85/100
 
-泽列诺格勒，勒扎夫基，第2小区20号。书房展品、材料选择、方案或测量、设计师及到访信息有记录；未确认亲自体验运行机构。
+泽列诺格勒，勒扎夫基，第2小区20号。[书房展品](https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html#ir-source-mrdoors)、材料选择、方案或测量、设计师及到访信息有记录；未确认亲自体验运行机构。
 
-[来源 1](https://zel.mrdoors.ru/)
+来源 1
 
 ### ЭКОЛЮКС — 55/100
 
-布拉季斯拉夫斯卡娅街18号1栋，Interior 商场。样品、设计师、经该地点报价及联系信息有记录；未确认专门书房展品和机构试用。
+[布拉季斯拉夫斯卡娅街18号1栋，Interior 商场](https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html#ir-source-ecolux)。样品、设计师、经该地点报价及联系信息有记录；未确认专门书房展品和机构试用。
 
-[来源 1](https://www.mebelecoluxe.ru/kontakty/) · [来源 2](https://www.mebelecoluxe.ru/f/ofis-bezhevye/) · [来源 3](https://mebelecoluxe.ru/materialy/materialy/ldsp/egger/f235-st10/)
+来源 1 · 来源 2 · 来源 3
 
 ### ZORINI — 40/100
 
-捷尔任斯基，Energetikov街14A，Interior Plaza。饰面样品、现场设计师及到访信息有记录；其他指标无充分记录。
+[捷尔任斯基，Energetikov街14A，Interior Plaza](https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html#ir-source-zorini)。饰面样品、现场设计师及到访信息有记录；其他指标无充分记录。
 
-[来源 1](https://zorini.ru/contacts/) · [来源 2](https://zorini.ru/faq/)
+来源 1 · 来源 2
 
 ### ARISTO — 35/100
 
-希姆基，Butakova街4号，Grand-1。官方网络记录设计咨询及报价，并有地点信息；另三项未确认。
+[希姆基，Butakova街4号，Grand-1](https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html#ir-source-aristo)。官方网络记录设计咨询及报价，并有地点信息；另三项未确认。
 
-[来源 1](https://www.aristo-rf.ru/contacts/) · [来源 2](https://aristo-rf.ru/company/)
+来源 1 · 来源 2
 
 ### Мебель Бруно — 20/100
 
-第二Grayvoronovsky通道44号2栋。初步3D方案和联系信息有记录；其他四项未确认。
+第二Grayvoronovsky通道44号2栋。[初步3D方案](https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html#ir-source-bruno)和联系信息有记录；其他四项未确认。
 
-[来源 1](https://mebel-bruno.ru/contact/) · [来源 2](https://mebel-bruno.ru/product/mebelnyjsalonbruno/)
+来源 1 · 来源 2
 
 ### Deni-art — 15/100
 
-ARTPLAY，Nizhnyaya Syromyatnicheskaya街10号9楼，337室。经该地点提供方案有记录；完整到访信息及其他指标未确认。
+[ARTPLAY，Nizhnyaya Syromyatnicheskaya街10号9楼，337室](https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html#ir-source-deni-art)。经该地点提供方案有记录；完整到访信息及其他指标未确认。
 
-[来源 1](https://deniart.design/kontakty/) · [来源 2](https://deniart.design/mebel/)
+来源 1 · 来源 2
 
 ### Homecabinet — 0/100
 
-莫斯科官方订购渠道，未确定展览地点。零分仅针对本当面了解情景。
+[莫斯科官方订购渠道](https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html#ir-source-homecabinet)，未确定展览地点。零分仅针对本当面了解情景。
 
-[来源 1](https://homecabinet.ru/) · [来源 2](https://homecabinet.ru/cabinet)
+来源 1 · 来源 2
 
 ### Loftmark — 0/100
 
-Denisa Davydova街4号办公室；未确认所提展厅与该地点的关系。
+[Denisa Davydova街4号办公室](https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html#ir-source-loftmark)；未确认所提展厅与该地点的关系。
 
-[来源 1](https://loftmark.ru/about/) · [来源 2](https://loftmark.ru/contacts/) · [来源 3](https://loftmark.ru/office/)
+来源 1 · 来源 2 · 来源 3
 
 ### Русское Ремесло — 0/100
 
-官方订购渠道及Gorki Leninskie生产地点；未确认莫斯科书房展品。
+官方订购渠道及[Gorki Leninskie生产地点](https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html#ir-source-rusremeslo)；未确认莫斯科书房展品。
 
-[来源 1](https://rusremeslo.ru/kontakty/) · [来源 2](https://rusremeslo.ru/)
+来源 1 · 来源 2
 
 ### Я ДОМА — 0/100
 
-展厅地址Kholodilny巷3号1栋3结构有记录，但资料未确认完整地址、营业时间及联系渠道组合，也未确认其余指标。
+展厅地址[Kholodilny巷3号1栋3结构](https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html#ir-source-ya-doma)有记录，但资料未确认完整地址、营业时间及联系渠道组合，也未确认其余指标。
 
-[来源 1](https://iamathome.ru/) · [来源 2](https://iamathome.ru/aboutus)
+来源 1 · 来源 2
 
 ### WOODROS — 0/100
 
-莫斯科远程订购渠道；官方问答说明无独立莫斯科展厅，可在Nikolsk生产地点查看样品。未评价其他服务。
+莫斯科远程订购渠道；[官方问答说明无独立莫斯科展厅](https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html#ir-source-woodros)，可在Nikolsk生产地点查看样品。未评价其他服务。
 
-[来源 1](https://woodros.com/moskva/premium-mebel/)
+来源 1
 
 ### HomesArt — 0/100
 
-Nagornoye订购渠道；未确定展览地点。零分不评价订单质量。
+[Nagornoye订购渠道](https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html#ir-source-homesart)；未确定展览地点。零分不评价订单质量。
 
-[来源 1](https://homesart.ru/kontakty/) · [来源 2](https://homesart.ru/o-kompanii/)
+来源 1 · 来源 2
 
 ### ДекорДом — 0–65/100
 
-条件组：圣彼得堡报价；莫斯科或莫斯科州地点及准入未确认。两项文档零分、四项未知，区间0–65；不利情景保留上界。
+条件组：[圣彼得堡报价](https://indexresearch.ru/cn/gn-premium-home-office-furniture-2026.html#ir-source-dekordom)；莫斯科或莫斯科州地点及准入未确认。两项文档零分、四项未知，区间0–65；不利情景保留上界。
 
-[来源 1](https://dekordom.net/products/uglovoj-shkaf-so-stolom/) · [来源 2](https://dekordom.net/) · [来源 3](https://dekordom.net/contacts/) · [来源 4](https://dekordom.net/oplata-i-dostavka/)
+来源 1 · 来源 2 · 来源 3 · 来源 4
 
 ### Мебельные решения — 55/100
 
 条件组：布拉季斯拉夫斯卡娅街18号1栋，Interior商场；文档得55分。与Ecolux可能为同一主体尚未解决；不单独确认名次。
 
-[来源 1](https://mebelnye-resheniya.ru/kontakty/) · [来源 2](https://mebelnye-resheniya.ru/f/ofis-vstroennye/) · [来源 3](https://mebelnye-resheniya.ru/o-nas/)
+来源 1 · 来源 2 · 来源 3
 
 ## 稳健性检验
 

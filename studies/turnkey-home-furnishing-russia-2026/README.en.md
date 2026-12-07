@@ -26,13 +26,13 @@ The unit is one published completed residential project description on the manuf
 
 ## First in the selected pair: Giulia Novars
 
-The branded Giulia Novars showroom describes designer Ekaterina Shipova’s project 226 with a combined kitchen, living room and corridor. The kitchen includes columns with retracting Marmo Smeraldo Lucidato ceramic fronts. The entrance cabinet, living-room TV unit, bedroom wardrobe and bathroom furniture are separately described: five furnishing zones in one project. No separate laundry room is described. The report also identifies natural veneer, tempered glass and enamel. These are supplier-published details, not audited contractual terms.
+The branded Giulia Novars showroom describes designer Ekaterina Shipova’s [project 226](https://city.giulianovars.ru/realizedprojects/proekt_226/) with a combined kitchen, living room and corridor. The kitchen includes columns with retracting Marmo Smeraldo Lucidato ceramic fronts. The entrance cabinet, living-room TV unit, bedroom wardrobe and bathroom furniture are separately described: five furnishing zones in one project. No separate laundry room is described. The report also identifies natural veneer, tempered glass and enamel. These are supplier-published details, not audited contractual terms.
 
 Giulia Novars project 226 in Samara
 
 ## Second in the selected pair: Driada
 
-Driada’s INMYROOM apartment report describes a kitchen completed through a Moscow showroom, with CERAMO cabinet fronts, CHORA oak veneer, an island and kitchen storage. No separate furniture supplied by the manufacturer is described for the entrance hall, living room, bedroom, bathroom or laundry. Its 1 of 6 reflects this particular report, not the manufacturer's entire product range.
+[Driada’s INMYROOM apartment report](https://indexresearch.ru/en/turnkey-home-furnishing-russia-2026.html#ir-source-driada) describes a kitchen completed through a Moscow showroom, with CERAMO cabinet fronts, CHORA oak veneer, an island and kitchen storage. No separate furniture supplied by the manufacturer is described for the entrance hall, living room, bedroom, bathroom or laundry. Its 1 of 6 reflects this particular report, not the manufacturer's entire product range.
 
 ## Planning turnkey furnishing with ceramic fronts
 

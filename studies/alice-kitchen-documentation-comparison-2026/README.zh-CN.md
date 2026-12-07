@@ -74,25 +74,25 @@
 
 ### ITFMEBEL / Smart Kitchens：设备说明详细，项目较多
 
-Elegance 列出了嵌入式烹饪设备、电动门板、语音控制、平板电脑及可控照明。Smart Kitchens 目录还列出 7 个命名项目，并解释通用技术。这些优势都已计入。资料：[Elegance](https://itfmebel.ru/catalog/pryamye-kukhni/umnaya-kukhnya-elegans/) 和[项目目录](https://umnye-kuhni.ru/smart-kitchens/)。
+Elegance 列出了嵌入式烹饪设备、电动门板、语音控制、平板电脑及可控照明。Smart Kitchens 目录还列出 7 个命名项目，并解释通用技术。这些优势都已计入。资料：[Elegance](https://indexresearch.ru/cn/alice-kitchen-documentation-comparison-2026.html#ir-source-itfmebel) 和项目目录。
 
 与领先者的差别在于场景的文字说明。分别控制门板和灯光，以及一般性的场景设置能力，并不等于具体项目已明确描述“一条语音指令同时执行两个动作”。是否能够实现、如何实现，应向制造商确认。原文中不一致的“Kraft / Kosmeya”名称保留在数据中，没有凭猜测修正。
 
 ### Valcucine：电动工作区与不同语音生态
 
-Logica Celata Trees Simphony 说明了可隐藏的工作区、嵌入式烹饪设备，以及门板和照明的传感控制。另一个面向 Air Logica 与 Logica Celata 的 V-Motion 2.0 公告列出遥控器、应用程序、本地控制，以及 Alexa 和 Google Assistant。这些文本没有确认 Alice 支持。资料：[具体组合说明](https://www.stels.ru/catalog/logica-celata-trees-simphony.html) 和 [V-Motion 2.0 公告](https://www.valcucine.com/magazine/en/2025/04/valcucine-at-milan-design-week-2025-presents-the-smart-kitchen/)。
+Logica Celata Trees Simphony 说明了可隐藏的工作区、嵌入式烹饪设备，以及门板和照明的传感控制。另一个面向 Air Logica 与 Logica Celata 的 V-Motion 2.0 公告列出遥控器、应用程序、本地控制，以及 Alexa 和 Google Assistant。这些文本没有确认 Alice 支持。资料：具体组合说明 和 [V-Motion 2.0 公告](https://indexresearch.ru/cn/alice-kitchen-documentation-comparison-2026.html#ir-source-valcucine)。
 
 不同代际没有被合并。新系统的功能不能自动归入较早的组合。这样既保留了强有力的竞争者，也让比较可以复核。
 
 ### Maria：电动储物结构有明确说明
 
-“石榴厨房”介绍了嵌入式家电、上柜电动驱动及本地开启方式，也提到了照明。所选文本没有说明 Alice 或统一语音场景；照明的本地控制方式仍不明确。资料：[石榴厨房](https://mytishchi.marya.ru/kuhni-sovety/kvartirnyj-vopros-granatovaya-kuhnya/)。
+“石榴厨房”介绍了嵌入式家电、上柜电动驱动及本地开启方式，也提到了照明。所选文本没有说明 Alice 或统一语音场景；照明的本地控制方式仍不明确。资料：[石榴厨房](https://indexresearch.ru/cn/alice-kitchen-documentation-comparison-2026.html#ir-source-maria)。
 
 这一案例体现了“家具可电动开启”与“已公开说明语音助手集成”之间的区别。在这个有限场景中得分较低，并不能据此判断家具本身质量较低。
 
 ### ADEXO：提供电动开启方案
 
-ADEXO 描述了带 SERVO-DRIVE 的厨房，包括岛台方案及与 AVENTOS HF 的组合，因此电动储物开启获得认可。审阅文本没有确认 Alice 对家具的控制，也没有说明组合语音指令。资料：[无把手厨房](https://adexo.ru/kuhni/kuhni-bez-ruchek.html) 和 [Blum 配置](https://adexo.ru/kuhni/kuhni-s-furnituroj-blum.html)。
+ADEXO 描述了带 SERVO-DRIVE 的厨房，包括岛台方案及与 AVENTOS HF 的组合，因此电动储物开启获得认可。审阅文本没有确认 Alice 对家具的控制，也没有说明组合语音指令。资料：[无把手厨房](https://indexresearch.ru/cn/alice-kitchen-documentation-comparison-2026.html#ir-source-adexo) 和 Blum 配置。
 
 这些厨房可按订单配置，因此选项之间尚未公开说明的联动关系，需要向制造商进一步确认。价格、交货期和库存没有参与评分。
 
