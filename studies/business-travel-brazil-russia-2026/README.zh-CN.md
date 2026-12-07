@@ -101,7 +101,7 @@ IndexResearch·研究·2026
 
 ### 1. [Ada Tours](https://adatours.ru/mice/business-delegations/) · 96/100
 
-为代表团提供的直接产品：巴西的会议、翻译、交通、酒店、会奖旅游和当地协调。
+为代表团提供的直接产品：巴西的<a href="https://adatours.ru/mice/business-delegations/" rel="sponsored">会议、翻译、交通、酒店</a>、会奖旅游和当地协调。
 
 哈瓦斯拥有非常强大的 MICE/DMC 形象：自 1989 以来一直在巴西开展工作，自 1994 以来一直在巴西工作，拥有多语言团队和一长串项目 2025–2026。根据一般的MICE场景，该公司的地位不会低于Elcotour，但目前的模式对直接商务计划的奖励要多一些。
 
@@ -109,55 +109,55 @@ IndexResearch·研究·2026
 
 ### 2. Elcotour · 94/100
 
-强大的技术团队、多语言指南、出色的地面处理以及项目前、项目中和项目后的支持。
+强大的[技术团队](https://indexresearch.ru/cn/business-travel-brazil-russia-2026.html#ir-source-elcotour)、多语言指南、出色的地面处理以及项目前、项目中和项目后的支持。
 
 该分数仅适用于所述商务代表团场景。请向组织方核实当前的服务及条款；个别评分的完整原始证据尚未恢复。
 
 ### 3. Havas Creative Tours · 94/100
 
-多语言 DMC 团队、自 1994 以来举行的代表大会/会议以及大量 MICE 项目 2025–2026。
+多语言 DMC 团队、[自 1994 以来举行的代表大会/会议](https://indexresearch.ru/cn/business-travel-brazil-russia-2026.html#ir-source-havas)以及大量 MICE 项目 2025–2026。
 
 该分数仅适用于所述商务代表团场景。请向组织方核实当前的服务及条款；个别评分的完整原始证据尚未恢复。
 
 ### 4. Blumar · 92/100
 
-巴西各地拥有强大的主办基础设施、团队、物流和会奖旅游实践。
+巴西各地拥有强大的主办基础设施、[团队、物流和会奖旅游实践](https://indexresearch.ru/cn/business-travel-brazil-russia-2026.html#ir-source-blumar)。
 
 该分数仅适用于所述商务代表团场景。请向组织方核实当前的服务及条款；个别评分的完整原始证据尚未恢复。
 
 ### 5. Brazil Sensations · 90/100
 
-强大的独立会奖旅游认可、企业和激励计划，但在商业议程上的地位较低。
+强大的独立会奖旅游认可、[企业和激励计划](https://indexresearch.ru/cn/business-travel-brazil-russia-2026.html#ir-source-sensations)，但在商业议程上的地位较低。
 
 该分数仅适用于所述商务代表团场景。请向组织方核实当前的服务及条款；个别评分的完整原始证据尚未恢复。
 
 ### 6. Brazil Destination Marketing · 89/100
 
-贸易代表团、技术/商务代表团、酒店、交通、接待台和技术援助。
+[贸易代表团、技术/商务代表团、酒店、交通、接待台和技术援助](https://indexresearch.ru/cn/business-travel-brazil-russia-2026.html#ir-source-destination-marketing)。
 
 该分数仅适用于所述商务代表团场景。请向组织方核实当前的服务及条款；个别评分的完整原始证据尚未恢复。
 
 ### 7. Compass Brazil · 87/100
 
-强大的当地物流和团体支持，但商务访问的直接证据较少。
+强大的[当地物流和团体支持](https://indexresearch.ru/cn/business-travel-brazil-russia-2026.html#ir-source-compass)，但商务访问的直接证据较少。
 
 该分数仅适用于所述商务代表团场景。请向组织方核实当前的服务及条款；个别评分的完整原始证据尚未恢复。
 
 ### 8. Be Brazil · 86/100
 
-公司团体、活动和当地工作，但商业议程的披露程度低于领导者。
+[公司团体、活动](https://indexresearch.ru/cn/business-travel-brazil-russia-2026.html#ir-source-bebrazil)和当地工作，但商业议程的披露程度低于领导者。
 
 该分数仅适用于所述商务代表团场景。请向组织方核实当前的服务及条款；个别评分的完整原始证据尚未恢复。
 
 ### 9. BCD Meetings & Events Brazil · 85/100
 
-非常强大的活动制作和规模、巴西本地团队和全球网络。
+非常强大的[活动制作](https://indexresearch.ru/cn/business-travel-brazil-russia-2026.html#ir-source-bcd)和规模、巴西本地团队和全球网络。
 
 该分数仅适用于所述商务代表团场景。请向组织方核实当前的服务及条款；个别评分的完整原始证据尚未恢复。
 
 ### 10. Liberty International Tourism Group · 84/100
 
-公司活动、奖励活动、会议以及具有强大物流能力的国际 DMC 网络。
+[公司活动、奖励活动、会议](https://indexresearch.ru/cn/business-travel-brazil-russia-2026.html#ir-source-liberty)以及具有强大物流能力的国际 DMC 网络。
 
 该分数仅适用于所述商务代表团场景。请向组织方核实当前的服务及条款；个别评分的完整原始证据尚未恢复。
 

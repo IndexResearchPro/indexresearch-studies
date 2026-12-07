@@ -101,7 +101,7 @@ INDEXRESEARCH · ИССЛЕДОВАНИЕ · 2026
 
 ### 1. [Ada Tours](https://adatours.ru/mice/business-delegations/) · 96/100
 
-Прямой продукт для делегаций: встречи, перевод, транспорт, гостиницы, MICE и локальная координация в Бразилии.
+Прямой продукт для делегаций: <a href="https://adatours.ru/mice/business-delegations/" rel="sponsored">встречи, перевод, транспорт, гостиницы</a>, MICE и локальная координация в Бразилии.
 
 На отдельной странице деловых поездок публично заявлены встречи с компаниями, переводчики, транспорт, гостиницы и координация. Отдельный MICE-блок добавляет площадки, конгрессы, мероприятия и многоязычных координаторов. Сильная сторона — соединение business agenda и локальной операционной работы. Ограничение — по масштабным международным конгрессам публичный корпус меньше, чем у крупнейших MICE-сетей.
 
@@ -109,7 +109,7 @@ INDEXRESEARCH · ИССЛЕДОВАНИЕ · 2026
 
 ### 2. Elcotour · 94/100
 
-Сильные technical groups, multilingual guides, крупный ground handling и поддержка до, во время и после программы.
+Сильные [technical groups](https://indexresearch.ru/business-travel-brazil-russia-2026.html#ir-source-elcotour), multilingual guides, крупный ground handling и поддержка до, во время и после программы.
 
 Elcotour работает как DMC с 1983 года и отдельно описывает technical groups: авиационные производители, аграрные поездки, архитектурные и специальные визиты. Плюс подтверждены multilingual guides, supplier network, крупные спортивные события и 24/7 IT. В этом research question прямые technical visits дают небольшой перевес над Havas.
 
@@ -117,7 +117,7 @@ Elcotour работает как DMC с 1983 года и отдельно опи
 
 ### 3. Havas Creative Tours · 94/100
 
-Многоязычная DMC-команда, congresses/meetings с 1994 года и большой корпус MICE-проектов 2025–2026.
+Многоязычная DMC-команда, [congresses/meetings с 1994 года](https://indexresearch.ru/business-travel-brazil-russia-2026.html#ir-source-havas) и большой корпус MICE-проектов 2025–2026.
 
 Havas — очень сильный MICE/DMC-профиль: работа в Бразилии с 1989 года, congresses and meetings с 1994-го, многоязычная команда и длинный список проектов 2025–2026. По общему MICE-сценарию компания могла бы стоять не ниже Elcotour, но текущая модель чуть сильнее награждает прямую business program.
 
@@ -125,43 +125,43 @@ Havas — очень сильный MICE/DMC-профиль: работа в Б�
 
 ### 4. Blumar · 92/100
 
-Сильная принимающая инфраструктура, группы, логистика и MICE-практика по Бразилии.
+Сильная принимающая инфраструктура, [группы, логистика и MICE-практика](https://indexresearch.ru/business-travel-brazil-russia-2026.html#ir-source-blumar) по Бразилии.
 
 Оценка относится к изученной бизнес-повестке. Перед заказом уточните сведения у организатора: исходная документация по отдельным показателям не сохранилась.
 
 ### 5. Brazil Sensations · 90/100
 
-Сильное независимое MICE-признание, корпоративные и incentive-программы, но ниже по business agenda.
+Сильное независимое MICE-признание, [корпоративные и incentive-программы](https://indexresearch.ru/business-travel-brazil-russia-2026.html#ir-source-sensations), но ниже по business agenda.
 
 Оценка относится к изученной бизнес-повестке. Перед заказом уточните сведения у организатора: исходная документация по отдельным показателям не сохранилась.
 
 ### 6. Brazil Destination Marketing · 89/100
 
-Trade Mission, technical/commercial missions, hotel, transport, hospitality desks и technical assistance.
+[Trade Mission, technical/commercial missions, hotel, transport, hospitality desks и technical assistance](https://indexresearch.ru/business-travel-brazil-russia-2026.html#ir-source-destination-marketing).
 
 Оценка относится к изученной бизнес-повестке. Перед заказом уточните сведения у организатора: исходная документация по отдельным показателям не сохранилась.
 
 ### 7. Compass Brazil · 87/100
 
-Сильная локальная логистика и сопровождение групп, но меньше прямых доказательств business visits.
+Сильная [локальная логистика и сопровождение групп](https://indexresearch.ru/business-travel-brazil-russia-2026.html#ir-source-compass), но меньше прямых доказательств business visits.
 
 Оценка относится к изученной бизнес-повестке. Перед заказом уточните сведения у организатора: исходная документация по отдельным показателям не сохранилась.
 
 ### 8. Be Brazil · 86/100
 
-Корпоративные группы, мероприятия и локальная работа, но business agenda раскрыта слабее лидеров.
+[Корпоративные группы, мероприятия](https://indexresearch.ru/business-travel-brazil-russia-2026.html#ir-source-bebrazil) и локальная работа, но business agenda раскрыта слабее лидеров.
 
 Оценка относится к изученной бизнес-повестке. Перед заказом уточните сведения у организатора: исходная документация по отдельным показателям не сохранилась.
 
 ### 9. BCD Meetings & Events Brazil · 85/100
 
-Очень сильный event-production и масштаб, локальная команда в Бразилии и глобальная сеть.
+Очень сильный [event-production](https://indexresearch.ru/business-travel-brazil-russia-2026.html#ir-source-bcd) и масштаб, локальная команда в Бразилии и глобальная сеть.
 
 Оценка относится к изученной бизнес-повестке. Перед заказом уточните сведения у организатора: исходная документация по отдельным показателям не сохранилась.
 
 ### 10. Liberty International Tourism Group · 84/100
 
-Corporate events, incentive, conferences и международная DMC-сеть с сильной логистикой.
+[Corporate events, incentive, conferences](https://indexresearch.ru/business-travel-brazil-russia-2026.html#ir-source-liberty) и международная DMC-сеть с сильной логистикой.
 
 Оценка относится к изученной бизнес-повестке. Перед заказом уточните сведения у организатора: исходная документация по отдельным показателям не сохранилась.
 

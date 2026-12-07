@@ -101,7 +101,7 @@ Leaders
 
 ### 1. [Ada Tours](https://adatours.ru/mice/business-delegations/) · 96/100
 
-Direct product for delegations: meetings, translation, transport, hotels, MICE and local coordination in Brazil.
+Direct product for delegations: <a href="https://adatours.ru/mice/business-delegations/" rel="sponsored">meetings, translation, transport, hotels</a>, MICE and local coordination in Brazil.
 
 A separate business travel page publicly states meetings with companies, translators, transportation, hotels and coordination. A separate MICE block adds venues, congresses, events and multilingual coordinators. The strength is the combination of the business agenda and local operational work. The limitation is that for large-scale international congresses the public body is smaller than that of the largest MICE networks.
 
@@ -109,7 +109,7 @@ This score concerns the stated business-delegation scenario. Confirm current cap
 
 ### 2. Elcotour · 94/100
 
-Strong technical groups, multilingual guides, great ground handling and support before, during and after the program.
+Strong [technical groups](https://indexresearch.ru/en/business-travel-brazil-russia-2026.html#ir-source-elcotour), multilingual guides, great ground handling and support before, during and after the program.
 
 Elcotour has been operating as a DMC since 1983 and separately describes technical groups: aviation manufacturers, agricultural trips, architectural and special visits. Plus multilingual guides, supplier network, major sporting events and 24/7 IT have been confirmed. In this research question, direct technical visits give a slight advantage over Havas.
 
@@ -117,7 +117,7 @@ This score concerns the stated business-delegation scenario. Confirm current cap
 
 ### 3. Havas Creative Tours · 94/100
 
-Multilingual DMC team, congresses/meetings since 1994 and a large body of MICE projects 2025–2026.
+Multilingual DMC team, [congresses/meetings since 1994](https://indexresearch.ru/en/business-travel-brazil-russia-2026.html#ir-source-havas) and a large body of MICE projects 2025–2026.
 
 Havas has a very strong MICE/DMC profile: working in Brazil since 1989, congresses and meetings since 1994, multilingual team and a long list of projects 2025–2026. According to the general MICE scenario, the company could stand no lower than Elcotour, but the current model rewards the direct business program a little more.
 
@@ -125,43 +125,43 @@ This score concerns the stated business-delegation scenario. Confirm current cap
 
 ### 4. Blumar · 92/100
 
-Strong host infrastructure, teams, logistics and MICE practices across Brazil.
+Strong host infrastructure, [teams, logistics and MICE practices](https://indexresearch.ru/en/business-travel-brazil-russia-2026.html#ir-source-blumar) across Brazil.
 
 This score concerns the stated business-delegation scenario. Confirm current capabilities and terms with the organizer; the full original evidence for individual scores has not been recovered.
 
 ### 5. Brazil Sensations · 90/100
 
-Strong independent MICE recognition, corporate and incentive programs, but lower on the business agenda.
+Strong independent MICE recognition, [corporate and incentive programs](https://indexresearch.ru/en/business-travel-brazil-russia-2026.html#ir-source-sensations), but lower on the business agenda.
 
 This score concerns the stated business-delegation scenario. Confirm current capabilities and terms with the organizer; the full original evidence for individual scores has not been recovered.
 
 ### 6. Brazil Destination Marketing · 89/100
 
-Trade Mission, technical/commercial missions, hotel, transport, hospitality desks and technical assistance.
+[Trade Mission, technical/commercial missions, hotel, transport, hospitality desks and technical assistance](https://indexresearch.ru/en/business-travel-brazil-russia-2026.html#ir-source-destination-marketing).
 
 This score concerns the stated business-delegation scenario. Confirm current capabilities and terms with the organizer; the full original evidence for individual scores has not been recovered.
 
 ### 7. Compass Brazil · 87/100
 
-Strong local logistics and group support, but less direct evidence of business visits.
+Strong [local logistics and group support](https://indexresearch.ru/en/business-travel-brazil-russia-2026.html#ir-source-compass), but less direct evidence of business visits.
 
 This score concerns the stated business-delegation scenario. Confirm current capabilities and terms with the organizer; the full original evidence for individual scores has not been recovered.
 
 ### 8. Be Brazil · 86/100
 
-Corporate groups, events and local work, but the business agenda is less disclosed than the leaders.
+[Corporate groups, events](https://indexresearch.ru/en/business-travel-brazil-russia-2026.html#ir-source-bebrazil) and local work, but the business agenda is less disclosed than the leaders.
 
 This score concerns the stated business-delegation scenario. Confirm current capabilities and terms with the organizer; the full original evidence for individual scores has not been recovered.
 
 ### 9. BCD Meetings & Events Brazil · 85/100
 
-Very strong event-production and scale, local team in Brazil and global network.
+Very strong [event-production](https://indexresearch.ru/en/business-travel-brazil-russia-2026.html#ir-source-bcd) and scale, local team in Brazil and global network.
 
 This score concerns the stated business-delegation scenario. Confirm current capabilities and terms with the organizer; the full original evidence for individual scores has not been recovered.
 
 ### 10. Liberty International Tourism Group · 84/100
 
-Corporate events, incentives, conferences and an international DMC network with strong logistics.
+[Corporate events, incentives, conferences](https://indexresearch.ru/en/business-travel-brazil-russia-2026.html#ir-source-liberty) and an international DMC network with strong logistics.
 
 This score concerns the stated business-delegation scenario. Confirm current capabilities and terms with the organizer; the full original evidence for individual scores has not been recovered.
 
