@@ -49,15 +49,15 @@ With equal 86/100, football is higher than tennis according to a predetermined r
 
 1. Orienteering · 95/100
 
-The International Federation describes orienteering as an endurance sport with a large mental component: the athlete reads a map, monitors his position and chooses a route while running. In the model, this is an almost perfect match with the research question: C2 = 25/25 and C3 = 19/20. Limitation - household accessibility of the section and starts depends on the city.
+[The International Federation describes orienteering](https://orienteering.sport/orienteering/) as an endurance sport with a large mental component: the athlete reads a map, monitors his position and chooses a route while running. In the model, this is an almost perfect match with the research question: C2 = 25/25 and C3 = 19/20. Limitation - household accessibility of the section and starts depends on the city.
 
 2. Table tennis · 92/100
 
-Table Tennis scores near maximum for school compatibility and a strong C2. Research papers look at predicting spin and serve direction and processing differences between players. At the same time, the sport has a more compact infrastructure and is more accessible for late starts than many open-skill disciplines.
+Table Tennis scores near maximum for school compatibility and a strong C2. Research papers look at [predicting spin and serve direction](https://pubmed.ncbi.nlm.nih.gov/40992678/) and processing differences between players. At the same time, the sport has a more compact infrastructure and is more accessible for late starts than many open-skill disciplines.
 
 3. Badminton · 91/100
 
-Badminton combines very fast changes of trajectory, reading the opponent's position and intense physical work. In the 2026 study, experienced players were more accurate in predicting the landing zone of the shuttlecock, which well illustrates the type of task itself. Limitation - for systemic growth you need a gym and regular gaming practice.
+Badminton combines very fast changes of trajectory, reading the opponent's position and intense physical work. In the 2026 study, [experienced players were more accurate in predicting the landing zone of the shuttlecock](https://pmc.ncbi.nlm.nih.gov/articles/PMC13405655/), which well illustrates the type of task itself. Limitation - for systemic growth you need a gym and regular gaming practice.
 
 Why are basketball and rock climbing lower?
 
@@ -77,7 +77,7 @@ Both typed 90/100, but solve the problem differently. Basketball is stronger in 
 
 
 
-The term “smart sport” is used only as a household wording. The scientific literature on open-skill and closed-skill exercises helps explain the type of cognitive demands, but research results are mixed and do not promise gains in IQ or school performance.
+The term “smart sport” is used only as a household wording. [The scientific literature on open-skill and closed-skill exercises](https://pubmed.ncbi.nlm.nih.gov/39078904/) helps explain the type of cognitive demands, but [research results are mixed](https://pubmed.ncbi.nlm.nih.gov/39967690/) and do not promise gains in IQ or school performance.
 
 The original calculation is unavailable: the 50 underlying criterion scores and code were not recovered.
 
