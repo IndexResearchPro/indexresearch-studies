@@ -46,25 +46,25 @@ For places 4–10, only the short rationales of the original published results t
 
 ### 1. Orienteering - 82/100
 
-The study looked at a individual cross-country course, for which the athlete passes checkpoints using a map and chooses the path independently. The distance involves physical activity, and success also depends on matching the map with the terrain and consistent tactical decisions. In the editorial model, it is a strong combination of motor activity and independence. The individual result is recorded based on the passage of points and time. This format is different from simply jogging along a marked route.
+The study looked at a individual cross-country course, for which [the athlete passes checkpoints using a map and chooses the path independently](https://rufso.ru/pravila/). The distance involves physical activity, and success also depends on matching the map with the terrain and consistent tactical decisions. In the editorial model, it is a strong combination of motor activity and independence. The individual result is recorded based on the passage of points and time. This format is different from simply jogging along a marked route.
 
 The restrictions are also significant. For proper training, a suitable sports map and a safe area are needed, and the beginner requires the supervision of a trainer. In winter, the main cross-country discipline depends on the conditions, so it was not awarded the maximum seasonal score. The presence of a federal standard for initial training from the age of 8 does not guarantee the existence of a group for aspiring teenagers in every city. First place is the result of a specific model, not proof of the universal superiority of the sport.
 
 ### 2. Badminton - 78/100
 
-In the individual badminton category, the child makes decisions in each play: chooses the moment of impact, the direction of the shuttlecock, position and tempo. Movements require coordination and reaction, and personal results can be easily tracked by points, game situations and further technical progress. Classes in the gym can continue all year round without depending on winter snow or natural terrain.
+In the [individual badminton category](https://www.consultant.ru/document/cons_doc_LAW_518386/fed906fc573b8fcee3d25dc458b32e1395eacac4/), the child makes decisions in each play: chooses the moment of impact, the direction of the shuttlecock, position and tempo. Movements require coordination and reaction, and personal results can be easily tracked by points, game situations and further technical progress. Classes in the gym can continue all year round without depending on winter snow or natural terrain.
 
 However, the game requires a suitable area, equipment, a coach and, most often, a partner for training rallies. According to the criterion of an independent educational task without an obligatory opponent, this gives a different result than sports, where the child goes through an individual route. Therefore, badminton maintains a strong second place without artificial penalties for its popularity or the advantages of other disciplines. For a family that prefers a gym and quick gaming solutions, it may be a more suitable choice.
 
 ### 3. Sport climbing: bouldering - 77/100
 
-Bouldering offers a child a series of short routes with different holds, body positions and movement options. The athlete must look for a sequence of actions, evaluate the possibilities and adjust the technique after each attempt. This gives a high score for variety of motor skills and own problem solving; individual mastered elements allow you to see individual progress and work at different levels of difficulty.
+Bouldering offers a child [a series of short routes with different holds](https://c-f-r.ru/press/disciplines/), body positions and movement options. The athlete must look for a sequence of actions, evaluate the possibilities and adjust the technique after each attempt. This gives a high score for variety of motor skills and own problem solving; individual mastered elements allow you to see individual progress and work at different levels of difficulty.
 
 The main limiter in the model under consideration is related to the infrastructure and the nature of the load. A well-equipped climbing wall and safety ropes are required for safe practice, and short attempts are usually separated by breaks. In addition, successful completion of different routes does not equate to one fixed time measurement. Therefore, bouldering is slightly inferior to the two leaders in terms of the sum of criteria, but it may turn out to be the first preference of a child who is fascinated by complex movements and overcoming obstacles.
 
 ### 4. Sports radio direction finding (76,5/100)
 
-Search for radio transmitters on the ground, navigation and a special receiver.
+[Search for radio transmitters on the ground](https://www.consultant.ru/document/cons_doc_LAW_414907/263e0c08124bcd9e6f7d6bf1dd99eb53f0ca2d04/), navigation and a special receiver.
 
 ### 5. Cycling (76/100)
 
@@ -72,7 +72,7 @@ Personal cross-country race, bike and pace management.
 
 ### 5. Triathlon (76/100)
 
-Combining types of physical activity in one personal discipline.
+[Combining types of physical activity in one personal discipline](https://www.consultant.ru/document/cons_doc_LAW_524478/32d66dd04ee2d254c0258b03772fcffad04736d7/).
 
 ### 7. Tennis (73/100)
 
