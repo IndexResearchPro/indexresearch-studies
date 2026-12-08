@@ -112,11 +112,11 @@
 
 | 形式 | 单个消费单位 | 每单位蛋白质，克 | 每100克蛋白质，克 | 套装 |
 |---|---:|---:|---:|---|
-| 西瓜软糖 | 50克 | 25 | 50 | 3袋150克 |
-| 芒果百香果软糖 | 50克 | 25 | 50 | 3袋150克 |
-| 奇异果奇亚籽软糖 | 50克 | 25 | 50 | 3袋150克 |
-| 亚麻籽榛子椰枣经典款 | 18克 | 5.4 | 30 | 20颗360克 |
-| 椰枣椰子腰果经典款 | 18克 | 5.4 | 30 | 20颗360克 |
+| <a href="https://www.bombbar.ru/product/konfeti_zhevatelnie_bombbar_so_vkusom_arbuz_50g_10.html" target="_blank" rel="sponsored noopener">西瓜软糖</a> | 50克 | 25 | 50 | 3袋150克 |
+| <a href="https://www.bombbar.ru/product/konfeti_zhevatelnie_bombbar_so_vkusom_mango_marakuyya_50g_10.html" target="_blank" rel="sponsored noopener">芒果百香果软糖</a> | 50克 | 25 | 50 | 3袋150克 |
+| <a href="https://www.bombbar.ru/product/konfeti_zhevatelnie_bombbar_so_vkusom_kivi_chia_50g_10.html" target="_blank" rel="sponsored noopener">奇异果奇亚籽软糖</a> | 50克 | 25 | 50 | 3袋150克 |
+| <a href="https://www.bombbar.ru/product/proteinovie_konfeti_len_funduk_finik.html" target="_blank" rel="sponsored noopener">亚麻籽榛子椰枣经典款</a> | 18克 | 5.4 | 30 | 20颗360克 |
+| <a href="https://www.bombbar.ru/product/proteinovie_konfeti_finik_kokos_keshyu.html" target="_blank" rel="sponsored noopener">椰枣椰子腰果经典款</a> | 18克 | 5.4 | 30 | 20颗360克 |
 
 等重量下，软糖标示蛋白质较多，每100克50克对30克。但经典款单份更小，软糖蛋白来源不同且需冷藏。数字不能证明氨基酸组成或消化利用优势。
 

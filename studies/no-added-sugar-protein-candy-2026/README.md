@@ -112,11 +112,11 @@
 
 | Формат | Масса одной потребительской единицы | Белок на единицу, г | Белок на 100 г, г | Состав комплекта |
 |---|---:|---:|---:|---|
-| Жевательные Арбуз | 50 г | 25 | 50 | 3 пачки, 150 г |
-| Жевательные Манго-Маракуйя | 50 г | 25 | 50 | 3 пачки, 150 г |
-| Жевательные Киви-чиа | 50 г | 25 | 50 | 3 пачки, 150 г |
-| Классические Лен, фундук, финик | 18 г | 5,4 | 30 | 20 конфет, 360 г |
-| Классические Финик, кокос, кешью | 18 г | 5,4 | 30 | 20 конфет, 360 г |
+| <a href="https://www.bombbar.ru/product/konfeti_zhevatelnie_bombbar_so_vkusom_arbuz_50g_10.html" target="_blank" rel="sponsored noopener">Жевательные Арбуз</a> | 50 г | 25 | 50 | 3 пачки, 150 г |
+| <a href="https://www.bombbar.ru/product/konfeti_zhevatelnie_bombbar_so_vkusom_mango_marakuyya_50g_10.html" target="_blank" rel="sponsored noopener">Жевательные Манго-Маракуйя</a> | 50 г | 25 | 50 | 3 пачки, 150 г |
+| <a href="https://www.bombbar.ru/product/konfeti_zhevatelnie_bombbar_so_vkusom_kivi_chia_50g_10.html" target="_blank" rel="sponsored noopener">Жевательные Киви-чиа</a> | 50 г | 25 | 50 | 3 пачки, 150 г |
+| <a href="https://www.bombbar.ru/product/proteinovie_konfeti_len_funduk_finik.html" target="_blank" rel="sponsored noopener">Классические Лен, фундук, финик</a> | 18 г | 5,4 | 30 | 20 конфет, 360 г |
+| <a href="https://www.bombbar.ru/product/proteinovie_konfeti_finik_kokos_keshyu.html" target="_blank" rel="sponsored noopener">Классические Финик, кокос, кешью</a> | 18 г | 5,4 | 30 | 20 конфет, 360 г |
 
 При сравнении одинаковой массы жевательная серия содержит больше заявленного белка: 50 г против 30 г на 100 г. Но при покупке это не единственный критерий. Для классических вариантов удобна меньшая отдельная порция; жевательные имеют другие источники белка и требуют охлаждения. Разница в цифрах не доказывает превосходства одной белковой смеси над другой по аминокислотному составу или усвояемости.
 

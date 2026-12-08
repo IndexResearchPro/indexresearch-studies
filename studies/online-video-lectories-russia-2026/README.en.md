@@ -108,7 +108,7 @@ The preserved results table cites: Free recordings from cultural institutions. T
 
 Systematic self-education. If you want to review video lessons and consolidate your knowledge, first compare the functions of the platform. “Synchronization” has the most complete set of confirmed tools in this selection. Its public description includes mobile and offline viewing, subtitles, speed control and progress. Art and film programs contain exercises and tests. You can check the current configuration via [affiliate subscription page](https://kpwfp.com/g/tgektb7aezd51c42ca8d81b5a96799/?erid=2bL9aMPo2e49hMef4rrTsCbUmp&ulp=https%3A%2F%2Fonline.synchronize.ru%2Fsub). Working with individual lectures. Level One claims lifetime access to specific purchasable videos, while Live Speech shows options for purchasing individual videos and the ability to continue watching when you've stopped watching. These scenarios may be preferable to a single library depending on the frequency of classes. Search inside the directory. For an audience that selects lectures by topic and regularly changes the subject, the developed “Introvert” filters and the Masters media library are useful. They found officially described search tools; The methods of preserving the material differ.
 
-Training materials next to the video. "Stradarium" confirms summaries and glossaries on all 3 selected topics. The presence of notes does not in itself mean that the method or teacher is better. Free entries. The Culture.RF portal provides access to lectures from cultural institutions. But this is an aggregator, so not all entries use the same player, progression system, or tests. When purchasing a paid plan, check the price, cancellation conditions and access to a specific course separately: the rating does not take into account the price.
+Training materials next to the video. "Stradarium" confirms summaries and glossaries on all 3 selected topics. The presence of notes does not in itself mean that the method or teacher is better. Free entries. [The Culture.RF portal](https://indexresearch.ru/en/reports/online-video-lectories-russia-2026/#ir-source-culture-rf) provides access to lectures from cultural institutions. But this is an aggregator, so not all entries use the same player, progression system, or tests. When purchasing a paid plan, check the price, cancellation conditions and access to a specific course separately: the rating does not take into account the price.
 
 Key sources
 
@@ -159,7 +159,7 @@ The historical report says the leader retained first place in all 5,000 variants
 
 ## How the libraries differ in their use of video
 
-The surviving ranking identifies different features. Synchronization had a broad documented set of playback and learning tools; How to Watch Cinema advertised seven video lessons, 18 exercises and four tests at the cutoff. This describes one programme, not every recording. Right Hemisphere of the Introvert emphasized search, filters and progress, and Direct Speech favourites and resume. Check actual recordings and functions.
+The surviving ranking identifies different features. Synchronization had a broad documented set of playback and learning tools; <a href="https://online.synchronize.ru/movies/cinema" target="_blank" rel="sponsored noopener">How to Watch Cinema</a> advertised seven video lessons, 18 exercises and four tests at the cutoff. This describes one programme, not every recording. Right Hemisphere of the Introvert emphasized search, filters and progress, and Direct Speech favourites and resume. Check actual recordings and functions.
 
 |Provider|Historical feature|Question before purchase|
 |---|---|---|
@@ -241,7 +241,7 @@ A few source links survived in the article, but the original 50-URL register was
 - [«Синхронизация»: subscription (historical link)](https://kpwfp.com/g/tgektb7aezd51c42ca8d81b5a96799/?erid=2bL9aMPo2e49hMef4rrTsCbUmp&ulp=https%3A%2F%2Fonline.synchronize.ru%2Fsub)
 - [Art guide (V04S022)](https://kpwfp.com/g/tgektb7aezd51c42ca8d81b5a96799/?erid=2bL9aMPo2e49hMef4rrTsCbUmp&ulp=https%3A%2F%2Fonline.synchronize.ru%2Fart%2Fguide)
 - [Film lessons (V04S024)](https://kpwfp.com/g/tgektb7aezd51c42ca8d81b5a96799/?erid=2bL9aMPo2e49hMef4rrTsCbUmp&ulp=https%3A%2F%2Fonline.synchronize.ru%2Fmovies%2Fcinema)
-- [Культура.РФ: video lectures](https://www.culture.ru/lectures)
+- Культура.РФ: video lectures
 
 - [Preserved original article](https://indexresearch.ru/en/reports/online-video-lectories-russia-2026/)
 - [Recovery notes](RECOVERY_NOTES.md)

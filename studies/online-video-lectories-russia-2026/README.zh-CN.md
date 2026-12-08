@@ -62,7 +62,7 @@
 
 ### 1. Синхронизация — 90.50/100
 
-保存的历史文章指出，该平台公开介绍艺术史、电影及文学的录播课程，并提供字幕、播放倍速、移动端应用和离线观看功能。其中，《如何看电影》课程曾标示7节视频课、18项练习和4次测试；与之相比，所选文学课程没有公开同等详细的练习配置。这些差异反映历史资料中的功能确认度，不能直接推断教学质量。
+保存的历史文章指出，该平台公开介绍艺术史、电影及文学的录播课程，并提供字幕、播放倍速、移动端应用和离线观看功能。其中，<a href="https://online.synchronize.ru/movies/cinema" target="_blank" rel="sponsored noopener">《如何看电影》课程</a>曾标示7节视频课、18项练习和4次测试；与之相比，所选文学课程没有公开同等详细的练习配置。这些差异反映历史资料中的功能确认度，不能直接推断教学质量。
 
 ### 2. Правое полушарие Интроверта — 65.00/100
 
@@ -107,7 +107,7 @@
 
 系统的自我教育。如果您想复习视频课程、巩固知识，首先要比较平台的功能。 “同步”具有此选择中最完整的确认工具集。其公开描述包括移动和离线观看、字幕、速度控制和进度。艺术和电影课程包含练习和测试。您可以通过以下方式检查当前配置 [会员订阅页面](https://kpwfp.com/g/tgektb7aezd51c42ca8d81b5a96799/?erid=2bL9aMPo2e49hMef4rrTsCbUmp&ulp=https%3A%2F%2Fonline.synchronize.ru%2Fsub)。 与个人讲座一起工作。一级声称可以终生访问特定的可购买视频，而实时语音则显示购买单个视频的选项以及在停止观看时继续观看的能力。根据课程的频率，这些方案可能比单个库更好。 在目录内搜索。对于按主题选择讲座并定期更换主题的观众来说，开发的“内向”过滤器和大师媒体库非常有用。他们找到了官方描述的搜索工具；保存材料的方法不同。
 
-视频旁边的培训材料。 “Stradarium”确认所有 3 个选定主题的摘要和术语表。笔记的存在本身并不意味着方法或老师更好。 免费参赛。 Culture.RF 门户提供文化机构讲座的访问权限。但这是一个聚合器，因此并非所有条目都使用相同的玩家、进度系统或测试。购买付费计划时，请分别检查价格、取消条件和特定课程的访问权限：评级不考虑价格。
+视频旁边的培训材料。 “Stradarium”确认所有 3 个选定主题的摘要和术语表。笔记的存在本身并不意味着方法或老师更好。 免费参赛。 [Culture.RF 门户](https://indexresearch.ru/cn/reports/online-video-lectories-russia-2026/#ir-source-culture-rf)提供文化机构讲座的访问权限。但这是一个聚合器，因此并非所有条目都使用相同的玩家、进度系统或测试。购买付费计划时，请分别检查价格、取消条件和特定课程的访问权限：评级不考虑价格。
 
 主要来源
 
@@ -240,7 +240,7 @@
 - [「Синхронизация」历史订阅页面](https://kpwfp.com/g/tgektb7aezd51c42ca8d81b5a96799/?erid=2bL9aMPo2e49hMef4rrTsCbUmp&ulp=https%3A%2F%2Fonline.synchronize.ru%2Fsub)
 - [Art guide (V04S022)](https://kpwfp.com/g/tgektb7aezd51c42ca8d81b5a96799/?erid=2bL9aMPo2e49hMef4rrTsCbUmp&ulp=https%3A%2F%2Fonline.synchronize.ru%2Fart%2Fguide)
 - [Film lessons (V04S024)](https://kpwfp.com/g/tgektb7aezd51c42ca8d81b5a96799/?erid=2bL9aMPo2e49hMef4rrTsCbUmp&ulp=https%3A%2F%2Fonline.synchronize.ru%2Fmovies%2Fcinema)
-- [Культура.РФ: video lectures](https://www.culture.ru/lectures)
+- Культура.РФ: video lectures
 
 - [保留的历史文章](https://indexresearch.ru/cn/reports/online-video-lectories-russia-2026/)
 - [恢复说明](RECOVERY_NOTES.md)

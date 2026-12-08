@@ -112,11 +112,11 @@ A prominent protein number on packaging does not necessarily refer to the amount
 
 | Format | Individual unit | Protein per unit, g | Protein per 100 g, g | Retail set |
 |---|---:|---:|---:|---|
-| Chewy Watermelon | 50 g | 25 | 50 | 3 pouches, 150 g |
-| Chewy Mango–Passion Fruit | 50 g | 25 | 50 | 3 pouches, 150 g |
-| Chewy Kiwi–Chia | 50 g | 25 | 50 | 3 pouches, 150 g |
-| Classic flax, hazelnut, date | 18 g | 5.4 | 30 | 20 candies, 360 g |
-| Classic date, coconut, cashew | 18 g | 5.4 | 30 | 20 candies, 360 g |
+| <a href="https://www.bombbar.ru/product/konfeti_zhevatelnie_bombbar_so_vkusom_arbuz_50g_10.html" target="_blank" rel="sponsored noopener">Chewy Watermelon</a> | 50 g | 25 | 50 | 3 pouches, 150 g |
+| <a href="https://www.bombbar.ru/product/konfeti_zhevatelnie_bombbar_so_vkusom_mango_marakuyya_50g_10.html" target="_blank" rel="sponsored noopener">Chewy Mango–Passion Fruit</a> | 50 g | 25 | 50 | 3 pouches, 150 g |
+| <a href="https://www.bombbar.ru/product/konfeti_zhevatelnie_bombbar_so_vkusom_kivi_chia_50g_10.html" target="_blank" rel="sponsored noopener">Chewy Kiwi–Chia</a> | 50 g | 25 | 50 | 3 pouches, 150 g |
+| <a href="https://www.bombbar.ru/product/proteinovie_konfeti_len_funduk_finik.html" target="_blank" rel="sponsored noopener">Classic flax, hazelnut, date</a> | 18 g | 5.4 | 30 | 20 candies, 360 g |
+| <a href="https://www.bombbar.ru/product/proteinovie_konfeti_finik_kokos_keshyu.html" target="_blank" rel="sponsored noopener">Classic date, coconut, cashew</a> | 18 g | 5.4 | 30 | 20 candies, 360 g |
 
 At equal weight the chewy range declares more protein, 50 versus 30 g per 100 g. But this is not the only purchasing consideration. Classic candies have a smaller individual unit; chewy products have different protein sources and require refrigeration. The figures do not establish superiority in amino-acid profile or digestibility.
 

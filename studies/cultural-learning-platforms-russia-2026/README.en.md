@@ -64,7 +64,7 @@ The preserved study assigned weights summing to 100 across seven criteria. A–E
 
 ### 1. Synchronization (Синхронизация) · 93/100
 
-The archived article documented an annual subscription at RUB 14,800 with more than 160 courses across 15 subjects. Its art-history guide had nine lessons, tests and revision materials. Renewal and cancellation terms were also described. The actual quality of paywalled lessons was not tested.
+The archived article documented an <a href="https://online.synchronize.ru/sub" target="_blank" rel="sponsored noopener">annual subscription</a> at RUB 14,800 with more than 160 courses across 15 subjects. Its <a href="https://online.synchronize.ru/art/guide" target="_blank" rel="sponsored noopener">art-history guide</a> had nine lessons, tests and revision materials. <a href="https://online.synchronize.ru/public-offers" target="_blank" rel="sponsored noopener">Renewal and cancellation terms</a> were also described. The actual quality of paywalled lessons was not tested.
 
 *Annual subscription at RUB 14,800; structure and access terms documented*
 

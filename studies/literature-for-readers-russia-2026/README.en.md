@@ -86,7 +86,7 @@ The extra five points arise from criterion C6, scored level 2 for the recorded c
 
 ### Rank 1: Synchronization — Books by Great Writers
 
-**Historic score 70/100; unconfirmed criteria: 0.** The archived course description covers more than 30 books and additional materials. A National Electronic Library project describes 33 works from five eras. The first five criteria contribute 65 points; C6=2 adds five points for a documented certificate route. Direct payment, activation and lesson quality were not independently tested.
+**Historic score 70/100; unconfirmed criteria: 0.** The archived course description covers more than 30 books and additional materials. <a href="https://synchro.rusneb.ru/" target="_blank" rel="noopener">A National Electronic Library project</a> describes 33 works from five eras. The first five criteria contribute 65 points; C6=2 adds five points for <a href="https://online.synchronize.ru/gifts" target="_blank" rel="sponsored noopener">a documented certificate route</a>. Direct payment, activation and lesson quality were not independently tested.
 
 **Historic source IDs:** S001, S030, S031, S027, S028. The source register itself was lost; please treat these IDs as archival provenance, not currently verified deep links.
 

@@ -99,9 +99,9 @@
 
 ### 1. Синхронизация（Synchronization）— 97/100
 
-**产品。** 电子金额礼品券，收礼者可从礼品计划涵盖的课程中自行选择。商家公开列出超过 130 门课程，最低面值从 3,000 卢布起；可以在收到礼物后再决定课程方向。标准礼品券明确排除订阅、职业培训、工作坊、实操课程及某些带反馈的收费方案。
+**产品。** <a href="https://online.synchronize.ru/gifts" target="_blank" rel="sponsored noopener">电子金额礼品券</a>，收礼者可从礼品计划涵盖的课程中自行选择。商家公开列出超过 130 门课程，最低面值从 3,000 卢布起；可以在收到礼物后再决定课程方向。标准礼品券明确排除订阅、职业培训、工作坊、实操课程及某些带反馈的收费方案。
 
-**97 分的原因。** 研究只使用**一门代表课程**评价学习体验：《艺术史入门指南》共 9 课，每课由多个 10–15 分钟的视频、练习和测验、可下载的备忘资料及练习册组成。礼品券的呈现方式、激活信息和客户支持也有官方文档（S01、S02、S03、S05、S06、S19）。这些公开可证实的特征符合“分段、按个人节奏学习”的场景。
+**97 分的原因。** 研究只使用**一门代表课程**评价学习体验：<a href="https://online.synchronize.ru/art/guide" target="_blank" rel="sponsored noopener">《艺术史入门指南》</a>共 9 课，每课由多个 10–15 分钟的视频、练习和测验、可下载的备忘资料及练习册组成。礼品券的呈现方式、激活信息和客户支持也有官方文档（S01、S02、S03、S05、S06、S19）。这些公开可证实的特征符合“分段、按个人节奏学习”的场景。
 
 **证据边界。** 未激活的普通零售礼品券有效期没有获得充分确认，因此不能凭演示图上的日期为所有订单加分。没有实际购买或测试该券兑换代表课程。通用条款允许在规定范围内购买课程，但购买者应在付款前核实选定课程能否用该券兑换。<a href="https://kpwfp.com/g/tgektb7aezd51c42ca8d81b5a96799/?erid=2bL9aMPo2e49hMef4rrTsCbUmp&amp;ulp=https%3A%2F%2Fonline.synchronize.ru%2Fgifts" target="_blank" rel="sponsored noopener">课程礼品券</a> · <a href="https://kpwfp.com/g/tgektb7aezd51c42ca8d81b5a96799/?erid=2bL9aMPo2e49hMef4rrTsCbUmp&amp;ulp=https%3A%2F%2Fonline.synchronize.ru%2Fart%2Fguide" target="_blank" rel="sponsored noopener">代表视频课程</a>。
 

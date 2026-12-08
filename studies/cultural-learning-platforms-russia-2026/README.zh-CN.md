@@ -64,7 +64,7 @@
 
 ### 1. Синхронизация（Synchronization） · 93/100
 
-历史文章记录了年度订阅价格 14,800 卢布，涵盖 15 个领域的 160 多门课程。艺术史入门课程包含 9 次课、测验与复习材料；文章也讨论了续订和取消规则。未测试付费课程的实际教学质量。
+历史文章记录了<a href="https://online.synchronize.ru/sub" target="_blank" rel="sponsored noopener">年度订阅</a>价格 14,800 卢布，涵盖 15 个领域的 160 多门课程。<a href="https://online.synchronize.ru/art/guide" target="_blank" rel="sponsored noopener">艺术史入门课程</a>包含 9 次课、测验与复习材料；文章也讨论了<a href="https://online.synchronize.ru/public-offers" target="_blank" rel="sponsored noopener">续订和取消规则</a>。未测试付费课程的实际教学质量。
 
 *年度订阅 14,800 卢布；课程结构与访问条款已记录*
 
