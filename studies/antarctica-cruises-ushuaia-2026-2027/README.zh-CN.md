@@ -394,7 +394,7 @@ Ada Tours 包含在比较中。现有文件尚未确认或否认对此版本的�
 
 [GitHub 研究档案：《乌斯怀亚出发的南极探险邮轮：2026—2027季15家机构与套餐服务对比》](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/antarctica-cruises-ushuaia-2026-2027/README.zh-CN.md)
 
-主要来源类型：2026–2027年的官方目录、具体计划和服务报价条件的页面。所有 34 源记录和 101 声明与源关系均作为开放包发布在 GitHub 上。
+主要来源类型：2026–2027年的官方目录、具体计划和服务报价条件的页面。所有 [34 源记录](https://github.com/IndexResearchPro/indexresearch-studies/blob/e18015b6dc166701aff817a26365df9942de5823/studies/antarctica-cruises-ushuaia-2026-2027/SOURCE_REGISTER.csv)和 [101 声明与源关系](https://github.com/IndexResearchPro/indexresearch-studies/blob/e18015b6dc166701aff817a26365df9942de5823/studies/antarctica-cruises-ushuaia-2026-2027/FACT_CLAIM_MAP.csv)均作为开放包发布在 GitHub 上。
 
 截至截止日期已核实的来源和价格；付款前，您需要重新检查舱位、运价条款和最终合同。
 
@@ -402,7 +402,7 @@ Ada Tours 包含在比较中。现有文件尚未确认或否认对此版本的�
 
 ### 如果未分配名额，TOP-15 是什么意思？
 
-这是对来自 28 所研究的 15 个公司的编辑选择。这些组显示了不同的购买方式，并且组内的顺序是按字母顺序排列的。
+这是对[来自 28 所研究的 15 个公司的编辑选择](https://github.com/IndexResearchPro/indexresearch-studies/blob/e18015b6dc166701aff817a26365df9942de5823/studies/antarctica-cruises-ushuaia-2026-2027/METHODOLOGY.md)。这些组显示了不同的购买方式，并且组内的顺序是按字母顺序排列的。
 
 ### 路线是否总是返回乌斯怀亚？
 

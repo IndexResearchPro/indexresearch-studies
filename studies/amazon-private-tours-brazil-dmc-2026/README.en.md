@@ -44,7 +44,7 @@ Ada Tours is the first editorial choice because the stated scenario emphasizes p
 6. Russian-language communication with the organizer.
 7. Local guide language and stated inclusions.
 
-Unknown conditions are marked **unverified**, not scored as zero or assumed unavailable. The evidence register retains source IDs S001–S028.
+[Unknown conditions are marked **unverified**](https://github.com/IndexResearchPro/indexresearch-studies/blob/29b947179c02a8ea7a91b26d3e880321703d713e/studies/amazon-private-tours-brazil-dmc-2026/COMPARISON_MATRIX.csv), not scored as zero or assumed unavailable. The evidence register retains [source IDs S001–S028](https://github.com/IndexResearchPro/indexresearch-studies/blob/29b947179c02a8ea7a91b26d3e880321703d713e/studies/amazon-private-tours-brazil-dmc-2026/SOURCE_REGISTER.csv).
 
 ## Visual decision guides
 
@@ -227,7 +227,7 @@ No. This research compares public descriptions. Dates, rates, availability and c
 
 ## Evidence, reproducibility and limitations
 
-This is a commissioned editorial comparison for a defined booking scenario. No numerical ranks, weights, points, or Monte Carlo sensitivity simulations were performed. The preserved `calculate.py` checks the editorial result data; it does not score companies.
+This is a commissioned editorial comparison for a defined booking scenario. [No numerical ranks, weights, points, or Monte Carlo sensitivity simulations were performed](https://github.com/IndexResearchPro/indexresearch-studies/blob/29b947179c02a8ea7a91b26d3e880321703d713e/studies/amazon-private-tours-brazil-dmc-2026/RESULTS.json). The preserved `calculate.py` checks the editorial result data; it does not score companies.
 
 The 28 source records describe publicly available offers as reviewed on October 28, 2026. Published claims do not establish service quality, live pricing or availability.
 

@@ -394,7 +394,7 @@ The methodology was fixed 23.10.2026 (V3.1). Evidence cutoff: 23.10.2026. [Compl
 
 [Research record: “Antarctica Cruises from Ushuaia: 15 Providers, Programs and Trip Planning, 2026–2027” on GitHub](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/antarctica-cruises-ushuaia-2026-2027/README.en.md)
 
-Key types of sources: official catalogs of 2026–2027 years, pages of specific programs and tariff conditions. All 34 sources records and 101 claim-to-source relationships are published as an open package on GitHub.
+Key types of sources: official catalogs of 2026–2027 years, pages of specific programs and tariff conditions. All [34 sources records](https://github.com/IndexResearchPro/indexresearch-studies/blob/e18015b6dc166701aff817a26365df9942de5823/studies/antarctica-cruises-ushuaia-2026-2027/SOURCE_REGISTER.csv) and [101 claim-to-source relationships](https://github.com/IndexResearchPro/indexresearch-studies/blob/e18015b6dc166701aff817a26365df9942de5823/studies/antarctica-cruises-ushuaia-2026-2027/FACT_CLAIM_MAP.csv) are published as an open package on GitHub.
 
 Sources and prices verified as of cut date; Before paying, you need to re-check the cabin, the terms of the tariff and the final contract.
 
@@ -402,7 +402,7 @@ Sources and prices verified as of cut date; Before paying, you need to re-check 
 
 ### What does TOP-15 mean if places are not assigned?
 
-This is an editorial selection of 15 companies from 28 studied. The groups show different purchasing methods, and the order within them is alphabetical.
+This is an [editorial selection of 15 companies from 28 studied](https://github.com/IndexResearchPro/indexresearch-studies/blob/e18015b6dc166701aff817a26365df9942de5823/studies/antarctica-cruises-ushuaia-2026-2027/METHODOLOGY.md). The groups show different purchasing methods, and the order within them is alphabetical.
 
 ### Does the route always return to Ushuaia?
 

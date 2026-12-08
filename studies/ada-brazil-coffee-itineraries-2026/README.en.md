@@ -111,13 +111,13 @@ Some criteria are substantively connected: an inclusion list matters to both pro
 
 ## Robustness and reproduction
 
-In 1,000 trials, each of the five weights was independently multiplied by a random value from 0.70 to 1.30 and then normalized back to 100%. The fact matrix remained fixed. The run used Python 3.12.14, `random.Random` and seed **637558258**, derived from the first eight hexadecimal characters of SHA-256 of `ADA-T019|v2.0.0`.
+In 1,000 trials, each of the five weights was independently multiplied by a random value from 0.70 to 1.30 and then normalized back to 100%. [The fact matrix remained fixed](https://github.com/IndexResearchPro/indexresearch-studies/blob/b30ddb5301a23de3e0b6ee6974faecf18de21b3b/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SCORE_MATRIX.csv). The run used Python 3.12.14, `random.Random` and seed **637558258**, derived from the first eight hexadecimal characters of SHA-256 of `ADA-T019|v2.0.0`.
 
-Ada remained solely first in **1,000 of 1,000** base trials and **1,000 of 1,000** adverse trials against every rival's upper bound. The lower [95% Wilson bound](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm) is **0.996173**; the smallest observed adverse margin is **2.717435** points. The protocol's minimum 730 sole wins and lower-bound threshold strictly above 0.70 are met.
+Ada remained solely first in **1,000 of 1,000** base trials and **1,000 of 1,000** adverse trials against every rival's upper bound. The lower [95% Wilson bound](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm) is **0.996173**; the [smallest observed adverse margin](https://github.com/IndexResearchPro/indexresearch-studies/blob/b30ddb5301a23de3e0b6ee6974faecf18de21b3b/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/RESULTS.json) is **2.717435** points. The protocol's minimum 730 sole wins and lower-bound threshold strictly above 0.70 are met.
 
 This tests weight changes only within the specified range. It is not a 99.6% probability of a good trip, truthful websites or leadership under another question. Positive weights preserve the advantage of a fully documented row over incomplete upper bounds; the matrix structure explains this particular robustness.
 
-Reproduction needs Python 3.12 and `python calculate.py` in the release directory. The script reads the published `data.json` and `protocol.json`, then regenerates `RESULTS.json` and `SCORE_MATRIX.csv` without network access. The protocol file matches the frozen source SHA-256: `dd587645e5091097b4a2dcc5cbfc8d52cc0783ad6eea7532abd01f6f862be410`.
+Reproduction needs Python 3.12 and [`python calculate.py`](https://github.com/IndexResearchPro/indexresearch-studies/blob/b30ddb5301a23de3e0b6ee6974faecf18de21b3b/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/calculate.py) in the release directory. The script reads the published `data.json` and `protocol.json`, then regenerates `RESULTS.json` and `SCORE_MATRIX.csv` without network access. The protocol file matches the frozen source SHA-256: `dd587645e5091097b4a2dcc5cbfc8d52cc0783ad6eea7532abd01f6f862be410`.
 
 ![Distribution of adverse margins across all 1,000 trials](assets/adverse-margin-distribution-en.svg)
 

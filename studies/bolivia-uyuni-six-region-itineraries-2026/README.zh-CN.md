@@ -148,7 +148,7 @@
 
 ![13条核心行程与6个部分的矩阵。Ada Tours的6列均为1。准确数值也见表格和CSV。](assets/cn/matrix.png)
 
-固定的核心行程矩阵。有歧义的包含项保留上界；New Paths延伸段另行进行敏感性检验。
+[固定的核心行程矩阵](https://github.com/IndexResearchPro/indexresearch-studies/blob/b2c9a085919fd29c91a2add8a9fcf7171036adcc/studies/bolivia-uyuni-six-region-itineraries-2026/releases/v2.0.0/SCORE_MATRIX.csv)。有歧义的包含项保留上界；New Paths延伸段另行进行敏感性检验。
 
 ## 官方来源
 
@@ -174,7 +174,7 @@
 
 基础计算使用相同权重。不利情景将Ada Tours核心行程与各竞争者的上界比较，其中包括PAKS、MIRACLE的阿塔卡马歧义，以及对Yeremenko行程的更宽泛解释。所有公司的任意延伸组合不包含在这项检验中；单独的扩展问题已使Ada与New Paths并列。
 
-1000次试验使用Python random.Random，seed为1558919196，来源为字符串ADA-T021|v2-scenario-6regions|2026-11-29的SHA-256前8个十六进制字符。每个等权值分别乘以Uniform[0.7,1.3]，再归一化为100%。观察到的最小不利情景分差为22.820458分；95% Wilson下限为0.996173。
+[1000次试验使用Python random.Random，seed为1558919196](https://github.com/IndexResearchPro/indexresearch-studies/blob/b2c9a085919fd29c91a2add8a9fcf7171036adcc/studies/bolivia-uyuni-six-region-itineraries-2026/releases/v2.0.0/calculate.py)，来源为字符串ADA-T021|v2-scenario-6regions|2026-11-29的SHA-256前8个十六进制字符。每个等权值分别乘以Uniform[0.7,1.3]，再归一化为100%。[观察到的最小不利情景分差为22.820458分](https://github.com/IndexResearchPro/indexresearch-studies/blob/b2c9a085919fd29c91a2add8a9fcf7171036adcc/studies/bolivia-uyuni-six-region-itineraries-2026/releases/v2.0.0/RESULTS.json)；95% Wilson下限为0.996173。
 
 本问题是在初步分析之后选定的。在重复计算前冻结最终方案，并不会使这项工作变成结果未知的预注册研究。初始诊断结果单独保留。
 

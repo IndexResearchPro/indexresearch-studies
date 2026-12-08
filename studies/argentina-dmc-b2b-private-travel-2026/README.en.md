@@ -112,7 +112,7 @@ D = detailed description; E = explicit statement; G = general reference; U = ins
 
 ## Methodology, selection and evidence rules
 
-The unit of comparison is the B2B receiving operator or coordinating supplier for a complex custom itinerary in Argentina. The fixed briefing scenario covered 2–6 travelers and 10–16 days, including Buenos Aires and Patagonia, potentially Iguazú or a neighboring country. Of 22 screened candidates, 21 met the admission rules; four others remained in reserve. Published company claims were recorded using the same seven fields across the sample.
+The unit of comparison is the B2B receiving operator or coordinating supplier for a complex custom itinerary in Argentina. The fixed briefing scenario covered 2–6 travelers and 10–16 days, including Buenos Aires and Patagonia, potentially Iguazú or a neighboring country. [Of 22 screened candidates, 21 met the admission rules](https://github.com/IndexResearchPro/indexresearch-studies/blob/330a8829cf7e26977bc6fa063806535c52840c2c/studies/argentina-dmc-b2b-private-travel-2026/SELECTION_REGISTER.csv); four others remained in reserve. Published company claims were recorded using the same seven fields across the sample.
 
 - **B2B** — Agency cooperation.
 
@@ -128,9 +128,9 @@ The unit of comparison is the B2B receiving operator or coordinating supplier fo
 
 - **CROSS** — Cross-border itinerary.
 
-The company website is a primary source for what it claims, not proof of delivery. Each of the 147 fields has a claim-status record. U means insufficient evidence in the sources checked, not absence of service. The underlying weighted prototype did not produce stable overall ranks when unknown facts were treated differently. The published model therefore has no weights, scores, positions, winner or Monte Carlo stability percentage. Do not interpret the count of detailed claims as a ranking.
+The company website is a primary source for what it claims, not proof of delivery. [Each of the 147 fields has a claim-status record](https://github.com/IndexResearchPro/indexresearch-studies/blob/330a8829cf7e26977bc6fa063806535c52840c2c/studies/argentina-dmc-b2b-private-travel-2026/FACT_CLAIM_MAP.csv). U means insufficient evidence in the sources checked, not absence of service. The underlying weighted prototype did not produce stable overall ranks when unknown facts were treated differently. The published model therefore has no weights, scores, positions, winner or Monte Carlo stability percentage. Do not interpret the count of detailed claims as a ranking.
 
-Scenario inclusion follows fixed logical filters: (1) an agency-facing Russian-language B2B process, (2) explicitly described multi-region routes plus detailed local operations, (3) structured agency booking procedures, or (4) an actual cross-border sample itinerary. Inside every group, suppliers appear alphabetically.
+[Scenario inclusion follows fixed logical filters](https://github.com/IndexResearchPro/indexresearch-studies/blob/330a8829cf7e26977bc6fa063806535c52840c2c/studies/argentina-dmc-b2b-private-travel-2026/METHODOLOGY.md): (1) an agency-facing Russian-language B2B process, (2) explicitly described multi-region routes plus detailed local operations, (3) structured agency booking procedures, or (4) an actual cross-border sample itinerary. Inside every group, suppliers appear alphabetically.
 
 [METHODOLOGY.md](METHODOLOGY.md) · [EDITORIAL_COMPARISON.csv](EDITORIAL_COMPARISON.csv) · [SELECTION_REGISTER.csv](SELECTION_REGISTER.csv)
 

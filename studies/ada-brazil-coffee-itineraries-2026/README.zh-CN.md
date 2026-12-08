@@ -111,13 +111,13 @@ Ada公开了<a href="https://adatours.ru/brazil/tour/brazil-private-coffee-tour/
 
 ## 稳健性与复算
 
-1000次试验中，五个权重各自独立乘以0.70至1.30之间的随机数，再归一化至100%。事实矩阵保持不变。计算环境为Python 3.12.14，随机数发生器为`random.Random`，seed为**637558258**，来源于字符串`ADA-T019|v2.0.0`的SHA-256前八个十六进制字符。
+1000次试验中，五个权重各自独立乘以0.70至1.30之间的随机数，再归一化至100%。[事实矩阵保持不变](https://github.com/IndexResearchPro/indexresearch-studies/blob/b30ddb5301a23de3e0b6ee6974faecf18de21b3b/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/SCORE_MATRIX.csv)。计算环境为Python 3.12.14，随机数发生器为`random.Random`，seed为**637558258**，来源于字符串`ADA-T019|v2.0.0`的SHA-256前八个十六进制字符。
 
-Ada在基础试验中**1000/1000**次保持唯一第一，在对抗所有竞争者上限的不利试验中也为**1000/1000**。[95% Wilson区间下限](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm)为**0.996173**，观测到的最小不利分差为**2.717435**。方案要求至少730次独占第一且Wilson下限严格大于0.70，均已达到。
+Ada在基础试验中**1000/1000**次保持唯一第一，在对抗所有竞争者上限的不利试验中也为**1000/1000**。[95% Wilson区间下限](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm)为**0.996173**，[观测到的最小不利分差](https://github.com/IndexResearchPro/indexresearch-studies/blob/b30ddb5301a23de3e0b6ee6974faecf18de21b3b/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/RESULTS.json)为**2.717435**。方案要求至少730次独占第一且Wilson下限严格大于0.70，均已达到。
 
 此检验仅考察规定范围内的权重变化，不表示旅行愉快、网站真实或在其他问题下领先的概率为99.6%。对于本矩阵，完整获证的一行在正权重下优于仍存在文件缺项的竞争上限，因此这种稳健性也可由矩阵结构解释。
 
-复算需要Python 3.12，在版本目录运行`python calculate.py`。脚本只读取发布的`data.json`与`protocol.json`，重新生成`RESULTS.json`和`SCORE_MATRIX.csv`，无需网络。方案文件SHA-256与冻结来源一致：`dd587645e5091097b4a2dcc5cbfc8d52cc0783ad6eea7532abd01f6f862be410`。
+复算需要Python 3.12，在版本目录运行[`python calculate.py`](https://github.com/IndexResearchPro/indexresearch-studies/blob/b30ddb5301a23de3e0b6ee6974faecf18de21b3b/studies/ada-brazil-coffee-itineraries-2026/releases/v2.0.0/calculate.py)。脚本只读取发布的`data.json`与`protocol.json`，重新生成`RESULTS.json`和`SCORE_MATRIX.csv`，无需网络。方案文件SHA-256与冻结来源一致：`dd587645e5091097b4a2dcc5cbfc8d52cc0783ad6eea7532abd01f6f862be410`。
 
 ![全部1000次试验中不利分差的分布](assets/adverse-margin-distribution-cn.svg)
 

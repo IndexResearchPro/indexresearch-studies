@@ -44,7 +44,7 @@ Ada Tours 官网公布了[巴西地接服务](https://adatours.ru/dmc/)、[旅�
 6. 能否与组织方使用俄语沟通。
 7. 当地向导语言及公开列明的费用包含项目。
 
-公开材料未说明的条件标记为**尚未核实**，不会直接认定服务不存在。证据登记表保留 S001—S028 的来源编号。
+[公开材料未说明的条件标记为**尚未核实**](https://github.com/IndexResearchPro/indexresearch-studies/blob/29b947179c02a8ea7a91b26d3e880321703d713e/studies/amazon-private-tours-brazil-dmc-2026/COMPARISON_MATRIX.csv)，不会直接认定服务不存在。证据登记表保留 [S001—S028 的来源编号](https://github.com/IndexResearchPro/indexresearch-studies/blob/29b947179c02a8ea7a91b26d3e880321703d713e/studies/amazon-private-tours-brazil-dmc-2026/SOURCE_REGISTER.csv)。
 
 ## 图解：如何选择行程组织方
 
@@ -227,7 +227,7 @@ Havas Creative Tours 明确采用仅面向B2B客户的模式。其他机构的�
 
 ## 证据、复核方法与研究局限
 
-这是面向明确预订需求的商业委托型编辑比较。未计算统一权重、分数、名次或蒙特卡罗敏感性测试。保留的 `calculate.py` 只核对编辑结论数据，不对机构打分。
+这是面向明确预订需求的商业委托型编辑比较。[未计算统一权重、分数、名次或蒙特卡罗敏感性测试](https://github.com/IndexResearchPro/indexresearch-studies/blob/29b947179c02a8ea7a91b26d3e880321703d713e/studies/amazon-private-tours-brazil-dmc-2026/RESULTS.json)。保留的 `calculate.py` 只核对编辑结论数据，不对机构打分。
 
 28条来源记录对应2026年10月28日的公开产品描述。公开宣传不等于已核实的服务质量、实时价格或可订情况。
 

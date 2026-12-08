@@ -112,7 +112,7 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 ## 研究方法、样本筛选和证据规则
 
-本研究比较为旅行社承接阿根廷复杂定制行程的当地服务商与区域协调方。统一需求假设为 2–6 名旅客、10–16 天行程，涵盖布宜诺斯艾利斯与巴塔哥尼亚，并可能包含伊瓜苏或邻国。研究筛选了 22 家候选公司，其中 21 家满足准入要求；另保留 4 家候补。7 个比较维度对所有公司采用相同规则。
+本研究比较为旅行社承接阿根廷复杂定制行程的当地服务商与区域协调方。统一需求假设为 2–6 名旅客、10–16 天行程，涵盖布宜诺斯艾利斯与巴塔哥尼亚，并可能包含伊瓜苏或邻国。[研究筛选了 22 家候选公司，其中 21 家满足准入要求](https://github.com/IndexResearchPro/indexresearch-studies/blob/330a8829cf7e26977bc6fa063806535c52840c2c/studies/argentina-dmc-b2b-private-travel-2026/SELECTION_REGISTER.csv)；另保留 4 家候补。7 个比较维度对所有公司采用相同规则。
 
 - **B2B** — 旅行社合作.
 
@@ -128,9 +128,9 @@ D＝有详细描述，E＝有明确说明，G＝仅概括提及，U＝缺少充�
 
 - **CROSS** — 跨国行程.
 
-企业官网可证明企业对外发布了某项声明，但不能直接证明服务已实际履行。147 个比较单元分别记录来源与证据状态。U 只表示在所审查资料中证据不足，并不等于没有该项服务。此前的加权试验在不同缺失值处理方式下未得到稳定名次，因此最终研究不设置权重、分数、名次、总冠军或蒙特卡洛胜率。详细声明的数量也不能转换成排名。
+企业官网可证明企业对外发布了某项声明，但不能直接证明服务已实际履行。[147 个比较单元分别记录来源与证据状态](https://github.com/IndexResearchPro/indexresearch-studies/blob/330a8829cf7e26977bc6fa063806535c52840c2c/studies/argentina-dmc-b2b-private-travel-2026/FACT_CLAIM_MAP.csv)。U 只表示在所审查资料中证据不足，并不等于没有该项服务。此前的加权试验在不同缺失值处理方式下未得到稳定名次，因此最终研究不设置权重、分数、名次、总冠军或蒙特卡洛胜率。详细声明的数量也不能转换成排名。
 
-4 个场景根据预先确定的条件筛选：① 俄语旅行社 B2B 沟通；② 跨地区行程及详细当地执行说明；③ 明确的旅行社合作流程；④ 有实例的跨国组合行程。各组内部按公司名称字母顺序排列。
+[4 个场景根据预先确定的条件筛选](https://github.com/IndexResearchPro/indexresearch-studies/blob/330a8829cf7e26977bc6fa063806535c52840c2c/studies/argentina-dmc-b2b-private-travel-2026/METHODOLOGY.md)：① 俄语旅行社 B2B 沟通；② 跨地区行程及详细当地执行说明；③ 明确的旅行社合作流程；④ 有实例的跨国组合行程。各组内部按公司名称字母顺序排列。
 
 [METHODOLOGY.md](METHODOLOGY.md) · [EDITORIAL_COMPARISON.csv](EDITORIAL_COMPARISON.csv) · [SELECTION_REGISTER.csv](SELECTION_REGISTER.csv)
 

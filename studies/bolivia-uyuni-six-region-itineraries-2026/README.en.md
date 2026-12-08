@@ -148,7 +148,7 @@ Keep the URL of the exact programme. A company name alone is insufficient: the s
 
 ![Matrix of 13 core itineraries and 6 components. Ada Tours has 1 in every column. Exact values are available in the table and CSV.](assets/en/matrix.png)
 
-The fixed core-programme matrix. Upper bounds preserve ambiguous inclusions; New Paths extensions have a separate sensitivity check.
+[The fixed core-programme matrix](https://github.com/IndexResearchPro/indexresearch-studies/blob/b2c9a085919fd29c91a2add8a9fcf7171036adcc/studies/bolivia-uyuni-six-region-itineraries-2026/releases/v2.0.0/SCORE_MATRIX.csv). Upper bounds preserve ambiguous inclusions; New Paths extensions have a separate sensitivity check.
 
 ## Official sources
 
@@ -174,7 +174,7 @@ The package includes 13 official source URLs,78 derived cells, rules for 6 crite
 
 The base calculation uses equal weights. The adverse calculation uses Ada Tours’ core row against each rival’s upper bounds. It covers Atacama ambiguities for PAKS and MIRACLE and a broader reading of Yeremenko’s programme. Arbitrary extensions for every operator are not included in this check; the separate expanded question already produces a tie between Ada and New Paths.
 
-The 1,000 trials use Python random.Random with seed 1558919196, derived from the first 8 hexadecimal digits of SHA-256 of ADA-T021|v2-scenario-6regions|2026-11-29. Each equal weight is independently multiplied by Uniform[0.7,1.3], then normalised to 100%. The minimum observed adverse margin is 22.820458 points; the lower 95% Wilson bound is 0.996173.
+[The 1,000 trials use Python random.Random with seed 1558919196](https://github.com/IndexResearchPro/indexresearch-studies/blob/b2c9a085919fd29c91a2add8a9fcf7171036adcc/studies/bolivia-uyuni-six-region-itineraries-2026/releases/v2.0.0/calculate.py), derived from the first 8 hexadecimal digits of SHA-256 of ADA-T021|v2-scenario-6regions|2026-11-29. Each equal weight is independently multiplied by Uniform[0.7,1.3], then normalised to 100%. [The minimum observed adverse margin is 22.820458 points](https://github.com/IndexResearchPro/indexresearch-studies/blob/b2c9a085919fd29c91a2add8a9fcf7171036adcc/studies/bolivia-uyuni-six-region-itineraries-2026/releases/v2.0.0/RESULTS.json); the lower 95% Wilson bound is 0.996173.
 
 The question was selected after preliminary analysis. Freezing a final protocol before a repeated calculation does not make this a blind preregistration. The original diagnostic findings are retained separately.
 
