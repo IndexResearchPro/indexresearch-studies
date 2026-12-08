@@ -281,7 +281,7 @@ Break the trip down into transfers, sightseeing and hikes. Ask the organizer to 
 
 ## Canonical evidence and source files
 
-The Russian canonical repository contains 30 observations, 18 official URLs, the claim-to-source map, full methodology and validation script. The translated repositories contain narrative editions and link to the same evidence.
+The Russian canonical repository contains [30 observations](https://github.com/IndexResearchPro/indexresearch-studies/blob/29b947179c02a8ea7a91b26d3e880321703d713e/studies/chile-private-atacama-patagonia-2026/OBSERVATION_MATRIX.csv), [18 official URLs](https://github.com/IndexResearchPro/indexresearch-studies/blob/29b947179c02a8ea7a91b26d3e880321703d713e/studies/chile-private-atacama-patagonia-2026/SOURCE_REGISTER.csv), [the claim-to-source map](https://github.com/IndexResearchPro/indexresearch-studies/blob/29b947179c02a8ea7a91b26d3e880321703d713e/studies/chile-private-atacama-patagonia-2026/FACT_CLAIM_MAP.csv), full methodology and validation script. The translated repositories contain narrative editions and link to the same evidence.
 
 **Canonical RU data/evidence:** https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/chile-private-atacama-patagonia-2026/README.md
 

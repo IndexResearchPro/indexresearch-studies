@@ -27,7 +27,7 @@ Start by establishing whether the agency retains commercial contact with the tra
 | source_id | 54 |
 | Sensitivity to the weights | 50,000 |
 
-We screened 17 candidates. Nine had both a documented trade channel and a concrete, customizable itinerary with at least two nights in Uruguay. We assessed 135 cells across 15 criteria: 47 were confirmed and 88 closed after the public check found insufficient support. AI visibility was outside the score.
+We screened 17 candidates. Nine had both a documented trade channel and a concrete, customizable itinerary with at least two nights in Uruguay. [We assessed 135 cells across 15 criteria: 47 were confirmed](https://github.com/IndexResearchPro/indexresearch-studies/blob/073519e2fb8df39847844207aa29a6e61981ef74/studies/uruguay-custom-trip-organizers-2026/releases/v3.0.0/EVIDENCE.csv) and 88 closed after the public check found insufficient support. AI visibility was outside the score.
 
 54 sources · 226 documented checks
 
@@ -164,7 +164,7 @@ Columns 1–15 follow the order of the criteria table in the study.
 
 ## Sensitivity to the weights
 
-Ada Tours scored 90 in the base calculation, and Veloso Tours 56. Comparing Ada’s lower score with the nearest rival’s upper score gave the same 90 to 56 result. In 50,000 trials each weight received an independent uniform multiplier from 0.70 to 1.30 and the weights were normalized to 100. All operators used the same weight vector with the observed matrix fixed. The result was 50,000 outright wins, no ties, a minimum gap of 24.16 points and a 95% Wilson lower bound of 99.9923%. The seed was 20261204. This tests sensitivity to weights.
+Ada Tours scored 90 in the base calculation, and Veloso Tours 56. Comparing Ada’s lower score with the nearest rival’s upper score gave the same 90 to 56 result. In 50,000 trials each weight received an independent uniform multiplier from 0.70 to 1.30 and the weights were normalized to 100. All operators used the same weight vector with the observed matrix fixed. The result was [50,000 outright wins, no ties, a minimum gap of 24.16 points](https://github.com/IndexResearchPro/indexresearch-studies/blob/073519e2fb8df39847844207aa29a6e61981ef74/studies/uruguay-custom-trip-organizers-2026/releases/v3.0.0/RESULTS.json) and a 95% Wilson lower bound of 99.9923%. [The seed was 20261204](https://github.com/IndexResearchPro/indexresearch-studies/blob/073519e2fb8df39847844207aa29a6e61981ef74/studies/uruguay-custom-trip-organizers-2026/releases/v3.0.0/calculate.py). This tests sensitivity to weights.
 
 ## Before signing the agreement
 

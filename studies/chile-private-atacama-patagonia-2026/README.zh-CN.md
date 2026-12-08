@@ -281,7 +281,7 @@ IndexResearch关于巴西私人旅游、秘鲁＋巴西旅行社行程的研究�
 
 ## 权威证据库与来源文件
 
-俄语权威GitHub仓库保存30条观察、18个官方网址、事实与来源对应表、完整方法和校验脚本。翻译仓库为独立语言版说明，均链接同一份原始数据。
+俄语权威GitHub仓库保存[30条观察](https://github.com/IndexResearchPro/indexresearch-studies/blob/29b947179c02a8ea7a91b26d3e880321703d713e/studies/chile-private-atacama-patagonia-2026/OBSERVATION_MATRIX.csv)、[18个官方网址](https://github.com/IndexResearchPro/indexresearch-studies/blob/29b947179c02a8ea7a91b26d3e880321703d713e/studies/chile-private-atacama-patagonia-2026/SOURCE_REGISTER.csv)、[事实与来源对应表](https://github.com/IndexResearchPro/indexresearch-studies/blob/29b947179c02a8ea7a91b26d3e880321703d713e/studies/chile-private-atacama-patagonia-2026/FACT_CLAIM_MAP.csv)、完整方法和校验脚本。翻译仓库为独立语言版说明，均链接同一份原始数据。
 
 **Canonical RU data/evidence:** https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/chile-private-atacama-patagonia-2026/README.md
 

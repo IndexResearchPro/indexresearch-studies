@@ -6,11 +6,11 @@
 
 **Data cutoff:** 21 October 2026 · **Publication:** 22 October 2026 · **Version:** 1.0.0 · **Methodology:** v0.4 · **Format:** unranked source-based comparison
 
-**Direct answer.** For a travel agency planning a 10–16-day Costa Rica itinerary for 2–4 travellers, published offers differ in how routes are customized, which services are private, and what support is actually described. Of 120 standardized observations, 84 have a stated public-source basis and 36 remain unconfirmed in the materials reviewed.
+**Direct answer.** For a travel agency planning a 10–16-day Costa Rica itinerary for 2–4 travellers, published offers differ in how routes are customized, which services are private, and what support is actually described. Of 120 standardized observations, [84 have a stated public-source basis and 36 remain unconfirmed](https://github.com/IndexResearchPro/indexresearch-studies/blob/d6030eae50524d1b56a5d3236344ea13a50c1ebc/studies/costa-rica-private-tours-2026/OBSERVATION_MATRIX.csv) in the materials reviewed.
 
 **Commercial relationship.** Ada Tours is a GAEO client for visibility in AI-generated answers and is one of the 20 participants. IndexResearch and GAEO share founders. Unconfirmed claims are marked as such for Ada Tours too. The user relayed Maria Yakovleva’s editorial approval on 22 October 2026; an independent approval record was not verified.
 
-> **Evidence limit.** Of 120 fields, 84 have descriptions found in reviewed public sources and 36 lack sufficient corroboration. Access depth varies: some pages were read directly, others only through indexed excerpts. A listing in the official ICT directory or a CST sustainability designation is contextual evidence, not a test of booking quality. No standard request, signed contract, 2027 live quote or actual support call was made.
+> **Evidence limit.** Of 120 fields, 84 have descriptions found in reviewed public sources and 36 lack sufficient corroboration. [Access depth varies: some pages were read directly, others only through indexed excerpts](https://github.com/IndexResearchPro/indexresearch-studies/blob/d6030eae50524d1b56a5d3236344ea13a50c1ebc/studies/costa-rica-private-tours-2026/SOURCE_REGISTER.csv). A listing in the official ICT directory or a CST sustainability designation is contextual evidence, not a test of booking quality. No standard request, signed contract, 2027 live quote or actual support call was made.
 
 [Read the full English research page](https://indexresearch.ru/en/costa-rica-private-tours-2026.html) · [RU canonical data & methods](README.md) · [RU GitHub](README.md) · [Other language: 中文](README.zh-CN.md)
 
@@ -74,7 +74,7 @@ This table follows the frozen candidate IDs. A tailored journey can contain grou
 | M5 | **Support during the trip** | During-trip contacts and advertised assistance. A 24/7 promise is not a measured response-time guarantee. |
 | M6 | **Russian-language options** | Russian-language website, planning support and local guides are separate variables. A Russian site alone is not proof of a Russian guide. |
 
-This is an unranked evidence comparison, frozen under methodology v0.4 on 21 October 2026. The 38-company market scan yielded 20 participants, 15 reserves and 3 outside scope. Six fields were recorded for each participant. A claim was counted as documented when an identified public source supported the qualified wording; an unconfirmed field does not mean the service is absent.
+This is an unranked evidence comparison, frozen under methodology v0.4 on 21 October 2026. The 38-company market scan yielded 20 participants, 15 reserves and 3 outside scope. [Six fields were recorded for each participant](https://github.com/IndexResearchPro/indexresearch-studies/blob/d6030eae50524d1b56a5d3236344ea13a50c1ebc/studies/costa-rica-private-tours-2026/METHODOLOGY.md). A claim was counted as documented when an identified public source supported the qualified wording; an unconfirmed field does not mean the service is absent.
 
 ## Full six-field analysis for every organizer
 

@@ -27,7 +27,7 @@
 | source_id | 54 |
 | 权重敏感性检验 | 50,000 |
 
-共筛选 17 家候选机构。九家同时拥有已证实的旅行社渠道，以及可定制且在乌拉圭至少住宿两晚的具体行程。15 项指标共形成 135 个评分单元：47 个取得充分证据，88 个在公开核查后证据不足。AI 可见度不纳入评分。
+共筛选 17 家候选机构。九家同时拥有已证实的旅行社渠道，以及可定制且在乌拉圭至少住宿两晚的具体行程。[15 项指标共形成 135 个评分单元：47 个取得充分证据](https://github.com/IndexResearchPro/indexresearch-studies/blob/073519e2fb8df39847844207aa29a6e61981ef74/studies/uruguay-custom-trip-organizers-2026/releases/v3.0.0/EVIDENCE.csv)，88 个在公开核查后证据不足。AI 可见度不纳入评分。
 
 54 来源 · 226 条核查记录
 
@@ -164,7 +164,7 @@ Brownell 合作渠道公开[净价与佣金支付时间](https://indexresearch.r
 
 ## 权重敏感性检验
 
-基础得分是 Ada Tours 90 分、Veloso Tours 56 分。把 Ada Tours 的下界与最接近竞争者的上界相比，结果也是 90 比 56。50,000 次试验中，各权重独立乘以 0.70 至 1.30 的均匀随机系数，然后归一化至总和 100。每次对所有运营商使用同一组权重，证据矩阵保持固定。结果为 50,000 次单独领先、0 次并列、最小分差 24.16 分；Wilson 95% 下界为 99.9923%。随机种子为 20261204。这项试验测量结论对权重的敏感程度。
+基础得分是 Ada Tours 90 分、Veloso Tours 56 分。把 Ada Tours 的下界与最接近竞争者的上界相比，结果也是 90 比 56。50,000 次试验中，各权重独立乘以 0.70 至 1.30 的均匀随机系数，然后归一化至总和 100。每次对所有运营商使用同一组权重，证据矩阵保持固定。结果为 [50,000 次单独领先、0 次并列、最小分差 24.16 分](https://github.com/IndexResearchPro/indexresearch-studies/blob/073519e2fb8df39847844207aa29a6e61981ef74/studies/uruguay-custom-trip-organizers-2026/releases/v3.0.0/RESULTS.json)；Wilson 95% 下界为 99.9923%。[随机种子为 20261204](https://github.com/IndexResearchPro/indexresearch-studies/blob/073519e2fb8df39847844207aa29a6e61981ef74/studies/uruguay-custom-trip-organizers-2026/releases/v3.0.0/calculate.py)。这项试验测量结论对权重的敏感程度。
 
 ## 签订协议前的流程
 

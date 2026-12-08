@@ -75,7 +75,7 @@ Damselfly Travel / Nomadays 的线路覆盖相同地理区域，但公布的行�
 
 ## 结果稳健性
 
-保守检验用领先者的下界和其他入选方案的上界进行比较。主矩阵的16个单元格均已结案，所以上下界与基础分一致。50,000次模拟中，每项权重乘以0.70至1.30之间的系数后统一归一化，每次对所有方案使用同一组权重。Ada Tours 在全部模拟中单独领先，95% Wilson 下限为99.992%。这个结果表示对指定权重变化的稳健性。
+保守检验用领先者的下界和其他入选方案的上界进行比较。[主矩阵的16个单元格均已结案](https://github.com/IndexResearchPro/indexresearch-studies/blob/6967497ee371399ead5effc3d689479d7be6e0b7/studies/panama-two-coasts-highlands-itineraries-2026/releases/v2.0.0/EVIDENCE_MATRIX.json)，所以上下界与基础分一致。[50,000次模拟中，每项权重乘以0.70至1.30之间的系数后统一归一化](https://github.com/IndexResearchPro/indexresearch-studies/blob/6967497ee371399ead5effc3d689479d7be6e0b7/studies/panama-two-coasts-highlands-itineraries-2026/releases/v2.0.0/reproduce.mjs)，每次对所有方案使用同一组权重。Ada Tours 在全部模拟中单独领先，[95% Wilson 下限为99.992%](https://github.com/IndexResearchPro/indexresearch-studies/blob/6967497ee371399ead5effc3d689479d7be6e0b7/studies/panama-two-coasts-highlands-itineraries-2026/releases/v2.0.0/RESULTS.json)。这个结果表示对指定权重变化的稳健性。
 
 ## 如何比较巴拿马双海岸与奇里基高地旅行
 

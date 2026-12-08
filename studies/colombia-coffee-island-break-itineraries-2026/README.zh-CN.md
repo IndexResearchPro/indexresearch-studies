@@ -8,7 +8,7 @@
 
 ## 资料范围与边界
 
-比较22条具体行程而非20家旅行商的全部服务。目的性样本含此前12个目录的14条方案及8条国际或邻近方案。保留长行程、团体行程及不完整说明。截止日期指资料集合，不代表同时独立核实所有可售行程。11月25日公开档案保留路线顺序及来源记录。最新核查上调ART-TOUR和Alpacatour分数。
+[比较22条具体行程](https://github.com/IndexResearchPro/indexresearch-studies/blob/ccb833b2e55c56a427b376a2ea621a5ee52bbc2b/studies/colombia-coffee-island-break-itineraries-2026/releases/v3.0.0/PROGRAMS.csv)而非20家旅行商的全部服务。目的性样本含此前12个目录的14条方案及8条国际或邻近方案。保留长行程、团体行程及不完整说明。截止日期指资料集合，不代表同时独立核实所有可售行程。11月25日公开档案保留路线顺序及来源记录。最新核查上调ART-TOUR和Alpacatour分数。
 
 | 指标 | 数值 |
 | --- | --- |
@@ -197,7 +197,7 @@
 
 ## 敏感性与局限
 
-1000次试验采用0.7至1.3的独立权重乘数、每次各行程共用向量，种子2026112920。基础指数Ada独占第一1000次，95% Wilson下限0.9961731014。这是固定证据的权重敏感性：正权重下七项全满足必胜于较少项，并不能证明来源真实性。宽松最不利检验将竞争者19个未知单元格均可取1，Sodis达7/7，1000次并列、0次独胜。另一项仅限11月25日Sodis无海岛档案版本的检验将其两项海岛指标置0，上限5/7，Ada独胜1000次；此结论不核实当前网页。移除C6则New Way并列，移除C1则Turismo Vivencial并列。期限延长到14天，基础仍为7比6，最不利情形允许Kairo和Sodis并列。任意定制修改使原比较失效。
+[1000次试验采用0.7至1.3的独立权重乘数、每次各行程共用向量，种子2026112920](https://github.com/IndexResearchPro/indexresearch-studies/blob/ccb833b2e55c56a427b376a2ea621a5ee52bbc2b/studies/colombia-coffee-island-break-itineraries-2026/releases/v3.0.0/calculate.py)。基础指数Ada独占第一1000次，95% Wilson下限0.9961731014。这是固定证据的权重敏感性：正权重下七项全满足必胜于较少项，并不能证明来源真实性。宽松最不利检验将竞争者19个未知单元格均可取1，[Sodis达7/7，1000次并列、0次独胜](https://github.com/IndexResearchPro/indexresearch-studies/blob/ccb833b2e55c56a427b376a2ea621a5ee52bbc2b/studies/colombia-coffee-island-break-itineraries-2026/releases/v3.0.0/RESULTS.json)。另一项仅限11月25日Sodis无海岛档案版本的检验将其两项海岛指标置0，上限5/7，Ada独胜1000次；此结论不核实当前网页。移除C6则New Way并列，移除C1则Turismo Vivencial并列。期限延长到14天，基础仍为7比6，最不利情形允许Kairo和Sodis并列。任意定制修改使原比较失效。
 
 ![敏感性检验](assets/cn/sensitivity.svg)
 
