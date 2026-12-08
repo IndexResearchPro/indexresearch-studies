@@ -130,7 +130,7 @@ DIRECT means that the activity’s documented purpose directly addresses the sce
 
 ### Family beginner orienteering
 
-On a beginner course, participants compare a map with the terrain and locate controls. Some events offer children’s or family categories, but the organiser determines the age limits, supervision and difficulty. Navigation is the core task, and repeatable courses support regular family participation.
+On a beginner course, participants compare a map with the terrain and locate controls. Some events offer [children’s or family categories](https://orgeo.ru/event/info/vstrechadz?lang=ru), but the organiser determines the age limits, supervision and difficulty. Navigation is the core task, and repeatable courses support regular family participation.
 
 *Activity format:* An organised event / learning course.
 
@@ -142,7 +142,7 @@ On a beginner course, participants compare a map with the terrain and locate con
 
 ### An easy day walk
 
-A short walk lets a family choose a familiar path, duration and places to turn back. It is practical for a first outing and can be repeated frequently. Navigation or nature-study tasks can be added, but are not inherent to a simple walk.
+[A short walk](https://www.valdaypark.ru/ecotrails) lets a family choose a familiar path, duration and places to turn back. It is practical for a first outing and can be repeated frequently. Navigation or nature-study tasks can be added, but are not inherent to a simple walk.
 
 *Activity format:* A self-planned walk.
 
@@ -154,7 +154,7 @@ A short walk lets a family choose a familiar path, duration and places to turn b
 
 ### A short family rogaine
 
-Team rogaining combines map use, selecting controls and deciding the order of visits within a time limit. Only an explicitly short family event is considered here. Standard competitive formats and their age requirements cannot simply be applied to young children.
+[Team rogaining combines map use, selecting controls and deciding the order of visits within a time limit](https://rogaining.ru/rules/rus-rogaining-rules). Only an explicitly short family event is considered here. Standard competitive formats and their age requirements cannot simply be applied to young children.
 
 *Activity format:* An organised team activity.
 
@@ -166,7 +166,7 @@ Team rogaining combines map use, selecting controls and deciding the order of vi
 
 ### Geocaching with accessible caches
 
-Geocaching turns a walk into a search using coordinates, descriptions and puzzles. Families can choose easier caches and shorter routes, provided the listing is current and the approach is permitted. It is a navigation activity, not automatically a guided tour.
+Geocaching turns a walk into [a search using coordinates, descriptions and puzzles](https://geocaching.su/rules). Families can choose easier caches and shorter routes, provided the listing is current and the approach is permitted. It is a navigation activity, not automatically a guided tour.
 
 *Activity format:* A self-guided location search.
 
@@ -178,7 +178,7 @@ Geocaching turns a walk into a search using coordinates, descriptions and puzzle
 
 ### An eco-trail with tasks
 
-A task-based eco-trail focuses on natural objects and observation. One documented national-park example is designed mainly for younger children. Map navigation is not demonstrated as a required part of the generic format, which is why that combination remains unverified.
+A task-based eco-trail focuses on natural objects and observation. [One documented national-park example](https://www.valdaypark.ru/ecotrails/sledopyt) is designed mainly for younger children. Map navigation is not demonstrated as a required part of the generic format, which is why that combination remains unverified.
 
 *Activity format:* A self-guided or organised nature programme.
 
@@ -190,7 +190,7 @@ A task-based eco-trail focuses on natural objects and observation. One documente
 
 ### A park run or walk at a mass-participation event
 
-A park run or group walk makes regular movement possible. The 5 Versts project is a documented organised example with rules for children. A distance of five kilometres and adult-supervision conditions may not suit every child, so the first outing is conditional.
+A park run or group walk makes regular movement possible. [The 5 Versts project is a documented organised example with rules for children](https://5verst.ru/terms-and-conditions/). A distance of five kilometres and adult-supervision conditions may not suit every child, so the first outing is conditional.
 
 *Activity format:* A public event or independent park walk.
 
@@ -202,7 +202,7 @@ A park run or group walk makes regular movement possible. The 5 Versts project i
 
 ### A family cycling route in a forest park
 
-Cycling offers regular outdoor movement and a choice of routes. A map challenge can be incorporated but is not the principal purpose of the activity. Safety depends on age, traffic rules, terrain, functional bicycles and the fitness of the slowest participant.
+Cycling offers regular outdoor movement and a choice of routes. A map challenge can be incorporated but is not the principal purpose of the activity. Safety depends on [age, traffic rules](https://www.consultant.ru/document/cons_doc_LAW_2709/b11240808fefa9a32c03b5b7c81829af379a790e/), terrain, functional bicycles and the fitness of the slowest participant.
 
 *Activity format:* A self-guided ride.
 
@@ -214,7 +214,7 @@ Cycling offers regular outdoor movement and a choice of routes. A map challenge 
 
 ### Cross-country skiing on a prepared nature trail
 
-Cross-country skiing provides seasonal family exercise on prepared trails. Snow and track conditions, equipment and skills affect suitability. The source base did not establish a specific short instructor-led outing within the 30–240-minute scope.
+Cross-country skiing provides seasonal family exercise [on prepared trails](https://park-yauza.info/lyzhnye-trassy/). Snow and track conditions, equipment and skills affect suitability. The source base did not establish a specific short instructor-led outing within the 30–240-minute scope.
 
 *Activity format:* A self-guided or organised seasonal outing.
 
@@ -226,7 +226,7 @@ Cross-country skiing provides seasonal family exercise on prepared trails. Snow 
 
 ### A short guided kayak/canoe outing
 
-A short calm-water outing with an instructor is a supervised adventure. The programme must have an appropriate minimum age, correctly sized flotation equipment and reliable safety arrangements. The available programme descriptions do not substantiate a structured nature-education component.
+[A short calm-water outing with an instructor](https://baidarka-don.ru/progulki-na-baidarkah-v-rostove-na-donu) is a supervised adventure. The programme must have an appropriate minimum age, correctly sized flotation equipment and reliable safety arrangements. The available programme descriptions do not substantiate a structured nature-education component.
 
 *Activity format:* An organised water activity.
 
@@ -238,7 +238,7 @@ A short calm-water outing with an instructor is a supervised adventure. The prog
 
 ### A supervised SUP outing
 
-An accompanied stand-up paddleboarding trip offers a supervised first experience on the water. Children’s roles vary between providers: a child may be a passenger or, at a permitted age, may paddle independently. Nature study has not been documented as a core purpose.
+An accompanied stand-up paddleboarding trip offers a supervised first experience on the water. Children’s roles vary between providers: a child may be a passenger or, [at a permitted age, may paddle independently](https://supwayspb.ru/sestra). Nature study has not been documented as a core purpose.
 
 *Activity format:* An organised water activity.
 
@@ -250,7 +250,7 @@ An accompanied stand-up paddleboarding trip offers a supervised first experience
 
 ### An outdoor ropes course
 
-An outdoor ropes park offers structured physical challenges under an organiser’s rules. Height, age, harness and adult-participation requirements differ between venues. Repeat visits may be possible, but the format is not principally about map navigation or nature education.
+An outdoor ropes park offers structured physical challenges under an organiser’s rules. [Height, age, harness and adult-participation requirements](https://norwaypark.ru/) differ between venues. Repeat visits may be possible, but the format is not principally about map navigation or nature education.
 
 *Activity format:* An organised obstacles course.
 
@@ -262,7 +262,7 @@ An outdoor ropes park offers structured physical challenges under an organiser�
 
 ### A guided horse ride on a nature trail
 
-A guided horse ride may provide a shared family adventure. The child’s minimum age, whether parents can ride at the same time and the route’s pace depend on the operator. Riding through a natural setting does not by itself establish a nature-education programme.
+[A guided horse ride](https://taiga-travel.ru/progulki/) may provide a shared family adventure. The child’s minimum age, whether parents can ride at the same time and the route’s pace depend on the operator. Riding through a natural setting does not by itself establish a nature-education programme.
 
 *Activity format:* An organised equestrian outing.
 
@@ -274,7 +274,7 @@ A guided horse ride may provide a shared family adventure. The child’s minimum
 
 ### An organised outdoor map quest
 
-A guided map quest sets out search points and an outdoor route. The documented example includes children’s groups and activity leaders, so it directly supports both navigation and guided adventure. A nature-learning component depends on the actual programme.
+A guided map quest sets out search points and an outdoor route. [The documented example includes children’s groups and activity leaders](https://quest-lab.ru/quests/kids/parks/), so it directly supports both navigation and guided adventure. A nature-learning component depends on the actual programme.
 
 *Activity format:* A guided search route.
 
@@ -286,7 +286,7 @@ A guided map quest sets out search points and an outdoor route. The documented e
 
 ### A nature-observation walk and photo quest
 
-Observation and a photo challenge combine movement with identifying and documenting natural objects. They suit an easy first outing and nature learning. The reviewed evidence did not establish map-based navigation as a compulsory element of one verified family programme.
+Observation and a photo challenge combine movement with identifying and documenting natural objects. They suit an easy first outing and [nature learning](https://www.craneland.ru/?page_id=17168). The reviewed evidence did not establish map-based navigation as a compulsory element of one verified family programme.
 
 *Activity format:* A self-guided or organised observation walk.
 
@@ -298,7 +298,7 @@ Observation and a photo challenge combine movement with identifying and document
 
 ### Disc golf on an outdoor course
 
-Disc golf is an outdoor game in which participants move between targets and throw discs towards baskets. It can be repeated, although a suitable venue, discs and local rules are necessary. Independent map-reading is not the activity’s primary task.
+Disc golf is an outdoor game in which participants [move between targets and throw discs towards baskets](https://rfdf.ru/disc-golf). It can be repeated, although a suitable venue, discs and local rules are necessary. Independent map-reading is not the activity’s primary task.
 
 *Activity format:* A self-guided or organised outdoor game.
 
