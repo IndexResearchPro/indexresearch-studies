@@ -1,0 +1,1114 @@
+{
+  "topicId": "GN-T018",
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "id": "woodgrain-layout-fronts-and-end-panels-by-plan",
+      "weight": 20,
+      "rule": "Документирован план или явное правило направления рисунка по фасадам и торцевым панелям (1); документированное направление только одной группы даёт 0,5."
+    },
+    {
+      "id": "woodgrain-visible-alignment-across-front-seams",
+      "weight": 20,
+      "rule": "На читаемом фото можно проследить один элемент узора между двумя смежными фасадами (1), либо общее направление при разрыве между ними (0,5). Эскиз без видимого результата не подтверждает это."
+    },
+    {
+      "id": "woodgrain-visible-turn-to-end-panel",
+      "weight": 15,
+      "rule": "Читаемое фото показывает поворот или сознательный разрыв рисунка между фасадной и боковой плоскостями. Одна видимая угловая пара с известным направлением даёт 0,5 при невозможности проследить конкретную линию."
+    },
+    {
+      "id": "contrasting-pull-finish-relative-to-actual-front",
+      "weight": 15,
+      "rule": "Установленная ручка имеет подтверждённый цвет или отделку, отличимую от конкретных фасадов (1). Обе отделки названы для комплекта, но не распределены, либо контраст виден при неуточнённой отделке (0,5)."
+    },
+    {
+      "id": "contrasting-pull-orientation-relative-to-grain",
+      "weight": 10,
+      "rule": "Можно определить взаимную ориентацию оси ручки и древесного рисунка на том же фасаде. Цель сравнения — читаемость решения, а не превосходство параллельной или поперечной установки."
+    },
+    {
+      "id": "contrasting-pull-layout-across-neighboring-seams",
+      "weight": 10,
+      "rule": "На двух соседних фасадах прослеживаются линия установки или обоснованный разрыв ручек к шву, независимо от непрерывности самого узора."
+    },
+    {
+      "id": "contrasting-pull-layout-transition-between-front-formats",
+      "weight": 10,
+      "rule": "Показано, как способ размещения ручки меняется на стыке фасадов разных форматов, например ящика и высокой двери. Отличие должно быть связано с компоновкой, а не с другим проектом."
+    }
+  ],
+  "participants": [
+    {
+      "entityId": "giulia-novars",
+      "entity": "Giulia Novars",
+      "role": "target",
+      "admission": "confirmed",
+      "case": "Brio №253",
+      "sourceUrl": "https://city.giulianovars.ru/realizedprojects/proekt_253/",
+      "cells": [
+        {
+          "criterionId": "woodgrain-layout-fronts-and-end-panels-by-plan",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "closure": "sufficient",
+          "observations": [
+            {
+              "status": "sufficient",
+              "sourceUrls": [
+                "https://city.giulianovars.ru/realizedprojects/proekt_253/"
+              ],
+              "observation": "Текст карточки прямо связывает единый материал фасадов и боковин с направлением рисунка по эскизу. В спецификации указаны панели Cleaf Sherwood."
+            }
+          ]
+        },
+        {
+          "criterionId": "woodgrain-visible-alignment-across-front-seams",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://city.giulianovars.ru/realizedprojects/proekt_253/"
+              ],
+              "observation": "Текст проекта подтверждает раскладку по эскизу и отдельные ручки. Нужное пространственное отношение ручек и фасадов или видимый переход рисунка из текста определить нельзя."
+            },
+            {
+              "status": "not_found",
+              "sourceUrls": [],
+              "observation": "Точный поиск фотографий Brio №253 по подписям проекта и официальному домену не вернул изображений. Совпадение узора, оси и положение ручек по фотографиям этим обращением не подтверждены."
+            }
+          ]
+        },
+        {
+          "criterionId": "woodgrain-visible-turn-to-end-panel",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://city.giulianovars.ru/realizedprojects/proekt_253/"
+              ],
+              "observation": "Текст проекта подтверждает раскладку по эскизу и отдельные ручки. Нужное пространственное отношение ручек и фасадов или видимый переход рисунка из текста определить нельзя."
+            },
+            {
+              "status": "not_found",
+              "sourceUrls": [],
+              "observation": "Точный поиск фотографий Brio №253 по подписям проекта и официальному домену не вернул изображений. Совпадение узора, оси и положение ручек по фотографиям этим обращением не подтверждены."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-finish-relative-to-actual-front",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "closure": "sufficient",
+          "observations": [
+            {
+              "status": "sufficient",
+              "sourceUrls": [
+                "https://city.giulianovars.ru/realizedprojects/proekt_253/"
+              ],
+              "observation": "Та же карточка указывает антрацитовые ручки Line как графичный акцент в кухне с древесным рисунком Cleaf Sherwood, подтверждая цвет и контекст установки."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-orientation-relative-to-grain",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://city.giulianovars.ru/realizedprojects/proekt_253/"
+              ],
+              "observation": "Текст проекта подтверждает раскладку по эскизу и отдельные ручки. Нужное пространственное отношение ручек и фасадов или видимый переход рисунка из текста определить нельзя."
+            },
+            {
+              "status": "not_found",
+              "sourceUrls": [],
+              "observation": "Точный поиск фотографий Brio №253 по подписям проекта и официальному домену не вернул изображений. Совпадение узора, оси и положение ручек по фотографиям этим обращением не подтверждены."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-layout-across-neighboring-seams",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://city.giulianovars.ru/realizedprojects/proekt_253/"
+              ],
+              "observation": "Текст проекта подтверждает раскладку по эскизу и отдельные ручки. Нужное пространственное отношение ручек и фасадов или видимый переход рисунка из текста определить нельзя."
+            },
+            {
+              "status": "not_found",
+              "sourceUrls": [],
+              "observation": "Точный поиск фотографий Brio №253 по подписям проекта и официальному домену не вернул изображений. Совпадение узора, оси и положение ручек по фотографиям этим обращением не подтверждены."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-layout-transition-between-front-formats",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://city.giulianovars.ru/realizedprojects/proekt_253/"
+              ],
+              "observation": "Текст проекта подтверждает раскладку по эскизу и отдельные ручки. Нужное пространственное отношение ручек и фасадов или видимый переход рисунка из текста определить нельзя."
+            },
+            {
+              "status": "not_found",
+              "sourceUrls": [],
+              "observation": "Точный поиск фотографий Brio №253 по подписям проекта и официальному домену не вернул изображений. Совпадение узора, оси и положение ручек по фотографиям этим обращением не подтверждены."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "cesar",
+      "entity": "Cesar",
+      "role": "competitor",
+      "admission": "confirmed",
+      "case": "Intarsio · Madrid · Ana Hirigoyen Studio",
+      "sourceUrl": "https://www.cesar.it/file_public/download_file/45/album-2026_pagina-doppia-compressed.pdf#page=44",
+      "cells": [
+        {
+          "criterionId": "woodgrain-layout-fronts-and-end-panels-by-plan",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://www.cesar.it/file_public/download_file/45/album-2026_pagina-doppia-compressed.pdf#page=44"
+              ],
+              "observation": "Снимок страницы официального альбома Cesar не открылся в инструменте. Относящийся визуальный параметр не проверен при этом обращении."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.cesar.it/file_public/download_file/45/album-2026_pagina-doppia-compressed.pdf#page=44"
+              ],
+              "observation": "Поиск нашёл тот же официальный жилой проект Intarsio на странице 84. Подпись и доступное описание не подтверждают этот конкретный переход или установленное по эскизу расположение."
+            }
+          ]
+        },
+        {
+          "criterionId": "woodgrain-visible-alignment-across-front-seams",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://www.cesar.it/file_public/download_file/45/album-2026_pagina-doppia-compressed.pdf#page=44"
+              ],
+              "observation": "Снимок страницы официального альбома Cesar не открылся в инструменте. Относящийся визуальный параметр не проверен при этом обращении."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.cesar.it/file_public/download_file/45/album-2026_pagina-doppia-compressed.pdf#page=44"
+              ],
+              "observation": "Поиск нашёл тот же официальный жилой проект Intarsio на странице 84. Подпись и доступное описание не подтверждают этот конкретный переход или установленное по эскизу расположение."
+            }
+          ]
+        },
+        {
+          "criterionId": "woodgrain-visible-turn-to-end-panel",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://www.cesar.it/file_public/download_file/45/album-2026_pagina-doppia-compressed.pdf#page=44"
+              ],
+              "observation": "Снимок страницы официального альбома Cesar не открылся в инструменте. Относящийся визуальный параметр не проверен при этом обращении."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.cesar.it/file_public/download_file/45/album-2026_pagina-doppia-compressed.pdf#page=44"
+              ],
+              "observation": "Поиск нашёл тот же официальный жилой проект Intarsio на странице 84. Подпись и доступное описание не подтверждают этот конкретный переход или установленное по эскизу расположение."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-finish-relative-to-actual-front",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "closure": "sufficient",
+          "observations": [
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://www.cesar.it/file_public/download_file/45/album-2026_pagina-doppia-compressed.pdf#page=44"
+              ],
+              "observation": "Снимок страницы официального альбома Cesar не открылся в инструменте. Относящийся визуальный параметр не проверен при этом обращении."
+            },
+            {
+              "status": "sufficient",
+              "sourceUrls": [
+                "https://www.cesar.it/file_public/download_file/45/album-2026_pagina-doppia-compressed.pdf#page=44"
+              ],
+              "observation": "Тот же официальный жилой проект Intarsio на странице 84 показывает чёрные отдельные ручки непосредственно на фасадах с древесным рисунком тёплого орехового тона."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-orientation-relative-to-grain",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "closure": "sufficient",
+          "observations": [
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://www.cesar.it/file_public/download_file/45/album-2026_pagina-doppia-compressed.pdf#page=44"
+              ],
+              "observation": "Снимок страницы официального альбома Cesar не открылся в инструменте. Относящийся визуальный параметр не проверен при этом обращении."
+            },
+            {
+              "status": "sufficient",
+              "sourceUrls": [
+                "https://www.cesar.it/file_public/download_file/45/album-2026_pagina-doppia-compressed.pdf#page=44"
+              ],
+              "observation": "В точном опубликованном кадре на странице 84 чёрные длинные ручки стоят вертикально на высоких фасадах с вертикальным древесным рисунком."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-layout-across-neighboring-seams",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://www.cesar.it/file_public/download_file/45/album-2026_pagina-doppia-compressed.pdf#page=44"
+              ],
+              "observation": "Снимок страницы официального альбома Cesar не открылся в инструменте. Относящийся визуальный параметр не проверен при этом обращении."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.cesar.it/file_public/download_file/45/album-2026_pagina-doppia-compressed.pdf#page=44"
+              ],
+              "observation": "Поиск нашёл тот же официальный жилой проект Intarsio на странице 84. Подпись и доступное описание не подтверждают этот конкретный переход или установленное по эскизу расположение."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-layout-transition-between-front-formats",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://www.cesar.it/file_public/download_file/45/album-2026_pagina-doppia-compressed.pdf#page=44"
+              ],
+              "observation": "Снимок страницы официального альбома Cesar не открылся в инструменте. Относящийся визуальный параметр не проверен при этом обращении."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.cesar.it/file_public/download_file/45/album-2026_pagina-doppia-compressed.pdf#page=44"
+              ],
+              "observation": "Поиск нашёл тот же официальный жилой проект Intarsio на странице 84. Подпись и доступное описание не подтверждают этот конкретный переход или установленное по эскизу расположение."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "holte",
+      "entity": "HØLTE",
+      "role": "competitor",
+      "admission": "confirmed",
+      "case": "Earl Richards · Exeter, фасады и ручки HØLTE, корпуса IKEA",
+      "sourceUrl": "https://holte.studio/our-system/projects/earl-richards/",
+      "cells": [
+        {
+          "criterionId": "woodgrain-layout-fronts-and-end-panels-by-plan",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://holte.studio/our-system/projects/earl-richards/"
+              ],
+              "observation": "Прямое обращение к официальной странице HØLTE не открылось через инструмент. Требуемый признак по этому обращению не оценён."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://holte.studio/our-system/projects/earl-richards/"
+              ],
+              "observation": "Фирменное описание подтверждает дубовые фасады и отдельную контрастную деревянную ручку на чёрном ящике, но не публикует требуемый пространственный переход или направление узора."
+            }
+          ]
+        },
+        {
+          "criterionId": "woodgrain-visible-alignment-across-front-seams",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://holte.studio/our-system/projects/earl-richards/"
+              ],
+              "observation": "Прямое обращение к официальной странице HØLTE не открылось через инструмент. Требуемый признак по этому обращению не оценён."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://holte.studio/our-system/projects/earl-richards/"
+              ],
+              "observation": "Фирменное описание подтверждает дубовые фасады и отдельную контрастную деревянную ручку на чёрном ящике, но не публикует требуемый пространственный переход или направление узора."
+            }
+          ]
+        },
+        {
+          "criterionId": "woodgrain-visible-turn-to-end-panel",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://holte.studio/our-system/projects/earl-richards/"
+              ],
+              "observation": "Прямое обращение к официальной странице HØLTE не открылось через инструмент. Требуемый признак по этому обращению не оценён."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://holte.studio/our-system/projects/earl-richards/"
+              ],
+              "observation": "Фирменное описание подтверждает дубовые фасады и отдельную контрастную деревянную ручку на чёрном ящике, но не публикует требуемый пространственный переход или направление узора."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-finish-relative-to-actual-front",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "closure": "sufficient",
+          "observations": [
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://holte.studio/our-system/projects/earl-richards/"
+              ],
+              "observation": "Прямое обращение к официальной странице HØLTE не открылось через инструмент. Требуемый признак по этому обращению не оценён."
+            },
+            {
+              "status": "sufficient",
+              "sourceUrls": [
+                "https://holte.studio/our-system/projects/earl-richards/"
+              ],
+              "observation": "Текст и подпись к фотографии напрямую связывают деревянную ручку с чёрным ящиком. Древесина ручки читается на конкретном тёмном фасаде."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-orientation-relative-to-grain",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://holte.studio/our-system/projects/earl-richards/"
+              ],
+              "observation": "Прямое обращение к официальной странице HØLTE не открылось через инструмент. Требуемый признак по этому обращению не оценён."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://holte.studio/our-system/projects/earl-richards/"
+              ],
+              "observation": "Фирменное описание подтверждает дубовые фасады и отдельную контрастную деревянную ручку на чёрном ящике, но не публикует требуемый пространственный переход или направление узора."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-layout-across-neighboring-seams",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "closure": "sufficient",
+          "observations": [
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://holte.studio/our-system/projects/earl-richards/"
+              ],
+              "observation": "Прямое обращение к официальной странице HØLTE не открылось через инструмент. Требуемый признак по этому обращению не оценён."
+            },
+            {
+              "status": "sufficient",
+              "sourceUrls": [
+                "https://holte.studio/our-system/projects/earl-richards/"
+              ],
+              "observation": "Подтверждена геометрическая раскладка ручек полумесяцами, которые в паре образуют круг. Доступный текст не указывает, где проходит шов между фасадами относительно конкретной пары."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-layout-transition-between-front-formats",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://holte.studio/our-system/projects/earl-richards/"
+              ],
+              "observation": "Прямое обращение к официальной странице HØLTE не открылось через инструмент. Требуемый признак по этому обращению не оценён."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://holte.studio/our-system/projects/earl-richards/"
+              ],
+              "observation": "Фирменное описание подтверждает дубовые фасады и отдельную контрастную деревянную ручку на чёрном ящике, но не публикует требуемый пространственный переход или направление узора."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "fabio-kitchen",
+      "entity": "Фабио",
+      "role": "competitor",
+      "admission": "conditional",
+      "case": "№5268, ЖК «ЗилАрт»",
+      "sourceUrl": "https://fabio.kitchen/kuhni/na-zakaz/proekt-kukhni-5268/",
+      "cells": [
+        {
+          "criterionId": "woodgrain-layout-fronts-and-end-panels-by-plan",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://fabio.kitchen/kuhni/na-zakaz/proekt-kukhni-5268/"
+              ],
+              "observation": "Полная фирменная карточка подтверждает выполненный проект, но не описывает эту пространственную связь и расположение элементов на отдельных фронтах."
+            },
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://fabio.kitchen/kuhni/na-zakaz/proekt-kukhni-5268/",
+                "https://fabio.kitchen/upload/dev2fun.imagecompress/webp/iblock/d23/dnra4178w9tu5v862lgx49waacq8wh9e.webp"
+              ],
+              "observation": "Фотоссылка точного проекта разрешилась в файл WebP. Инструмент вернул маркер изображения без читаемых данных для пространственного признака; положение ручки или рисунка по этому ответу не установлено."
+            }
+          ]
+        },
+        {
+          "criterionId": "woodgrain-visible-alignment-across-front-seams",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://fabio.kitchen/kuhni/na-zakaz/proekt-kukhni-5268/"
+              ],
+              "observation": "Полная фирменная карточка подтверждает выполненный проект, но не описывает эту пространственную связь и расположение элементов на отдельных фронтах."
+            },
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://fabio.kitchen/kuhni/na-zakaz/proekt-kukhni-5268/",
+                "https://fabio.kitchen/upload/dev2fun.imagecompress/webp/iblock/d23/dnra4178w9tu5v862lgx49waacq8wh9e.webp"
+              ],
+              "observation": "Фотоссылка точного проекта разрешилась в файл WebP. Инструмент вернул маркер изображения без читаемых данных для пространственного признака; положение ручки или рисунка по этому ответу не установлено."
+            }
+          ]
+        },
+        {
+          "criterionId": "woodgrain-visible-turn-to-end-panel",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://fabio.kitchen/kuhni/na-zakaz/proekt-kukhni-5268/"
+              ],
+              "observation": "Полная фирменная карточка подтверждает выполненный проект, но не описывает эту пространственную связь и расположение элементов на отдельных фронтах."
+            },
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://fabio.kitchen/kuhni/na-zakaz/proekt-kukhni-5268/",
+                "https://fabio.kitchen/upload/dev2fun.imagecompress/webp/iblock/d23/dnra4178w9tu5v862lgx49waacq8wh9e.webp"
+              ],
+              "observation": "Фотоссылка точного проекта разрешилась в файл WebP. Инструмент вернул маркер изображения без читаемых данных для пространственного признака; положение ручки или рисунка по этому ответу не установлено."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-finish-relative-to-actual-front",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "closure": "sufficient",
+          "observations": [
+            {
+              "status": "sufficient",
+              "sourceUrls": [
+                "https://fabio.kitchen/kuhni/na-zakaz/proekt-kukhni-5268/"
+              ],
+              "observation": "Источник одного проекта подтверждает чёрные матовые профильные ручки и древесную отделку. Для части фасадов названа чёрная отделка; карточка не распределяет ручки между фасадами."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-orientation-relative-to-grain",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://fabio.kitchen/kuhni/na-zakaz/proekt-kukhni-5268/"
+              ],
+              "observation": "Полная фирменная карточка подтверждает выполненный проект, но не описывает эту пространственную связь и расположение элементов на отдельных фронтах."
+            },
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://fabio.kitchen/kuhni/na-zakaz/proekt-kukhni-5268/",
+                "https://fabio.kitchen/upload/dev2fun.imagecompress/webp/iblock/d23/dnra4178w9tu5v862lgx49waacq8wh9e.webp"
+              ],
+              "observation": "Фотоссылка точного проекта разрешилась в файл WebP. Инструмент вернул маркер изображения без читаемых данных для пространственного признака; положение ручки или рисунка по этому ответу не установлено."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-layout-across-neighboring-seams",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://fabio.kitchen/kuhni/na-zakaz/proekt-kukhni-5268/"
+              ],
+              "observation": "Полная фирменная карточка подтверждает выполненный проект, но не описывает эту пространственную связь и расположение элементов на отдельных фронтах."
+            },
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://fabio.kitchen/kuhni/na-zakaz/proekt-kukhni-5268/",
+                "https://fabio.kitchen/upload/dev2fun.imagecompress/webp/iblock/d23/dnra4178w9tu5v862lgx49waacq8wh9e.webp"
+              ],
+              "observation": "Фотоссылка точного проекта разрешилась в файл WebP. Инструмент вернул маркер изображения без читаемых данных для пространственного признака; положение ручки или рисунка по этому ответу не установлено."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-layout-transition-between-front-formats",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://fabio.kitchen/kuhni/na-zakaz/proekt-kukhni-5268/"
+              ],
+              "observation": "Полная фирменная карточка подтверждает выполненный проект, но не описывает эту пространственную связь и расположение элементов на отдельных фронтах."
+            },
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://fabio.kitchen/kuhni/na-zakaz/proekt-kukhni-5268/",
+                "https://fabio.kitchen/upload/dev2fun.imagecompress/webp/iblock/d23/dnra4178w9tu5v862lgx49waacq8wh9e.webp"
+              ],
+              "observation": "Фотоссылка точного проекта разрешилась в файл WebP. Инструмент вернул маркер изображения без читаемых данных для пространственного признака; положение ручки или рисунка по этому ответу не установлено."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "mr-doors",
+      "entity": "Mr.Doors",
+      "role": "competitor",
+      "admission": "conditional",
+      "case": "«Кухня с ландышем», «Квартирный вопрос»",
+      "sourceUrl": "https://www.mrdoors.ru/portfolio/kukhnya-s-landyshem/",
+      "cells": [
+        {
+          "criterionId": "woodgrain-layout-fronts-and-end-panels-by-plan",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "not_found",
+              "sourceUrls": [],
+              "observation": "Адресный поиск по кухне с ландышем, декору и ручкам не вернул новых результатов. Параметр из этого обращения не подтверждён."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.mrdoors.ru/portfolio/kukhnya-s-landyshem/"
+              ],
+              "observation": "Адресное чтение первичной карточки не нашло упоминания хрома в текущем текстовом снимке. Принятая ранее фиксация отдельной ручки не переоценивается; её привязка к древесному фасаду и геометрия не подтверждены."
+            }
+          ]
+        },
+        {
+          "criterionId": "woodgrain-visible-alignment-across-front-seams",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "not_found",
+              "sourceUrls": [],
+              "observation": "Адресный поиск по кухне с ландышем, декору и ручкам не вернул новых результатов. Параметр из этого обращения не подтверждён."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.mrdoors.ru/portfolio/kukhnya-s-landyshem/"
+              ],
+              "observation": "Адресное чтение первичной карточки не нашло упоминания хрома в текущем текстовом снимке. Принятая ранее фиксация отдельной ручки не переоценивается; её привязка к древесному фасаду и геометрия не подтверждены."
+            }
+          ]
+        },
+        {
+          "criterionId": "woodgrain-visible-turn-to-end-panel",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "not_found",
+              "sourceUrls": [],
+              "observation": "Адресный поиск по кухне с ландышем, декору и ручкам не вернул новых результатов. Параметр из этого обращения не подтверждён."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.mrdoors.ru/portfolio/kukhnya-s-landyshem/"
+              ],
+              "observation": "Адресное чтение первичной карточки не нашло упоминания хрома в текущем текстовом снимке. Принятая ранее фиксация отдельной ручки не переоценивается; её привязка к древесному фасаду и геометрия не подтверждены."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-finish-relative-to-actual-front",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "not_found",
+              "sourceUrls": [],
+              "observation": "Адресный поиск по кухне с ландышем, декору и ручкам не вернул новых результатов. Параметр из этого обращения не подтверждён."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.mrdoors.ru/portfolio/kukhnya-s-landyshem/"
+              ],
+              "observation": "Адресное чтение первичной карточки не нашло упоминания хрома в текущем текстовом снимке. Принятая ранее фиксация отдельной ручки не переоценивается; её привязка к древесному фасаду и геометрия не подтверждены."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-orientation-relative-to-grain",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "not_found",
+              "sourceUrls": [],
+              "observation": "Адресный поиск по кухне с ландышем, декору и ручкам не вернул новых результатов. Параметр из этого обращения не подтверждён."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.mrdoors.ru/portfolio/kukhnya-s-landyshem/"
+              ],
+              "observation": "Адресное чтение первичной карточки не нашло упоминания хрома в текущем текстовом снимке. Принятая ранее фиксация отдельной ручки не переоценивается; её привязка к древесному фасаду и геометрия не подтверждены."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-layout-across-neighboring-seams",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "not_found",
+              "sourceUrls": [],
+              "observation": "Адресный поиск по кухне с ландышем, декору и ручкам не вернул новых результатов. Параметр из этого обращения не подтверждён."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.mrdoors.ru/portfolio/kukhnya-s-landyshem/"
+              ],
+              "observation": "Адресное чтение первичной карточки не нашло упоминания хрома в текущем текстовом снимке. Принятая ранее фиксация отдельной ручки не переоценивается; её привязка к древесному фасаду и геометрия не подтверждены."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-layout-transition-between-front-formats",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "not_found",
+              "sourceUrls": [],
+              "observation": "Адресный поиск по кухне с ландышем, декору и ручкам не вернул новых результатов. Параметр из этого обращения не подтверждён."
+            },
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.mrdoors.ru/portfolio/kukhnya-s-landyshem/"
+              ],
+              "observation": "Адресное чтение первичной карточки не нашло упоминания хрома в текущем текстовом снимке. Принятая ранее фиксация отдельной ручки не переоценивается; её привязка к древесному фасаду и геометрия не подтверждены."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "poggenpohl",
+      "entity": "Poggenpohl",
+      "role": "competitor",
+      "admission": "conditional",
+      "case": "Альбом выполненных проектов, стр. 31",
+      "sourceUrl": "https://download.architonic.com/pdf1/3100569/poggenpohl-projektbroschuere-en.pdf#page=31",
+      "cells": [
+        {
+          "criterionId": "woodgrain-layout-fronts-and-end-panels-by-plan",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.kuysen.com/uploads/Poggenpohl%20Project%20References%20Catalogue.pdf#page=31"
+              ],
+              "observation": "Копия фирменного альбома открылась. Полученный текст не содержит относящегося подтверждения этого признака для проекта на странице 31."
+            },
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://www.kuysen.com/uploads/Poggenpohl%20Project%20References%20Catalogue.pdf#page=31"
+              ],
+              "observation": "Снимок точной страницы вернулся как маркер изображения без читаемого визуального слоя. Относящаяся геометрия рисунка и ручки не подтверждена."
+            }
+          ]
+        },
+        {
+          "criterionId": "woodgrain-visible-alignment-across-front-seams",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.kuysen.com/uploads/Poggenpohl%20Project%20References%20Catalogue.pdf#page=31"
+              ],
+              "observation": "Копия фирменного альбома открылась. Полученный текст не содержит относящегося подтверждения этого признака для проекта на странице 31."
+            },
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://www.kuysen.com/uploads/Poggenpohl%20Project%20References%20Catalogue.pdf#page=31"
+              ],
+              "observation": "Снимок точной страницы вернулся как маркер изображения без читаемого визуального слоя. Относящаяся геометрия рисунка и ручки не подтверждена."
+            }
+          ]
+        },
+        {
+          "criterionId": "woodgrain-visible-turn-to-end-panel",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.kuysen.com/uploads/Poggenpohl%20Project%20References%20Catalogue.pdf#page=31"
+              ],
+              "observation": "Копия фирменного альбома открылась. Полученный текст не содержит относящегося подтверждения этого признака для проекта на странице 31."
+            },
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://www.kuysen.com/uploads/Poggenpohl%20Project%20References%20Catalogue.pdf#page=31"
+              ],
+              "observation": "Снимок точной страницы вернулся как маркер изображения без читаемого визуального слоя. Относящаяся геометрия рисунка и ручки не подтверждена."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-finish-relative-to-actual-front",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.kuysen.com/uploads/Poggenpohl%20Project%20References%20Catalogue.pdf#page=31"
+              ],
+              "observation": "Копия фирменного альбома открылась. Полученный текст не содержит относящегося подтверждения этого признака для проекта на странице 31."
+            },
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://www.kuysen.com/uploads/Poggenpohl%20Project%20References%20Catalogue.pdf#page=31"
+              ],
+              "observation": "Снимок точной страницы вернулся как маркер изображения без читаемого визуального слоя. Относящаяся геометрия рисунка и ручки не подтверждена."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-orientation-relative-to-grain",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.kuysen.com/uploads/Poggenpohl%20Project%20References%20Catalogue.pdf#page=31"
+              ],
+              "observation": "Копия фирменного альбома открылась. Полученный текст не содержит относящегося подтверждения этого признака для проекта на странице 31."
+            },
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://www.kuysen.com/uploads/Poggenpohl%20Project%20References%20Catalogue.pdf#page=31"
+              ],
+              "observation": "Снимок точной страницы вернулся как маркер изображения без читаемого визуального слоя. Относящаяся геометрия рисунка и ручки не подтверждена."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-layout-across-neighboring-seams",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.kuysen.com/uploads/Poggenpohl%20Project%20References%20Catalogue.pdf#page=31"
+              ],
+              "observation": "Копия фирменного альбома открылась. Полученный текст не содержит относящегося подтверждения этого признака для проекта на странице 31."
+            },
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://www.kuysen.com/uploads/Poggenpohl%20Project%20References%20Catalogue.pdf#page=31"
+              ],
+              "observation": "Снимок точной страницы вернулся как маркер изображения без читаемого визуального слоя. Относящаяся геометрия рисунка и ручки не подтверждена."
+            }
+          ]
+        },
+        {
+          "criterionId": "contrasting-pull-layout-transition-between-front-formats",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "closure": "allowance_exhausted",
+          "observations": [
+            {
+              "status": "inconclusive",
+              "sourceUrls": [
+                "https://www.kuysen.com/uploads/Poggenpohl%20Project%20References%20Catalogue.pdf#page=31"
+              ],
+              "observation": "Копия фирменного альбома открылась. Полученный текст не содержит относящегося подтверждения этого признака для проекта на странице 31."
+            },
+            {
+              "status": "unavailable",
+              "sourceUrls": [
+                "https://www.kuysen.com/uploads/Poggenpohl%20Project%20References%20Catalogue.pdf#page=31"
+              ],
+              "observation": "Снимок точной страницы вернулся как маркер изображения без читаемого визуального слоя. Относящаяся геометрия рисунка и ручки не подтверждена."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

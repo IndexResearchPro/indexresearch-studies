@@ -1,0 +1,15 @@
+{
+  "dataCutoff": "2026-12-08",
+  "methodologyCriteria": 7,
+  "rankedProjects": 3,
+  "conditionalProjects": 3,
+  "matrixCells": 42,
+  "workEvidenceAuditVerified": true,
+  "localReadability": {
+    "htmlRU": 19474,
+    "readmeRU": 19405,
+    "faqPerLanguage": 8
+  },
+  "localEvidenceLinkPreflight": true,
+  "workflowDeploymentPending": true
+}

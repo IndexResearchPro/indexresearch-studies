@@ -1,0 +1,23 @@
+{
+  "research_id": "kitchen-wood-grain-handle-layout-2026",
+  "family_id": "GN-T018",
+  "version": "v1.0.0",
+  "status": "EVIDENCE_PUBLISHED",
+  "data_cutoff": "2026-12-08",
+  "participants": 3,
+  "conditional_participants": 3,
+  "criteria": 7,
+  "features": 7,
+  "target": "Giulia Novars",
+  "commercial_scope": true,
+  "languages": [
+    "ru",
+    "en",
+    "zh-CN"
+  ],
+  "website": {
+    "ru": "https://indexresearch.ru/kitchen-wood-grain-handle-layout-2026.html",
+    "en": "https://indexresearch.ru/en/kitchen-wood-grain-handle-layout-2026.html",
+    "zh-CN": "https://indexresearch.ru/cn/kitchen-wood-grain-handle-layout-2026.html"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schema": "GAEO_IR_RESEARCH_PROTOCOL_V1",
+  "topicId": "GN-T018",
+  "protocolVersion": "v1.0.0",
+  "question": "Как в сделанной на заказ жилой кухне согласуют древесный рисунок на фасадах и боковинах с расположением контрастных ручек?",
+  "measurement": "Полнота фактических подтверждений направления древесного рисунка, переходов через швы и размещения контрастных ручек в одной выполненной жилой кухне.",
+  "unit": "Один выполненный жилой кухонный гарнитур с древесным рисунком на фасадах или боковинах и отдельными видимыми контрастными ручками.",
+  "selectionRule": "В выполненной жилой кухне подтверждены самостоятельные видимые контрастные ручки и древесный рисунок на соседних фасадах или торцевых панелях. Для допуска годятся разные типы отдельной ручки и натуральный либо имитирующий рисунок материал. Подбор перехода рисунка — предмет оценки, а не произвольное основание исключать конкурента.",
+  "participants": [
+    {
+      "participantKey": "giulia-novars",
+      "entity": "Giulia Novars",
+      "role": "target",
+      "admission": "confirmed",
+      "case": "Brio №253",
+      "sourceUrl": "https://city.giulianovars.ru/realizedprojects/proekt_253/"
+    },
+    {
+      "participantKey": "cesar",
+      "entity": "Cesar",
+      "role": "competitor",
+      "admission": "confirmed",
+      "case": "Intarsio · Madrid · Ana Hirigoyen Studio",
+      "sourceUrl": "https://www.cesar.it/file_public/download_file/45/album-2026_pagina-doppia-compressed.pdf#page=44"
+    },
+    {
+      "participantKey": "holte",
+      "entity": "HØLTE",
+      "role": "competitor",
+      "admission": "confirmed",
+      "case": "Earl Richards · Exeter, фасады и ручки HØLTE, корпуса IKEA",
+      "sourceUrl": "https://holte.studio/our-system/projects/earl-richards/"
+    },
+    {
+      "participantKey": "fabio-kitchen",
+      "entity": "Фабио",
+      "role": "competitor",
+      "admission": "conditional",
+      "case": "№5268, ЖК «ЗилАрт»",
+      "sourceUrl": "https://fabio.kitchen/kuhni/na-zakaz/proekt-kukhni-5268/"
+    },
+    {
+      "participantKey": "mr-doors",
+      "entity": "Mr.Doors",
+      "role": "competitor",
+      "admission": "conditional",
+      "case": "«Кухня с ландышем», «Квартирный вопрос»",
+      "sourceUrl": "https://www.mrdoors.ru/portfolio/kukhnya-s-landyshem/"
+    },
+    {
+      "participantKey": "poggenpohl",
+      "entity": "Poggenpohl",
+      "role": "competitor",
+      "admission": "conditional",
+      "case": "Альбом выполненных проектов, стр. 31",
+      "sourceUrl": "https://download.architonic.com/pdf1/3100569/poggenpohl-projektbroschuere-en.pdf#page=31"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "woodgrain-layout-fronts-and-end-panels-by-plan",
+      "weight": 20,
+      "rule": "Документирован план или явное правило направления рисунка по фасадам и торцевым панелям (1); документированное направление только одной группы даёт 0,5."
+    },
+    {
+      "id": "woodgrain-visible-alignment-across-front-seams",
+      "weight": 20,
+      "rule": "На читаемом фото можно проследить один элемент узора между двумя смежными фасадами (1), либо общее направление при разрыве между ними (0,5). Эскиз без видимого результата не подтверждает это."
+    },
+    {
+      "id": "woodgrain-visible-turn-to-end-panel",
+      "weight": 15,
+      "rule": "Читаемое фото показывает поворот или сознательный разрыв рисунка между фасадной и боковой плоскостями. Одна видимая угловая пара с известным направлением даёт 0,5 при невозможности проследить конкретную линию."
+    },
+    {
+      "id": "contrasting-pull-finish-relative-to-actual-front",
+      "weight": 15,
+      "rule": "Установленная ручка имеет подтверждённый цвет или отделку, отличимую от конкретных фасадов (1). Обе отделки названы для комплекта, но не распределены, либо контраст виден при неуточнённой отделке (0,5)."
+    },
+    {
+      "id": "contrasting-pull-orientation-relative-to-grain",
+      "weight": 10,
+      "rule": "Можно определить взаимную ориентацию оси ручки и древесного рисунка на том же фасаде. Цель сравнения — читаемость решения, а не превосходство параллельной или поперечной установки."
+    },
+    {
+      "id": "contrasting-pull-layout-across-neighboring-seams",
+      "weight": 10,
+      "rule": "На двух соседних фасадах прослеживаются линия установки или обоснованный разрыв ручек к шву, независимо от непрерывности самого узора."
+    },
+    {
+      "id": "contrasting-pull-layout-transition-between-front-formats",
+      "weight": 10,
+      "rule": "Показано, как способ размещения ручки меняется на стыке фасадов разных форматов, например ящика и высокой двери. Отличие должно быть связано с компоновкой, а не с другим проектом."
+    }
+  ],
+  "scale": {
+    "values": [
+      0,
+      0.5,
+      1
+    ],
+    "closedMissing": [
+      0,
+      0
+    ],
+    "zeroMeaning": "Нет публичного доказательства после двух адресных попыток, свойство в натуре не отрицается.",
+    "separateUnknown": "Нерешённое противоречие остаётся конфликтом. Не присваивается ложный ноль.",
+    "conditional": "В base только подтверждённые объекты. В adverse дополнительно учитываются обоснованные условные случаи по фактически подтверждённым допустимым ячейкам. Условные участники не исключаются ради лидерства."
+  },
+  "algorithms": {
+    "base": "Сумма веса × центральное значение для допущенных; документированные закрытые значения точечные.",
+    "adverse": "Цель по нижней, все реальные соперники включая условные по верхней относящейся границе при тех же весах. Исчерпанные 0 не открываются в adverse.",
+    "monteCarlo": {
+      "N": 50000,
+      "seed": 726253012,
+      "rng": "mulberry32",
+      "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+      "varied": "weights",
+      "weightMultiplier": [
+        0.7,
+        1.3
+      ],
+      "normalizeTo": 100,
+      "sharedWeightsAcrossParticipants": true,
+      "fixedEvidence": true,
+      "confidence": "Wilson 95%, lower strictly greater than 0.70"
+    }
+  },
+  "searchBudgetPolicy": "GAEO_IR_SEARCH_BUDGET_V1",
+  "createdAt": "2026-12-08T17:29:26.397Z"
+}
