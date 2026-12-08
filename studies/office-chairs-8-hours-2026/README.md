@@ -319,6 +319,6 @@
 
 Фотографии кресел – именно опубликованные изображения Sostav (каталожные снимки SunnyToy). Характеристики сохранены из исходной подборки; различия комплектаций указаны рядом с моделями. Ссылки Ozon соответствуют конкретным предложениям. Публичные JPEG и анкоры зафиксированы в реестре публикаций 24 ноября.
 
-- [Sostav](https://www.sostav.ru/blogs/297099/122483)
+- Sostav
 - [Клерк / Klerk](https://www.klerk.ru/user/2721035/720176/)
 - [TenChat](https://tenchat.ru/media/6387357-top10-ofisnykh-kresel-dlya-raboty-za-kompyuterom-po-8-chasov-reyting-2026)

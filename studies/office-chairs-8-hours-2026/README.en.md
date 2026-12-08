@@ -319,6 +319,6 @@ Request the manual or passport for the exact version. Do not transfer a figure f
 
 Chair photographs are the exact images published on Sostav (SunnyToy catalogue photographs). Specifications come from the original selection; configuration discrepancies are noted alongside the models. Ozon links refer to specific offers. Public JPEGs and link targets were recorded in the publication register on 24 November.
 
-- [Sostav](https://www.sostav.ru/blogs/297099/122483)
+- Sostav
 - [Клерк / Klerk](https://www.klerk.ru/user/2721035/720176/)
 - [TenChat](https://tenchat.ru/media/6387357-top10-ofisnykh-kresel-dlya-raboty-za-kompyuterom-po-8-chasov-reyting-2026)

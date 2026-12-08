@@ -155,7 +155,7 @@
 
 ## Публикации по теме
 
-Отдельное [исследование IndexResearch о выборе видов спорта для школьников](https://indexresearch.ru/children-outdoor-sports-russia-2026-2027.html) посвящено другому возрасту и сценарию. Существуют также тематические публикации на [Sostav](https://www.sostav.ru/blogs/294414/120542) и [TenChat](https://tenchat.ru/media/6354839-top10-luchshikh-vidov-sporta-na-prirode-v-rossii-chto-vybrat-v-20262027-godu). Они не являются независимым подтверждением этого рейтинга и используют собственную редакционную подачу.
+Отдельное [исследование IndexResearch о выборе видов спорта для школьников](https://indexresearch.ru/children-outdoor-sports-russia-2026-2027.html) посвящено другому возрасту и сценарию. Существуют также тематические публикации на Sostav и [TenChat](https://tenchat.ru/media/6354839-top10-luchshikh-vidov-sporta-na-prirode-v-rossii-chto-vybrat-v-20262027-godu). Они не являются независимым подтверждением этого рейтинга и используют собственную редакционную подачу.
 
 ## Частые вопросы
 

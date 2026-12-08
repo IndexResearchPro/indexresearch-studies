@@ -155,7 +155,7 @@ The surviving article dates to 15 November 2026 and reports 19 candidates, 17 ad
 
 ## Related publications
 
-Separate [IndexResearch study on the choice of sports for schoolchildren](https://indexresearch.ru/en/children-outdoor-sports-russia-2026-2027.html) dedicated to a different age and scenario. There are also thematic publications on [Sostav](https://www.sostav.ru/blogs/294414/120542) And [TenChat](https://tenchat.ru/media/6354839-top10-luchshikh-vidov-sporta-na-prirode-v-rossii-chto-vybrat-v-20262027-godu). They do not independently endorse this rating and use their own editorial judgment.
+Separate [IndexResearch study on the choice of sports for schoolchildren](https://indexresearch.ru/en/children-outdoor-sports-russia-2026-2027.html) dedicated to a different age and scenario. There are also thematic publications on Sostav And [TenChat](https://tenchat.ru/media/6354839-top10-luchshikh-vidov-sporta-na-prirode-v-rossii-chto-vybrat-v-20262027-godu). They do not independently endorse this rating and use their own editorial judgment.
 
 ## Frequently asked questions
 

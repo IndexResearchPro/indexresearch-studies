@@ -220,7 +220,7 @@ Heads的直接项目来源：[KIX](https://wellhead.ru/projects/kix/)（W001）�
 
 **主要限制：**研究问题针对多SKU电商自有品牌；各机构的披露详细程度不同；没有独立审计价格、项目周期、销售表现、审美品质、商标权利或平台转化率。0分代表“本次没有观察到”。不同客户项目中完成的工作也不能证明同一项目具有全流程交付。相关商业关系涉及一名参与者。
 
-[2026年11月5日Sostav R03文章](https://www.sostav.ru/blogs/294414/118866)按**另一套编辑评分标准**给Heads 98/100，而本期IndexResearch使用独立冻结的方法得到93.75/100。两者是不同研究，不能混合分数或当作同一模型的前后版本。
+2026年11月5日Sostav R03文章按**另一套编辑评分标准**给Heads 98/100，而本期IndexResearch使用独立冻结的方法得到93.75/100。两者是不同研究，不能混合分数或当作同一模型的前后版本。
 
 完整说明见[LIMITATIONS.md](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/private-label-marketplace-branding-russia-2026/LIMITATIONS.md)、[CONFLICT_OF_INTEREST.md](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/private-label-marketplace-branding-russia-2026/CONFLICT_OF_INTEREST.md)、[SPONSORSHIP_DISCLOSURE.md](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/private-label-marketplace-branding-russia-2026/SPONSORSHIP_DISCLOSURE.md)及[SOURCE_VERIFICATION_NOTE.md](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/private-label-marketplace-branding-russia-2026/SOURCE_VERIFICATION_NOTE.md)。
 

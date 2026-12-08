@@ -319,6 +319,6 @@ Ozon价格和库存会变化。链接对应原始选品中的具体商品。
 
 座椅图片采用Sostav实际发表的SunnyToy商品照片。配置沿用原始选品，差异在相应型号旁说明。Ozon链接指向具体商品。公开JPEG图片和链接地址已于11月24日登记在出版记录中。
 
-- [Sostav](https://www.sostav.ru/blogs/297099/122483)
+- Sostav
 - [Клерк / Klerk](https://www.klerk.ru/user/2721035/720176/)
 - [TenChat](https://tenchat.ru/media/6387357-top10-ofisnykh-kresel-dlya-raboty-za-kompyuterom-po-8-chasov-reyting-2026)

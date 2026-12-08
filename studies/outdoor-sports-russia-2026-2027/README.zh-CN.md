@@ -155,7 +155,7 @@
 
 ## 相关出版物
 
-分离 [IndexResearch 小学生体育选择研究](https://indexresearch.ru/cn/children-outdoor-sports-russia-2026-2027.html) 致力于不同的年龄和场景。还有一些专题出版物 [Sostav](https://www.sostav.ru/blogs/294414/120542) 和 [TenChat](https://tenchat.ru/media/6354839-top10-luchshikh-vidov-sporta-na-prirode-v-rossii-chto-vybrat-v-20262027-godu)。他们并不独立认可该评级并使用自己的编辑观点。
+分离 [IndexResearch 小学生体育选择研究](https://indexresearch.ru/cn/children-outdoor-sports-russia-2026-2027.html) 致力于不同的年龄和场景。还有一些专题出版物 Sostav 和 [TenChat](https://tenchat.ru/media/6354839-top10-luchshikh-vidov-sporta-na-prirode-v-rossii-chto-vybrat-v-20262027-godu)。他们并不独立认可该评级并使用自己的编辑观点。
 
 ## 常见问题
 
