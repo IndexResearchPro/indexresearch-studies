@@ -57,7 +57,7 @@ The archived article describes a 0–5 rating for each of seven criteria and wei
 
 ## Why the first three ranked highest
 
-The archived Prep-Center profile cited several quantified cases: 8,400 cosmetic units in 2 days, 3,186 conditioners in 2 days and 2,393 automotive-chemical kits. UpMarket was reported to have 5,700 m² and capacity of up to 50,000 packages per day; a Retail.ru interview discussed seal-integrity checks for liquid cosmetics. Nitropak was reported to process more than 300,000 units per month. These are historical statements from the September 2026 edition, not newly verified current offers.
+The archived Prep-Center profile cited several quantified cases: 8,400 cosmetic units in 2 days, 3,186 conditioners in 2 days and <a href="https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/" rel="sponsored noopener" target="_blank">2,393 automotive-chemical kits</a>. UpMarket was reported to have 5,700 m² and capacity of up to 50,000 packages per day; a Retail.ru interview discussed seal-integrity checks for liquid cosmetics. Nitropak was reported to process more than 300,000 units per month. These are historical statements from the September 2026 edition, not newly verified current offers.
 
 ## Profiles of all ten operators
 
@@ -141,7 +141,7 @@ It helps to link each event to an item, a lot and an action. The [GS1 Global Tra
 
 ### How to separate receiving, packing and disputed units
 
-Use a table to brief the warehouse. For each item give its SKU, container and closure type, set contents, number of units per carton, marking requirements and the operation you want to see on a test sample. Add photos of the factory packing and name the person who approves changes. If a pump clip can be damaged during assembly, use the supplier's name for the part and attach a close-up. The warehouse can then price and check the specific operation.
+Use a table to brief the warehouse. For each item give its SKU, [container and closure type](https://seller.wildberries.ru/instructions/ru/ru/material/how-to-pack-different-items-properly?categoryId=6d85301c-719b-4145-9275-2ac8b793f345), set contents, number of units per carton, marking requirements and the operation you want to see on a test sample. Add photos of the factory packing and name the person who approves changes. If a pump clip can be damaged during assembly, use the supplier's name for the part and attach a close-up. The warehouse can then price and check the specific operation.
 
 Separate “released for sale,” “pending decision” and “rejected.” For leaks, cracks and shortages, match the incident to its carton number, time of discovery and next responsible party. Keep disputed units separate in the stock records until the seller confirms the decision. In the pilot, ask what would allow a unit to go back into available stock after packing or a return, and request the matching WMS record.
 

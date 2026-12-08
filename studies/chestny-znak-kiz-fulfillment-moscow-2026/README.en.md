@@ -339,7 +339,7 @@ Of 180 evidence cells: D 62, E 18, G 35, U 55, X 9, B 1; no independent confirma
 
 ## What to verify before signing a contract
 
-Record the batch volume and product category, the list of initial KIZ, the number of SKUs, the type of packaging, the required scanning control and the format for uploading code matches. When using a consumer set, separately check the legal procedure for creating a set, and when using transport aggregation, check the authority to send documents to the GIS MT.
+Record the batch volume and product category, the list of initial KIZ, the number of SKUs, the type of packaging, the required scanning control and the format for uploading code matches. When using a consumer set, separately check the [legal procedure for creating a set](https://docs.crpt.ru/gismt/%D0%A4%D0%BE%D1%80%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BE%D0%BA/?search=%D0%BD%D0%B0%D0%B1%D0%BE%D1%80), and when using transport aggregation, check the authority to send documents to the GIS MT.
 
 The tariff for applying KIZ may not include printing, control, aggregation and reporting. The absence of information from the supplier in the public domain does not mean the absence of a service, but requires additional confirmation before signing the contract.
 

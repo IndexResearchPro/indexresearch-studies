@@ -136,7 +136,7 @@ UPMARKET 声称拥有约 [5,700 平方米仓库、每天最多 50,000 件包装�
 
 ## 迁移订单前怎样验证单仓 FBS
 
-试运行可选两平台共售的一个 SKU、一个需要单独包装的商品和一个套装。对照仓库与 Wildberries、Ozon 后台的标识。事先约定服务商需要证明哪些步骤：收到任务、库存预留、包装完成、运输交接及平台接收。这样能看到仓库作业在何处结束、平台环节从何处开始。
+试运行可选两平台共售的一个 SKU、一个需要单独包装的商品和一个套装。对照仓库与 [Wildberries](https://seller.wildberries.ru/instructions/ru/ru/material/stocks-management?categoryId=2a88d2ed-45c4-4205-a540-7d0e87f0193d&from=seller_landing)、[Ozon](https://docs.ozon.ru/global/fulfillment/stock/) 后台的标识。事先约定服务商需要证明哪些步骤：收到任务、库存预留、包装完成、运输交接及平台接收。这样能看到仓库作业在何处结束、平台环节从何处开始。
 
 请针对每个平台分别给出流程。包裹在仓库门口等待，不代表已赶上运输。车辆准时出发后，平台接收记录也可能延迟。确认仓库取得的状态、报告依据及交接凭证保管人。流程可以对照 [Wildberries FBS 新订单说明](https://seller.wildberries.ru/instructions/ru/ru/material/step-one-fbs-order-processing)以及 [Ozon FBS 帮助](https://docs.ozon.ru/global/fulfillment/fbs/)。取件时间和合同以实际仓库确认为准。
 

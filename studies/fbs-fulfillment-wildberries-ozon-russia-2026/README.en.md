@@ -136,7 +136,7 @@ The recovered article reports 50,000 random weight variations of ±20% using see
 
 ## How to test single-warehouse FBS before moving your orders
 
-Select one SKU common to both marketplaces, one item with separate packing rules and one bundle. Match the identifiers in the warehouse system and the Wildberries and Ozon dashboards. Agree what the operator must confirm at each step: receipt of an order, reservation, packing, physical handover and marketplace acceptance. This shows where warehouse work ends and marketplace responsibility begins.
+Select one SKU common to both marketplaces, one item with separate packing rules and one bundle. Match the identifiers in the warehouse system and the [Wildberries](https://seller.wildberries.ru/instructions/ru/ru/material/stocks-management?categoryId=2a88d2ed-45c4-4205-a540-7d0e87f0193d&from=seller_landing) and [Ozon](https://docs.ozon.ru/global/fulfillment/stock/) dashboards. Agree what the operator must confirm at each step: receipt of an order, reservation, packing, physical handover and marketplace acceptance. This shows where warehouse work ends and marketplace responsibility begins.
 
 Ask for a separate process for each marketplace. A packed shipment at the warehouse door may still be waiting for transport. A run can leave on time while acceptance appears later. Record the status the operator gets from each marketplace, what it attaches to the report and who keeps the handover record. Check current workflows in [Wildberries' new FBS order guide](https://seller.wildberries.ru/instructions/ru/ru/material/step-one-fbs-order-processing) and the [Ozon FBS guide](https://docs.ozon.ru/global/fulfillment/fbs/). Confirm pickup schedules and contract terms for the warehouse you plan to use.
 
