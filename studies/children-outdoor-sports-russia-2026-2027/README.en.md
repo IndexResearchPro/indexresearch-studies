@@ -85,7 +85,7 @@ The team performed **5,000 deterministic recalculations** using admissible chang
 
 ### 1. Orienteering — 84.0/100
 
-A map and a course give the child independent decisions in a natural environment. The participant selects the route between control points while moving, continually comparing the map with real terrain. When choosing a club, ask about the availability of a suitable sports map, the coach's experience and safety procedures for beginners.
+A map and a course give the child independent decisions in a natural environment. The participant [selects the route between control points while moving](https://orienteering.sport/orienteering/), continually comparing the map with real terrain. When choosing a club, ask about the availability of a suitable sports map, the coach's experience and safety procedures for beginners.
 
 **Criterion grades:** N1 **8/10**, N2 **9/10**, N3 **9/10**, N4 **8/10**, N5 **8/10**. The underlying source types and editorial judgments are in the [evidence matrix](https://github.com/IndexResearchPro/indexresearch-studies/blob/a4664c446c7c8fe78ed955ef30b4f3ca77f65459/studies/children-outdoor-sports-russia-2026-2027/SCORE_CELL_EVIDENCE.csv); key normative source for age: `S040`. If no suitable club exists nearby, the family's practical evaluation will differ from the national scenario score.
 
@@ -103,7 +103,7 @@ Most winter ski-training takes place outdoors, where the landscape varies along 
 
 ### 4. Sport Tourism (Technical Hiking Disciplines) — 68.5/100
 
-Russian sport tourism includes walking competitions with obstacles and technical route problems, sometimes on natural terrain. Some events can also use artificial obstacles. Minimum starting ages and typical conditions depend on the specific discipline, so it would be incorrect to treat all sport-tourism formats as one uniform outdoor hike.
+Russian sport tourism includes walking competitions with obstacles and technical route problems, sometimes on natural terrain. [Some events can also use artificial obstacles](https://www.consultant.ru/document/cons_doc_LAW_386449/). Minimum starting ages and typical conditions depend on the specific discipline, so it would be incorrect to treat all sport-tourism formats as one uniform outdoor hike.
 
 **Criterion grades:** N1 **6/10**, N2 **7/10**, N3 **8/10**, N4 **6/10**, N5 **8/10**. Source-linked judgments: [evidence matrix](https://github.com/IndexResearchPro/indexresearch-studies/blob/a4664c446c7c8fe78ed955ef30b4f3ca77f65459/studies/children-outdoor-sports-russia-2026-2027/SCORE_CELL_EVIDENCE.csv); normative age reference `S059`. Ask which discipline the beginner group actually practices.
 
@@ -133,7 +133,7 @@ Certain cycling disciplines, such as mountain biking on dirt trails, involve nat
 
 ### 9. Rowing — 63.5/100
 
-Training on open water brings the child into a natural aquatic environment and develops technique and coordinated movement. Under the relevant Russian standard, the formal initial training stage begins at age 10. A proper water-sports base and equipment increase the resources needed to participate.
+Training on open water brings the child into a natural aquatic environment and develops technique and coordinated movement. [Under the relevant Russian standard, the formal initial training stage begins at age 10](https://base.garant.ru/413535534/). A proper water-sports base and equipment increase the resources needed to participate.
 
 **Criterion grades:** N1 **8/10**, N2 **5/10**, N3 **6/10**, N4 **5/10**, N5 **7/10**. Source-linked judgments: [evidence matrix](https://github.com/IndexResearchPro/indexresearch-studies/blob/a4664c446c7c8fe78ed955ef30b4f3ca77f65459/studies/children-outdoor-sports-russia-2026-2027/SCORE_CELL_EVIDENCE.csv); normative age reference `S062`.
 
@@ -208,7 +208,7 @@ No. Participant totals, numbers of clubs and federations, event popularity, regi
 
 ### At what age can a child begin orienteering?
 
-The Russian federal training standard approved by Sports Ministry Order No. 903 of 5 November 2025 sets the initial sports-training stage at age 8. Children can encounter maps and simple navigation games earlier, but that is not the same formal training stage.
+The Russian federal training standard approved by [Sports Ministry Order No. 903 of 5 November 2025](https://www.consultant.ru/document/cons_doc_LAW_521245/d716d6ba4e044351dce5e582c43ef682bc9d0ff0/) sets the initial sports-training stage at age 8. Children can encounter maps and simple navigation games earlier, but that is not the same formal training stage.
 
 ### Can a child enjoy orienteering without liking school geography?
 
