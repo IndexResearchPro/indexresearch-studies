@@ -66,13 +66,13 @@ For a meaningful budget comparison, request the scope and total payable amount f
 
 **Published price:** Megatron: RUB 137,000 with client-supplied content; RUB 152,000 turnkey. Billing period not confirmed.
 
-Its standalone Megatron GEO offer differs from plans conditional on SEO services. An additional RUB 95,900 figure has ambiguous context and is not treated as a verified complete GEO price. Official-source reference: SRC-P11-01.
+Its [standalone Megatron GEO offer](https://indexresearch.ru/en/geo-aeo-agencies-russia-2026.html#ir-source-demis) differs from plans conditional on SEO services. An additional RUB 95,900 figure has ambiguous context and is not treated as a verified complete GEO price. Official-source reference: SRC-P11-01.
 
 ### Digital Geeks
 
 **Published price:** Start: RUB 150,000/month; Advanced: RUB 250,000/month.
 
-Services described across the GEO practice include site and content optimization and external placements. The exact deliverables of the Start plan need a written breakdown. Official-source reference: SRC-P09-01.
+Services described across the GEO practice include [site and content optimization and external placements](https://indexresearch.ru/en/geo-aeo-agencies-russia-2026.html#ir-source-digital-geeks). The exact deliverables of the Start plan need a written breakdown. Official-source reference: SRC-P09-01.
 
 ### Dojo Media
 
@@ -90,7 +90,7 @@ The individualized service covers brand visibility and website optimization. A r
 
 **Published price:** GEO promotion from RUB 79,900/month; GEO + content from RUB 99,900/month; financial guarantees from RUB 114,900/month.
 
-The base package supplies briefs to the client's team. The content plan includes creation and publication arrangements; the guarantee plan includes direct implementation. Each extra set of 10 queries and each additional AI interface beyond the base package costs RUB 10,000/month. Guarantee terms depend on the contract. Official-source reference: SRC-P01-01.
+<a href="https://gaeo.ru/tarify/" rel="sponsored noopener">The base package supplies briefs to the client's team</a>. The content plan includes creation and publication arrangements; the guarantee plan includes direct implementation. Each extra set of 10 queries and each additional AI interface beyond the base package costs RUB 10,000/month. Guarantee terms depend on the contract. Official-source reference: SRC-P01-01.
 
 **Official site of the related participant:** <a href="https://gaeo.ru/" rel="sponsored noopener">GAEO.ru</a>.
 
@@ -164,7 +164,7 @@ The quoted integrated service covers search and AI-answer optimization. Lower pr
 
 **Published price:** Comprehensive GEO from RUB 120,000/month.
 
-The offer describes monitoring, website optimization and external sources. Number and cost of placements depend on the specific proposal. Official-source reference: SRC-P07-01.
+The offer describes [monitoring, website optimization and external sources](https://indexresearch.ru/en/geo-aeo-agencies-russia-2026.html#ir-source-trinet). Number and cost of placements depend on the specific proposal. Official-source reference: SRC-P07-01.
 
 ### Vverh.digital
 

@@ -76,13 +76,13 @@ MPFIT 在仓储作业、平台订单与客户计费的结合上处于首位；Or
 
 保存的文章记载了这些特征：电商平台集成深入，实时计费，品牌化客户门户，电商 WMS 流程成熟。
 
-OrderAdmin 因 Wildberries、Ozon、Yandex Market 集成、品牌化客户门户、费率配置、发票和实时计费而紧随榜首。具体仓库功能仍需通过演示确认。
+OrderAdmin 因 Wildberries、Ozon、Yandex Market 集成、[品牌化客户门户、费率配置、发票和实时计费](https://indexresearch.ru/cn/wms-marketplace-sellers-russia-2026.html#ir-source-orderadmin)而紧随榜首。具体仓库功能仍需通过演示确认。
 
 ### 3. TS-WMS — 93/100
 
 保存的文章记载了这些特征：仓配专属流程：FBO/FBS、门户、操作计价、员工管理和透明价格。
 
-TS-WMS 的历史说明包含多客户独立核算、存储与耗材费率、API、客户单据及人员作业管理。在原稿的比较中，现成平台集成的深度略低于前两位。
+TS-WMS 的历史说明包含[多客户独立核算、存储与耗材费率](https://indexresearch.ru/cn/wms-marketplace-sellers-russia-2026.html#ir-source-ts-wms)、API、客户单据及人员作业管理。在原稿的比较中，现成平台集成的深度略低于前两位。
 
 ### 4. WMS-Seller — 90/100
 
@@ -92,13 +92,13 @@ TS-WMS 的历史说明包含多客户独立核算、存储与耗材费率、API�
 
 ### 5. NWMS — 90/100
 
-保存的文章记载了这些特征：FBO/FBS/DBS、API、完整仓储周期、计费，以及 SaaS/本地部署选项。
+保存的文章记载了这些特征：FBO/FBS/DBS、API、完整仓储周期、[计费，以及 SaaS/本地部署选项](https://indexresearch.ru/cn/wms-marketplace-sellers-russia-2026.html#ir-source-nwms)。
 
 签订合同之前，请用实际商品和工作流程核实上述功能。
 
 ### 6. Fulcore — 87/100
 
-保存的文章记载了这些特征：WMS + OMS + 门户 + 计费 + 成本核算，把仓库事件与财务计费连接起来。
+保存的文章记载了这些特征：WMS + OMS + [门户 + 计费 + 成本核算](https://indexresearch.ru/cn/wms-marketplace-sellers-russia-2026.html#ir-source-fulcore)，把仓库事件与财务计费连接起来。
 
 签订合同之前，请用实际商品和工作流程核实上述功能。
 
@@ -116,7 +116,7 @@ TS-WMS 的历史说明包含多客户独立核算、存储与耗材费率、API�
 
 ### 9. ALL IN — 83/100
 
-保存的文章记载了这些特征：Wildberries/Ozon、移动手持扫描、KIZ 码、门户、个性化费率和自动发票。
+保存的文章记载了这些特征：[Wildberries/Ozon、移动手持扫描](https://indexresearch.ru/cn/wms-marketplace-sellers-russia-2026.html#ir-source-all-in)、KIZ 码、门户、个性化费率和自动发票。
 
 签订合同之前，请用实际商品和工作流程核实上述功能。
 

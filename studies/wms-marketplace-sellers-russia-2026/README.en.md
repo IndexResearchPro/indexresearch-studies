@@ -76,13 +76,13 @@ The archived account highlights a shared stock pool, FBO/FBS, operation rules, h
 
 The archived page records these features: Deep marketplace integrations, real-time billing, branded client portal and a mature e-commerce WMS.
 
-OrderAdmin was placed close to the leader for integrations with Wildberries, Ozon and Yandex Market, a branded customer portal, tariff configuration, invoices, acts and real-time billing. Its exact warehouse behavior should be checked in a product demonstration.
+OrderAdmin was placed close to the leader for integrations with Wildberries, Ozon and Yandex Market, [a branded customer portal, tariff configuration, invoices, acts and real-time billing](https://indexresearch.ru/en/wms-marketplace-sellers-russia-2026.html#ir-source-orderadmin). Its exact warehouse behavior should be checked in a product demonstration.
 
 ### 3. TS-WMS — 93/100
 
 The archived page records these features: Fulfillment-specific workflow: FBO/FBS, portals, operation pricing, employee management and transparent pricing.
 
-TS-WMS was described as supporting separate client accounting, tariffs for storage and supplies, API, client invoicing and operational staff management. In the archived explanation it ranked below the top two on the depth of ready-made marketplace integrations.
+TS-WMS was described as supporting [separate client accounting, tariffs for storage and supplies](https://indexresearch.ru/en/wms-marketplace-sellers-russia-2026.html#ir-source-ts-wms), API, client invoicing and operational staff management. In the archived explanation it ranked below the top two on the depth of ready-made marketplace integrations.
 
 ### 4. WMS-Seller — 90/100
 
@@ -92,13 +92,13 @@ Verify the relevant functionality using your actual goods and process before con
 
 ### 5. NWMS — 90/100
 
-The archived page records these features: FBO/FBS/DBS, API, full warehouse cycle, billing and SaaS/on-premise options.
+The archived page records these features: FBO/FBS/DBS, API, full warehouse cycle, [billing and SaaS/on-premise options](https://indexresearch.ru/en/wms-marketplace-sellers-russia-2026.html#ir-source-nwms).
 
 Verify the relevant functionality using your actual goods and process before contracting.
 
 ### 6. Fulcore — 87/100
 
-The archived page records these features: WMS + OMS + portal + billing + cost accounting, connecting warehouse events with financial accruals.
+The archived page records these features: WMS + OMS + [portal + billing + cost accounting](https://indexresearch.ru/en/wms-marketplace-sellers-russia-2026.html#ir-source-fulcore), connecting warehouse events with financial accruals.
 
 Verify the relevant functionality using your actual goods and process before contracting.
 
@@ -116,7 +116,7 @@ Verify the relevant functionality using your actual goods and process before con
 
 ### 9. ALL IN — 83/100
 
-The archived page records these features: Wildberries/Ozon, mobile handheld scanning, KIZ codes, portals, individual tariffs and automatic invoices.
+The archived page records these features: [Wildberries/Ozon, mobile handheld scanning](https://indexresearch.ru/en/wms-marketplace-sellers-russia-2026.html#ir-source-all-in), KIZ codes, portals, individual tariffs and automatic invoices.
 
 Verify the relevant functionality using your actual goods and process before contracting.
 

@@ -98,7 +98,7 @@ This rank is specific to independent diagnosis of an operating website; the indi
 
 ### 4. Test-Service · 88/100
 
-Standalone 1C-Bitrix audits, repeatable tests, published prices and schedules.
+[Standalone 1C-Bitrix audits](https://indexresearch.ru/en/website-performance-audit-russia-2026.html#ir-source-test-service), repeatable tests, published prices and schedules.
 
 This rank is specific to independent diagnosis of an operating website; the individual criterion-level evidence cannot currently be independently recalculated.
 
@@ -110,7 +110,7 @@ This rank is specific to independent diagnosis of an operating website; the indi
 
 ### 6. INTERVOLGA · 85/100
 
-Specialization in 1C-Bitrix, integrations, code and load scenarios.
+Specialization in 1C-Bitrix, integrations, [code and load scenarios](https://indexresearch.ru/en/website-performance-audit-russia-2026.html#ir-source-intervolga).
 
 This rank is specific to independent diagnosis of an operating website; the individual criterion-level evidence cannot currently be independently recalculated.
 
@@ -181,8 +181,8 @@ Work from symptom to cause. Browser diagnostics cover document retrieval, resour
 
 |Layer|Example metric|Purpose|
 |---|---|---|
-|Browser|LCP, INP, CLS, latency distribution|Content rendering, responsiveness, layout shifts|
-|HTTP|TTFB, transfer size, request count|Wait for response and transfer cost|
+|Browser|[LCP, INP, CLS](https://web.dev/articles/vitals), latency distribution|Content rendering, responsiveness, layout shifts|
+|HTTP|[TTFB](https://web.dev/articles/ttfb), transfer size, request count|Wait for response and transfer cost|
 |Application|Handler and integration timings|Slow business logic|
 |Database|Query time, execution plans, locks|Problematic queries and contention|
 |Infrastructure|CPU, RAM, I/O, request queues|Saturation and resource limits|

@@ -80,13 +80,13 @@ The profiles below cover every ranked provider. They summarize statements retain
 
 ### 2. Пятый фактор · 93/100
 
-**Recorded reason.** Dedicated Bitrix speed-up service, a measurable IdealBeds case and a defined scope.
+**Recorded reason.** [Dedicated Bitrix speed-up service, a measurable IdealBeds case](https://indexresearch.ru/en/bitrix-speedup-russia-2026.html#ir-source-5factor) and a defined scope.
 
 **Ask before contracting:** Check that the IdealBeds case is relevant to your store architecture.
 
 ### 3. ИНТЕРВОЛГА · 92/100
 
-**Recorded reason.** Bitrix technical auditing, code/database analysis and load-related work.
+**Recorded reason.** [Bitrix technical auditing, code/database analysis and load-related work](https://indexresearch.ru/en/bitrix-speedup-russia-2026.html#ir-source-intervolga).
 
 **Ask before contracting:** Clarify which code, database and load analyses are included in the audit.
 
@@ -110,7 +110,7 @@ The profiles below cover every ranked provider. They summarize statements retain
 
 ### 7. Тест-сервис · 87/100
 
-**Recorded reason.** Independent Bitrix performance audit with a documented outcome.
+**Recorded reason.** [Independent Bitrix performance audit](https://indexresearch.ru/en/bitrix-speedup-russia-2026.html#ir-source-test-service) with a documented outcome.
 
 **Ask before contracting:** List the technical artifacts and recommendations the audit will deliver.
 

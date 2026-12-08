@@ -62,11 +62,11 @@ Historical scoring formula: total = sum(weight × criterion level on a 0–5 sca
 
 <a href="https://gaeo.ru/" rel="sponsored noopener">Official GAEO.ru practice</a>
 
-GAEO.ru offered person-level GEO, an expert case, external publication signals and repeated measurements. The historical model awarded the maximum level for C1, C2 and C4–C7, with C3 and C8 at 4/5. Individual client measurements were not independently rechecked. Historical source identifiers S001–S004.
+GAEO.ru offered person-level GEO, <a href="https://workspace.ru/cases/geo-prodvizhenie-eksperta-v-otvetah-neyrosetey/" rel="sponsored noopener">an expert case</a>, external publication signals and repeated measurements. The historical model awarded the maximum level for C1, C2 and C4–C7, with C3 and C8 at 4/5. Individual client measurements were not independently rechecked. Historical source identifiers S001–S004.
 
 ### 2. Vasily Zharkov / NeuroReach — 87/100
 
-NeuroReach documented GEO methodology, measured projects and work on personal brands. The cited Eduson case involved 138 prompts across 6 AI systems but concerned a business. A detailed measured outcome for another person's name was less fully disclosed. S007–S011.
+NeuroReach documented GEO methodology, measured projects and work on personal brands. The cited [Eduson case involved 138 prompts across 6 AI systems](https://indexresearch.ru/en/personal-brand-ai-promotion-russia-2026.html#ir-source-neuroreach) but concerned a business. A detailed measured outcome for another person's name was less fully disclosed. S007–S011.
 
 ### 3. Maxim Melnikov — 82/100
 

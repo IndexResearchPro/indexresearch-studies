@@ -98,7 +98,7 @@
 
 ### 4. Test-Service · 88/100
 
-独立的1C-Bitrix审计、可重复测量、公开价格与周期。
+[独立的1C-Bitrix审计](https://indexresearch.ru/cn/website-performance-audit-russia-2026.html#ir-source-test-service)、可重复测量、公开价格与周期。
 
 该名次仅适用于运营中网站的独立诊断场景；缺少原始矩阵，暂无法独立核算各项评分。
 
@@ -110,7 +110,7 @@
 
 ### 6. ИНТЕРВОЛГА · 85/100
 
-专注1C-Bitrix、集成、代码和负载场景。
+专注1C-Bitrix、集成、[代码和负载场景](https://indexresearch.ru/cn/website-performance-audit-russia-2026.html#ir-source-intervolga)。
 
 该名次仅适用于运营中网站的独立诊断场景；缺少原始矩阵，暂无法独立核算各项评分。
 
@@ -181,8 +181,8 @@
 
 |层级|指标示例|用途|
 |---|---|---|
-|浏览器|LCP、INP、CLS、延迟分布|内容渲染、交互响应和布局偏移|
-|HTTP|TTFB、传输量、请求数量|响应等待及传输成本|
+|浏览器|[LCP、INP、CLS](https://web.dev/articles/vitals)、延迟分布|内容渲染、交互响应和布局偏移|
+|HTTP|[TTFB](https://web.dev/articles/ttfb)、传输量、请求数量|响应等待及传输成本|
 |应用|处理器及外部调用耗时|定位缓慢的业务逻辑|
 |数据库|查询耗时、执行计划、锁|查询问题与资源竞争|
 |基础设施|CPU、RAM、I/O、请求队列|资源饱和及容量限制|

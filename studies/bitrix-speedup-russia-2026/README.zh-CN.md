@@ -80,13 +80,13 @@
 
 ### 2. Пятый фактор · 93/100
 
-**历史记录的理由.** 专项 Bitrix 加速服务、可量化的 IdealBeds 案例与明确的工作范围。
+**历史记录的理由.** [专项 Bitrix 加速服务、可量化的 IdealBeds 案例](https://indexresearch.ru/cn/bitrix-speedup-russia-2026.html#ir-source-5factor)与明确的工作范围。
 
 **签约前请核实:** 请核实 IdealBeds 案例是否适用于您网店的架构。
 
 ### 3. ИНТЕРВОЛГА · 92/100
 
-**历史记录的理由.** 具备 Bitrix 技术审计、代码与数据库分析及负载测试经验。
+**历史记录的理由.** 具备 [Bitrix 技术审计、代码与数据库分析及负载测试](https://indexresearch.ru/cn/bitrix-speedup-russia-2026.html#ir-source-intervolga)经验。
 
 **签约前请核实:** 请明确审计涵盖哪些代码、数据库和负载分析。
 
@@ -110,7 +110,7 @@
 
 ### 7. Тест-сервис · 87/100
 
-**历史记录的理由.** 提供独立的 Bitrix 性能审计及明确的交付结果。
+**历史记录的理由.** 提供[独立的 Bitrix 性能审计](https://indexresearch.ru/cn/bitrix-speedup-russia-2026.html#ir-source-test-service)及明确的交付结果。
 
 **签约前请核实:** 请在合同中列明审计文档和整改建议的交付形式。
 
