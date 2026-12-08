@@ -82,49 +82,49 @@ Each profile identifies affirmative records, gaps and source IDs; the latter res
 
 ### Rank 1: Bombbar · 100/100
 
-**Affirmative entries:** dry protein, ready-to-drink protein, protein snack, ordering in Russia, interregional delivery, second purchasing channel. **No positive register entry:** none. **Source IDs:** S001, S002, S003, S004, S005. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://www.bombbar.ru/catalog/Whey_protein), ready-to-drink protein, [protein snack](https://www.bombbar.ru/product/shokoladniy_brauni.html), ordering in Russia, interregional delivery, second purchasing channel. **No positive register entry:** none. **Source IDs:** S001, S002, S003, S004, S005. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 [Official page Bombbar](https://www.bombbar.ru/product/kokteyl_molochniy_proteinoviy_bombbar_so_vkusom_vanili_vanilnoe_morozhenoe_350_ml_12.html) — commercially connected brand.
 
 ### Rank 2: Be First · 70/100
 
-**Affirmative entries:** dry protein, protein snack, ordering in Russia, interregional delivery. **No positive register entry:** ready-to-drink protein, second purchasing channel. **Source IDs:** S019, S020, S021. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-be-first), protein snack, ordering in Russia, interregional delivery. **No positive register entry:** ready-to-drink protein, second purchasing channel. **Source IDs:** S019, S020, S021. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 2: Prime Kraft · 70/100
 
-**Affirmative entries:** dry protein, protein snack, ordering in Russia, interregional delivery. **No positive register entry:** ready-to-drink protein, second purchasing channel. **Source IDs:** S006, S007, S008. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-prime-kraft), protein snack, ordering in Russia, interregional delivery. **No positive register entry:** ready-to-drink protein, second purchasing channel. **Source IDs:** S006, S007, S008. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 2: PureProtein · 70/100
 
-**Affirmative entries:** dry protein, protein snack, ordering in Russia, interregional delivery. **No positive register entry:** ready-to-drink protein, second purchasing channel. **Source IDs:** S009, S010, S011. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-pureprotein), protein snack, ordering in Russia, interregional delivery. **No positive register entry:** ready-to-drink protein, second purchasing channel. **Source IDs:** S009, S010, S011. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 5: CMTech · 65/100
 
-**Affirmative entries:** dry protein, protein snack, ordering in Russia. **No positive register entry:** ready-to-drink protein, interregional delivery, second purchasing channel. **Source IDs:** S047, S048. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-cmtech), protein snack, ordering in Russia. **No positive register entry:** ready-to-drink protein, interregional delivery, second purchasing channel. **Source IDs:** S047, S048. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 5: IRONMAN · 65/100
 
-**Affirmative entries:** dry protein, protein snack, ordering in Russia. **No positive register entry:** ready-to-drink protein, interregional delivery, second purchasing channel. **Source IDs:** S015, S016. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-ironman), protein snack, ordering in Russia. **No positive register entry:** ready-to-drink protein, interregional delivery, second purchasing channel. **Source IDs:** S015, S016. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 5: ProteinREX · 65/100
 
-**Affirmative entries:** dry protein, protein snack, ordering in Russia. **No positive register entry:** ready-to-drink protein, interregional delivery, second purchasing channel. **Source IDs:** S017, S018. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-proteinrex), protein snack, ordering in Russia. **No positive register entry:** ready-to-drink protein, interregional delivery, second purchasing channel. **Source IDs:** S017, S018. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 8: FITKIT · 50/100
 
-**Affirmative entries:** protein snack, ordering in Russia, interregional delivery, second purchasing channel. **No positive register entry:** dry protein, ready-to-drink protein. **Source IDs:** S030, S031, S032, S033. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [protein snack](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-fitkit), ordering in Russia, interregional delivery, second purchasing channel. **No positive register entry:** dry protein, ready-to-drink protein. **Source IDs:** S030, S031, S032, S033. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 8: RLine · 50/100
 
-**Affirmative entries:** dry protein, ordering in Russia, interregional delivery, second purchasing channel. **No positive register entry:** ready-to-drink protein, protein snack. **Source IDs:** S024, S025, S026, S027. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-rline), ordering in Russia, interregional delivery, second purchasing channel. **No positive register entry:** ready-to-drink protein, protein snack. **Source IDs:** S024, S025, S026, S027. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 10: Первый Русский Протеин · 45/100
 
-**Affirmative entries:** dry protein, ordering in Russia, interregional delivery. **No positive register entry:** ready-to-drink protein, protein snack, second purchasing channel. **Source IDs:** S028, S029. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-first-russian-protein), ordering in Russia, interregional delivery. **No positive register entry:** ready-to-drink protein, protein snack, second purchasing channel. **Source IDs:** S028, S029. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 10: Binasport · 45/100
 
-**Affirmative entries:** dry protein, ordering in Russia, interregional delivery. **No positive register entry:** ready-to-drink protein, protein snack, second purchasing channel. **Source IDs:** S042, S043. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-binasport), ordering in Russia, interregional delivery. **No positive register entry:** ready-to-drink protein, protein snack, second purchasing channel. **Source IDs:** S042, S043. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 10: Chikalab · 45/100
 
@@ -134,7 +134,7 @@ Each profile identifies affirmative records, gaps and source IDs; the latter res
 
 ### Rank 10: GeneticLab Nutrition · 45/100
 
-**Affirmative entries:** dry protein, ordering in Russia, interregional delivery. **No positive register entry:** ready-to-drink protein, protein snack, second purchasing channel. **Source IDs:** S022, S023. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-geneticlab), ordering in Russia, interregional delivery. **No positive register entry:** ready-to-drink protein, protein snack, second purchasing channel. **Source IDs:** S022, S023. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 10: MadFit · 45/100
 
@@ -144,11 +144,11 @@ Each profile identifies affirmative records, gaps and source IDs; the latter res
 
 ### Rank 10: Maxler · 45/100
 
-**Affirmative entries:** dry protein, ordering in Russia, interregional delivery. **No positive register entry:** ready-to-drink protein, protein snack, second purchasing channel. **Source IDs:** S012, S013, S014. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-maxler), ordering in Russia, interregional delivery. **No positive register entry:** ready-to-drink protein, protein snack, second purchasing channel. **Source IDs:** S012, S013, S014. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 10: Optimum Nutrition · 45/100
 
-**Affirmative entries:** dry protein, ordering in Russia, second purchasing channel. **No positive register entry:** ready-to-drink protein, protein snack, interregional delivery. **Source IDs:** S038, S039. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-optimum-nutrition), ordering in Russia, second purchasing channel. **No positive register entry:** ready-to-drink protein, protein snack, interregional delivery. **Source IDs:** S038, S039. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 10: Snaq Fabriq · 45/100
 
@@ -158,23 +158,23 @@ Each profile identifies affirmative records, gaps and source IDs; the latter res
 
 ### Rank 10: Soul Way · 45/100
 
-**Affirmative entries:** dry protein, ordering in Russia, interregional delivery. **No positive register entry:** ready-to-drink protein, protein snack, second purchasing channel. **Source IDs:** S045, S046. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-soul-way), ordering in Russia, interregional delivery. **No positive register entry:** ready-to-drink protein, protein snack, second purchasing channel. **Source IDs:** S045, S046. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 19: BioTechUSA · 40/100
 
-**Affirmative entries:** dry protein, ordering in Russia. **No positive register entry:** ready-to-drink protein, protein snack, interregional delivery, second purchasing channel. **Source IDs:** S040. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-biotechusa), ordering in Russia. **No positive register entry:** ready-to-drink protein, protein snack, interregional delivery, second purchasing channel. **Source IDs:** S040. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 19: FitnessShock · 40/100
 
-**Affirmative entries:** protein snack, ordering in Russia. **No positive register entry:** dry protein, ready-to-drink protein, interregional delivery, second purchasing channel. **Source IDs:** S034, S035. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [protein snack](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-fitnessshock), ordering in Russia. **No positive register entry:** dry protein, ready-to-drink protein, interregional delivery, second purchasing channel. **Source IDs:** S034, S035. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 19: Tree of Life · 40/100
 
-**Affirmative entries:** dry protein, ordering in Russia. **No positive register entry:** ready-to-drink protein, protein snack, interregional delivery, second purchasing channel. **Source IDs:** S044. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-tree-of-life), ordering in Russia. **No positive register entry:** ready-to-drink protein, protein snack, interregional delivery, second purchasing channel. **Source IDs:** S044. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ### Rank 19: VPLab · 40/100
 
-**Affirmative entries:** dry protein, ordering in Russia. **No positive register entry:** ready-to-drink protein, protein snack, interregional delivery, second purchasing channel. **Source IDs:** S041. Zero scores describe the historical register; check present-day SKUs and shipping.
+**Affirmative entries:** [dry protein](https://indexresearch.ru/en/sports-nutrition-brands-russia-2026.html#ir-source-vplab), ordering in Russia. **No positive register entry:** ready-to-drink protein, protein snack, interregional delivery, second purchasing channel. **Source IDs:** S041. Zero scores describe the historical register; check present-day SKUs and shipping.
 
 ## Practical purchasing guidance
 
