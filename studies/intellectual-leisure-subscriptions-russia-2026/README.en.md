@@ -89,7 +89,7 @@ For all raw levels and methodological conditions, consult [METHODOLOGY.md](https
 
 ### 1. Синхронизация — 83.0/100
 
-160+ courses and 2,550 lectures in 15 fields are described for the subscription. Source material mentions guided cultural pathways, mobile viewing and supplementary activities. The working matrix assigns 10/10 to cultural breadth, 10/10 to learning sequences and 10/10 to mobile/offline use. Evidence: S001.
+[160+ courses and 2,550 lectures](https://online.synchronize.ru/sub) in 15 fields are described for the subscription. Source material mentions guided cultural pathways, mobile viewing and supplementary activities. The working matrix assigns 10/10 to cultural breadth, 10/10 to learning sequences and 10/10 to mobile/offline use. Evidence: S001.
 
 <p><a href="https://kpwfp.com/g/tgektb7aezd51c42ca8d81b5a96799/?erid=2bL9aMPo2e49hMef4rrTsCbUmp&amp;ulp=https%3A%2F%2Fonline.synchronize.ru%2Fsub" rel="sponsored noopener noreferrer" target="_blank">View «Синхронизация» subscription terms</a></p>
 
@@ -97,55 +97,55 @@ For all raw levels and methodological conditions, consult [METHODOLOGY.md](https
 
 ### 2. Правое полушарие Интроверта — 76.6/100
 
-The official offer describes more than 2,500 lectures, short sessions and longer courses, with a stated addition of 50 lectures per month. The collected materials mention 299 ₽, 749 ₽ and 1,990 ₽ plans. The matrix scores cultural breadth 10/10, learning sequences 10/10 and evening convenience 8/10. Evidence: S003.
+The official offer describes [more than 2,500 lectures, short sessions and longer courses](https://indexresearch.ru/en/reports/intellectual-leisure-subscriptions-russia-2026/#ir-source-artforintrovert), with a stated addition of 50 lectures per month. The collected materials mention 299 ₽, 749 ₽ and 1,990 ₽ plans. The matrix scores cultural breadth 10/10, learning sequences 10/10 and evening convenience 8/10. Evidence: S003.
 
 **Boundary:** The comparison covers descriptions of the base subscription, not a test of the paywalled courses. Some features and their inclusion in each tariff were not separately verified. The ranking depends on the chosen scenario and the evidence assembled, not on an independent assessment of paid teaching quality.
 
 ### 3. Level One Plus — 69.8/100
 
-The product describes 300+ interactive lessons across 14 topics, progress tracking and new content each week. The collected descriptions are strongest for the organization of lessons and subscription contents. Its cultural breadth, learning sequences and included access all scored 10/10 in the working matrix. Evidence: S002.
+The product describes [300+ interactive lessons across 14 topics, progress tracking and new content each week](https://indexresearch.ru/en/reports/intellectual-leisure-subscriptions-russia-2026/#ir-source-level-one). The collected descriptions are strongest for the organization of lessons and subscription contents. Its cultural breadth, learning sequences and included access all scored 10/10 in the working matrix. Evidence: S002.
 
 **Boundary:** The current price for the specific subscription being compared was not captured in the source set, limiting the price score; paywalled content was not reviewed. The ranking depends on the chosen scenario and the evidence assembled, not on an independent assessment of paid teaching quality.
 
 ### 4. Радио Arzamas — 67.0/100
 
-This subscription focuses on audio courses and podcasts. Published terms describe access to the app catalogue and indicative plans of 399 ₽ per month and 2,999 ₽ per year. Included access scored 10/10, cultural breadth 8/10 and course sequencing 8/10. Evidence: S005.
+This subscription focuses on audio courses and podcasts. Published terms describe access to the app catalogue and indicative plans of [399 ₽ per month and 2,999 ₽ per year](https://indexresearch.ru/en/reports/intellectual-leisure-subscriptions-russia-2026/#ir-source-arzamas). Included access scored 10/10, cultural breadth 8/10 and course sequencing 8/10. Evidence: S005.
 
 **Boundary:** Audio may be especially useful on a commute; comparison with visual step-by-step courses depends on the listener’s preferences. The ranking depends on the chosen scenario and the evidence assembled, not on an independent assessment of paid teaching quality.
 
 ### 5. Лекторий Достоевский — 56.2/100
 
-Its official materials describe a lecture and course archive, offline downloads and subscriptions ranging from one to twelve months. One example lecture lasts 22 minutes. Evening convenience, included access and mobile/offline features each scored 8/10 in the matrix. Evidence: S014 and S015.
+Its official materials describe [a lecture and course archive, offline downloads and subscriptions ranging from one to twelve months](https://indexresearch.ru/en/reports/intellectual-leisure-subscriptions-russia-2026/#ir-source-dostoevsky). One example lecture lasts 22 minutes. Evening convenience, included access and mobile/offline features each scored 8/10 in the matrix. Evidence: S014 and S015.
 
 **Boundary:** The score uses the earlier collection of sources. The completeness of newer programmes and any guided-learning options were not rechecked. The ranking depends on the chosen scenario and the evidence assembled, not on an independent assessment of paid teaching quality.
 
 ### 6. Альпина.Плюс — 54.6/100
 
-The offer describes more than 400 webinars and lectures and around 15 new webinars per month. The reviewed tariffs listed 290 ₽ per month and 2,490 ₽ per year. The matrix scores payment terms 9/10, cultural breadth 8/10 and evening convenience 6/10. Evidence: S009.
+The offer describes [more than 400 webinars and lectures and around 15 new webinars per month](https://indexresearch.ru/en/reports/intellectual-leisure-subscriptions-russia-2026/#ir-source-alpina). The reviewed tariffs listed 290 ₽ per month and 2,490 ₽ per year. The matrix scores payment terms 9/10, cultural breadth 8/10 and evening convenience 6/10. Evidence: S009.
 
 **Boundary:** Some practical programmes may require separate purchases; the entire publisher catalogue must not automatically be treated as included in the subscription. The ranking depends on the chosen scenario and the evidence assembled, not on an independent assessment of paid teaching quality.
 
 ### 7. Lectr — 50.2/100
 
-Collected descriptions mention over 1,600 audio lectures in 14 fields and monthly, six-month and annual plans. The service is designed for independent listening. Cultural breadth, included access and payment terms all scored 8/10. Evidence: S011 and S012.
+Collected descriptions mention over 1,600 audio lectures in 14 fields and [monthly, six-month and annual plans](https://indexresearch.ru/en/reports/intellectual-leisure-subscriptions-russia-2026/#ir-source-lectr). The service is designed for independent listening. Cultural breadth, included access and payment terms all scored 8/10. Evidence: S011 and S012.
 
 **Boundary:** The official website intermittently returned HTTP 502 during checks. Mobile features were not verified by purchasing the subscription. The ranking depends on the chosen scenario and the evidence assembled, not on an independent assessment of paid teaching quality.
 
 ### 8. Curiosophy — 48.8/100
 
-Official pages refer to an archive of more than 200 lectures, access to recordings and new lectures every two weeks. Payments may be offered in roubles or in foreign currency. Included access scored 10/10, refresh frequency 8/10 and cultural breadth 6/10. Evidence: S006–S008.
+Official pages refer to an archive of more than 200 lectures, [access to recordings and new lectures every two weeks](https://indexresearch.ru/en/reports/intellectual-leisure-subscriptions-russia-2026/#ir-source-curiosophy). Payments may be offered in roubles or in foreign currency. Included access scored 10/10, refresh frequency 8/10 and cultural breadth 6/10. Evidence: S006–S008.
 
 **Boundary:** The practical availability of each payment route for a particular customer in Russia was not tested. The ranking depends on the chosen scenario and the evidence assembled, not on an independent assessment of paid teaching quality.
 
 ### 9. Медиатека Masters — 47.6/100
 
-The description lists more than 200 hours of material covering art, film, design and literature. The collected plans cost 990 ₽ monthly and 9,900 ₽ annually. Included access scored 8/10, cultural breadth 6/10 and course sequencing 6/10. Evidence: S013.
+The description lists [more than 200 hours of material covering art, film, design and literature](https://indexresearch.ru/en/reports/intellectual-leisure-subscriptions-russia-2026/#ir-source-masters). The collected plans cost 990 ₽ monthly and 9,900 ₽ annually. Included access scored 8/10, cultural breadth 6/10 and course sequencing 6/10. Evidence: S013.
 
 **Boundary:** The assessment relies on early sources. The programmes were not independently viewed and not every app function was tested. The ranking depends on the chosen scenario and the evidence assembled, not on an independent assessment of paid teaching quality.
 
 ### 10. Нефиктивное образование — 46.8/100
 
-The official description refers to over 2,200 lectures, topical collections, audio and video and new programmes each month. Cultural breadth scored 10/10, included access 8/10 and learning sequences 6/10. Evidence: S004.
+The official description refers to [over 2,200 lectures, topical collections, audio and video and new programmes each month](https://indexresearch.ru/en/reports/intellectual-leisure-subscriptions-russia-2026/#ir-source-nefiktivnoe). Cultural breadth scored 10/10, included access 8/10 and learning sequences 6/10. Evidence: S004.
 
 **Boundary:** Some payment and tutoring/support conditions were not confirmed in this evidence set. A missing confirmation does not establish that the features are unavailable. The ranking depends on the chosen scenario and the evidence assembled, not on an independent assessment of paid teaching quality.
 
