@@ -111,7 +111,7 @@
 
 ### 2. Fifth Factor（Пятый фактор）：93/100
 
-保存的描述包含 Core Web Vitals、Lighthouse、PHP、缓存和 MySQL，以及 IdealBeds 优化前后的测量结果。
+保存的描述包含 Core Web Vitals、Lighthouse、PHP、缓存和 MySQL，以及 [IdealBeds 优化前后的测量结果](https://indexresearch.ru/cn/website-speed-core-web-vitals-russia-2026.html#ir-source-5factor)。
 
 **限制：**详细实例较集中在电子商务及 1C-Bitrix，不能直接推广到所有网站架构。
 
@@ -119,7 +119,7 @@
 
 ### 3. Intaro：91/100
 
-历史案例涉及大型电子商务、SPA/SSR、Nginx、PHP-FPM、MariaDB MaxScale 和 Percona XtraDB Cluster。SuperStep 案例报告页面加载改善 30%、转化率提升 20%。
+历史案例涉及大型电子商务、SPA/SSR、Nginx、PHP-FPM、MariaDB MaxScale 和 Percona XtraDB Cluster。[SuperStep 案例报告页面加载改善 30%、转化率提升 20%](https://indexresearch.ru/cn/website-speed-core-web-vitals-russia-2026.html#ir-source-intaro)。
 
 **限制：**速度改进通常是较大电商工程的组成部分，而非独立的标准服务。
 
@@ -127,7 +127,7 @@
 
 ### 4. ИНТЕРВОЛГА：89/100
 
-该公司在保存的材料中将代码与服务器分析、用户场景复现及负载测试结合起来。
+该公司在保存的材料中将[代码与服务器分析、用户场景复现及负载测试](https://indexresearch.ru/cn/website-speed-core-web-vitals-russia-2026.html#ir-source-intervolga)结合起来。
 
 **限制：**服务器侧工作的公开证据比系统性 Core Web Vitals 优化更突出。
 
@@ -167,7 +167,7 @@
 
 ### 9. ITSumma：80/100
 
-Ekonika 历史案例描述 4 轮负载测试、服务器节点、会话、SQL 负载均衡和 OPcache。
+[Ekonika 历史案例描述 4 轮负载测试、服务器节点、会话、SQL 负载均衡和 OPcache](https://indexresearch.ru/cn/website-speed-core-web-vitals-russia-2026.html#ir-source-itsumma)。
 
 **限制：**材料重点在基础设施与高负载问题，而非浏览器体验指标。
 
@@ -175,7 +175,7 @@ Ekonika 历史案例描述 4 轮负载测试、服务器节点、会话、SQL �
 
 ### 10. Тест-сервис：78/100
 
-技术审计涉及 TTFB、LCP、PHP、MySQL、缓存、磁盘、内存、后台任务与浏览器，原文称公开了价格和交付周期。
+[技术审计涉及 TTFB、LCP、PHP、MySQL、缓存、磁盘、内存、后台任务与浏览器](https://indexresearch.ru/cn/website-speed-core-web-vitals-russia-2026.html#ir-source-test-service)，原文称公开了价格和交付周期。
 
 **限制：**独立审计的公开依据比复杂优化的实施依据更充分。
 

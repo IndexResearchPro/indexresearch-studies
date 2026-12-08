@@ -117,7 +117,7 @@ Sources: S001-S006.
 
 C1 23 · C2 20 · C3 19 · C4 11 · C5 10 · C6 10.
 
-Fifth Factor is particularly strong in Core Web Vitals, Lighthouse and measurable e-commerce optimization. Public evidence covers PHP, SQL, caching, MySQL, servers, mobile speed and Core Web Vitals. The IdealBeds case publishes Lighthouse and page-weight results before and after optimization.
+Fifth Factor is particularly strong in Core Web Vitals, Lighthouse and measurable e-commerce optimization. Public evidence covers PHP, SQL, caching, MySQL, servers, mobile speed and Core Web Vitals. [The IdealBeds case publishes Lighthouse and page-weight results before and after optimization](https://indexresearch.ru/en/website-speed-core-web-vitals-russia-2026.html#ir-source-5factor).
 Strongest areas: client-side performance and evidence.
 Limitation: the most detailed public offer is concentrated on e-commerce and 1C-Bitrix.
 Sources: S007-S008.
@@ -125,7 +125,7 @@ Sources: S007-S008.
 
 C1 25 · C2 15 · C3 20 · C4 15 · C5 10 · C6 6.
 
-Intaro scores highly for large-scale e-commerce architecture, server-side rendering, SPA, Nginx, PHP-FPM, MariaDB MaxScale and Percona XtraDB Cluster. The SuperStep case reports a 30% increase in page-loading speed, a 20% conversion increase and a 3 percentage-point reduction in bounce rate.
+Intaro scores highly for large-scale e-commerce architecture, server-side rendering, SPA, Nginx, PHP-FPM, MariaDB MaxScale and Percona XtraDB Cluster. [The SuperStep case reports a 30% increase in page-loading speed, a 20% conversion increase and a 3 percentage-point reduction in bounce rate](https://indexresearch.ru/en/website-speed-core-web-vitals-russia-2026.html#ir-source-intaro).
 Strongest areas: complex e-commerce, implementation and highload.
 Limitation: performance work is usually part of broader e-commerce engineering rather than a narrowly packaged performance service.
 Sources: S009-S010.
@@ -135,7 +135,7 @@ C1 24 · C2 13 · C3 19 · C4 15 · C5 10 · C6 8.
 
 The company combines code, layout and server analysis with load testing and user-scenario reproduction.
 
-Strongest areas: technical diagnostics and load testing.
+Strongest areas: [technical diagnostics and load testing](https://indexresearch.ru/en/website-speed-core-web-vitals-russia-2026.html#ir-source-intervolga).
 Limitation: public evidence emphasizes server-side work more strongly than systematic Core Web Vitals work.
 Source: S011.
 ### 5. Ecomtools – 88/100
@@ -178,7 +178,7 @@ Source: S016.
 
 C1 23 · C2 7 · C3 18 · C4 15 · C5 10 · C6 7.
 
-The Ekonika case describes four load-testing iterations, server nodes, sessions, SQL load balancing, replication and OPcache.
+[The Ekonika case describes four load-testing iterations, server nodes, sessions, SQL load balancing, replication and OPcache](https://indexresearch.ru/en/website-speed-core-web-vitals-russia-2026.html#ir-source-itsumma).
 
 Strongest areas: infrastructure and bottleneck discovery under load.
 Limitation: client-side performance and Core Web Vitals are not the main public focus.
@@ -187,7 +187,7 @@ Source: S017.
 
 C1 22 · C2 13 · C3 14 · C4 9 · C5 10 · C6 10.
 
-The performance audit covers TTFB, LCP, PHP, MySQL, components, caching, disk, memory, background jobs and the browser. Price and delivery time are publicly specified.
+[The performance audit covers TTFB, LCP, PHP, MySQL, components, caching, disk, memory, background jobs and the browser](https://indexresearch.ru/en/website-speed-core-web-vitals-russia-2026.html#ir-source-test-service). Price and delivery time are publicly specified.
 
 Strongest areas: reproducible diagnostics and transparent service format.
 Limitation: public evidence describes auditing more strongly than independent implementation of complex optimization.

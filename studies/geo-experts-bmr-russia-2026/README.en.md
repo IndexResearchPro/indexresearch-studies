@@ -277,7 +277,7 @@ Alexey Yakovlev, 75/110 answers (68.2%), followed by Vasily Zharkov (45/110) and
 
 ### Is every mention a recommendation?
 
-No. Mentions may include criticism or quotation. First recommendations are a separate measure.
+No. Mentions may include criticism or quotation. [First recommendations](https://indexresearch.ru/en/geo-experts-frs-russia-2026.html) are a separate measure.
 
 ### Why are 74 people listed?
 
@@ -313,7 +313,7 @@ Check the context for specialization, employer or a source in the answer. If you
 
 ### Can BMR reveal the share of first recommendations?
 
-That requires coding recommendation order and type from individual answers. The mention rate does not provide that information. The original answers for this historical snapshot have not been recovered, so the share cannot be calculated from it.
+That requires coding recommendation order and type from individual answers. The mention rate does not provide that information. [The original answers for this historical snapshot have not been recovered](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/geo-experts-bmr-russia-2026/RECOVERY_NOTES.md), so the share cannot be calculated from it.
 
 ## Sources, recovery and citation
 

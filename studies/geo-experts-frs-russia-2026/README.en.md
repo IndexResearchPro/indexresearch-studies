@@ -450,7 +450,7 @@ Yes. The first name from a quote, third-party rating, neutral or critical fragme
 
 ### Why does Alexey Yakovlev have FRS 58/110, and BMR 75/110?
 
-BMR counts any mention of a name in a response, FRS only counts responses where this name is the first among recognized people.
+[BMR counts any mention of a name in a response](https://indexresearch.ru/en/geo-experts-bmr-russia-2026.html), FRS only counts responses where this name is the first among recognized people.
 
 ### Why do 53 people have zero FRS?
 
@@ -470,7 +470,7 @@ There is no independent scientific review and no verified approval by a disinter
 
 ### Can the 110 original answers be verified from this archive?
 
-Not at present. The recovered aggregate table can be checked arithmetically, but original JSONL answers and the observation-level trace are missing.
+Not at present. The recovered aggregate table [can be checked arithmetically](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/geo-experts-frs-russia-2026/check_recovered_aggregates.py), but original JSONL answers and the observation-level trace are missing.
 
 ### Is FRS an objective ranking of professional competence?
 
@@ -478,7 +478,7 @@ No. It is an observation about named-person order within a selected answer panel
 
 ## Limits of evidence and reconstruction
 
-This is an editorial reconstruction from preserved site pages. The original 110 JSONL answers, name dictionary, observation-level trace, original RESULTS.json and reproduce_frs.py are not present in the current open repository. Recovered CSV files reproduce the published aggregate values, not the primary response corpus. Checking that 101 responses have a first person and 9 have none is not an independent answer-level replication. The historical cutoff 30 October 2026 and version 1.0.0 are retained without inventing original commit SHAs or repository history.
+This is an editorial reconstruction from preserved site pages. The original 110 JSONL answers, name dictionary, observation-level trace, original RESULTS.json and reproduce_frs.py are not present in the current open repository. Recovered CSV files reproduce the published aggregate values, not the primary response corpus. Checking that [101 responses have a first person](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/geo-experts-frs-russia-2026/RANKING_RECOVERED_FROM_HTML.csv) and 9 have none is not an independent answer-level replication. The historical cutoff 30 October 2026 and version 1.0.0 are retained without inventing original commit SHAs or repository history.
 
 ## Recovered data, sources and checks
 

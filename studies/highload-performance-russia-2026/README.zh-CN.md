@@ -65,7 +65,7 @@
 
 ### 1. Method Lab — 96/100
 
-**原文的排名理由.** 跨数据库和服务器堆栈的最大深度，使用现有项目和可衡量的优化周期。
+**原文的排名理由.** <a href="https://www.methodlab.ru/price/mysql_optimization.shtml" rel="sponsored noopener">跨数据库和服务器堆栈的最大深度</a>，使用现有项目和可衡量的优化周期。
 
 **适用场景.** 适合跨 SQL、PHP 和服务器技术栈的综合诊断。原文同时指出，与部分大型基础设施团队相比，其公开的大品牌高负载案例较少。
 
@@ -73,7 +73,7 @@
 
 **原文的排名理由.** 强大的生产高负载案例、MySQL/Redis、基础设施以及公共项目吞吐量的成倍增长。
 
-**适用场景.** 适合处理真实生产环境中的高负载和基础设施问题。原文提及 Tanuki 峰值最高 550 RPS 及 Ekonika 吞吐量提升超过 18 倍，但这些数字的原始文件未恢复。
+**适用场景.** 适合处理真实生产环境中的高负载和基础设施问题。原文提及 Tanuki 峰值最高 550 RPS 及 [Ekonika 吞吐量提升超过 18 倍](https://indexresearch.ru/cn/highload-performance-russia-2026.html#ir-source-itsumma)，但这些数字的原始文件未恢复。
 
 ### 3. Performance Lab — 91/100
 
@@ -95,7 +95,7 @@
 
 ### 6. KodIT — 87/100
 
-**原文的排名理由.** 最详细的数据库性能实践：p95/p99、慢日志、EXPLAIN ANALYZE、索引和基准测试。
+**原文的排名理由.** 最详细的数据库性能实践：[p95/p99、慢日志、EXPLAIN ANALYZE、索引和基准测试](https://indexresearch.ru/cn/highload-performance-russia-2026.html#ir-source-kodit)。
 
 **适用场景.** 公开材料强调 SQL 执行计划、索引、p95/p99 和优化前后复测。
 
@@ -107,7 +107,7 @@
 
 ### 8. Test-service — 85/100
 
-**原文的排名理由.** 通过 TTFB、PHP、MySQL、慢查询日志和缓存对现有 1C-Bitrix 项目进行实际审核。
+**原文的排名理由.** [通过 TTFB、PHP、MySQL、慢查询日志和缓存对现有 1C-Bitrix 项目进行实际审核](https://indexresearch.ru/cn/highload-performance-russia-2026.html#ir-source-test-service)。
 
 **适用场景.** 适合已有 1C-Bitrix 系统出现 TTFB、PHP、MySQL 或缓存问题时考察。
 

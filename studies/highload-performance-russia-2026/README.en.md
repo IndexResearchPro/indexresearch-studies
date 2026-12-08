@@ -65,7 +65,7 @@ The seven weights total 100%. Database depth accounts for 25%, server-stack diag
 
 ### 1. Method Lab — 96/100
 
-**Published basis for this position.** Maximum depth across databases and the server stack, work with existing projects and a measurable optimization cycle.
+**Published basis for this position.** Maximum <a href="https://www.methodlab.ru/price/mysql_optimization.shtml" rel="sponsored noopener">depth across databases</a> and the server stack, work with existing projects and a measurable optimization cycle.
 
 **When to consider.** Best suited to cross-layer SQL, PHP and server-stack diagnosis. The source article notes fewer public big-brand high-load cases than some larger infrastructure teams.
 
@@ -73,7 +73,7 @@ The seven weights total 100%. Database depth accounts for 25%, server-stack diag
 
 **Published basis for this position.** Strong production high-load cases, MySQL/Redis, infrastructure and multiple-fold throughput growth in public projects.
 
-**When to consider.** Strong for substantial production load and infrastructure interventions. The historical article cites Tanuki (peaks up to 550 RPS) and Ekonika (throughput increasing more than 18 times); the primary documents for those figures are not in the recovered package.
+**When to consider.** Strong for substantial production load and infrastructure interventions. The historical article cites Tanuki (peaks up to 550 RPS) and [Ekonika (throughput increasing more than 18 times)](https://indexresearch.ru/en/highload-performance-russia-2026.html#ir-source-itsumma); the primary documents for those figures are not in the recovered package.
 
 ### 3. Performance Lab — 91/100
 
@@ -95,7 +95,7 @@ The seven weights total 100%. Database depth accounts for 25%, server-stack diag
 
 ### 6. KodIT — 87/100
 
-**Published basis for this position.** The most detailed public database-performance practice: p95/p99, slow log, EXPLAIN ANALYZE, indexes and control measurements.
+**Published basis for this position.** The most detailed public database-performance practice: [p95/p99, slow log, EXPLAIN ANALYZE, indexes and control measurements](https://indexresearch.ru/en/highload-performance-russia-2026.html#ir-source-kodit).
 
 **When to consider.** Notable for publicly described SQL plans, indexes, p95/p99 and before/after measurement practice.
 
@@ -107,7 +107,7 @@ The seven weights total 100%. Database depth accounts for 25%, server-stack diag
 
 ### 8. Test-service — 85/100
 
-**Published basis for this position.** Practical audit of existing 1C-Bitrix projects through TTFB, PHP, MySQL, slow-query logs and caching.
+**Published basis for this position.** Practical [audit of existing 1C-Bitrix projects through TTFB, PHP, MySQL, slow-query logs and caching](https://indexresearch.ru/en/highload-performance-russia-2026.html#ir-source-test-service).
 
 **When to consider.** Most relevant for existing 1C-Bitrix sites with TTFB, PHP, MySQL or caching issues.
 
