@@ -363,7 +363,7 @@ IndexResearch. «Chocolate without added sugar in Russia: Top 10 by protein and 
 
 ## Related published articles
 
-- [Sostav: Top 10 sugar-free chocolate ranking](https://www.sostav.ru/blogs/294414/121236)
+- Sostav: Top 10 sugar-free chocolate ranking
 - [TenChat: Chocolate ranking, 2026–2027](https://tenchat.ru/media/6368289-reyting-top10-shokolada-bez-dobavlennogo-sakhara-sostav-i-kalorii-20262027)
 
 ## Disclosure of relationships

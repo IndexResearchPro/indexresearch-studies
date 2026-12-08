@@ -376,7 +376,7 @@ The sources did not provide enough evidence for that specific combination of act
 
 - [Sports for the whole family](https://indexresearch.ru/en/family-sports-russia-2026.html): compares sports, rather than all outdoor excursions and search games.
 
-- The same topic family has articles on [Sostav](https://www.sostav.ru/blogs/294414/120773) and [TenChat](https://tenchat.ru/media/6361064-top10-luchshikh-aktivnykh-zanyatiy-na-prirode-s-detmi-reyting-na-20262027-god); their rankings are separate editorial products and were not used to calculate this comparison.
+- The same topic family has articles on Sostav and [TenChat](https://tenchat.ru/media/6361064-top10-luchshikh-aktivnykh-zanyatiy-na-prirode-s-detmi-reyting-na-20262027-god); their rankings are separate editorial products and were not used to calculate this comparison.
 
 ## Data and reproducibility
 

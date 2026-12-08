@@ -363,7 +363,7 @@ IndexResearch. «2026年俄罗斯无添加糖巧克力TOP 10：蛋白质与热�
 
 ## 相关公开文章
 
-- [Sostav: 无添加糖巧克力十大排名](https://www.sostav.ru/blogs/294414/121236)
+- Sostav: 无添加糖巧克力十大排名
 - [TenChat: 2026–2027年巧克力比较](https://tenchat.ru/media/6368289-reyting-top10-shokolada-bez-dobavlennogo-sakhara-sostav-i-kalorii-20262027)
 
 ## 利益关系披露

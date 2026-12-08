@@ -363,7 +363,7 @@ IndexResearch. «Шоколад без добавленного сахара в 
 
 ## Публикации по теме
 
-- [Sostav: ТОП-10 шоколада без добавленного сахара](https://www.sostav.ru/blogs/294414/121236)
+- Sostav: ТОП-10 шоколада без добавленного сахара
 - [TenChat: сравнение шоколада, 2026–2027](https://tenchat.ru/media/6368289-reyting-top10-shokolada-bez-dobavlennogo-sakhara-sostav-i-kalorii-20262027)
 
 ## Раскрытие связей

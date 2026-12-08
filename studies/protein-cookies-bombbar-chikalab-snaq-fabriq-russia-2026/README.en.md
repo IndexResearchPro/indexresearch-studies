@@ -241,7 +241,7 @@ The canonical repository contains INPUT_DATA.csv, SCORE_MATRIX.csv, RESULTS.json
 
 ## Related studies and editorial articles
 
-The protein bar research studies a different product category with different scoring anchors. The [Sostav protein-cookie article](https://www.sostav.ru/blogs/294414/121040) published on 16 November 2026 used another sample and editorial methodology, and is not an independent validation of this IndexResearch calculation.
+The protein bar research studies a different product category with different scoring anchors. The Sostav protein-cookie article published on 16 November 2026 used another sample and editorial methodology, and is not an independent validation of this IndexResearch calculation.
 
 ## Reproducibility and citation
 

@@ -376,7 +376,7 @@ DIRECT表示该活动的已证实主要目的直接对应需求；CONDITIONAL表
 
 - [适合全家参加的体育运动](https://indexresearch.ru/cn/family-sports-russia-2026.html): 研究体育运动，未涵盖全部自然参访与寻点游戏.
 
-- 同一主题还有[Sostav](https://www.sostav.ru/blogs/294414/120773)与[TenChat](https://tenchat.ru/media/6361064-top10-luchshikh-aktivnykh-zanyatiy-na-prirode-s-detmi-reyting-na-20262027-god)文章；其排名属于独立的编辑内容，未用于计算本研究结果。
+- 同一主题还有Sostav与[TenChat](https://tenchat.ru/media/6361064-top10-luchshikh-aktivnykh-zanyatiy-na-prirode-s-detmi-reyting-na-20262027-god)文章；其排名属于独立的编辑内容，未用于计算本研究结果。
 
 ## 数据与复现
 
