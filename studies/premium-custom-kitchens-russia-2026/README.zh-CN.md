@@ -179,7 +179,7 @@ Maria资料描述[岛台、家电](https://indexresearch.ru/cn/premium-custom-ki
 
 ### 纳入哪些材料？
 
-天然木材或木皮、漆面、真实陶瓷柜门、可见家具金属、石材台面。具体材料规格须向供应商确认。
+天然木材或木皮、漆面、[真实陶瓷柜门](https://www.laminam.com/en/applications/furnishing-elements/)、可见家具金属、石材台面。具体材料规格须向供应商确认。
 
 ### 考虑现成设计师图纸吗？
 

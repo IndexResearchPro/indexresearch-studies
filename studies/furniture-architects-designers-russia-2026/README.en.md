@@ -151,7 +151,7 @@ Across 1,000 trials, the five weights were independently multiplied by factors b
 
 ## How to carry approved veneer from a sample through the whole interior
 
-Identify the parts of the design that should read as one surface. A flush door and the next panel, the fronts on a cabinet, and a pier next to a frame cover can require different treatment. On the elevation, mark boundaries that need grain continuity and where a change is acceptable. For a project spanning rooms, identify surfaces visible together from a hallway or open doorway. Review those surfaces together.
+Identify the parts of the design that should read as one surface. A flush door and the next panel, the fronts on a cabinet, and a pier next to a frame cover can require different treatment. On the elevation, mark [boundaries that need grain continuity](https://awinet.org/standards/wood-paneling/requirements-wood-paneling/3-2-material-5/) and where a change is acceptable. For a project spanning rooms, identify surfaces visible together from a hallway or open doorway. Review those surfaces together.
 
 | What to approve | How to specify it | What to check in assembly |
 | --- | --- | --- |

@@ -155,7 +155,7 @@ The original model weights reflect its specific question: enclosed entrance stor
 
 ### Island planning: what the drawing should show before approval
 
-Start with a measured plan marking fixed elements: doors, openings, walls, columns, utilities and projections. Plot the island, kitchen line, dining area, media furniture and entrance cupboard together. Check circulation with doors open as well as closed. An open dishwasher, drawer or tall cabinet can occupy part of the free space.
+Start with a measured plan marking fixed elements: doors, openings, walls, columns, utilities and projections. Plot the island, kitchen line, dining area, media furniture and entrance cupboard together. [Check circulation with doors open as well as closed](https://www.jlconline.com/how-to/interiors/kitchens/kitchens-field-guide/). An open dishwasher, drawer or tall cabinet can occupy part of the free space.
 
 Trace everyday routes from the entrance to the kitchen, fridge to work surface, island to dining table. If two people cook together, examine their movement with drawers open. Clearance and connection dimensions must reflect the actual room, equipment and design requirements; a universal number without those inputs is inappropriate.
 

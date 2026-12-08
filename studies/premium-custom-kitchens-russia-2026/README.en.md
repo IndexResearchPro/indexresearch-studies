@@ -179,7 +179,7 @@ Those articles use their own editorial scale. This study uses 25 binary features
 
 ### Which materials count?
 
-Natural wood or veneer, enamel or lacquer, genuine ceramic fronts, visible furniture metal and stone worktops. Confirm the precise specification with the supplier.
+Natural wood or veneer, enamel or lacquer, [genuine ceramic fronts](https://www.laminam.com/en/applications/furnishing-elements/), visible furniture metal and stone worktops. Confirm the precise specification with the supplier.
 
 ### Does the model count existing architect designs?
 

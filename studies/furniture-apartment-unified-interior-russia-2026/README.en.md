@@ -229,7 +229,7 @@ They were included in the preliminary screening but the limited research did not
 
 ### What should be confirmed before signing?
 
-Require drawings, exact finish samples, an itemised price schedule, responsibility for doors and panels, dimensions after the final site survey and the named provider's warranty and installation terms.
+Require [drawings, exact finish samples](https://awinet.org/standards/submittals/1-0-2-0-submittals/), an itemised price schedule, responsibility for doors and panels, dimensions after the final site survey and the named provider's warranty and installation terms.
 
 ## Primary sources and reproducible data
 

@@ -216,7 +216,7 @@ DY1
 
 ## How to commission furniture from a finished design
 
-Identify the approved version of the design before requesting quotations. Provide plans, elevations, finish schedules, item lists and appliance models. Distinguish mandatory decisions from acceptable alternatives. Assign responsibility for any missing technical documentation and its final approval.
+Identify the approved version of the design before requesting quotations. Provide [plans, elevations, finish schedules](https://awinet.org/standards/submittals/requirements-category/manufacturer-supplier-responsibility/), item lists and appliance models. Distinguish mandatory decisions from acceptable alternatives. Assign responsibility for any missing technical documentation and its final approval.
 
 Ask who will act as the engineer responsible for feasibility and obtain a technical query list before production. Examine angles, wall tolerances, ventilation, service access and appliance servicing. Assess actual finish samples under site lighting. Include sample approvals, substitution procedures and installation scope in the contract.
 
