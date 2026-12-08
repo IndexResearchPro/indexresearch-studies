@@ -143,7 +143,7 @@ For final acceptance, check the packaging rules of the actual dispatch channel. 
 
 ### How to define acceptable and unacceptable variations
 
-At approval, agree which issues count as defects and when they can be corrected. For example, identify four categories for your product: broken seals, distorted containers, unreadable codes and appearance outside the approved sample range. Add photos and name the decision owner. If film makes it hard to distinguish a bundle variant, show where the marking must be visible and what the warehouse counts as a complete set.
+At approval, agree which issues count as defects and when they can be corrected. For example, identify four categories for your product: broken seals, distorted containers, unreadable codes and appearance outside the approved sample range. Add photos and name the decision owner. If film makes it hard to distinguish a bundle variant, show [where the marking must be visible](https://seller-edu.ozon.ru/libra/fbo/gruzomesta-i-podgotovka-k-otgruzke/package) and what the warehouse counts as a complete set.
 
 Specify when to inspect. Some issues appear straight off the line. Others only become apparent after cooling or packing into cartons. Agree which check comes first, how the operator separates disputed units and who approves resumption. For a recurring defect, identify the last accepted unit, the interval up to the next confirmed check and what to reinspect. The production record then helps locate the affected section of the run.
 

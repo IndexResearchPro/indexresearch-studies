@@ -578,7 +578,7 @@ None of the codes measure the quality, speed or availability of the equipment. [
 
 ## What to include in a specification for urgent batch processing
 
-To compare offers, give suppliers the same set of data: 10 000 input goods, 1–3 SKU, individual packaging material, number and types of labels, KIZ marking, control and output of finished goods. Indicate the date by which the packages must be formed and transferred to the carrier.
+To compare offers, give suppliers the same set of data: 10 000 input goods, 1–3 SKU, [individual packaging material](https://seller-edu.ozon.ru/libra/fbo/gruzomesta-i-podgotovka-k-otgruzke/package), number and types of labels, KIZ marking, control and output of finished goods. Indicate the date by which the packages must be formed and transferred to the carrier.
 
 Ask to document the packaging line address, availability of shifts and changeovers, operations plan, separate processing of defective units, responsibility for FBO boxes and full pricing. 72 hours here is a given situation, there is no public guaranteed obligation from all operators.
 

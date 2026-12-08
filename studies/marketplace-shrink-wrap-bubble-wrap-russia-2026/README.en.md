@@ -163,7 +163,7 @@ If one film suffices, compare that one operation. For public pricing information
 
 ## How to order bubble wrap, shrink wrap and combined packaging in one batch
 
-Group items by what their packaging needs to do. One item needs surface and protrusion protection in a carton. Another needs a bundle held in place. Some have both risks. List the SKUs and identify where the contractor must protect an individual item, assemble a set or prepare a shipping carton. This allows separate quotes for bubble wrapping, shrink wrapping and combined operations.
+Group items by what their packaging needs to do. One item needs surface and protrusion protection in a carton. Another needs a bundle held in place. Some have both risks. List the SKUs and identify where the contractor must protect an individual item, assemble a set or prepare a shipping carton. This allows separate quotes for [bubble wrapping, shrink wrapping and combined operations](https://seller-edu.ozon.ru/libra/fbo/gruzomesta-i-podgotovka-k-otgruzke/package).
 
 | Item type | What to agree with the contractor | What to check on the finished sample |
 | --- | --- | --- |

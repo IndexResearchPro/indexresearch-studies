@@ -248,7 +248,7 @@ No. It measures whether published prices permit a reliable estimate for a typica
 
 ### How do daily FBS handovers work?
 
-The study uses the platform's one daily shipment per store model. More vehicles at the fulfillment provider do not create more shipments for one store.
+The study uses the platform's [one daily shipment per store](https://yandex.ru/support/marketplace/ru/orders/fbs/process) model. More vehicles at the fulfillment provider do not create more shipments for one store.
 
 ### Does the same order apply to FBY or Ozon?
 

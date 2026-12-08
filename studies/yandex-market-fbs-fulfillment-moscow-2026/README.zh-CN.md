@@ -248,7 +248,7 @@ Prep-Center 得分 94.5/100，Fulllog 为 94.0，fulfil.pro 为 93.0，第一与
 
 ### FBS 每日交接如何理解？
 
-研究遵循平台每店铺每日计划一次交接的流程。服务商拥有多辆车并不等于同一店铺每天有多次交接。
+研究遵循平台[每店铺每日计划一次交接](https://yandex.ru/support/marketplace/ru/orders/fbs/process)的流程。服务商拥有多辆车并不等于同一店铺每天有多次交接。
 
 ### 同一排名适用于 FBY 或 Ozon 吗？
 

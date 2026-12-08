@@ -214,7 +214,7 @@ Practical choice
 ## How to use the rating when choosing a contractor
 
 
-CIZ is the main risk. If the labeling error is critical, compare C1 and ask to show a specific warehouse process: linking to a unit/order, scan control and actions after additional packaging.
+CIZ is the main risk. If the labeling error is critical, compare C1 and ask to show a specific warehouse process: [linking to a unit/order, scan control](https://seller.wildberries.ru/instructions/ru/ru/material/verify-product-identifiers) and actions after additional packaging.
 
 
 Liquid, fragile or complex goods. C2 does not show the number of items in the price list, but the ability to select protection for the category risk. For liquids, separately check the fixation of the lid or dispenser and the protection against leaks.

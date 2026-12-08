@@ -178,7 +178,7 @@ C1–C6 的评分依次为 3、4、0、3、4、3（满分 5）。防护包装及
 
 
 本研究中的复杂包装是超出标准包装和订单标签的特定操作：气泡膜、热收缩、定制外壳、防漏、插入、固定、重新包装或类似过程。笼统的承诺“我们将根据市场的要求进行包装”是不够的。
-与 Honest Sign 合作应该是仓库操作。确认可以是打印/应用 Data Matrix、扫描验证、将 KIZ 链接到产品或订单、WMS/CRM 中的会计、退货的汇总或重新贴标签。关于标签的信息性文章本身并不意味着承认。
+与 Honest Sign 合作应该是仓库操作。确认可以是打印/应用 Data Matrix、[扫描验证、将 KIZ 链接到产品或订单](https://seller.wildberries.ru/instructions/ru/ru/material/verify-product-identifiers)、WMS/CRM 中的会计、退货的汇总或重新贴标签。关于标签的信息性文章本身并不意味着承认。
 
 
 方法论
