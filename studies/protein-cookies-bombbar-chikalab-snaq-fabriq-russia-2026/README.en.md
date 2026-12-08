@@ -97,7 +97,7 @@ The 5,000-draw weight-sensitivity check used independent ±20% changes to weight
 
 ## Detailed comparison of ten ranked products
 
-### 1. Bombbar Curd Cake - 61.74/100
+### 1. [Bombbar Curd Cake](https://www.bombbar.ru/product/tvorozhniy_keks.html) - 61.74/100
 
 **Serving:** 60.0 g. **Protein:** 21.0 g. **Energy:** 170.0 kcal. **Box:** RUB 1192.0 for 10 pieces. **Calculated price per cookie:** RUB 119.20.
 
@@ -105,7 +105,7 @@ Curd Cake gains the maximum 40 protein points because the maker reports 21 g per
 
 **Evidence:** CK014, price source S003. Full details in the [canonical source register](SOURCE_REGISTER.csv) and [claim map](FACT_CLAIM_MAP.csv). These are published claims and indexed offers, not verified purchase data.
 
-### 2. Bombbar Chocolate Brownie - 61.50/100
+### 2. [Bombbar Chocolate Brownie](https://www.bombbar.ru/product/shokoladniy_brauni.html) - 61.50/100
 
 **Serving:** 40.0 g. **Protein:** 10.0 g. **Energy:** 108.0 kcal. **Box:** RUB 960.0 for 12 pieces. **Calculated price per cookie:** RUB 80.00.
 
@@ -113,7 +113,7 @@ Chocolate Brownie provides a reported 10 g of protein and 108 kcal per 40 g cook
 
 **Evidence:** CK010, price source S001. Full details in the [canonical source register](SOURCE_REGISTER.csv) and [claim map](FACT_CLAIM_MAP.csv). These are published claims and indexed offers, not verified purchase data.
 
-### 3. Bombbar Cherry - 60.23/100
+### 3. [Bombbar Cherry](https://www.bombbar.ru/product/vishnya_2.html) - 60.23/100
 
 **Serving:** 40.0 g. **Protein:** 10.0 g. **Energy:** 101.6 kcal. **Box:** RUB 1075.0 for 12 pieces. **Calculated price per cookie:** RUB 89.58.
 
@@ -121,7 +121,7 @@ Cherry has one of the lowest declared calorie values of the published top ten: 1
 
 **Evidence:** CK002, price source S001. Full details in the [canonical source register](SOURCE_REGISTER.csv) and [claim map](FACT_CLAIM_MAP.csv). These are published claims and indexed offers, not verified purchase data.
 
-### 4. Bombbar Orange and Ginger - 60.13/100
+### 4. [Bombbar Orange and Ginger](https://www.bombbar.ru/product/apelsin_imbir.html) - 60.13/100
 
 **Serving:** 40.0 g. **Protein:** 10.0 g. **Energy:** 102.0 kcal. **Box:** RUB 1075.0 for 12 pieces. **Calculated price per cookie:** RUB 89.58.
 
@@ -129,7 +129,7 @@ Orange and Ginger reports 10 g protein and 102 kcal per 40 g piece. Its three ev
 
 **Evidence:** CK001, price source S001. Full details in the [canonical source register](SOURCE_REGISTER.csv) and [claim map](FACT_CLAIM_MAP.csv). These are published claims and indexed offers, not verified purchase data.
 
-### 4. Bombbar Blackcurrant and Blueberry - 60.13/100
+### 4. [Bombbar Blackcurrant and Blueberry](https://www.bombbar.ru/product/smorodina_chernika.html) - 60.13/100
 
 **Serving:** 40.0 g. **Protein:** 10.0 g. **Energy:** 102.0 kcal. **Box:** RUB 1075.0 for 12 pieces. **Calculated price per cookie:** RUB 89.58.
 
@@ -137,7 +137,7 @@ Blackcurrant and Blueberry shares fourth place with Orange and Ginger because th
 
 **Evidence:** CK007, price source S001. Full details in the [canonical source register](SOURCE_REGISTER.csv) and [claim map](FACT_CLAIM_MAP.csv). These are published claims and indexed offers, not verified purchase data.
 
-### 6. Bombbar Chocolate - 59.49/100
+### 6. [Bombbar Chocolate](https://www.bombbar.ru/product/shokolad_3.html) - 59.49/100
 
 **Serving:** 60.0 g. **Protein:** 21.0 g. **Energy:** 179.0 kcal. **Box:** RUB 1192.0 for 10 pieces. **Calculated price per cookie:** RUB 119.20.
 
@@ -145,7 +145,7 @@ The 60 g Chocolate cookie matches the leader’s reported 21 g protein but carri
 
 **Evidence:** CK015, price source S003. Full details in the [canonical source register](SOURCE_REGISTER.csv) and [claim map](FACT_CLAIM_MAP.csv). These are published claims and indexed offers, not verified purchase data.
 
-### 7. Bombbar Coconut - 58.63/100
+### 7. [Bombbar Coconut](https://www.bombbar.ru/product/kokos_2.html) - 58.63/100
 
 **Serving:** 40.0 g. **Protein:** 10.0 g. **Energy:** 108.0 kcal. **Box:** RUB 1075.0 for 12 pieces. **Calculated price per cookie:** RUB 89.58.
 
@@ -153,7 +153,7 @@ Coconut reports 10 g protein and 108 kcal in a 40 g serving. The indexed box off
 
 **Evidence:** CK003, price source S001. Full details in the [canonical source register](SOURCE_REGISTER.csv) and [claim map](FACT_CLAIM_MAP.csv). These are published claims and indexed offers, not verified purchase data.
 
-### 7. Bombbar Pistachio - 58.63/100
+### 7. [Bombbar Pistachio](https://www.bombbar.ru/product/fistashka.html) - 58.63/100
 
 **Serving:** 40.0 g. **Protein:** 10.0 g. **Energy:** 108.0 kcal. **Box:** RUB 1075.0 for 12 pieces. **Calculated price per cookie:** RUB 89.58.
 
@@ -161,7 +161,7 @@ Pistachio has the same 10 g protein, 108 kcal and approximate RUB 89.58 unit pri
 
 **Evidence:** CK009, price source S001. Full details in the [canonical source register](SOURCE_REGISTER.csv) and [claim map](FACT_CLAIM_MAP.csv). These are published claims and indexed offers, not verified purchase data.
 
-### 9. Bombbar Cookies and Cream - 58.33/100
+### 9. [Bombbar Cookies and Cream](https://www.bombbar.ru/product/pechene_bombbar_so_vkusom_pechene_krem_40g_12.html) - 58.33/100
 
 **Serving:** 40.0 g. **Protein:** 10.0 g. **Energy:** 109.2 kcal. **Box:** RUB 1075.0 for 12 pieces. **Calculated price per cookie:** RUB 89.58.
 
@@ -169,7 +169,7 @@ Cookies and Cream reports 10 g of protein and 109.2 kcal per 40 g cookie. At the
 
 **Evidence:** CK006, price source S001. Full details in the [canonical source register](SOURCE_REGISTER.csv) and [claim map](FACT_CLAIM_MAP.csv). These are published claims and indexed offers, not verified purchase data.
 
-### 10. Bombbar Raspberry Cheesecake - 58.23/100
+### 10. [Bombbar Raspberry Cheesecake](https://www.bombbar.ru/product/pechene_bombbar_so_vkusom_malinoviy_chizkeyk_40g_12.html) - 58.23/100
 
 **Serving:** 40.0 g. **Protein:** 10.0 g. **Energy:** 109.6 kcal. **Box:** RUB 1075.0 for 12 pieces. **Calculated price per cookie:** RUB 89.58.
 
