@@ -71,32 +71,32 @@ Orienteering exceeded chess by only **1.5 points**. Both can accommodate differe
 
 ### 1. Orienteering · 96/100
 
-Orienteering scored 96/100. Children of different ages can attend one event, running courses suitable for their groups. Confirm that a suitable local club exists and ask about long-distance trips.
+Orienteering scored 96/100. [Children of different ages](https://rufso.ru/%D1%84%D1%81%D0%BE%D1%80-%D1%81%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0-2025/) can attend one event, running courses suitable for their groups. Confirm that a suitable local club exists and ask about long-distance trips.
 **R01**
 
 ### 2. Chess · 94.5/100
 
-Chess scored 94.5/100. One club, different age categories and inexpensive boards or clocks simplify the household timetable. Under this scenario, physical activity was the differentiating factor.
+Chess scored 94.5/100. One club, [different age categories](https://ruchess.ru/championship/detail/2026/detskiy_kubok_rossii_2026_goda_tp/?version=desktop) and inexpensive boards or clocks simplify the household timetable. Under this scenario, physical activity was the differentiating factor.
 **R02**
 
 ### 3. Athletics · 78.5/100
 
-Athletics scored 78.5/100. A shared stadium and simple basic equipment work across siblings, but older competitors may move to different coaches and training times.
+[Athletics](https://rusathletics.info/news/20098-seriya-detsko-yunosheskix-sorevnovanij-nachinaetsya-uzhe-na-etoj-nedele/) scored 78.5/100. A shared stadium and simple basic equipment work across siblings, but older competitors may move to different coaches and training times.
 **R03**
 
 ### 4. Cross-country skiing · 78/100
 
-Cross-country skiing scored 78/100. Common winter competition dates support one family outing, but each child needs seasonal kit that must be replaced as they grow.
+[Cross-country skiing](https://www.flgr.ru/rules/rules1/6760/) scored 78/100. Common winter competition dates support one family outing, but each child needs seasonal kit that must be replaced as they grow.
 **R04**
 
 ### 5. Table tennis · 76/100
 
-Table tennis scored 76/100. One indoor club and compact equipment work for several children, although higher skill levels can lead to separate training groups and tournaments.
+[Table tennis](https://ttfr.ru/news/4131) scored 76/100. One indoor club and compact equipment work for several children, although higher skill levels can lead to separate training groups and tournaments.
 **R05**
 
 ### 6. Sport climbing · 73/100
 
-Sport climbing scored 73/100. Routes of different difficulty can be used in one gym; commercial fees and equipment can significantly increase the total family expense.
+[Sport climbing](https://c-f-r.ru/competitions/2026/regional/) scored 73/100. Routes of different difficulty can be used in one gym; commercial fees and equipment can significantly increase the total family expense.
 **R06**
 
 ### 7. Badminton · 72/100
