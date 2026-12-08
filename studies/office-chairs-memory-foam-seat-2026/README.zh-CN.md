@@ -101,10 +101,10 @@ Trium的说明列明单独成型的高密度聚氨酯记忆海绵坐垫，座深
 
 | 型号 | 已描述座面与靠背功能 | 优先检查 |
 |---|---|---|
-| FALTO Neo Mini | 模塑记忆海绵、同步机构、腰撑 | 座深、背部接触、扶手高度 |
-| FALTO G-1 Flex | 记忆海绵软座、座深、靠背高度、3D扶手 | 座深与腰部高度的匹配 |
-| FALTO Trium Comfort | 单独模塑记忆海绵、座深、靠背及头枕调节 | 适合个人比例的范围 |
-| FALTO X-Trans Move | 座面形状可调、记忆海绵、4D扶手 | 不同前缘位置及前臂支撑 |
+| <a href="https://www.ozon.ru/product/1953329444/" target="_blank" rel="sponsored noopener">FALTO Neo Mini</a> | 模塑记忆海绵、同步机构、腰撑 | 座深、背部接触、扶手高度 |
+| <a href="https://www.ozon.ru/product/1959683609/" target="_blank" rel="sponsored noopener">FALTO G-1 Flex</a> | 记忆海绵软座、座深、靠背高度、3D扶手 | 座深与腰部高度的匹配 |
+| <a href="https://www.ozon.ru/product/1959772258/" target="_blank" rel="sponsored noopener">FALTO Trium Comfort</a> | 单独模塑记忆海绵、座深、靠背及头枕调节 | 适合个人比例的范围 |
+| <a href="https://www.ozon.ru/product/1953329174/" target="_blank" rel="sponsored noopener">FALTO X-Trans Move</a> | 座面形状可调、记忆海绵、4D扶手 | 不同前缘位置及前臂支撑 |
 
 不填补未知参数。Neo Mini不能因其他型号有座深调节而推定也有。G-1 Flex要区别网布G-1 Air；Trium Comfort核对具体面料；X-Trans Move确认形状调节的实际范围与条件。
 

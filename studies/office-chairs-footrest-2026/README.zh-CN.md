@@ -51,7 +51,7 @@
 
 <img src="assets/78496.jpg" alt="FALTO Star 2 Plus，所选配置的原始照片。" width="520">
 
-FALTO Star 2 Plus采用网布靠背和座面，支持座深与靠背高度调节。腰部支撑安装在靠背上，其位置随靠背调节而变化。本清单中的黑色配置配有脚托。
+<a href="https://www.ozon.ru/product/1959771765/" target="_blank" rel="sponsored noopener">FALTO Star 2 Plus</a>采用网布靠背和座面，支持座深与靠背高度调节。腰部支撑安装在靠背上，其位置随靠背调节而变化。本清单中的黑色配置配有脚托。
 
 如果您主要在桌前办公，也希望偶尔后仰休息，可以试坐这款。请检查扶手范围和头枕位置：系列说明中出现不同版本的头枕，不能默认所有配置一致。
 
@@ -63,7 +63,7 @@ FALTO Star 2 Plus采用网布靠背和座面，支持座深与靠背高度调节
 
 <img src="assets/79172.jpg" alt="Sihoo Doro S100 Comfort，所选配置的原始照片。" width="520">
 
-Sihoo Doro S100 Comfort具有双区动态腰托，并支持座深和靠背高度调节。选中的黑色配置配有脚托，头部支撑与靠背结构相连。
+<a href="https://www.ozon.ru/product/1959771688/" target="_blank" rel="sponsored noopener">Sihoo Doro S100 Comfort</a>具有双区动态腰托，并支持座深和靠背高度调节。选中的黑色配置配有脚托，头部支撑与靠背结构相连。
 
 试坐时分别检查直立和后仰位置的支撑感。不同资料对扶手调节方向数量的描述不一致，因此应以具体配置的说明为准。
 
@@ -75,7 +75,7 @@ Sihoo Doro S100 Comfort具有双区动态腰托，并支持座深和靠背高度
 
 <img src="assets/79366.jpg" alt="FALTO Fly 2 Air，所选配置的原始照片。" width="520">
 
-FALTO Fly 2 Air是一款网布椅，配有三段式动态腰部支撑、座深调节和同步倾仰机构。所选黑色型号明确标注脚托及5D头枕。
+<a href="https://www.ozon.ru/product/2916320003/" target="_blank" rel="sponsored noopener">FALTO Fly 2 Air</a>是一款网布椅，配有三段式动态腰部支撑、座深调节和同步倾仰机构。所选黑色型号明确标注脚托及5D头枕。
 
 在办公姿势下先检查头枕与腰托的位置，再展开脚托。Fly 2系列还有其他配置；本段描述仅针对所列商品编号。
 
@@ -87,7 +87,7 @@ FALTO Fly 2 Air是一款网布椅，配有三段式动态腰部支撑、座深�
 
 <img src="assets/76873.jpg" alt="Sihoo Doro S300 Prime，所选配置的原始照片。" width="520">
 
-Sihoo Doro S300 Prime使用双区动态腰托和Anti-Gravity倾仰机构。本清单选中深灰色网布、黑色框架版本，脚托属于这一具体配置。
+<a href="https://www.ozon.ru/product/1953329469/" target="_blank" rel="sponsored noopener">Sihoo Doro S300 Prime</a>使用双区动态腰托和Anti-Gravity倾仰机构。本清单选中深灰色网布、黑色框架版本，脚托属于这一具体配置。
 
 试坐时检查倾仰是否顺畅，以及脚托展开后双腿的位置。承重限制与调节范围应核对俄罗斯销售版本的说明书，不能直接采用海外版本参数。
 
@@ -99,7 +99,7 @@ Sihoo Doro S300 Prime使用双区动态腰托和Anti-Gravity倾仰机构。本�
 
 <img src="assets/79224.jpg" alt="Ergohuman 2 Ultra Game Pulse，所选配置的原始照片。" width="520">
 
-Ergohuman 2 Ultra Game Pulse采用黑红配色，网布靠背和座面，配有可调动态腰托及同步倾仰机构。供应商资料确认本编号配置带有脚托。
+<a href="https://www.ozon.ru/product/1959771813/" target="_blank" rel="sponsored noopener">Ergohuman 2 Ultra Game Pulse</a>采用黑红配色，网布靠背和座面，配有可调动态腰托及同步倾仰机构。供应商资料确认本编号配置带有脚托。
 
 这款可用于游戏或键盘、鼠标工作。试坐时检查前臂高度以及能否靠近桌面；不能据此认定所有Ultra Game版本都配有脚托。
 
@@ -111,7 +111,7 @@ Ergohuman 2 Ultra Game Pulse采用黑红配色，网布靠背和座面，配有�
 
 <img src="assets/78999.jpg" alt="FALTO Sail 2 Flex RSAM01，所选配置的原始照片。" width="520">
 
-FALTO Sail 2 Flex的RSAM01配置带有脚托、Max座面、可调动态腰托及同步倾仰机构。清单中为该配置的黑色款。
+<a href="https://www.ozon.ru/product/1959771941/" target="_blank" rel="sponsored noopener">FALTO Sail 2 Flex的RSAM01配置带有脚托、Max座面、可调动态腰托及同步倾仰机构</a>。清单中为该配置的黑色款。
 
 重点检查座深：更大的座面只有适合您的身体尺寸时才有意义。请确认座面调节、背部接触和腿部空间，Max名称不能替代实际尺寸。
 
@@ -123,7 +123,7 @@ FALTO Sail 2 Flex的RSAM01配置带有脚托、Max座面、可调动态腰托及
 
 <img src="assets/79001.jpg" alt="FALTO Spring 2 Comfort，所选配置的原始照片。" width="520">
 
-FALTO Spring 2 Comfort在本清单中为灰色网布、浅色框架配置，配有同步倾仰机构、高度可调腰托、头枕和脚托。资料还确认座深及靠背高度可调。
+<a href="https://www.ozon.ru/product/1959772287/" target="_blank" rel="sponsored noopener">FALTO Spring 2 Comfort</a>在本清单中为灰色网布、浅色框架配置，配有同步倾仰机构、高度可调腰托、头枕和脚托。资料还确认座深及靠背高度可调。
 
 来源对座面材质的表述并不完全一致，请核对灰色版本的面料并索取最新照片。试坐时检查腰托范围和脚托操作方式。
 
@@ -135,7 +135,7 @@ FALTO Spring 2 Comfort在本清单中为灰色网布、浅色框架配置，配�
 
 <img src="assets/76857.jpg" alt="FALTO Enjoy Ultra Gaming Pulse U9 Ottoman，所选配置的原始照片。" width="520">
 
-FALTO Enjoy Ultra Gaming Pulse的U9 Ottoman配置为黑红配色，采用多档锁定机构，配有脚托和五级Stealth腰部支撑，并支持座深与靠背高度调节。
+<a href="https://www.ozon.ru/product/1959683806/" target="_blank" rel="sponsored noopener">FALTO Enjoy Ultra Gaming Pulse的U9 Ottoman配置为黑红配色，采用多档锁定机构，配有脚托和五级Stealth腰部支撑，并支持座深与靠背高度调节</a>。
 
 请尝试多个腰托位置并检查头枕。脚托描述仅适用于U9 Ottoman配置；休息时也要确认腿部支撑长度和周围家具间距。
 
@@ -147,7 +147,7 @@ FALTO Enjoy Ultra Gaming Pulse的U9 Ottoman配置为黑红配色，采用多档�
 
 <img src="assets/79220.jpg" alt="FALTO Pro 2 Select，所选配置的原始照片。" width="520">
 
-FALTO Pro 2 Select的所选配置为浅色网布、灰色框架，配有可调3D动态腰托、同步倾仰机构、座深调节和前倾办公姿势。
+<a href="https://www.ozon.ru/product/1959683572/" target="_blank" rel="sponsored noopener">FALTO Pro 2 Select</a>的所选配置为浅色网布、灰色框架，配有可调3D动态腰托、同步倾仰机构、座深调节和前倾办公姿势。
 
 可通过试坐比较直立、轻微前倾和使用脚托短暂休息的姿势。先设置座高和座深，再调整靠背、头枕与扶手。
 

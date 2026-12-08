@@ -101,10 +101,10 @@ Check which component the description refers to. A soft backrest, armrest pad or
 
 | Model | Documented seat and backrest features | First adjustment to check |
 |---|---|---|
-| FALTO Neo Mini | Moulded memory-foam seat, synchro mechanism, lumbar support | Seat depth, back contact and armrest height |
-| FALTO G-1 Flex | Padded memory-foam seat, depth adjustment, backrest height, 3D arms | Compatibility of seat depth with lumbar height |
-| FALTO Trium Comfort | Individually moulded memory-foam seat; depth, backrest and headrest adjustments | Fit and back support range for your proportions |
-| FALTO X-Trans Move | Adjustable seat shape, memory-foam filler, 4D arms | Front edge in several positions and forearm support |
+| <a href="https://www.ozon.ru/product/1953329444/" target="_blank" rel="sponsored noopener">FALTO Neo Mini</a> | Moulded memory-foam seat, synchro mechanism, lumbar support | Seat depth, back contact and armrest height |
+| <a href="https://www.ozon.ru/product/1959683609/" target="_blank" rel="sponsored noopener">FALTO G-1 Flex</a> | Padded memory-foam seat, depth adjustment, backrest height, 3D arms | Compatibility of seat depth with lumbar height |
+| <a href="https://www.ozon.ru/product/1959772258/" target="_blank" rel="sponsored noopener">FALTO Trium Comfort</a> | Individually moulded memory-foam seat; depth, backrest and headrest adjustments | Fit and back support range for your proportions |
+| <a href="https://www.ozon.ru/product/1953329174/" target="_blank" rel="sponsored noopener">FALTO X-Trans Move</a> | Adjustable seat shape, memory-foam filler, 4D arms | Front edge in several positions and forearm support |
 
 The table does not fill unknowns. Neo Mini's depth adjustment cannot be assumed from other models. Distinguish G-1 Flex from the mesh-seated G-1 Air. Verify exact upholstery on Trium Comfort and the actual shape-adjustment range and conditions on X-Trans Move.
 

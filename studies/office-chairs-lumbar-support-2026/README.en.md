@@ -45,7 +45,7 @@ Check the exact offers at the [Premium Gifts store on Ozon](https://ozon.ru/s/pr
 
 ![FALTO Star Office Ergo 3 Pro — black, ST 79358](assets/79358.jpg)
 
-Black mesh back and soft padded fabric seat. The lumbar support is described as adjustable 3D; seat depth and backrest height adjust separately. Consider it for a softer seating surface with adjustable back support.
+<a href="https://www.ozon.ru/product/2609771798/" target="_blank" rel="sponsored noopener">Black mesh back and soft padded fabric seat</a>. The lumbar support is described as adjustable 3D; seat depth and backrest height adjust separately. Consider it for a softer seating surface with adjustable back support.
 
 **What to check:** Set seat depth first, then position the lumbar support at your natural lower-back curve. Sources disagree on the load limit and locking positions; request documentation for the exact black variant.
 
@@ -55,7 +55,7 @@ Black mesh back and soft padded fabric seat. The lumbar support is described as 
 
 ![FALTO Star 2 Plus — black, ST 78495](assets/78495.jpg)
 
-The mesh chair has a lumbar pad fixed relative to the height-adjustable backrest. The pad moves with the entire backrest; this is not independent lumbar adjustment. Armrests adjust in several directions.
+<a href="https://www.ozon.ru/product/1953329455/" target="_blank" rel="sponsored noopener">The mesh chair has a lumbar pad fixed relative to the height-adjustable backrest</a>. The pad moves with the entire backrest; this is not independent lumbar adjustment. Armrests adjust in several directions.
 
 **What to check:** Check whether the pad height and upper-back contact can be aligned simultaneously. If independent lumbar depth adjustment matters, compare other models. Confirm the exact headrest version.
 
@@ -65,7 +65,7 @@ The mesh chair has a lumbar pad fixed relative to the height-adjustable backrest
 
 ![FALTO Sail Art 2 Style — light mesh, grey frame, ST 79362](assets/79362.jpg)
 
-The adjustable dynamic lumbar support combines movement with fit adjustment; the manufacturer's family description confirms adjustment of height and projection. The seat-depth slider and backrest height adjustment change the starting posture.
+<a href="https://www.ozon.ru/product/2770764542/" target="_blank" rel="sponsored noopener">The adjustable dynamic lumbar support combines movement with fit adjustment</a>; the manufacturer's family description confirms adjustment of height and projection. The seat-depth slider and backrest height adjustment change the starting posture.
 
 **What to check:** Compare the fit upright and slightly reclined. Confirm the seat material for this configuration because the Ozon description contains conflicting material information.
 
@@ -75,7 +75,7 @@ The adjustable dynamic lumbar support combines movement with fit adjustment; the
 
 ![Sihoo Doro S100 Comfort — light-grey mesh, light frame, ST 79171](assets/79171.jpg)
 
-Two-part dynamic lumbar support follows changes in back position. Mesh seat and backrest, seat-depth slider and height-adjustable backrest. Head support is integrated into the backrest, not a separate adjustable headrest.
+<a href="https://www.ozon.ru/product/1959771730/" target="_blank" rel="sponsored noopener">Two-part dynamic lumbar support follows changes in back position</a>. Mesh seat and backrest, seat-depth slider and height-adjustable backrest. Head support is integrated into the backrest, not a separate adjustable headrest.
 
 **What to check:** Try upright and reclined positions and assess contact from both parts. Armrest adjustment directions differ across sources and variants; do not assume international specifications apply to the Russian offer. Check the exact footrest configuration.
 
@@ -85,7 +85,7 @@ Two-part dynamic lumbar support follows changes in back position. Mesh seat and 
 
 ![Ergohuman 2 Ultra ST Flex — black, ST 79368](assets/79368.jpg)
 
-A mesh chair with dynamic lumbar support, a floating synchro mechanism and adjustable seat-mesh tension. Judge the advertised 6D support by the actual range, not the number in the name.
+<a href="https://www.ozon.ru/product/3929723281/" target="_blank" rel="sponsored noopener">A mesh chair with dynamic lumbar support, a floating synchro mechanism and adjustable seat-mesh tension</a>. Judge the advertised 6D support by the actual range, not the number in the name.
 
 **What to check:** Test several mesh-tension settings and the forward working tilt. Check which lumbar adjustments are independent and which are linked to backrest position.
 
@@ -95,7 +95,7 @@ A mesh chair with dynamic lumbar support, a floating synchro mechanism and adjus
 
 ![FALTO Synif Inno Health Duo — green upholstery, white frame, ST 72904](assets/72904.jpg)
 
-Two separate back-support sections and a removable lumbar cushion provide a different kind of support, not a multi-position mechanical pad. Consider this corset-style design if you prefer a padded fabric seat.
+<a href="https://www.ozon.ru/product/1953329381/" target="_blank" rel="sponsored noopener">Two separate back-support sections and a removable lumbar cushion provide a different kind of support</a>, not a multi-position mechanical pad. Consider this corset-style design if you prefer a padded fabric seat.
 
 **What to check:** Armrests are fixed, the mechanism maintains permanent backrest contact, and a seat-depth slider is not confirmed. Check the position of both supports and whether the armrests fit beneath your desk.
 
@@ -105,7 +105,7 @@ Two separate back-support sections and a removable lumbar cushion provide a diff
 
 ![FALTO Fly 2 Air — grey mesh, light frame, ST 78483](assets/78483.jpg)
 
-Three-part dynamic lumbar support, mesh construction and seat-depth slider. Moving support differs from independent manual depth adjustment; assess it in your normal posture.
+<a href="https://www.ozon.ru/product/1953329286/" target="_blank" rel="sponsored noopener">Three-part dynamic lumbar support, mesh construction and seat-depth slider</a>. Moving support differs from independent manual depth adjustment; assess it in your normal posture.
 
 **What to check:** The family has variants with different headrests and optional footrests. Verify the exact grey-mesh, light-frame offer and do not transfer another product's load limit.
 
@@ -115,7 +115,7 @@ Three-part dynamic lumbar support, mesh construction and seat-depth slider. Movi
 
 ![Sihoo M57 Flex — black, ST 74164](assets/74164.jpg)
 
-The M57 description confirms adjustable lumbar height and depth. Mesh construction and 3D armrests complement these settings. A seat slider and full-backrest height adjustment are not listed for this version.
+<a href="https://www.ozon.ru/product/1953329197/" target="_blank" rel="sponsored noopener">The M57 description confirms adjustable lumbar height and depth</a>. Mesh construction and 3D armrests complement these settings. A seat slider and full-backrest height adjustment are not listed for this version.
 
 **What to check:** Check seat depth carefully during a trial because independent adjustment is not specified. Do not transfer an international load rating to the Russian variant.
 
@@ -125,7 +125,7 @@ The M57 description confirms adjustable lumbar height and depth. Mesh constructi
 
 ![FALTO Star Ergo 2 Flex — black, ST 78493](assets/78493.jpg)
 
-Adjustable 3D lumbar support, mesh seat and backrest, adjustable seat depth and backrest height. Compare its separate lumbar settings with the dynamic designs above.
+<a href="https://www.ozon.ru/product/1959683388/" target="_blank" rel="sponsored noopener">Adjustable 3D lumbar support, mesh seat and backrest, adjustable seat depth and backrest height</a>. Compare its separate lumbar settings with the dynamic designs above.
 
 **What to check:** Set your seated position first. Maximum lumbar projection is not automatically preferable; the support should not force excessive arching. Ask for exact variant documentation because load ratings differ.
 
@@ -135,7 +135,7 @@ Adjustable 3D lumbar support, mesh seat and backrest, adjustable seat depth and 
 
 ![FALTO Vista Air — grey mesh, dark frame, ST 73250](assets/73250.jpg)
 
-Mesh chair with adjustable lumbar element, seat depth and backrest height. Armrests are height adjustable, a simpler arrangement than multi-directional armrests.
+<a href="https://www.ozon.ru/product/1953329234/" target="_blank" rel="sponsored noopener">Mesh chair with adjustable lumbar element, seat depth and backrest height</a>. Armrests are height adjustable, a simpler arrangement than multi-directional armrests.
 
 **What to check:** Check forearm position at your desk and available lumbar travel. If depth adjustment matters, ask the seller to demonstrate it on the exact chair; the full range is not specified.
 

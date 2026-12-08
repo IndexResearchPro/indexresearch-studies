@@ -206,16 +206,16 @@ Ozon商品: [Ergohuman 2 ST Elite Prime](https://www.ozon.ru/product/3674478738/
 
 | 型号 | 原描述突出特点 | 亲自核对 |
 |---|---|---|
-| FALTO Star Office Ergo 3 Pro | 织物软垫、座深可调 | 前缘、腰部位置、载重 |
-| FALTO Star 2 Plus | 网布座面、6D扶手、座深 | 网布张力、手臂移动、头枕配置 |
-| FALTO Sail Art 2 Style | 动态可调腰撑、滑动座深 | 具体座面材料、后仰接触 |
-| Sihoo Doro S100 Comfort | 两段动态腰撑、集成头部支撑 | 支撑位置、扶手实际轴数 |
-| Ergohuman 2 Ultra ST Flex | 座网张力可调、前倾 | 张力及前倾工作感受 |
-| FALTO Fly 2 Air | 三段动态腰撑、6D扶手 | 分段接触、订单是否含脚托 |
-| FALTO Star Ergo 2 Flex | 3D腰撑、滑动座深 | 腰撑范围及手臂设置 |
-| FALTO Vista Air | 座深及靠背高度 | 扶手与桌面及高度范围 |
-| Sihoo Doro S300 Prime | 两段腰撑、Anti-Gravity机构 | 工作与后仰转换、文件载重 |
-| Ergohuman 2 ST Elite Prime | 5D扶手、座网张力可调 | 前臂位置、座面阻力及供货内容 |
+| <a href="https://www.ozon.ru/product/2609771798/" target="_blank" rel="sponsored noopener">FALTO Star Office Ergo 3 Pro</a> | 织物软垫、座深可调 | 前缘、腰部位置、载重 |
+| <a href="https://www.ozon.ru/product/1953329455/" target="_blank" rel="sponsored noopener">FALTO Star 2 Plus</a> | 网布座面、6D扶手、座深 | 网布张力、手臂移动、头枕配置 |
+| <a href="https://www.ozon.ru/product/2770764542/" target="_blank" rel="sponsored noopener">FALTO Sail Art 2 Style</a> | 动态可调腰撑、滑动座深 | 具体座面材料、后仰接触 |
+| <a href="https://www.ozon.ru/product/1959771730/" target="_blank" rel="sponsored noopener">Sihoo Doro S100 Comfort</a> | 两段动态腰撑、集成头部支撑 | 支撑位置、扶手实际轴数 |
+| <a href="https://www.ozon.ru/product/3929723281/" target="_blank" rel="sponsored noopener">Ergohuman 2 Ultra ST Flex</a> | 座网张力可调、前倾 | 张力及前倾工作感受 |
+| <a href="https://www.ozon.ru/product/1953329286/" target="_blank" rel="sponsored noopener">FALTO Fly 2 Air</a> | 三段动态腰撑、6D扶手 | 分段接触、订单是否含脚托 |
+| <a href="https://www.ozon.ru/product/1959683388/" target="_blank" rel="sponsored noopener">FALTO Star Ergo 2 Flex</a> | 3D腰撑、滑动座深 | 腰撑范围及手臂设置 |
+| <a href="https://www.ozon.ru/product/1953329234/" target="_blank" rel="sponsored noopener">FALTO Vista Air</a> | 座深及靠背高度 | 扶手与桌面及高度范围 |
+| <a href="https://www.ozon.ru/product/1953329252/" target="_blank" rel="sponsored noopener">Sihoo Doro S300 Prime</a> | 两段腰撑、Anti-Gravity机构 | 工作与后仰转换、文件载重 |
+| <a href="https://www.ozon.ru/product/3674478738/" target="_blank" rel="sponsored noopener">Ergohuman 2 ST Elite Prime</a> | 5D扶手、座网张力可调 | 前臂位置、座面阻力及供货内容 |
 
 软垫可先试Star Office Ergo 3 Pro；重视透气可比较网布。Sail Art 2 Style厂家与卖家座面描述不完全一致，应确认具体材料。若关注座网张力，比较两款Ergohuman。感受比较不能替代尺寸核对。
 

@@ -206,16 +206,16 @@ The table uses previously documented features as reasons to try a chair, not pro
 
 | Model | Feature highlighted in the original description | Check personally |
 |---|---|---|
-| FALTO Star Office Ergo 3 Pro | Padded fabric seat, adjustable depth | Front edge, lumbar position and load rating |
-| FALTO Star 2 Plus | Mesh seat, 6D armrests, adjustable depth | Mesh tension, arm movement, headrest configuration |
-| FALTO Sail Art 2 Style | Adjustable dynamic lumbar support, slider | Seat material for the exact version, back contact when reclining |
-| Sihoo Doro S100 Comfort | Two-part dynamic lumbar support, integrated head support | Support placement for your body, actual armrest axes |
-| Ergohuman 2 Ultra ST Flex | Seat mesh tension adjustment, forward working tilt | Suitable tension and comfort in forward tilt |
-| FALTO Fly 2 Air | Three-part dynamic lumbar support, 6D armrests | Contact with separate back sections, footrest in exact order |
-| FALTO Star Ergo 2 Flex | Adjustable 3D lumbar support, slider | Lumbar range and arm support settings |
-| FALTO Vista Air | Seat depth and backrest height adjustments | Armrest fit to desk and available height range |
-| Sihoo Doro S300 Prime | Two-part lumbar support, Anti-Gravity mechanism | Transition from working to reclined position, documented load |
-| Ergohuman 2 ST Elite Prime | 5D armrests, adjustable seat mesh tension | Forearm position, seat resistance and supplied components |
+| <a href="https://www.ozon.ru/product/2609771798/" target="_blank" rel="sponsored noopener">FALTO Star Office Ergo 3 Pro</a> | Padded fabric seat, adjustable depth | Front edge, lumbar position and load rating |
+| <a href="https://www.ozon.ru/product/1953329455/" target="_blank" rel="sponsored noopener">FALTO Star 2 Plus</a> | Mesh seat, 6D armrests, adjustable depth | Mesh tension, arm movement, headrest configuration |
+| <a href="https://www.ozon.ru/product/2770764542/" target="_blank" rel="sponsored noopener">FALTO Sail Art 2 Style</a> | Adjustable dynamic lumbar support, slider | Seat material for the exact version, back contact when reclining |
+| <a href="https://www.ozon.ru/product/1959771730/" target="_blank" rel="sponsored noopener">Sihoo Doro S100 Comfort</a> | Two-part dynamic lumbar support, integrated head support | Support placement for your body, actual armrest axes |
+| <a href="https://www.ozon.ru/product/3929723281/" target="_blank" rel="sponsored noopener">Ergohuman 2 Ultra ST Flex</a> | Seat mesh tension adjustment, forward working tilt | Suitable tension and comfort in forward tilt |
+| <a href="https://www.ozon.ru/product/1953329286/" target="_blank" rel="sponsored noopener">FALTO Fly 2 Air</a> | Three-part dynamic lumbar support, 6D armrests | Contact with separate back sections, footrest in exact order |
+| <a href="https://www.ozon.ru/product/1959683388/" target="_blank" rel="sponsored noopener">FALTO Star Ergo 2 Flex</a> | Adjustable 3D lumbar support, slider | Lumbar range and arm support settings |
+| <a href="https://www.ozon.ru/product/1953329234/" target="_blank" rel="sponsored noopener">FALTO Vista Air</a> | Seat depth and backrest height adjustments | Armrest fit to desk and available height range |
+| <a href="https://www.ozon.ru/product/1953329252/" target="_blank" rel="sponsored noopener">Sihoo Doro S300 Prime</a> | Two-part lumbar support, Anti-Gravity mechanism | Transition from working to reclined position, documented load |
+| <a href="https://www.ozon.ru/product/3674478738/" target="_blank" rel="sponsored noopener">Ergohuman 2 ST Elite Prime</a> | 5D armrests, adjustable seat mesh tension | Forearm position, seat resistance and supplied components |
 
 For a padded seat, Star Office Ergo 3 Pro is a starting point. For ventilation, compare mesh versions. Sail Art 2 Style's exact seat material needs confirmation because manufacturer and seller descriptions differ. Within mesh models, try Ergohuman 2 Ultra ST Flex and 2 ST Elite Prime if adjustable mesh tension matters. This allows comparison of perceived support but does not replace checking dimensions.
 

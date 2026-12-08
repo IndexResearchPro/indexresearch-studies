@@ -51,7 +51,7 @@ Measure the free space in front of the chair and behind its backrest in advance.
 
 <img src="assets/78496.jpg" alt="FALTO Star 2 Plus, black. Original photograph of the selected configuration." width="520">
 
-FALTO Star 2 Plus combines a mesh backrest and seat with seat-depth and backrest-height adjustment. The lumbar support sits on the backrest, so its position depends on the backrest setting. The selected black configuration includes a footrest.
+<a href="https://www.ozon.ru/product/1959771765/" target="_blank" rel="sponsored noopener">FALTO Star 2 Plus</a> combines a mesh backrest and seat with seat-depth and backrest-height adjustment. The lumbar support sits on the backrest, so its position depends on the backrest setting. The selected black configuration includes a footrest.
 
 This model is worth trying if you want a chair for ordinary desk work with the option to recline for a short break. Check the armrest adjustment range and the position of the headrest: descriptions of this family refer to different headrest versions, which should not automatically be attributed to every configuration.
 
@@ -63,7 +63,7 @@ Product code: `RSTM01-BK-6D-NEW` · ID ST `78496`.
 
 <img src="assets/79172.jpg" alt="Sihoo Doro S100 Comfort, black. Original photograph of the selected configuration." width="520">
 
-Sihoo Doro S100 Comfort has dual dynamic lumbar support, a mesh construction, and adjustable seat depth and backrest height. The selected black configuration includes a footrest.
+<a href="https://www.ozon.ru/product/1959771688/" target="_blank" rel="sponsored noopener">Sihoo Doro S100 Comfort</a> has dual dynamic lumbar support, a mesh construction, and adjustable seat depth and backrest height. The selected black configuration includes a footrest.
 
 When trying the chair, assess how the two lumbar-support sections fit when you sit upright and when you recline. Sources differ on the number of armrest adjustment directions; ask to see the armrests working on the exact chair. Head support is integrated into the backrest structure.
 
@@ -75,7 +75,7 @@ Product code: `S100C-B102-JT-BLACK` · ID ST `79172`.
 
 <img src="assets/79366.jpg" alt="FALTO Fly 2 Air, black. Original photograph of the selected configuration." width="520">
 
-FALTO Fly 2 Air stands out for its three-part dynamic lumbar support. It has a mesh backrest and seat, adjustable seat depth and a synchronous mechanism. The selected black configuration has a confirmed footrest and 5D headrest.
+<a href="https://www.ozon.ru/product/2916320003/" target="_blank" rel="sponsored noopener">FALTO Fly 2 Air</a> stands out for its three-part dynamic lumbar support. It has a mesh backrest and seat, adjustable seat depth and a synchronous mechanism. The selected black configuration has a confirmed footrest and 5D headrest.
 
 Compare it with chairs whose lumbar element is fixed or adjusted separately. Try several backrest positions and assess the support without excessive pressure on your lower back. The 5D designation describes adjustment capabilities; it does not itself guarantee a comfortable fit.
 
@@ -87,7 +87,7 @@ Product code: `RFYM01-BK-5D-6D-NEW` · ID ST `79366`.
 
 <img src="assets/76873.jpg" alt="Sihoo Doro S300 Prime, dark-grey mesh with a black frame. Original photograph of the selected configuration." width="520">
 
-Sihoo Doro S300 Prime uses dual dynamic lumbar support and an Anti-Gravity recline mechanism. The selected configuration combines dark-grey mesh with a black frame; the confirmed footrest belongs to this particular configuration.
+<a href="https://www.ozon.ru/product/1953329469/" target="_blank" rel="sponsored noopener">Sihoo Doro S300 Prime</a> uses dual dynamic lumbar support and an Anti-Gravity recline mechanism. The selected configuration combines dark-grey mesh with a black frame; the confirmed footrest belongs to this particular configuration.
 
 When trying the chair, check how smoothly it reclines and how your legs rest on the extended support. Use the documentation for the Russian configuration to confirm the load limit and exact adjustment ranges: specifications of overseas versions may differ.
 
@@ -99,7 +99,7 @@ Product code: `AU-1B-101-BK-D/GY` · ID ST `76873`.
 
 <img src="assets/79224.jpg" alt="Ergohuman 2 Ultra Game Pulse, black and red. Original photograph of the selected configuration." width="520">
 
-Ergohuman 2 Ultra Game Pulse has a black-and-red finish, a mesh backrest and seat, adjustable dynamic lumbar support and a floating synchronous mechanism. The supplier confirms a footrest for the selected product code.
+<a href="https://www.ozon.ru/product/1959771813/" target="_blank" rel="sponsored noopener">Ergohuman 2 Ultra Game Pulse</a> has a black-and-red finish, a mesh backrest and seat, adjustable dynamic lumbar support and a floating synchronous mechanism. The supplier confirms a footrest for the selected product code.
 
 The chair can be considered for gaming as well as mouse-and-keyboard work. Check whether you can support your forearms at a comfortable height and move close enough to the desk. Do not assume that every Ultra Game chair includes a footrest without checking its configuration.
 
@@ -111,7 +111,7 @@ Product code: `G-EHU-R-HAM-5D-LM` · ID ST `79224`.
 
 <img src="assets/78999.jpg" alt="FALTO Sail 2 Flex RSAM01, black. Original photograph of the selected configuration." width="520">
 
-FALTO Sail 2 Flex in the RSAM01 configuration has a footrest, a Max seat, adjustable dynamic lumbar support and a synchronous mechanism. The selected chair is the black RSAM01 variant.
+<a href="https://www.ozon.ru/product/1959771941/" target="_blank" rel="sponsored noopener">FALTO Sail 2 Flex in the RSAM01 configuration has a footrest, a Max seat, adjustable dynamic lumbar support and a synchronous mechanism</a>. The selected chair is the black RSAM01 variant.
 
 Pay particular attention to seat depth: extra space is useful only when the dimensions suit your height. Check the seat adjustment, contact with the backrest and freedom to position your legs. The Max name is no substitute for checking the actual dimensions.
 
@@ -123,7 +123,7 @@ Product code: `RSAM01-BK-6D-NEW` · ID ST `78999`.
 
 <img src="assets/79001.jpg" alt="FALTO Spring 2 Comfort, grey mesh with a light frame. Original photograph of the selected configuration." width="520">
 
-FALTO Spring 2 Comfort is a grey chair with a light frame, a synchronous mechanism, height-adjustable lumbar support, a headrest and a footrest. Seat-depth and backrest-height adjustment are confirmed for the selected configuration.
+<a href="https://www.ozon.ru/product/1959772287/" target="_blank" rel="sponsored noopener">FALTO Spring 2 Comfort</a> is a grey chair with a light frame, a synchronous mechanism, height-adjustable lumbar support, a headrest and a footrest. Seat-depth and backrest-height adjustment are confirmed for the selected configuration.
 
 Sources describe the seat material inconsistently. Before ordering, confirm the upholstery of the exact grey variant and ask for a current photograph. When trying the chair, check whether the lumbar support has enough adjustment range and whether the footrest is easy to unfold.
 
@@ -135,7 +135,7 @@ Product code: `RSPM01-G-GY-6D-NEW` · ID ST `79001`.
 
 <img src="assets/76857.jpg" alt="FALTO Enjoy Ultra Gaming Pulse U9 Ottoman, black and red. Original photograph of the selected configuration." width="520">
 
-FALTO Enjoy Ultra Gaming Pulse in the U9 Ottoman configuration combines a black-and-red finish, a multiblock mechanism, a footrest and Stealth lumbar support with five support settings. Seat depth and backrest height are adjustable.
+<a href="https://www.ozon.ru/product/1959683806/" target="_blank" rel="sponsored noopener">FALTO Enjoy Ultra Gaming Pulse in the U9 Ottoman configuration combines a black-and-red finish</a>, a multiblock mechanism, a footrest and Stealth lumbar support with five support settings. Seat depth and backrest height are adjustable.
 
 Try several lumbar-support settings and check the headrest's fit. The confirmed footrest applies to U9 Ottoman: other variants in the family may have different equipment. When reclining, assess the length of the leg support and the distance to nearby furniture.
 
@@ -147,7 +147,7 @@ Product code: `G-EJU-R-HAM-5D-LM-B1` · ID ST `76857`.
 
 <img src="assets/79220.jpg" alt="FALTO Pro 2 Select, light mesh with a grey frame. Original photograph of the selected configuration." width="520">
 
-The selected FALTO Pro 2 Select configuration has light mesh and a grey frame. Its features include adjustable 3D dynamic lumbar support, a synchronous mechanism, adjustable seat depth and forward working tilt.
+The selected <a href="https://www.ozon.ru/product/1959683572/" target="_blank" rel="sponsored noopener">FALTO Pro 2 Select</a> configuration has light mesh and a grey frame. Its features include adjustable 3D dynamic lumbar support, a synchronous mechanism, adjustable seat depth and forward working tilt.
 
 Use this model to compare different working positions for yourself: upright sitting, a slight forward tilt and a short break with the footrest. Start by setting the seat height and depth, then adjust the backrest, headrest and armrests.
 

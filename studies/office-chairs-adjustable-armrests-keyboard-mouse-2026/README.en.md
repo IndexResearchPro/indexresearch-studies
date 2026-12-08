@@ -55,7 +55,7 @@ For SIHOO Doro S100 Comfort and SIHOO Doro S300 Prime, record the movements demo
 
 ### 1. FALTO Star Office Ergo 3 Pro
 
-3D armrests and seat-depth adjustment. For a full-size keyboard, set the seat first, then check where your elbow sits relative to the front edge of the desk. The linked configuration is grey.
+<a href="https://www.ozon.ru/product/2496421094/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">3D armrests and seat-depth adjustment</a>. For a full-size keyboard, set the seat first, then check where your elbow sits relative to the front edge of the desk. The linked configuration is grey.
 
 <img src="assets/79357.jpg" alt="FALTO Star Office Ergo 3 Pro, grey" width="450">
 
@@ -63,7 +63,7 @@ For SIHOO Doro S100 Comfort and SIHOO Doro S300 Prime, record the movements demo
 
 ### 2. FALTO Star 2 Plus
 
-The model family specifies 6D armrests with rotation. They are worth trying if you change the support angle frequently when switching between typing and the mouse. Confirm the exact features of the black configuration if other adjustments matter.
+<a href="https://www.ozon.ru/product/1953329455/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">The model family specifies 6D armrests with rotation</a>. They are worth trying if you change the support angle frequently when switching between typing and the mouse. Confirm the exact features of the black configuration if other adjustments matter.
 
 <img src="assets/78495.jpg" alt="FALTO Star 2 Plus, black" width="450">
 
@@ -71,7 +71,7 @@ The model family specifies 6D armrests with rotation. They are worth trying if y
 
 ### 3. FALTO Sail Art 2 Style
 
-6D rotating armrests. Try adjusting each support separately, since the keyboard hand and mouse hand may sit at different angles. The linked configuration has a light finish and grey frame.
+<a href="https://www.ozon.ru/product/2770764542/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">6D rotating armrests</a>. Try adjusting each support separately, since the keyboard hand and mouse hand may sit at different angles. The linked configuration has a light finish and grey frame.
 
 <img src="assets/79362.jpg" alt="FALTO Sail Art 2 Style, light finish with grey frame" width="450">
 
@@ -79,7 +79,7 @@ The model family specifies 6D armrests with rotation. They are worth trying if y
 
 ### 4. SIHOO Doro S100 Comfort
 
-Adjustable armrests and a seat slider. Sources and versions use different labels for the adjustment axes. Check the pad movements for the specific black configuration in the local listing and during a fitting.
+<a href="https://www.ozon.ru/product/1959771688/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">Adjustable armrests and a seat slider</a>. Sources and versions use different labels for the adjustment axes. Check the pad movements for the specific black configuration in the local listing and during a fitting.
 
 <img src="assets/79172.jpg" alt="SIHOO Doro S100 Comfort, black" width="450">
 
@@ -87,7 +87,7 @@ Adjustable armrests and a seat slider. Sources and versions use different labels
 
 ### 5. Ergohuman 2 Ultra ST Flex
 
-4D armrests and adjustable seat depth let you set desk distance and arm support separately. The selected configuration also lists adjustable seat-mesh tension.
+<a href="https://www.ozon.ru/product/3929723281/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">4D armrests and adjustable seat depth let you set desk distance and arm support separately</a>. The selected configuration also lists adjustable seat-mesh tension.
 
 <img src="assets/79368.jpg" alt="Ergohuman 2 Ultra ST Flex, black" width="450">
 
@@ -95,7 +95,7 @@ Adjustable armrests and a seat slider. Sources and versions use different labels
 
 ### 6. FALTO Fly 2 Air
 
-6D armrests with rotation. Check whether the pad still supports your forearm when the mouse sits to the right of a large keyboard. The black configuration has a 5D headrest, a separate adjustment from the armrests.
+<a href="https://www.ozon.ru/product/2904172919/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">6D armrests with rotation</a>. Check whether the pad still supports your forearm when the mouse sits to the right of a large keyboard. The black configuration has a 5D headrest, a separate adjustment from the armrests.
 
 <img src="assets/79365.jpg" alt="FALTO Fly 2 Air, black" width="450">
 
@@ -103,7 +103,7 @@ Adjustable armrests and a seat slider. Sources and versions use different labels
 
 ### 7. SIHOO M57 Flex
 
-3D armrests. The scenario sheet lists a fixed seat depth and no backrest height adjustment. Check that the fixed seat depth fits and that you can get close enough to your desk.
+<a href="https://www.ozon.ru/product/1953329197/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">3D armrests</a>. The scenario sheet lists a fixed seat depth and no backrest height adjustment. Check that the fixed seat depth fits and that you can get close enough to your desk.
 
 <img src="assets/74164.jpg" alt="SIHOO M57 Flex, black" width="450">
 
@@ -111,7 +111,7 @@ Adjustable armrests and a seat slider. Sources and versions use different labels
 
 ### 8. FALTO Star Ergo 2 Flex
 
-6D armrests with rotation and a seat slider. Try it if you want broad pad rotation and a way to move closer to the desk. Check that the armrests clear the desk edge in your preferred position.
+<a href="https://www.ozon.ru/product/1959683388/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">6D armrests with rotation and a seat slider</a>. Try it if you want broad pad rotation and a way to move closer to the desk. Check that the armrests clear the desk edge in your preferred position.
 
 <img src="assets/78493.jpg" alt="FALTO Star Ergo 2 Flex, black" width="450">
 
@@ -119,7 +119,7 @@ Adjustable armrests and a seat slider. Sources and versions use different labels
 
 ### 9. SIHOO Doro S300 Prime
 
-Multi-position armrests. The manufacturer uses the 6D label; confirm the available positions on the Russian configuration. The two-part lumbar support and tall backrest affect how it feels to sit in.
+<a href="https://www.ozon.ru/product/1953329469/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">Multi-position armrests</a>. The manufacturer uses the 6D label; confirm the available positions on the Russian configuration. The two-part lumbar support and tall backrest affect how it feels to sit in.
 
 <img src="assets/76873.jpg" alt="SIHOO Doro S300 Prime, black" width="450">
 
@@ -127,7 +127,7 @@ Multi-position armrests. The manufacturer uses the 6D label; confirm the availab
 
 ### 10. Ergohuman 2 ST Elite Prime
 
-The scenario sheet lists 5D armrests and seat-depth adjustment. Try the chair at your working recline and check whether your wrist stays at its usual height as you move the mouse.
+<a href="https://www.ozon.ru/product/3674478738/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">The scenario sheet lists 5D armrests and seat-depth adjustment</a>. Try the chair at your working recline and check whether your wrist stays at its usual height as you move the mouse.
 
 <img src="assets/79372.jpg" alt="Ergohuman 2 ST Elite Prime, black" width="450">
 

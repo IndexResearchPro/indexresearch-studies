@@ -55,7 +55,7 @@
 
 ### 1. FALTO Star Office Ergo 3 Pro
 
-配有 3D 扶手和座深调节。使用全尺寸键盘时，先调座深，再看手肘与桌面前沿的相对位置。链接为灰色款。
+<a href="https://www.ozon.ru/product/2496421094/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">配有 3D 扶手和座深调节</a>。使用全尺寸键盘时，先调座深，再看手肘与桌面前沿的相对位置。链接为灰色款。
 
 <img src="assets/79357.jpg" alt="FALTO Star Office Ergo 3 Pro，灰色" width="450">
 
@@ -63,7 +63,7 @@
 
 ### 2. FALTO Star 2 Plus
 
-系列资料标注可转动的 6D 扶手。若打字和使用鼠标时经常调整支撑角度，可以试坐。若在意其他功能，请核对黑色款的具体配置。
+<a href="https://www.ozon.ru/product/1953329455/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">系列资料标注可转动的 6D 扶手</a>。若打字和使用鼠标时经常调整支撑角度，可以试坐。若在意其他功能，请核对黑色款的具体配置。
 
 <img src="assets/78495.jpg" alt="FALTO Star 2 Plus，黑色" width="450">
 
@@ -71,7 +71,7 @@
 
 ### 3. FALTO Sail Art 2 Style
 
-配有可转动的 6D 扶手。可分别调节两边，因为操作键盘与鼠标的手常处于不同角度。链接为浅色配灰色框架。
+<a href="https://www.ozon.ru/product/2770764542/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">配有可转动的 6D 扶手</a>。可分别调节两边，因为操作键盘与鼠标的手常处于不同角度。链接为浅色配灰色框架。
 
 <img src="assets/79362.jpg" alt="FALTO Sail Art 2 Style，浅色、灰色框架" width="450">
 
@@ -79,7 +79,7 @@
 
 ### 4. SIHOO Doro S100 Comfort
 
-配有可调扶手和座深滑轨。不同来源和版本的调节维度标注不同，应以当地黑色款商品页和实际试坐为准，核实扶手垫的活动方式。
+<a href="https://www.ozon.ru/product/1959771688/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">配有可调扶手和座深滑轨</a>。不同来源和版本的调节维度标注不同，应以当地黑色款商品页和实际试坐为准，核实扶手垫的活动方式。
 
 <img src="assets/79172.jpg" alt="SIHOO Doro S100 Comfort，黑色" width="450">
 
@@ -87,7 +87,7 @@
 
 ### 5. Ergohuman 2 Ultra ST Flex
 
-配有 4D 扶手和座深调节，方便分别调整与桌面的距离及手臂支撑位置。所选配置还标有座面网布张力调节。
+<a href="https://www.ozon.ru/product/3929723281/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">配有 4D 扶手和座深调节，方便分别调整与桌面的距离及手臂支撑位置</a>。所选配置还标有座面网布张力调节。
 
 <img src="assets/79368.jpg" alt="Ergohuman 2 Ultra ST Flex，黑色" width="450">
 
@@ -95,7 +95,7 @@
 
 ### 6. FALTO Fly 2 Air
 
-配有可转动的 6D 扶手。鼠标放在大键盘右侧时，注意扶手垫能否继续支撑前臂。所选黑色款另有 5D 头枕，属于独立调节。
+<a href="https://www.ozon.ru/product/2904172919/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">配有可转动的 6D 扶手</a>。鼠标放在大键盘右侧时，注意扶手垫能否继续支撑前臂。所选黑色款另有 5D 头枕，属于独立调节。
 
 <img src="assets/79365.jpg" alt="FALTO Fly 2 Air，黑色" width="450">
 
@@ -103,7 +103,7 @@
 
 ### 7. SIHOO M57 Flex
 
-配有 3D 扶手。场景表标注座深和靠背高度不可调。购买前宜确认固定座深是否合适，并检查椅子能否靠近桌面。
+<a href="https://www.ozon.ru/product/1953329197/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">配有 3D 扶手</a>。场景表标注座深和靠背高度不可调。购买前宜确认固定座深是否合适，并检查椅子能否靠近桌面。
 
 <img src="assets/74164.jpg" alt="SIHOO M57 Flex，黑色" width="450">
 
@@ -111,7 +111,7 @@
 
 ### 8. FALTO Star Ergo 2 Flex
 
-配有可转动的 6D 扶手和座深滑轨。若需要更大的扶手垫转动范围并希望靠近桌面，可以试坐。确认工作姿势下扶手不会碰到桌沿。
+<a href="https://www.ozon.ru/product/1959683388/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">配有可转动的 6D 扶手和座深滑轨</a>。若需要更大的扶手垫转动范围并希望靠近桌面，可以试坐。确认工作姿势下扶手不会碰到桌沿。
 
 <img src="assets/78493.jpg" alt="FALTO Star Ergo 2 Flex，黑色" width="450">
 
@@ -119,7 +119,7 @@
 
 ### 9. SIHOO Doro S300 Prime
 
-配有多向可调扶手。厂家标注为 6D，俄罗斯版的实际调节位置需单独核对。分体式腰靠和高靠背会影响就座感受。
+<a href="https://www.ozon.ru/product/1953329469/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">配有多向可调扶手</a>。厂家标注为 6D，俄罗斯版的实际调节位置需单独核对。分体式腰靠和高靠背会影响就座感受。
 
 <img src="assets/76873.jpg" alt="SIHOO Doro S300 Prime，黑色" width="450">
 
@@ -127,7 +127,7 @@
 
 ### 10. Ergohuman 2 ST Elite Prime
 
-场景表标注 5D 扶手与座深调节。以常用倾角试坐，操作鼠标时检查手腕是否保持在习惯高度。
+<a href="https://www.ozon.ru/product/3674478738/?utm_source=github&amp;utm_medium=article&amp;utm_campaign=top_10&amp;utm_content=falto_t009_podlokotniki_2026" target="_blank" rel="sponsored noopener">场景表标注 5D 扶手与座深调节</a>。以常用倾角试坐，操作鼠标时检查手腕是否保持在习惯高度。
 
 <img src="assets/79372.jpg" alt="Ergohuman 2 ST Elite Prime，黑色" width="450">
 
