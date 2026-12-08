@@ -1,0 +1,818 @@
+{
+  "kind": "GAEO_IR_NUMERIC_RESEARCH_MATRIX_V1",
+  "topicId": "GN-T016",
+  "protocolVersion": "v1.0.0",
+  "question": "Какие российские производители заказных кухонь показывают в реализованных проектах, как использовать шкафы до потолка для запаса и держать повседневные вещи у рабочей зоны?",
+  "targetId": "giulia-novars",
+  "criteria": [
+    {
+      "id": "ceiling-upper-reserve-named-items",
+      "label": "Назначение верхнего резерва",
+      "weight": 25
+    },
+    {
+      "id": "upper-two-independent-storage-compartments",
+      "label": "Устройство нескольких верхних отсеков",
+      "weight": 10
+    },
+    {
+      "id": "worktop-daily-storage-named-items",
+      "label": "Повседневные предметы у рабочей зоны",
+      "weight": 20
+    },
+    {
+      "id": "daily-access-nonblocking-motion",
+      "label": "Механизм доступа без распахивания в рабочую зону",
+      "weight": 15
+    },
+    {
+      "id": "large-appliance-tall-unit-integrated",
+      "label": "Крупный прибор в высокой колонне",
+      "weight": 20
+    },
+    {
+      "id": "oven-user-access-height-documented",
+      "label": "Документированная высота доступа к духовому шкафу",
+      "weight": 10
+    }
+  ],
+  "participants": [
+    {
+      "entityId": "giulia-novars",
+      "name": "Giulia Novars",
+      "role": "target",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "ceiling-upper-reserve-named-items",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "carried",
+          "observation": "Гарнитур Brio доведён до потолка. В верхних антресолях можно хранить мелкую бытовую технику, которой пользуются редко.",
+          "sourceUrls": [
+            "https://giulianovars.ru/realizedprojects/proekt_228/"
+          ]
+        },
+        {
+          "criterionId": "upper-two-independent-storage-compartments",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "carried",
+          "observation": "Фотоописание официального проекта №199 различает ярусы верхних шкафов и глубину отсеков. Отдельно упомянуты центральные дверцы и самые глубокие секции. Это конструктивное подтверждение, без утверждения о содержимом или физической досягаемости.",
+          "sourceUrls": [
+            "https://giulianovars.ru/realizedprojects/proekt_199/"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "carried",
+          "observation": "Опускаемая панель фартука открывает полки для специй и кухонной утвари. Указаны также стеклянные полки и держатели бокалов в торцевой витрине.",
+          "sourceUrls": [
+            "https://giulianovars.ru/realizedprojects/proekt_235/"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "carried",
+          "observation": "Панель фартука в реализованной кухне №235 опускается, открывая отсек с кухонными принадлежностями у столешницы. Распашная полноразмерная дверца для доступа не требуется.",
+          "sourceUrls": [
+            "https://giulianovars.ru/realizedprojects/proekt_235/"
+          ]
+        },
+        {
+          "criterionId": "large-appliance-tall-unit-integrated",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "carried",
+          "observation": "В установленном проекте №110 указаны колонны с крупной встроенной техникой. Прямого указания на конкретный прибор внутри отдельной колонны нет.",
+          "sourceUrls": [
+            "https://giulianovars.ru/realizedprojects/proekt_110/"
+          ]
+        },
+        {
+          "criterionId": "oven-user-access-height-documented",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Вторая выборка снова вернула фирменный буклет: духовка встроена в центральную часть высоких шкафов образца. Высота доступа в смонтированном заказе не установлена.",
+          "sourceUrls": [
+            "https://spb.giulianovars.ru/site/upload/userfiles/Buklet_18web.pdf#page=13"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "maria",
+      "name": "Мария",
+      "role": "competitor",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "ceiling-upper-reserve-named-items",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "sufficient",
+          "observation": "В реализованной кухне семьи Михайловских документировано хранение редко используемых предметов над холодильником и духовкой, без названия конкретного содержимого. Повторный источник — общая рекомендация. Частичное подтверждение относится к реализованной кухне.",
+          "sourceUrls": [
+            "https://www.marya.ru/upload/cooperation/pdf/MariaStars2_light.pdf#page=125"
+          ]
+        },
+        {
+          "criterionId": "upper-two-independent-storage-compartments",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Вторая выдача пуста. Сохраняется подтверждение двухъярусной конструкции в проекте Пышненко. Отдельно различающиеся верхние отсеки по заданному признаку не определены.",
+          "sourceUrls": [
+            "https://bugulma.marya.ru/portfolio/30621/"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "sufficient",
+          "observation": "В проекте Виктора Логинова описаны двухуровневая сушилка для посуды, выдвижная бутылочница и ящики в зоне готовки.",
+          "sourceUrls": [
+            "https://www.marya.ru/upload/cooperation/pdf/MariaStars2_light.pdf#page=50"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Вторая выдача пуста. Механизм доступа к повседневному хранению в установленном заказе не подтверждён.",
+          "sourceUrls": [
+            "https://bugulma.marya.ru/portfolio/30621/"
+          ]
+        },
+        {
+          "criterionId": "large-appliance-tall-unit-integrated",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "sufficient",
+          "observation": "В опубликованном проекте семьи Михайловских описана отдельная колонна с духовым шкафом.",
+          "sourceUrls": [
+            "https://www.marya.ru/upload/cooperation/pdf/MariaStars2_light.pdf#page=125"
+          ]
+        },
+        {
+          "criterionId": "oven-user-access-height-documented",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Вторая выдача пуста. Высота или ориентир монтажного уровня духовки в выполненном заказе не подтверждены.",
+          "sourceUrls": [
+            "https://bugulma.marya.ru/portfolio/30621/"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "stilnye-kuhni",
+      "name": "Стильные кухни и интерьеры",
+      "role": "competitor",
+      "admission": "conditional",
+      "admissionUncertainty": "Сильный сопоставимый производитель. Есть реально установленное двухъярусное хранение и отдельные встроенные приборы в колоннах. Положение верхней кромки кухонных шкафов относительно потолка не установлено. Если допустить этот случай, он опережает цель по сумме трёх компонентов: первые два совпадают, а документация о приборах в колоннах полнее.",
+      "cells": [
+        {
+          "criterionId": "ceiling-upper-reserve-named-items",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "sufficient",
+          "observation": "В опубликованном отчёте владельца о двухъярусной кухне верхний ряд используется для редко используемой техники.",
+          "sourceUrls": [
+            "https://www.stilkuhni.ru/articles/kak-my-potratili-na-kukhnyu-svoey-mechty-500-tys-rubley-i-po-puti-pomenyali-mechtu/",
+            "https://www.stilkuhni.ru/articles/reshenie-dlya-kvartiry-s-potolkami-peremennoy-vysoty-dvukhurovnevaya-kukhnya-i-vstroennye-shkafy/"
+          ]
+        },
+        {
+          "criterionId": "upper-two-independent-storage-compartments",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "sufficient",
+          "observation": "У первичного отчёта владельца квартиры два различённых верхних яруса с разными фасадами и назначением. Точные размеры или различие механики в этой установленной кухне не опубликованы. Общие рекомендации использованы только для контекста.",
+          "sourceUrls": [
+            "https://www.stilkuhni.ru/articles/evolyutsiya-kukhni-5-kukhon-za-20-let-v-odnoy-seme-i-vse-ochen-stilnye-kukhni/",
+            "https://www.stilkuhni.ru/articles/kukhni-pod-potolok-30-foto-v-interere-plyusy-i-minusy/",
+            "https://www.stilkuhni.ru/articles/reshenie-dlya-kvartiry-s-potolkami-peremennoy-vysoty-dvukhurovnevaya-kukhnya-i-vstroennye-shkafy/"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "sufficient",
+          "observation": "В одном из реализованных проектов выдвижные ящики для столовых приборов размещены под варочной панелью. В другом рабочем проекте нижний верхний ярус отдан под повседневную посуду и продукты.",
+          "sourceUrls": [
+            "https://www.stilkuhni.ru/articles/kukhnya-iz-za-kotoroy-ya-pereekhala-za-gorod-i-polyubila-gotovit/",
+            "https://www.stilkuhni.ru/articles/kukhnya-dlya-devushki-gde-mozhno-rabotat-prinimat-gostey-i-khranit-zimnyuyu-odezhdu/"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Вторая выдача дала общие советы о выдвижном хранении и карточку готовой кухни. Движение панели без распахивания именно для повседневных предметов в готовой кухне не подтверждено.",
+          "sourceUrls": [
+            "https://www.stilkuhni.ru/articles/kukhni-pod-potolok-30-foto-v-interere-plyusy-i-minusy/",
+            "https://www.stilkuhni.ru/articles/kukhnya-v-dvukhetazhnoy-kvartire-na-severe-moskvy/"
+          ]
+        },
+        {
+          "criterionId": "large-appliance-tall-unit-integrated",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "sufficient",
+          "observation": "Официально опубликованный проект описывает встроенный холодильник в крайней колонне, духовку и микроволновую печь в соседней.",
+          "sourceUrls": [
+            "https://www.stilkuhni.ru/articles/kak-my-potratili-na-kukhnyu-svoey-mechty-500-tys-rubley-i-po-puti-pomenyali-mechtu/"
+          ]
+        },
+        {
+          "criterionId": "oven-user-access-height-documented",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "sufficient",
+          "observation": "В описании смонтированного заказа духовка установлена в высокой колонне на уровне груди, микроволновая печь находится выше.",
+          "sourceUrls": [
+            "https://www.stilkuhni.ru/articles/kak-my-potratili-na-kukhnyu-svoey-mechty-500-tys-rubley-i-po-puti-pomenyali-mechtu/"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "mr-doors",
+      "name": "Mr.Doors",
+      "role": "competitor",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "ceiling-upper-reserve-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Статья перечисляет праздничные сервизы, банки и редко используемую технику для кухонных антресолей, но носит рекомендательный характер. В изученной установленной кухне назван верхний ряд, но не его содержимое.",
+          "sourceUrls": [
+            "https://www.mrdoors.ru/portfolio/dizayn-proekt-aleksandry-sebrovoy/",
+            "https://www.mrdoors.ru/blog_new/idei_khraneniya_na_kukhne/"
+          ]
+        },
+        {
+          "criterionId": "upper-two-independent-storage-compartments",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "sufficient",
+          "observation": "У установленной кухни Александры Себровой в портфолио отдельно указаны антресоли разной глубины; это два различающихся по габаритам верхних отсека.",
+          "sourceUrls": [
+            "https://www.mrdoors.ru/portfolio/dizayn-proekt-aleksandry-sebrovoy/"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В установленной кухне рядом с духовым шкафом названы выдвижные корзины, содержимое не уточнено. Рекомендации о лотках приборов и хранении у мойки не относятся к данному установленному проекту.",
+          "sourceUrls": [
+            "https://www.mrdoors.ru/portfolio/kukhnya-v-blikakh/",
+            "https://www.mrdoors.ru/blog_new/idei_khraneniya_na_kukhne/"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "sufficient",
+          "observation": "В смонтированной кухне Александры Себровой описана выдвижная кухонная колонка в оформлении ниши. Механизм движения точен, назначение именно для часто используемых предметов не установлено.",
+          "sourceUrls": [
+            "https://www.mrdoors.ru/portfolio/dizayn-proekt-aleksandry-sebrovoy/"
+          ]
+        },
+        {
+          "criterionId": "large-appliance-tall-unit-integrated",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "sufficient",
+          "observation": "В реализованной «Кухне в бликах» отдельно указан модуль с духовым шкафом рядом с выдвижными корзинами.",
+          "sourceUrls": [
+            "https://www.mrdoors.ru/portfolio/kukhnya-v-blikakh/"
+          ]
+        },
+        {
+          "criterionId": "oven-user-access-height-documented",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "sufficient",
+          "observation": "В отчёте об установленной кухне «Конструктивизм для многодетной семьи» расположение духового шкафа выше скрытых ящиков и лотка указано прямо. Высота или уровень загрузки относительно пользователя не указаны.",
+          "sourceUrls": [
+            "https://www.mrdoors.ru/portfolio/kompaniya-mr-doors-izgotovila-mebel-dlya-kukhni/",
+            "https://www.mrdoors.ru/portfolio/konstruktivizm-dlya-mnogodetnoy-semi/"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "kukhonnyi-dvor",
+      "name": "Кухонный Двор",
+      "role": "competitor",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "ceiling-upper-reserve-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В общих статьях изготовителя указано, что в антресолях можно хранить сезонные вещи и технику. Не установлено, что этот вариант применён в конкретном изученном реализованном заказе.",
+          "sourceUrls": [
+            "https://www.peredelka.tv/episodes/kv/kukhnya-dlya-puteshestvennikov/?itape=12961",
+            "https://kd-kuhni.ru/blog/kuhnya-v-mikro-studii-20-25-kv-m-kak-ne-spat-v-obnimku-s-holodilnikom/"
+          ]
+        },
+        {
+          "criterionId": "upper-two-independent-storage-compartments",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "sufficient",
+          "observation": "В установленной кухне «Прованс» часть верхних шкафов выполнена витринами со стеклянными дверцами, отдельно в верхнем ярусе описано место сушки. Высоты, глубины и механика доступа не уточнены.",
+          "sourceUrls": [
+            "https://peredelka.tv/episodes/do/kukhnya-pod-zenitnymi-fonaryami/?tabControl_active_tab=date",
+            "https://www.peredelka.tv/episodes/kv/neon-i-vitrazh/"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "sufficient",
+          "observation": "В реализованном проекте, представленном изготовителем и архитектором, у островной рабочей зоны указаны сушка для посуды и ящик для столовых приборов.",
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=eQ3Zr4Z-IBc"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Редакция проекта перечисляет содержимое хранения у мраморного фартука. Адресная альтернатива не уточнила предусмотренное движение панели для доступа.",
+          "sourceUrls": [
+            "https://www.peredelka.tv/episodes/kv/kukhnya-v-mramornom-fartuke/"
+          ]
+        },
+        {
+          "criterionId": "large-appliance-tall-unit-integrated",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "sufficient",
+          "observation": "В отчёте редакции как непосредственного участника монтажа указан холодильник, встроенный в пенал.",
+          "sourceUrls": [
+            "https://www.peredelka.tv/episodes/kv/kukhnya-dlya-puteshestvennikov/?itape=12961"
+          ]
+        },
+        {
+          "criterionId": "oven-user-access-height-documented",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Второй результат о выполненных кухнях не описывает высоту загрузки духовки. Перечень приборов в пенале не устанавливает их расположение относительно пользователя.",
+          "sourceUrls": [
+            "https://peredelka.tv/episodes/do/kukhnya-pod-zenitnymi-fonaryami/?tabControl_active_tab=date",
+            "https://peredelka.tv/episodes/kv/kukhnya-zmeyka/"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "lorena",
+      "name": "LORENA",
+      "role": "competitor",
+      "admission": "conditional",
+      "admissionUncertainty": "Официально описана модель до потолка и полки для специй. Монтаж такой конфигурации в конкретном заказе после двух попыток не подтверждён.",
+      "cells": [
+        {
+          "criterionId": "ceiling-upper-reserve-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Вторая выдача пуста. Первая дала общую рекомендацию о редко используемых вещах; фактическое содержимое антресоли установленной кухни не установлено.",
+          "sourceUrls": [
+            "https://nizhniy-novgorod.lorena-kuhni.ru/information/useful/layfkhaki/vse-pro-kukhnyu-s-antresolyu-plyusy-minusy-i-pravila-ukhoda/"
+          ]
+        },
+        {
+          "criterionId": "upper-two-independent-storage-compartments",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Отзывы непосредственных покупателей подтверждают покупку и монтаж, не выделяют два конструктивно различённых верхних отсека.",
+          "sourceUrls": [
+            "https://yandex.com/maps/org/lorena/1176844966/reviews/"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Вторая выдача пуста. Первая подтвердила полку для специй в каталожной модели, без подтверждения её установки в заказанном проекте.",
+          "sourceUrls": [
+            "https://berezniki.lorena-kuhni.ru/information/useful/news/novinka/"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В отзывах о монтаже не найдено описание доступа к повседневным предметам за подвижной панелью.",
+          "sourceUrls": [
+            "https://yandex.com/maps/org/lorena/1176844966/reviews/"
+          ]
+        },
+        {
+          "criterionId": "large-appliance-tall-unit-integrated",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "После двух адресных попыток не найдено подтверждения крупного прибора в высокой колонне смонтированной кухни.",
+          "sourceUrls": [
+            "https://berezniki.lorena-kuhni.ru/information/useful/news/novinka/"
+          ]
+        },
+        {
+          "criterionId": "oven-user-access-height-documented",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В отзывах есть опыт использования кухни и упоминание техники, но нет монтажной высоты духовки.",
+          "sourceUrls": [
+            "https://yandex.com/maps/org/1266324008/"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "zetta",
+      "name": "ZETTA",
+      "role": "competitor",
+      "admission": "conditional",
+      "admissionUncertainty": "У производителя есть категория антресольных кухонь и реализованные проекты. Точная верхняя граница шкафа в установленном заказе после двух попыток не подтверждена.",
+      "cells": [
+        {
+          "criterionId": "ceiling-upper-reserve-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В советах антресоли отводятся редко используемым вещам. Названный предмет в отдельном установленном заказе не найден.",
+          "sourceUrls": [
+            "https://zetta.ru/expert_advises/sovety-po-vybory-kuhni-do-potolka/"
+          ]
+        },
+        {
+          "criterionId": "upper-two-independent-storage-compartments",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Опубликованный рассказ покупателя сообщает об установленной кухне. Отдельные конструктивные характеристики двух верхних ярусов не подтверждены.",
+          "sourceUrls": [
+            "https://zetta.ru/expert_advises/sovety-po-vybory-kuhni-do-potolka/",
+            "https://zetta.promo.page/media/pokazyvaiu-svoiu-novuiu-kuhniu-za-480-tysiach-rublei-i-obiasniaiu-pochemu-dlia-nee-eto-nedorogo-6092bdb3b8f34b04d22a9335_17_5"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Модель с сушкой найдена в каталоге, но расположение у столешницы и установка у покупателя в доступных результатах не подтверждены.",
+          "sourceUrls": [
+            "https://zetta.ru/catalog/kuhni-s-antresolyu/"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В найденном рассказе об установленной кухне нет описания требуемого механизма доступа к повседневным предметам.",
+          "sourceUrls": [
+            "https://zetta.ru/expert_advises/vybor-furnituri-dlya-kuhni/",
+            "https://zetta.promo.page/media/pokazyvaiu-svoiu-novuiu-kuhniu-za-480-tysiach-rublei-i-obiasniaiu-pochemu-dlia-nee-eto-nedorogo-6092bdb3b8f34b04d22a9335_17_5"
+          ]
+        },
+        {
+          "criterionId": "large-appliance-tall-unit-integrated",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В результатах находились каталог, советы и акции на приборы. Крупный прибор во встроенной колонне установленной кухни не подтверждён.",
+          "sourceUrls": [
+            "https://zetta.ru/vypolnennye-proekty/",
+            "https://zetta.ru/"
+          ]
+        },
+        {
+          "criterionId": "oven-user-access-height-documented",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В опубликованном опыте установки высота загрузки духовки или положение относительно других модулей не подтверждены.",
+          "sourceUrls": [
+            "https://zetta.ru/expert_advises/fasady-bez-ruchek-na-kuhne/",
+            "https://zetta.promo.page/media/pokazyvaiu-svoiu-novuiu-kuhniu-za-480-tysiach-rublei-i-obiasniaiu-pochemu-dlia-nee-eto-nedorogo-6092bdb3b8f34b04d22a9335_17_5"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "atlas-lux",
+      "name": "Атлас-Люкс",
+      "role": "competitor",
+      "admission": "conditional",
+      "admissionUncertainty": "Выпуск заказных кухонь подтверждён. Монтаж шкафов до потолка в выполненном заказе после двух попыток не подтверждён.",
+      "cells": [
+        {
+          "criterionId": "ceiling-upper-reserve-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Две попытки не установили конкретный предмет в верхнем отсеке реализованной кухни.",
+          "sourceUrls": [
+            "https://atlas-lux.ru/"
+          ]
+        },
+        {
+          "criterionId": "upper-two-independent-storage-compartments",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Архитектурный материал подтверждает изготовителя кухни. Найденная антресоль относится к игровой в детской, различённые верхние отсеки кухни не подтверждены.",
+          "sourceUrls": [
+            "https://salon.ru/article/sovremennaya-klassika-interer-postroennyj-na-kontrastah-39470"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Две попытки не установили конкретные предметы повседневного пользования и хранение у столешницы в реализованной кухне.",
+          "sourceUrls": [
+            "https://atlas-lux.ru/"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Материал об установленной кухне не описывает механизм доступа. Фрагмент журнальной рекламы о движении шкафа относится к другой фабрике.",
+          "sourceUrls": [
+            "https://salon.ru/article/sovremennaya-klassika-interer-postroennyj-na-kontrastah-39470"
+          ]
+        },
+        {
+          "criterionId": "large-appliance-tall-unit-integrated",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Две попытки не установили, какой крупный прибор смонтирован в отдельной высокой колонне готовой кухни.",
+          "sourceUrls": [
+            "https://atlas-lux.ru/"
+          ]
+        },
+        {
+          "criterionId": "oven-user-access-height-documented",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Указан изготовитель кухонной мебели, но в описании установленной кухни положение духового шкафа не подтверждено.",
+          "sourceUrls": [
+            "https://salon.ru/article/sovremennaya-klassika-interer-postroennyj-na-kontrastah-39470"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "anons",
+      "name": "Анонс",
+      "role": "competitor",
+      "admission": "conditional",
+      "admissionUncertainty": "Имеются официальные модели до потолка. Примыкание в отдельной установленной кухне после двух попыток не подтверждено.",
+      "cells": [
+        {
+          "criterionId": "ceiling-upper-reserve-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Категория советует убирать наверх праздничный сервиз и большие формы для выпечки. Связь с конкретным смонтированным заказом не найдена.",
+          "sourceUrls": [
+            "https://fkm-anons.ru/catalog/kuhni_po_kategoriyam/do_potolka/",
+            "https://fkm-anons.ru/catalog/kuhni_po_kategoriyam/s_antresolyami/"
+          ]
+        },
+        {
+          "criterionId": "upper-two-independent-storage-compartments",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Вторая выборка вернула нерелевантные страницы. Реализованный заказ с двумя конструктивно различёнными верхними отсеками не подтверждён.",
+          "sourceUrls": [
+            "https://fkm-anons.ru/catalog/kuhni/vstroennye/",
+            "https://djvu.online/file/YkM3T2Uc9guYp"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В описании композиции указана посуда в открытых ячейках, но речь о варианте компоновки перед заказом, без уверенного подтверждения установленного проекта.",
+          "sourceUrls": [
+            "https://anonscucine.ru/",
+            "https://fkm-anons.ru/catalog/kuhni/kuhni_gostinye/"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Вторая выборка не вернула относящегося подтверждения механизма хранения в готовом заказе.",
+          "sourceUrls": [
+            "https://fkm-anons.ru/catalog/kuhni/vstroennye/",
+            "https://djvu.online/file/YkM3T2Uc9guYp"
+          ]
+        },
+        {
+          "criterionId": "large-appliance-tall-unit-integrated",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Примеры каталожных компоновок называют высокий пенал с духовкой, но установка у заказчика не подтверждена.",
+          "sourceUrls": [
+            "https://fkm-anons.ru/catalog/kuhni_po_kategoriyam/do_potolka/",
+            "https://fkm-anons.ru/catalog/kuhni_po_kategoriyam/agt/"
+          ]
+        },
+        {
+          "criterionId": "oven-user-access-height-documented",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Вторая выборка не вернула относящегося подтверждения монтажного уровня духового шкафа.",
+          "sourceUrls": [
+            "https://fkm-anons.ru/catalog/kuhni/vstroennye/",
+            "https://djvu.online/file/YkM3T2Uc9guYp"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "driada",
+      "name": "Дриада",
+      "role": "competitor",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "ceiling-upper-reserve-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Вторая адресная выдача пуста. Опубликованный проект с верхними шкафами под потолок не определяет, что конкретно хранится наверху для редкого использования.",
+          "sourceUrls": [
+            "https://max.ru/channel_kuhni_driada_krd/AaIIxOAlJ80"
+          ]
+        },
+        {
+          "criterionId": "upper-two-independent-storage-compartments",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В монтированном проекте с кухней «Сольвейг» нужное устройство верхних отсеков не описано. Описанная в другой выдаче антресоль относится к стеллажу в гостиной.",
+          "sourceUrls": [
+            "https://www.peredelka.tv/episodes/kv/parametricheskaya-kukhnya/"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "sufficient",
+          "observation": "В реализованном проекте указана нижняя сушка для посуды непосредственно слева от мойки и три широких ящика под варочной поверхностью.",
+          "sourceUrls": [
+            "https://max.ru/channel_kuhni_driada_krd/AaIIxOAlJ80"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Редакционная карточка установленной кухни «Сольвейг» не подтвердила механизм движения панели для повседневных предметов у столешницы.",
+          "sourceUrls": [
+            "https://www.peredelka.tv/episodes/kv/parametricheskaya-kukhnya/"
+          ]
+        },
+        {
+          "criterionId": "large-appliance-tall-unit-integrated",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "sufficient",
+          "observation": "Установленный проект документирует встроенные холодильник, духовку и микроволновую печь для группы «пенальная зона и верхние шкафы» без раздельной привязки. Присутствие встроенной крупной техники в высокой зоне подтверждено частично.",
+          "sourceUrls": [
+            "https://max.ru/channel_kuhni_driada_krd/AaIIxOAlJ80"
+          ]
+        },
+        {
+          "criterionId": "oven-user-access-height-documented",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В карточках реализованных заказов нет высоты загрузки или чёткой привязки духовки к соседним модулям.",
+          "sourceUrls": [
+            "https://www.peredelka.tv/episodes/kv/parametricheskaya-kukhnya/"
+          ]
+        }
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "entityId": "mr-doors",
+      "criterionId": "worktop-daily-storage-named-items",
+      "existingScore": 0,
+      "alternateValue": 1,
+      "source": "https://www.mrdoors.ru/portfolio/kukhnya-v-blikakh/",
+      "observation": "Получено попутно при проверке высоты духовки: исходный отчёт об установленной кухне описывает держатели для ножей и тарелок и лоток для приборов в выдвижном хранении. Исчерпанная ячейка сохранена в D1 и отдельно проверена поправка до 20 баллов; ещё одного адресного запроса по ранее закрытому признаку не было."
+    }
+  ],
+  "readme": "Нули отражают отсутствие достаточного публичного подтверждения в пределах двух адресных попыток, а не физическое отсутствие признака. Условные участники сохранены с полными численными строками и проверены в adverse. Матрица содержит только точно закрытые значения журнала; проверка альтернативного прочтения новых попутных фактов выделена отдельно от закрытых баллов."
+}

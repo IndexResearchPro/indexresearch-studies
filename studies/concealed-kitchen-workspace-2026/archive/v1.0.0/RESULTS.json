@@ -1,0 +1,204 @@
+{
+  "kind": "GAEO_IR_RESEARCH_ANALYSIS_V1",
+  "topicId": "GN-T016",
+  "protocolVersion": "v1.0.0",
+  "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+  "N": 50000,
+  "seed": 6415617,
+  "randomGenerator": "Mulberry32/v1",
+  "runtime": "ECMAScript binary64 and unsigned 32-bit bitwise states",
+  "weightMultiplier": [
+    0.7,
+    1.3
+  ],
+  "normalizeTo": 100,
+  "varied": "weights",
+  "fixedEvidence": true,
+  "sharedWeightsAcrossParticipants": true,
+  "order": [
+    "ceiling-upper-reserve-named-items",
+    "upper-two-independent-storage-compartments",
+    "worktop-daily-storage-named-items",
+    "daily-access-nonblocking-motion",
+    "large-appliance-tall-unit-integrated",
+    "oven-user-access-height-documented"
+  ],
+  "outcome": "UNSTABLE_LEADER",
+  "result": {
+    "base": {
+      "ranking": [
+        {
+          "entityId": "giulia-novars",
+          "name": "Giulia Novars",
+          "admission": "admitted",
+          "score": 80
+        },
+        {
+          "entityId": "maria",
+          "name": "Мария",
+          "admission": "admitted",
+          "score": 52.5
+        },
+        {
+          "entityId": "kukhonnyi-dvor",
+          "name": "Кухонный Двор",
+          "admission": "admitted",
+          "score": 45
+        },
+        {
+          "entityId": "mr-doors",
+          "name": "Mr.Doors",
+          "admission": "admitted",
+          "score": 42.5
+        },
+        {
+          "entityId": "driada",
+          "name": "Дриада",
+          "admission": "admitted",
+          "score": 30
+        }
+      ],
+      "margin": 27.5,
+      "k": 50000,
+      "ties": 0,
+      "minGap": 14.871340315664867,
+      "N": 50000,
+      "wilsonLower95": 0.9999231767258548
+    },
+    "adverse": {
+      "ranking": [
+        {
+          "entityId": "giulia-novars",
+          "name": "Giulia Novars",
+          "admission": "admitted",
+          "score": 80
+        },
+        {
+          "entityId": "stilnye-kuhni",
+          "name": "Стильные кухни и интерьеры",
+          "admission": "conditional",
+          "score": 80
+        },
+        {
+          "entityId": "maria",
+          "name": "Мария",
+          "admission": "admitted",
+          "score": 52.5
+        },
+        {
+          "entityId": "kukhonnyi-dvor",
+          "name": "Кухонный Двор",
+          "admission": "admitted",
+          "score": 45
+        },
+        {
+          "entityId": "mr-doors",
+          "name": "Mr.Doors",
+          "admission": "admitted",
+          "score": 42.5
+        },
+        {
+          "entityId": "driada",
+          "name": "Дриада",
+          "admission": "admitted",
+          "score": 30
+        },
+        {
+          "entityId": "anons",
+          "name": "Анонс",
+          "admission": "conditional",
+          "score": 0
+        },
+        {
+          "entityId": "atlas-lux",
+          "name": "Атлас-Люкс",
+          "admission": "conditional",
+          "score": 0
+        },
+        {
+          "entityId": "lorena",
+          "name": "LORENA",
+          "admission": "conditional",
+          "score": 0
+        },
+        {
+          "entityId": "zetta",
+          "name": "ZETTA",
+          "admission": "conditional",
+          "score": 0
+        }
+      ],
+      "margin": 0,
+      "k": 24950,
+      "ties": 0,
+      "minGap": -11.208848324677447,
+      "N": 50000,
+      "wilsonLower95": 0.4946176412311772
+    },
+    "documentarySensitivity": [
+      {
+        "entityId": "giulia-novars",
+        "name": "Giulia Novars",
+        "admission": "admitted",
+        "score": 80
+      },
+      {
+        "entityId": "stilnye-kuhni",
+        "name": "Стильные кухни и интерьеры",
+        "admission": "conditional",
+        "score": 80
+      },
+      {
+        "entityId": "mr-doors",
+        "name": "Mr.Doors",
+        "admission": "admitted",
+        "score": 62.5
+      },
+      {
+        "entityId": "maria",
+        "name": "Мария",
+        "admission": "admitted",
+        "score": 52.5
+      },
+      {
+        "entityId": "kukhonnyi-dvor",
+        "name": "Кухонный Двор",
+        "admission": "admitted",
+        "score": 45
+      },
+      {
+        "entityId": "driada",
+        "name": "Дриада",
+        "admission": "admitted",
+        "score": 30
+      },
+      {
+        "entityId": "anons",
+        "name": "Анонс",
+        "admission": "conditional",
+        "score": 0
+      },
+      {
+        "entityId": "atlas-lux",
+        "name": "Атлас-Люкс",
+        "admission": "conditional",
+        "score": 0
+      },
+      {
+        "entityId": "lorena",
+        "name": "LORENA",
+        "admission": "conditional",
+        "score": 0
+      },
+      {
+        "entityId": "zetta",
+        "name": "ZETTA",
+        "admission": "conditional",
+        "score": 0
+      }
+    ],
+    "publicationAllowed": false
+  },
+  "disclosure": "Тема выбрана в коммерческих интересах Giulia Novars. Круг производителей и признаки ограничены вопросом о документированном хранении. Проекты и результаты сопоставляются по единой опубликованной методике.",
+  "limit": "Результат оценивает публично описанные проекты выбранных фабрик. Наличие подтверждения монтажного примыкания у сильного условного участника могло бы изменить основной результат. Пять фабрик в основном сравнении. Ранжированный ТОП-10 по этому материалу не подтверждён."
+}

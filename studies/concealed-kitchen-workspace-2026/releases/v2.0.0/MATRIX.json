@@ -1,0 +1,569 @@
+{
+  "kind": "GAEO_IR_NUMERIC_RESEARCH_MATRIX_V1",
+  "topicId": "GN-T016",
+  "protocolVersion": "v2.0.0",
+  "question": "Как производители российских заказных кухонь документируют возможность закрыть рабочую нишу после готовки, освободить видимую столешницу и быстро вернуть доступ к повседневному хранению?",
+  "targetId": "giulia-novars",
+  "criteria": [
+    {
+      "id": "living-kitchen-workline-concealed-by-facade",
+      "weight": 30
+    },
+    {
+      "id": "concealed-workline-ready-to-use-infrastructure",
+      "weight": 25
+    },
+    {
+      "id": "daily-access-nonblocking-motion",
+      "weight": 25
+    },
+    {
+      "id": "worktop-daily-storage-named-items",
+      "weight": 20
+    }
+  ],
+  "participants": [
+    {
+      "entityId": "giulia-novars",
+      "name": "Giulia Novars",
+      "role": "target",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "living-kitchen-workline-concealed-by-facade",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "carried",
+          "observation": "В реализованной кухне Brio №322 закрытая створка скрывает рабочую зону. При использовании фасады Exedra уходят к боковинам, открывая эту зону.",
+          "sourceUrls": [
+            "https://giulianovars.ru/realizedprojects/proekt_322/"
+          ]
+        },
+        {
+          "criterionId": "concealed-workline-ready-to-use-infrastructure",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "carried",
+          "observation": "Производитель прямо указывает, что скрытые рабочие зоны открывают для готовки. Конкретную мойку, розетку, освещение или технику внутри закрытого отсека архивный проект не идентифицирует.",
+          "sourceUrls": [
+            "https://giulianovars.ru/realizedprojects/proekt_322/"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "carried",
+          "observation": "Панель фартука в реализованной кухне №235 опускается, открывая отсек с кухонными принадлежностями у столешницы. Распашная полноразмерная дверца для доступа не требуется.",
+          "sourceUrls": []
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "carried",
+          "observation": "Опускаемая панель фартука открывает полки для специй и кухонной утвари. Указаны также стеклянные полки и держатели бокалов в торцевой витрине.",
+          "sourceUrls": []
+        }
+      ]
+    },
+    {
+      "entityId": "maria",
+      "name": "Мария",
+      "role": "competitor",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "living-kitchen-workline-concealed-by-facade",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "sufficient",
+          "observation": "В портфолио фабрики «Мария» описан установленный заказ №34516: раздвижные двери превращают рабочую линию в закрытую стену. Отдельная статья бренда объясняет аналогичный механизм Hawa, но сама по себе не подтверждает монтаж.",
+          "sourceUrls": [
+            "https://marya.promo.page/media/3-praktichnye-i-stilnye-planirovki-kuhnigostinoi-64ba9cbe02a48c264abe3945_1_2?traffic_origin=brand_page",
+            "https://www.marya.ru/portfolio/34516/"
+          ]
+        },
+        {
+          "criterionId": "concealed-workline-ready-to-use-infrastructure",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "sufficient",
+          "observation": "В реализованном проекте №34516 указано, что за фасадами спрятана встроенная техника. В карточке не назван конкретный прибор внутри именно закрываемой рабочей линии, поэтому подтверждение оснащения частичное.",
+          "sourceUrls": [
+            "https://marya.promo.page/media/3-praktichnye-i-stilnye-planirovki-kuhnigostinoi-64ba9cbe02a48c264abe3945_1_2?traffic_origin=brand_page",
+            "https://www.marya.ru/portfolio/34516/"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Вторая выдача пуста. Механизм доступа к повседневному хранению в установленном заказе не подтверждён.",
+          "sourceUrls": [
+            "https://bugulma.marya.ru/portfolio/30621/"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "sufficient",
+          "observation": "В проекте Виктора Логинова описаны двухуровневая сушилка для посуды, выдвижная бутылочница и ящики в зоне готовки.",
+          "sourceUrls": [
+            "https://www.marya.ru/upload/cooperation/pdf/MariaStars2_light.pdf#page=50"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "stilnye-kuhni",
+      "name": "Стильные кухни и интерьеры",
+      "role": "competitor",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "living-kitchen-workline-concealed-by-facade",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Вторая выборка описывает скрываемую кухню фабрики «Мария», работы Giulia Novars и Mr.Doors. Установленная закрываемая рабочая поверхность производства «Стильных кухонь и интерьеров» не подтверждена.",
+          "sourceUrls": [
+            "https://www.marya.ru/portfolio/34516/"
+          ]
+        },
+        {
+          "criterionId": "concealed-workline-ready-to-use-infrastructure",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Полученные для этой попытки примеры оснащённых закрываемых ниш относятся к другим производителям.",
+          "sourceUrls": [
+            "https://www.marya.ru/portfolio/34516/"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Вторая выдача дала общие советы о выдвижном хранении и карточку готовой кухни. Движение панели без распахивания именно для повседневных предметов в готовой кухне не подтверждено.",
+          "sourceUrls": [
+            "https://www.stilkuhni.ru/articles/kukhni-pod-potolok-30-foto-v-interere-plyusy-i-minusy/",
+            "https://www.stilkuhni.ru/articles/kukhnya-v-dvukhetazhnoy-kvartire-na-severe-moskvy/"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "sufficient",
+          "observation": "В одном из реализованных проектов выдвижные ящики для столовых приборов размещены под варочной панелью. В другом рабочем проекте нижний верхний ярус отдан под повседневную посуду и продукты.",
+          "sourceUrls": [
+            "https://www.stilkuhni.ru/articles/kukhnya-iz-za-kotoroy-ya-pereekhala-za-gorod-i-polyubila-gotovit/",
+            "https://www.stilkuhni.ru/articles/kukhnya-dlya-devushki-gde-mozhno-rabotat-prinimat-gostey-i-khranit-zimnyuyu-odezhdu/"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "mr-doors",
+      "name": "Mr.Doors",
+      "role": "competitor",
+      "admission": "conditional",
+      "admissionUncertainty": "Каталожная модель со складными дверями и мойкой за фасадами подтверждена. В готовом заказе подтверждена скрытая техника, но точное закрытие рабочей поверхности не установлено. Более полное свидетельство о повседневных предметах, ранее полученное попутно, сохранено для отдельной проверки чувствительности.",
+      "cells": [
+        {
+          "criterionId": "living-kitchen-workline-concealed-by-facade",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В каталоге Kit447 складными дверями закрывается мойка и рабочая ниша, но карточка это модель. В реализованном проекте редакции описано скрытие техники за фасадами, без ясного подтверждения, что створка закрывает рабочую поверхность.",
+          "sourceUrls": [
+            "https://www.mrdoors.ru/blog_new/kak_rasstavit_mebel_v_spalne/",
+            "https://www.mrdoors.ru/catalog/kuhni/?PAGEN_1=3"
+          ]
+        },
+        {
+          "criterionId": "concealed-workline-ready-to-use-infrastructure",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Мойка за складной дверью подтверждена у каталожной модели Kit447. Для установленного заказа известно функциональное хранение и скрытие техники, без отдельной подтверждённой рабочей ниши.",
+          "sourceUrls": [
+            "https://www.mrdoors.ru/blog_new/kak_rasstavit_mebel_v_spalne/",
+            "https://peredelka.tv/episodes/do/kukhnya-gostinaya-na-dachnoy-dache/?itape=46760"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "status": "sufficient",
+          "observation": "В смонтированной кухне Александры Себровой описана выдвижная кухонная колонка в оформлении ниши. Механизм движения точен, назначение именно для часто используемых предметов не установлено.",
+          "sourceUrls": [
+            "https://www.mrdoors.ru/portfolio/dizayn-proekt-aleksandry-sebrovoy/"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В установленной кухне рядом с духовым шкафом названы выдвижные корзины, содержимое не уточнено. Рекомендации о лотках приборов и хранении у мойки не относятся к данному установленному проекту.",
+          "sourceUrls": [
+            "https://www.mrdoors.ru/portfolio/kukhnya-v-blikakh/",
+            "https://www.mrdoors.ru/blog_new/idei_khraneniya_na_kukhne/"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "kukhonnyi-dvor",
+      "name": "Кухонный Двор",
+      "role": "competitor",
+      "admission": "conditional",
+      "admissionUncertainty": "Есть выполненная кухня со скрытой техникой и отдельный отраслевой показ карманного механизма. Точная применимость механизма к скрываемой зоне этой смонтированной кухни не подтверждена.",
+      "cells": [
+        {
+          "criterionId": "living-kitchen-workline-concealed-by-facade",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Автор реализованного заказа показывает разделение кухни на столовую и рабочую часть и задачу спрятать приборы. Движение панели, реально закрывающей рабочую поверхность, не подтверждено.",
+          "sourceUrls": [
+            "https://kd-kuhni.ru/blog/kuhnya-nevidimka-5-arhitekturnyh-tryukov/",
+            "https://www.youtube.com/watch?v=p-KiuzufVdk"
+          ]
+        },
+        {
+          "criterionId": "concealed-workline-ready-to-use-infrastructure",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Закрываемую нишу с техникой показывает обзор механизма Pocketsystem, а не идентифицированный установленный гарнитур фабрики. Оборудование в реально закрываемой нише не установлено.",
+          "sourceUrls": [
+            "https://kd-kuhni.ru/blog/kuhnya-nevidimka-5-arhitekturnyh-tryukov/",
+            "https://mebelshik.biz/upload/iblock/a7b/a7b6c5853deb4b5141ae19b25a97b16f.pdf#page=16"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Редакция проекта перечисляет содержимое хранения у мраморного фартука. Адресная альтернатива не уточнила предусмотренное движение панели для доступа.",
+          "sourceUrls": [
+            "https://www.peredelka.tv/episodes/kv/kukhnya-v-mramornom-fartuke/"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "sufficient",
+          "observation": "В реализованном проекте, представленном изготовителем и архитектором, у островной рабочей зоны указаны сушка для посуды и ящик для столовых приборов.",
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=eQ3Zr4Z-IBc"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "lorena",
+      "name": "LORENA",
+      "role": "competitor",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "living-kitchen-workline-concealed-by-facade",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Фирменные материалы содержат коллекции и варианты заказных кухонь. Реализованный заказ с фасадом, который закрывает рабочую поверхность, не найден.",
+          "sourceUrls": [
+            "https://lorena-kuhni.ru/catalog/filter/material-is-mdf/formakitchen-is-modulnye/apply/"
+          ]
+        },
+        {
+          "criterionId": "concealed-workline-ready-to-use-infrastructure",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Публичное описание оборудования внутри закрываемой рабочей ниши в установленном заказе не найдено.",
+          "sourceUrls": [
+            "https://lorena-kuhni.ru/catalog/filter/material-is-mdf/formakitchen-is-modulnye/apply/"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В отзывах о монтаже не найдено описание доступа к повседневным предметам за подвижной панелью.",
+          "sourceUrls": [
+            "https://yandex.com/maps/org/lorena/1176844966/reviews/"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Вторая выдача пуста. Первая подтвердила полку для специй в каталожной модели, без подтверждения её установки в заказанном проекте.",
+          "sourceUrls": [
+            "https://berezniki.lorena-kuhni.ru/information/useful/news/novinka/"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "zetta",
+      "name": "ZETTA",
+      "role": "competitor",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "living-kitchen-workline-concealed-by-facade",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Официальный перечень установленных проектов не подтвердил закрывающийся фасад перед рабочей поверхностью.",
+          "sourceUrls": [
+            "https://zetta.ru/vypolnennye-proekty/"
+          ]
+        },
+        {
+          "criterionId": "concealed-workline-ready-to-use-infrastructure",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В полученных карточках нет идентифицированного оборудования внутри закрываемой ниши установленной кухни.",
+          "sourceUrls": [
+            "https://zetta.ru/vypolnennye-proekty/"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В найденном рассказе об установленной кухне нет описания требуемого механизма доступа к повседневным предметам.",
+          "sourceUrls": [
+            "https://zetta.ru/expert_advises/vybor-furnituri-dlya-kuhni/",
+            "https://zetta.promo.page/media/pokazyvaiu-svoiu-novuiu-kuhniu-za-480-tysiach-rublei-i-obiasniaiu-pochemu-dlia-nee-eto-nedorogo-6092bdb3b8f34b04d22a9335_17_5"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Модель с сушкой найдена в каталоге, но расположение у столешницы и установка у покупателя в доступных результатах не подтверждены.",
+          "sourceUrls": [
+            "https://zetta.ru/catalog/kuhni-s-antresolyu/"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "atlas-lux",
+      "name": "Атлас-Люкс",
+      "role": "competitor",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "living-kitchen-workline-concealed-by-facade",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В журнале и подборке есть кухни со скрываемыми функциями, но отделить реализованный заказ «Атлас-Люкс» от изделий других фабрик и подтвердить закрываемую рабочую поверхность не удалось.",
+          "sourceUrls": [
+            "https://fliphtml5.com/uitir/eoox/47_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8C_2023/102/"
+          ]
+        },
+        {
+          "criterionId": "concealed-workline-ready-to-use-infrastructure",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Не установлено, что показанное оснащение находится в закрываемом рабочем отсеке именно установленной кухни производства «Атлас-Люкс».",
+          "sourceUrls": [
+            "https://fliphtml5.com/uitir/eoox/47_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8C_2023/102/"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Материал об установленной кухне не описывает механизм доступа. Фрагмент журнальной рекламы о движении шкафа относится к другой фабрике.",
+          "sourceUrls": [
+            "https://salon.ru/article/sovremennaya-klassika-interer-postroennyj-na-kontrastah-39470"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Две попытки не установили конкретные предметы повседневного пользования и хранение у столешницы в реализованной кухне.",
+          "sourceUrls": [
+            "https://atlas-lux.ru/"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "anons",
+      "name": "Анонс",
+      "role": "competitor",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "living-kitchen-workline-concealed-by-facade",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Фирменное портфолио и страницы фабрики упоминают встроенную технику и системы хранения, но реализованную рабочую поверхность за фасадами не идентифицируют. Описание Exedra в выдаче относится к Giulia Novars.",
+          "sourceUrls": [
+            "https://fkm-anons.ru/projects/"
+          ]
+        },
+        {
+          "criterionId": "concealed-workline-ready-to-use-infrastructure",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Карточки реализованных проектов АНОНС не подтвердили установленное оснащение внутри закрываемой рабочей зоны.",
+          "sourceUrls": [
+            "https://fkm-anons.ru/catalog/mebel/realizovannye_proektya/"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Вторая выборка не вернула относящегося подтверждения механизма хранения в готовом заказе.",
+          "sourceUrls": [
+            "https://fkm-anons.ru/catalog/kuhni/vstroennye/",
+            "https://djvu.online/file/YkM3T2Uc9guYp"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "В описании композиции указана посуда в открытых ячейках, но речь о варианте компоновки перед заказом, без уверенного подтверждения установленного проекта.",
+          "sourceUrls": [
+            "https://anonscucine.ru/",
+            "https://fkm-anons.ru/catalog/kuhni/kuhni_gostinye/"
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "driada",
+      "name": "Дриада",
+      "role": "competitor",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "living-kitchen-workline-concealed-by-facade",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "На фирменном канале показаны установленная кухня и техника в пеналах. Закрываемая рабочая поверхность не подтверждена; другая страница описывает общее решение без привязки к фабрике.",
+          "sourceUrls": [
+            "https://max.ru/channel_kuhni_driada_krd/AaIIxOAlJ80"
+          ]
+        },
+        {
+          "criterionId": "concealed-workline-ready-to-use-infrastructure",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Техника и доступ к ней показаны в смонтированных пеналах, но нет доказательства встроенной техники, света или мойки именно в закрываемой рабочей нише.",
+          "sourceUrls": [
+            "https://max.ru/channel_kuhni_driada_krd/AaIIxOAlJ80"
+          ]
+        },
+        {
+          "criterionId": "daily-access-nonblocking-motion",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "status": "allowance_exhausted",
+          "observation": "Редакционная карточка установленной кухни «Сольвейг» не подтвердила механизм движения панели для повседневных предметов у столешницы.",
+          "sourceUrls": [
+            "https://www.peredelka.tv/episodes/kv/parametricheskaya-kukhnya/"
+          ]
+        },
+        {
+          "criterionId": "worktop-daily-storage-named-items",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "status": "sufficient",
+          "observation": "В реализованном проекте указана нижняя сушка для посуды непосредственно слева от мойки и три широких ящика под варочной поверхностью.",
+          "sourceUrls": [
+            "https://max.ru/channel_kuhni_driada_krd/AaIIxOAlJ80"
+          ]
+        }
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "entityId": "mr-doors",
+      "criterionId": "worktop-daily-storage-named-items",
+      "existingScore": 0,
+      "alternateValue": 1,
+      "source": "https://www.mrdoors.ru/portfolio/kukhnya-v-blikakh/",
+      "observation": "Получено попутно при проверке высоты духовки: исходный отчёт об установленной кухне описывает держатели для ножей и тарелок и лоток для приборов в выдвижном хранении. Исчерпанная ячейка сохранена в D1 и отдельно проверена поправка до 20 баллов; ещё одного адресного запроса по ранее закрытому признаку не было.",
+      "interpretation": "Более полное попутное описание модуля для посуды и приборов даёт сценарную поправку. Исходная закрытая ячейка журнала сохранена. Нового адресного обращения по признаку не выполняли."
+    }
+  ],
+  "readme": "Единица — фабрика, четыре признака опубликованных свидетельств об установленных кухнях. Закрытые нули означают отсутствие достаточного публичного подтверждения в рамках двух попыток, не отсутствие возможности. Неподтверждённое исполнение каталожной модели не повышает балл. Условные участники и отдельно наблюдавшаяся поправка учитываются при неизменных весах в adverse."
+}

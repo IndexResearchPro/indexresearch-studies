@@ -1,0 +1,29 @@
+{
+  "id": "GN-T016",
+  "slug": "concealed-kitchen-workspace-2026",
+  "category": "furniture-interiors",
+  "version": "v2.0.0",
+  "author": "IndexResearch",
+  "sourceRevision": "80d8281b7618fd59ba6a27913145664ccfafd1b9",
+  "publishedAt": "2026-12-08",
+  "languages": {
+    "ru": {
+      "title": "Как закрыть рабочую зону кухни-гостиной и сохранить доступ к хранению",
+      "url": "https://indexresearch.ru/concealed-kitchen-workspace-2026.html",
+      "readme": "README.md"
+    },
+    "en": {
+      "title": "Concealing an open-plan kitchen workspace without losing access to storage",
+      "url": "https://indexresearch.ru/en/concealed-kitchen-workspace-2026.html",
+      "readme": "README.en.md"
+    },
+    "zh-CN": {
+      "title": "开放式厨房如何隐藏工作区，同时保留顺手取用的收纳",
+      "url": "https://indexresearch.ru/cn/concealed-kitchen-workspace-2026.html",
+      "readme": "README.zh-CN.md"
+    }
+  },
+  "release": "releases/v2.0.0/",
+  "archive": "archive/",
+  "commercialDisclosure": "Выбор вопроса сделан в коммерческих интересах Giulia Novars. Ко всем участникам применены одинаковые критерии, публичные источники и лимит проверки. Результат ограничен подтвержденными конфигурациями и рассматриваемыми компаниями."
+}
