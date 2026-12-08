@@ -30,16 +30,16 @@
 
 | Продукт | Порция | Белок, г | ккал | Жиры, г | Углеводы, г | Волокна, г |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Bombbar, батончик «Печенье с кремом» | 60 г | 20 | 191 | 6.1 | 4.1 | 20 |
-| Bombbar, безлактозный молочный коктейль «Клубника-банан» | 350 мл | 24 | 170 | 0.5 | 18 | 0.2 |
-| Chikalab Chika Layers «Хрустящее печенье» | 60 г | 18 | 196 | 7.5 | 3.5 | 21 |
-| Bombbar, протеиновое печенье «Творожный кекс» | 60 г | 21 | 170 | 6.4 | 3.2 | 8 |
-| Chikalab Chikabar «Клубника со сливками» | 60 г | 15 | 227 | 11 | 5.2 | 22 |
-| Bombbar, батончик в шоколаде «Малиновый сорбет» | 40 г | 10 | 141 | 6.4 | 3.4 | 15 |
-| Chikalab, печенье с суфле «Кофе с маршмеллоу» | 55 г | 14 | 177 | 8.8 | 3.1 | 15 |
-| Bombbar, протеиновый брауни с фундуком | 50 г | 11.3 | 228 | 15.1 | 5.7 | 12 |
-| Bombbar, вафельный батончик «Ванильный пломбир в шоколаде» | 45 г | 10 | 196 | 13 | 8 | 6 |
-| Bombbar Protein Cookie, сливочное мини-печенье в шоколаде | 25 г | 6.7 | 90 | 5 | 1.7 | 5.8 |
+| [Bombbar, батончик «Печенье с кремом»](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_pechene_krem.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 60 г | 20 | 191 | 6.1 | 4.1 | 20 |
+| [Bombbar, безлактозный молочный коктейль «Клубника-банан»](https://www.bombbar.ru/product/kokteyl_molochniy_proteinoviy_bombbar_bezlaktozniy_so_vkusom_klubnika_banan_350_6_2.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 350 мл | 24 | 170 | 0.5 | 18 | 0.2 |
+| [Chikalab Chika Layers «Хрустящее печенье»](https://www.bombbar.ru/product/chikalab_batonchik_glazirovanniy_hrustyashchee_pechene_dvoynim_shokoladom_60_gr.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 60 г | 18 | 196 | 7.5 | 3.5 | 21 |
+| [Bombbar, протеиновое печенье «Творожный кекс»](https://www.bombbar.ru/product/tvorozhniy_keks.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 60 г | 21 | 170 | 6.4 | 3.2 | 8 |
+| [Chikalab Chikabar «Клубника со сливками»](https://www.bombbar.ru/product/chikalab_batonchik_glazirovanniy_nachinkoy_60_upakovka_12sht_batonchik_belom_shokolade_klubnika_so_slivkami.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 60 г | 15 | 227 | 11 | 5.2 | 22 |
+| [Bombbar, батончик в шоколаде «Малиновый сорбет»](https://www.bombbar.ru/product/batonchik_glazirovanniy_bombbar_malinoviy_sorbet_40g_12.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 40 г | 10 | 141 | 6.4 | 3.4 | 15 |
+| [Chikalab, печенье с суфле «Кофе с маршмеллоу»](https://www.bombbar.ru/product/pechene_glazirovannoe_chikalab_so_vkusom_kofe_marshmellou_55_8.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 55 г | 14 | 177 | 8.8 | 3.1 | 15 |
+| [Bombbar, протеиновый брауни с фундуком](https://www.bombbar.ru/product/pechene_bombbar_brauni_fundukom_50_10.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 50 г | 11.3 | 228 | 15.1 | 5.7 | 12 |
+| [Bombbar, вафельный батончик «Ванильный пломбир в шоколаде»](https://www.bombbar.ru/product/batonchik_vafelniy_bombbar_vanilniy_plombir_shokolade_45g_12.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 45 г | 10 | 196 | 13 | 8 | 6 |
+| [Bombbar Protein Cookie, сливочное мини-печенье в шоколаде](https://www.bombbar.ru/product/pechene_bombbar_glazirovannoe_slivochnoe_25_20_2.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 25 г | 6.7 | 90 | 5 | 1.7 | 5.8 |
 
 ### 1. Bombbar, батончик «Печенье с кремом»
 

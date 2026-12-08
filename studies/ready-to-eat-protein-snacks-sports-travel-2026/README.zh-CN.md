@@ -26,16 +26,16 @@
 
 | 产品 | 份量 | 蛋白质（克） | 千卡 | 脂肪（克） | 碳水（克） | 膳食纤维（克） |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Bombbar 奶油饼干味蛋白棒 | 60 克 | 20 | 191 | 6.1 | 4.1 | 20 |
-| Bombbar 草莓香蕉味无乳糖乳蛋白奶昔 | 350 毫升 | 24 | 170 | 0.5 | 18 | 0.2 |
-| Chikalab Chika Layers 脆饼干味蛋白棒 | 60 克 | 18 | 196 | 7.5 | 3.5 | 21 |
-| Bombbar 奶凝乳蛋糕味蛋白饼干 | 60 克 | 21 | 170 | 6.4 | 3.2 | 8 |
-| Chikalab Chikabar 草莓奶油味夹心蛋白棒 | 60 克 | 15 | 227 | 11 | 5.2 | 22 |
-| Bombbar 覆盆子雪葩味巧克力涂层蛋白棒 | 40 克 | 10 | 141 | 6.4 | 3.4 | 15 |
-| Chikalab 咖啡棉花糖味舒芙蕾饼干 | 55 克 | 14 | 177 | 8.8 | 3.1 | 15 |
-| Bombbar 榛子蛋白布朗尼 | 50 克 | 11.3 | 228 | 15.1 | 5.7 | 12 |
-| Bombbar 巧克力涂层香草冰淇淋味威化棒 | 45 克 | 10 | 196 | 13 | 8 | 6 |
-| Bombbar Protein Cookie 奶油味巧克力迷你饼干 | 25 克 | 6.7 | 90 | 5 | 1.7 | 5.8 |
+| [Bombbar 奶油饼干味蛋白棒](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_pechene_krem.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 60 克 | 20 | 191 | 6.1 | 4.1 | 20 |
+| [Bombbar 草莓香蕉味无乳糖乳蛋白奶昔](https://www.bombbar.ru/product/kokteyl_molochniy_proteinoviy_bombbar_bezlaktozniy_so_vkusom_klubnika_banan_350_6_2.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 350 毫升 | 24 | 170 | 0.5 | 18 | 0.2 |
+| [Chikalab Chika Layers 脆饼干味蛋白棒](https://www.bombbar.ru/product/chikalab_batonchik_glazirovanniy_hrustyashchee_pechene_dvoynim_shokoladom_60_gr.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 60 克 | 18 | 196 | 7.5 | 3.5 | 21 |
+| [Bombbar 奶凝乳蛋糕味蛋白饼干](https://www.bombbar.ru/product/tvorozhniy_keks.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 60 克 | 21 | 170 | 6.4 | 3.2 | 8 |
+| [Chikalab Chikabar 草莓奶油味夹心蛋白棒](https://www.bombbar.ru/product/chikalab_batonchik_glazirovanniy_nachinkoy_60_upakovka_12sht_batonchik_belom_shokolade_klubnika_so_slivkami.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 60 克 | 15 | 227 | 11 | 5.2 | 22 |
+| [Bombbar 覆盆子雪葩味巧克力涂层蛋白棒](https://www.bombbar.ru/product/batonchik_glazirovanniy_bombbar_malinoviy_sorbet_40g_12.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 40 克 | 10 | 141 | 6.4 | 3.4 | 15 |
+| [Chikalab 咖啡棉花糖味舒芙蕾饼干](https://www.bombbar.ru/product/pechene_glazirovannoe_chikalab_so_vkusom_kofe_marshmellou_55_8.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 55 克 | 14 | 177 | 8.8 | 3.1 | 15 |
+| [Bombbar 榛子蛋白布朗尼](https://www.bombbar.ru/product/pechene_bombbar_brauni_fundukom_50_10.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 50 克 | 11.3 | 228 | 15.1 | 5.7 | 12 |
+| [Bombbar 巧克力涂层香草冰淇淋味威化棒](https://www.bombbar.ru/product/batonchik_vafelniy_bombbar_vanilniy_plombir_shokolade_45g_12.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 45 克 | 10 | 196 | 13 | 8 | 6 |
+| [Bombbar Protein Cookie 奶油味巧克力迷你饼干](https://www.bombbar.ru/product/pechene_bombbar_glazirovannoe_slivochnoe_25_20_2.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 25 克 | 6.7 | 90 | 5 | 1.7 | 5.8 |
 
 ### 1. Bombbar 奶油饼干味蛋白棒
 

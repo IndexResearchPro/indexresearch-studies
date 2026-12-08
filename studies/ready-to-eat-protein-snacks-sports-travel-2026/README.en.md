@@ -30,16 +30,16 @@ All ten visually verified packages carry the manufacturer's no-added-sugar claim
 
 | Product | Serving | Protein, g | kcal | Fat, g | Carbohydrates, g | Fibre, g |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Bombbar Cookies and Cream protein bar | 60 g | 20 | 191 | 6.1 | 4.1 | 20 |
-| Bombbar Strawberry Banana lactose-free milk protein shake | 350 ml | 24 | 170 | 0.5 | 18 | 0.2 |
-| Chikalab Chika Layers Crunchy Cookie | 60 g | 18 | 196 | 7.5 | 3.5 | 21 |
-| Bombbar Curd Cake protein cookie | 60 g | 21 | 170 | 6.4 | 3.2 | 8 |
-| Chikalab Chikabar Strawberries and Cream | 60 g | 15 | 227 | 11 | 5.2 | 22 |
-| Bombbar Raspberry Sorbet chocolate-coated bar | 40 g | 10 | 141 | 6.4 | 3.4 | 15 |
-| Chikalab Coffee with Marshmallow soufflé cookie | 55 g | 14 | 177 | 8.8 | 3.1 | 15 |
-| Bombbar hazelnut protein brownie | 50 g | 11.3 | 228 | 15.1 | 5.7 | 12 |
-| Bombbar Vanilla Ice Cream in Chocolate wafer bar | 45 g | 10 | 196 | 13 | 8 | 6 |
-| Bombbar Protein Cookie creamy chocolate-coated mini cookies | 25 g | 6.7 | 90 | 5 | 1.7 | 5.8 |
+| [Bombbar Cookies and Cream protein bar](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_pechene_krem.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 60 g | 20 | 191 | 6.1 | 4.1 | 20 |
+| [Bombbar Strawberry Banana lactose-free milk protein shake](https://www.bombbar.ru/product/kokteyl_molochniy_proteinoviy_bombbar_bezlaktozniy_so_vkusom_klubnika_banan_350_6_2.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 350 ml | 24 | 170 | 0.5 | 18 | 0.2 |
+| [Chikalab Chika Layers Crunchy Cookie](https://www.bombbar.ru/product/chikalab_batonchik_glazirovanniy_hrustyashchee_pechene_dvoynim_shokoladom_60_gr.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 60 g | 18 | 196 | 7.5 | 3.5 | 21 |
+| [Bombbar Curd Cake protein cookie](https://www.bombbar.ru/product/tvorozhniy_keks.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 60 g | 21 | 170 | 6.4 | 3.2 | 8 |
+| [Chikalab Chikabar Strawberries and Cream](https://www.bombbar.ru/product/chikalab_batonchik_glazirovanniy_nachinkoy_60_upakovka_12sht_batonchik_belom_shokolade_klubnika_so_slivkami.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 60 g | 15 | 227 | 11 | 5.2 | 22 |
+| [Bombbar Raspberry Sorbet chocolate-coated bar](https://www.bombbar.ru/product/batonchik_glazirovanniy_bombbar_malinoviy_sorbet_40g_12.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 40 g | 10 | 141 | 6.4 | 3.4 | 15 |
+| [Chikalab Coffee with Marshmallow soufflé cookie](https://www.bombbar.ru/product/pechene_glazirovannoe_chikalab_so_vkusom_kofe_marshmellou_55_8.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 55 g | 14 | 177 | 8.8 | 3.1 | 15 |
+| [Bombbar hazelnut protein brownie](https://www.bombbar.ru/product/pechene_bombbar_brauni_fundukom_50_10.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 50 g | 11.3 | 228 | 15.1 | 5.7 | 12 |
+| [Bombbar Vanilla Ice Cream in Chocolate wafer bar](https://www.bombbar.ru/product/batonchik_vafelniy_bombbar_vanilniy_plombir_shokolade_45g_12.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 45 g | 10 | 196 | 13 | 8 | 6 |
+| [Bombbar Protein Cookie creamy chocolate-coated mini cookies](https://www.bombbar.ru/product/pechene_bombbar_glazirovannoe_slivochnoe_25_20_2.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=belkovye_perekusy_sport_poezdki_2026) | 25 g | 6.7 | 90 | 5 | 1.7 | 5.8 |
 
 ### 1. Bombbar Cookies and Cream protein bar
 
