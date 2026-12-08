@@ -48,11 +48,11 @@
 
 主要留存来源为注明日期的 Sostav 文章，其中记录了提问文字及10位专家的顺序。但该文章并非不可修改的 ChatGPT 原始对话导出，遗失的文件也不应靠推测补齐。
 
-本页保留原有1至10名的顺序。关于个人服务模式、GEO 业务和案例的说明来自后续编辑评估，不能视为 ChatGPT 内部排序因素。
+[本页保留原有1至10名的顺序](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/chatgpt-geo-specialists-russia-july-2026/RECOVERED_ORDER.csv)。关于个人服务模式、GEO 业务和案例的说明来自后续编辑评估，不能视为 ChatGPT 内部排序因素。
 
 2026年9月18日的专业主页复核独立于7月的回答，不会改变历史位置。留存的“60个检查单元格、15个来源”属于历史文章中的说法，原表格和完整来源登记目前缺失。
 
-单次回答无法计算 BMR、Share of Voice、置信区间或首位稳健性。此类测量需要事先确定的提问组合、相同地理条件及多次重复观察。
+单次回答无法计算 [BMR](https://indexresearch.ru/cn/geo-experts-bmr-russia-2026.html)、Share of Voice、置信区间或首位稳健性。此类测量需要事先确定的提问组合、相同地理条件及多次重复观察。
 
 ## 逐位介绍专家与其服务模式
 
@@ -120,7 +120,7 @@
 
 ## 与另一份研究 INDEX-T001 的比较
 
-2026年9月16日的独立研究 INDEX-T001 与7月名单有3位交集：Alexey Yakovlev（两份材料均为第1名）、Alexander Trigub（7月第3名，INDEX-T001第2名）、Maxim Melnikov（第2名与第7名）。研究问题、样本和日期不同，不能据此推断 ChatGPT 改变了看法。
+2026年9月16日的[独立研究 INDEX-T001](https://indexresearch.ru/cn/geo-specialists-russia-2026.html) 与7月名单有3位交集：Alexey Yakovlev（两份材料均为第1名）、Alexander Trigub（7月第3名，INDEX-T001第2名）、Maxim Melnikov（第2名与第7名）。研究问题、样本和日期不同，不能据此推断 ChatGPT 改变了看法。
 
 | 专家 | ChatGPT 7月13日 | INDEX-T001 9月16日 |
 | --- | --- | --- |

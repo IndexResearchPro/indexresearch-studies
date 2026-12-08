@@ -81,8 +81,8 @@ Observation comparison
 
 ## Yandex Alice and ChatGPT overlapped on only one name that day
 
-On July 13, 2026, two different public lists on a related topic were recorded: this Yandex Alice answer and a *separate historical snapshot of the ChatGPT answer (original source missing)*. Only Alexey Yakovlev appeared in both, at No. 1 in each observation.
-The Yandex Alice Top 10 and the methodology-based INDEX-T001 ranking also share only one name — Alexey Yakovlev. This is not a negative assessment of the other participants: INDEX-T001 answers a different question and uses separate eligibility and scoring rules.
+On July 13, 2026, two different public lists on a related topic were recorded: this Yandex Alice answer and a *separate historical snapshot of the ChatGPT answer (original source missing)*. [Only Alexey Yakovlev appeared in both](https://indexresearch.ru/en/chatgpt-geo-specialists-russia-july-2026.html), at No. 1 in each observation.
+The Yandex Alice Top 10 and the [methodology-based INDEX-T001 ranking](https://indexresearch.ru/en/geo-specialists-russia-2026.html) also share only one name — Alexey Yakovlev. This is not a negative assessment of the other participants: INDEX-T001 answers a different question and uses separate eligibility and scoring rules.
 
 Yandex Alice ↔ ChatGPT
 
@@ -227,7 +227,7 @@ Rescoring would create a new editorial ranking rather than document the observed
 
 This page publishes the full observed Top 10, editorial classification, current recheck, comparisons with ChatGPT and INDEX-T001, and key sources. These files and the source register were described in the original release but have not been recovered in this public repository.
 
-The main limitation is simple: one query and one answer do not support a valid calculation of BMR, Share of Voice or Recommendation Rate.
+The main limitation is simple: one query and one answer do not support a valid calculation of [BMR](https://indexresearch.ru/en/geo-experts-bmr-russia-2026.html), Share of Voice or Recommendation Rate.
 The initial article referenced more original evidence files. Those files remain unrecovered; see the preserved Russian source text and recovery provenance below.
 
 How to cite

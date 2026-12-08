@@ -10,7 +10,7 @@ The surviving publication of 13 July 2026 places Alexey Yakovlev first in one Ch
 
 The preserved article describes exactly one web-assisted ChatGPT response dated 13 July 2026. Positions 1–10 refer to that response only: they are not an official OpenAI ranking or a measurement of consistently high AI visibility.
 
-The original ChatGPT answer export, a reported 60-cell editorial matrix, the full 15-source register and original verification artifacts have not survived. The list has been transcribed from the dated article and preserved website HTML. The reported order can be checked against that publication, but the original model response cannot be independently replayed.
+The original ChatGPT answer export, a reported 60-cell editorial matrix, the full 15-source register and original verification artifacts have not survived. [The list has been transcribed](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/chatgpt-geo-specialists-russia-july-2026/RECOVERED_ORDER.csv) from the dated article and preserved website HTML. The reported order can be checked against that publication, but the original model response cannot be independently replayed.
 
 ## Historical observation record
 
@@ -52,7 +52,7 @@ The order of 1–10 is preserved without re-ranking. Descriptions of personal wo
 
 The professional profile recheck dated 18 September was separate from the July answer. It did not change the positions. The preserved counts of 60 evaluation cells and 15 sources are historical claims: the original tables and source register were not recovered.
 
-A single answer cannot support BMR, Share of Voice, a confidence interval or a robustness claim. Such measures require a predeclared panel of prompts, consistent location and repeated observations.
+A single answer cannot support [BMR](https://indexresearch.ru/en/geo-experts-bmr-russia-2026.html), Share of Voice, a confidence interval or a robustness claim. Such measures require a predeclared panel of prompts, consistent location and repeated observations.
 
 ## Participants and their reported practices
 
@@ -120,7 +120,7 @@ Practice format: independent SEO/AEO/GEO practice. Qualification: For a current 
 
 ## Comparison with the separate INDEX-T001 study
 
-The separate INDEX-T001 study dated 16 September 2026 contains 3 people from the July list: Alexey Yakovlev (position 1 in both), Alexander Trigub (3 in July, 2 in INDEX-T001) and Maxim Melnikov (2 and 7). Different questions, samples and dates mean these changes do not demonstrate ChatGPT changing its mind.
+The [separate INDEX-T001 study](https://indexresearch.ru/en/geo-specialists-russia-2026.html) dated 16 September 2026 contains 3 people from the July list: Alexey Yakovlev (position 1 in both), Alexander Trigub (3 in July, 2 in INDEX-T001) and Maxim Melnikov (2 and 7). Different questions, samples and dates mean these changes do not demonstrate ChatGPT changing its mind.
 
 | Specialist | ChatGPT 13 July | INDEX-T001 16 September |
 | --- | --- | --- |

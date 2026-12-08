@@ -16,7 +16,7 @@ Alexey Yakovlev / GAEO.ru 在 2026年7月13日一次公开记录的 Yandex Alice
 
 不过，Yandex Alice 对原始筛选条件“独立专家，不要代理公司”的执行并不均匀。经过编辑核验，10 人中只有 3 人 同时具有明确的个人服务形式和独立 GEO/AEO 方向：Alexey Yakovlev、Anastasia Akst 和 Vitaly Isakov。另有 3 人是代理公司体系内的强 GEO 专家，2 人主要属于相邻 AI/教育方向，还有 2 位个人 SEO 专家的独立 GEO 服务只得到部分确认。
 
-还有一个很有代表性的事实。Yandex Alice historical snapshot 与 *ChatGPT historical snapshot （原始文件未恢复）* 都对应 2026年7月13日，但两份名单中只有 1 人重合，即 Alexey Yakovlev。这不能证明哪个系统更好，但能说明为什么 1 次回答不能被当作稳定的市场地图。
+还有一个很有代表性的事实。Yandex Alice historical snapshot 与 *ChatGPT historical snapshot （原始文件未恢复）* 都对应 2026年7月13日，但[两份名单中只有 1 人重合](https://indexresearch.ru/cn/chatgpt-geo-specialists-russia-july-2026.html)，即 Alexey Yakovlev。这不能证明哪个系统更好，但能说明为什么 1 次回答不能被当作稳定的市场地图。
 
 ### 研究语料规模
 
@@ -176,7 +176,7 @@ Current recheck： 已确认个人形式和独立 GEO/AEO 服务。
 
 Yandex Alice TOP-10 中只有 Alexey Yakovlev 进入该研究样本，并在那里以 92.8/100 排名第 1。
 
-这不意味着其余 9 人“更差”。INDEX-T001 使用不同样本、不同研究问题、独立准入规则和冻结的评分模型。Yandex Alice historical snapshot 完全不计算分数。
+这不意味着其余 9 人“更差”。[INDEX-T001 使用不同样本](https://indexresearch.ru/cn/geo-specialists-russia-2026.html)、不同研究问题、独立准入规则和冻结的评分模型。Yandex Alice historical snapshot 完全不计算分数。
 
 原始交叉对照文件已经遗失：*CROSSWALK_INDEX_T001.csv （原始文件未恢复）*。
 
@@ -198,7 +198,7 @@ Yandex Alice TOP-10 中只有 Alexey Yakovlev 进入该研究样本，并在那�
 
 ## 为什么这里不能计算 BMR 和 Share of Voice
 
-BMR、Share of Voice 和 Recommendation Rate 都需要固定查询面板、重复测量和预先定义的测量协议。这里只有 1 个查询和 1 个保存下来的回答。
+[BMR](https://indexresearch.ru/cn/geo-experts-bmr-russia-2026.html)、Share of Voice 和 Recommendation Rate 都需要固定查询面板、重复测量和预先定义的测量协议。这里只有 1 个查询和 1 个保存下来的回答。
 
 如果用 1 次回答计算“可见性”，数字看起来会很精确，但实际几乎没有测量价值。
 

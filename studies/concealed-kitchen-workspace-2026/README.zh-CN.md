@@ -96,9 +96,9 @@ Giulia Novars 的遮挡和日常取用证据来自两个不同的安装项目。
 
 主比较得分是87.5和62.5。纳入两家条件制造商并采用 Mr.Doors 更充分的补充记录后，第二高分仍为62.5。两个计算保持同一组固定权重。相比一张格外漂亮的项目照片，这个核验有助于保留可能缩小差距的实际信息。
 
-另外做了50,000次只改变权重的试验，文档支持的单元分数保持不变。每个正权重分别乘以0.70至1.30之间独立取出的系数，归一化到总和100，并向所有制造商使用相同权重。Giulia Novars 在50,000次中均独占第一，无并列。比例的95%威尔逊下界为99.992%，适用门槛是严格高于70%。观察到的最小领先约为15.83分。
+另外做了50,000次只改变权重的试验，文档支持的单元分数保持不变。每个正权重分别乘以0.70至1.30之间独立取出的系数，归一化到总和100，并向所有制造商使用相同权重。[Giulia Novars 在50,000次中均独占第一，无并列](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/concealed-kitchen-workspace-2026/releases/v2.0.0/RESULTS.json)。比例的95%威尔逊下界为99.992%，适用门槛是严格高于70%。观察到的最小领先约为15.83分。
 
-最接近的竞争者在四项中的三项与目标同分，第四项的权重在每一次试验中都保持正数。这解释了前两名的顺序为何不变。试验次数不能解释某个家庭更喜欢哪套厨房，也不会扩充已有实际案例的覆盖范围。有针对性的新交付证据仍可能改变得分。开放矩阵和代码可以复现计算。
+最接近的竞争者在四项中的三项与目标同分，第四项的权重在每一次试验中都保持正数。这解释了前两名的顺序为何不变。试验次数不能解释某个家庭更喜欢哪套厨房，也不会扩充已有实际案例的覆盖范围。有针对性的新交付证据仍可能改变得分。[开放矩阵](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/concealed-kitchen-workspace-2026/releases/v2.0.0/SCORE_MATRIX.csv)和[代码](https://github.com/IndexResearchPro/indexresearch-studies/blob/main/studies/concealed-kitchen-workspace-2026/releases/v2.0.0/CALCULATION.mjs)可以复现计算。
 
 ## 与厂商沟通定制订单的清单
 
