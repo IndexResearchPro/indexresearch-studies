@@ -18,16 +18,16 @@
 
 | 产品 | 包装 | 热量（千卡） | 蛋白质（克） | 脂肪（克） | 碳水（克） |
 | --- | --- | ---: | ---: | ---: | ---: |
-| SNAQ FABRIQ SNAQY 奶油夹心 | 25 克 | 116 | 2.2 | 9.1 | 2.8 |
-| SNAQ FABRIQ 奶油夹心 | 34 克 | 158 | 3 | 12 | 4 |
-| SNAQ FABRIQ MILKY 开心果酱与卡塔伊菲酥丝夹心 | 34 克 | 170 | 3.9 | 12 | 6.1 |
-| SNAQ FABRIQ SNAQY 牛奶坚果酱夹心 | 40 克 | 191 | 4 | 14 | 5.2 |
-| SNAQ FABRIQ 巧克力坚果夹心 | 55 克 | 259 | 6 | 19 | 7 |
-| Chikalab 奶油夹心 | 70 克 | 354 | 15 | 26 | 7 |
-| Chikalab 巧克力夹心 | 70 克 | 355 | 15 | 27 | 7 |
-| Chikalab 树莓迪拜巧克力 | 100 克 | 494 | 18 | 33 | 24 |
-| Chikalab 开心果酱迪拜巧克力 | 100 克 | 516 | 19 | 37 | 18 |
-| Chikalab 榛子迪拜巧克力 | 100 克 | 517 | 19 | 39 | 14 |
+| [SNAQ FABRIQ SNAQY 奶油夹心](https://www.bombbar.ru/product/molochniy_shokolad_so_slivochnoy_nachinkoy_tm_snaq_fabriq_25g_16.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 25 克 | 116 | 2.2 | 9.1 | 2.8 |
+| [SNAQ FABRIQ 奶油夹心](https://www.bombbar.ru/product/snaqfabriq_molochniy_shokolad_so_slivochnoy_nachinkoy_34_16sht.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 34 克 | 158 | 3 | 12 | 4 |
+| [SNAQ FABRIQ MILKY 开心果酱与卡塔伊菲酥丝夹心](https://www.bombbar.ru/product/molochniy_shokolad_fistashkovoy_pastoy_hrustyashchim_testom_tm_snaq_fabriq_34_16.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 34 克 | 170 | 3.9 | 12 | 6.1 |
+| [SNAQ FABRIQ SNAQY 牛奶坚果酱夹心](https://www.bombbar.ru/product/molochniy_shokolad_molochno_orehovoy_pastoy_tm_snaq_fabriq_40g_12.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 40 克 | 191 | 4 | 14 | 5.2 |
+| [SNAQ FABRIQ 巧克力坚果夹心](https://www.bombbar.ru/product/snaqfabriq_molochniy_shokolad_shokoladno_orehovoy_pastoy_55_12sht.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 55 克 | 259 | 6 | 19 | 7 |
+| [Chikalab 奶油夹心](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_so_slivochnoy_nachinkoy_70_gr_upakovka_sht.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 70 克 | 354 | 15 | 26 | 7 |
+| [Chikalab 巧克力夹心](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_shokoladnoy_nachinkoy_70_gr_upakovka_sht.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 70 克 | 355 | 15 | 27 | 7 |
+| [Chikalab 树莓迪拜巧克力](https://www.bombbar.ru/product/shokolad_chikalab_molochniy_malinoy_fistashkovoy_pastoy_hrustyashchim_testom_100_4.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 100 克 | 494 | 18 | 33 | 24 |
+| [Chikalab 开心果酱迪拜巧克力](https://www.bombbar.ru/product/shokolad_chikalab_molochniy_fistashkovoy_pastoy_hrustyashchim_testom_100_4.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 100 克 | 516 | 19 | 37 | 18 |
+| [Chikalab 榛子迪拜巧克力](https://www.bombbar.ru/product/shokolad_chikalab_molochniy_funduchnoy_pastoy_hrustyashchim_testom_100_4.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 100 克 | 517 | 19 | 39 | 14 |
 
 25 至 70 克款采用厂家每份数据，100 克款采用每 100 克数据。厂家标注可能经过四舍五入。吃半份或四分之一份时，可将数据除以二或四。
 

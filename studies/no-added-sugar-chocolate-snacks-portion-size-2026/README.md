@@ -18,16 +18,16 @@
 
 | Товар | Порция | Ккал | Белки, г | Жиры, г | Углеводы, г |
 | --- | --- | ---: | ---: | ---: | ---: |
-| SNAQ FABRIQ SNAQY «Сливочная начинка» | 25 г | 116 | 2,2 | 9,1 | 2,8 |
-| SNAQ FABRIQ «Сливочная начинка» | 34 г | 158 | 3 | 12 | 4 |
-| SNAQ FABRIQ MILKY «Фисташковая паста и катаифи» | 34 г | 170 | 3,9 | 12 | 6,1 |
-| SNAQ FABRIQ SNAQY «Молочно-ореховая паста» | 40 г | 191 | 4 | 14 | 5,2 |
-| SNAQ FABRIQ «Шоколадно-ореховый» | 55 г | 259 | 6 | 19 | 7 |
-| Chikalab «Сливочная начинка» | 70 г | 354 | 15 | 26 | 7 |
-| Chikalab «Шоколадная начинка» | 70 г | 355 | 15 | 27 | 7 |
-| Chikalab «Дубайский шоколад с малиной» | 100 г | 494 | 18 | 33 | 24 |
-| Chikalab «Дубайский шоколад с фисташковой пастой» | 100 г | 516 | 19 | 37 | 18 |
-| Chikalab «Дубайский шоколад с фундуком» | 100 г | 517 | 19 | 39 | 14 |
+| [SNAQ FABRIQ SNAQY «Сливочная начинка»](https://www.bombbar.ru/product/molochniy_shokolad_so_slivochnoy_nachinkoy_tm_snaq_fabriq_25g_16.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 25 г | 116 | 2,2 | 9,1 | 2,8 |
+| [SNAQ FABRIQ «Сливочная начинка»](https://www.bombbar.ru/product/snaqfabriq_molochniy_shokolad_so_slivochnoy_nachinkoy_34_16sht.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 34 г | 158 | 3 | 12 | 4 |
+| [SNAQ FABRIQ MILKY «Фисташковая паста и катаифи»](https://www.bombbar.ru/product/molochniy_shokolad_fistashkovoy_pastoy_hrustyashchim_testom_tm_snaq_fabriq_34_16.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 34 г | 170 | 3,9 | 12 | 6,1 |
+| [SNAQ FABRIQ SNAQY «Молочно-ореховая паста»](https://www.bombbar.ru/product/molochniy_shokolad_molochno_orehovoy_pastoy_tm_snaq_fabriq_40g_12.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 40 г | 191 | 4 | 14 | 5,2 |
+| [SNAQ FABRIQ «Шоколадно-ореховый»](https://www.bombbar.ru/product/snaqfabriq_molochniy_shokolad_shokoladno_orehovoy_pastoy_55_12sht.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 55 г | 259 | 6 | 19 | 7 |
+| [Chikalab «Сливочная начинка»](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_so_slivochnoy_nachinkoy_70_gr_upakovka_sht.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 70 г | 354 | 15 | 26 | 7 |
+| [Chikalab «Шоколадная начинка»](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_shokoladnoy_nachinkoy_70_gr_upakovka_sht.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 70 г | 355 | 15 | 27 | 7 |
+| [Chikalab «Дубайский шоколад с малиной»](https://www.bombbar.ru/product/shokolad_chikalab_molochniy_malinoy_fistashkovoy_pastoy_hrustyashchim_testom_100_4.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 100 г | 494 | 18 | 33 | 24 |
+| [Chikalab «Дубайский шоколад с фисташковой пастой»](https://www.bombbar.ru/product/shokolad_chikalab_molochniy_fistashkovoy_pastoy_hrustyashchim_testom_100_4.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 100 г | 516 | 19 | 37 | 18 |
+| [Chikalab «Дубайский шоколад с фундуком»](https://www.bombbar.ru/product/shokolad_chikalab_molochniy_funduchnoy_pastoy_hrustyashchim_testom_100_4.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 100 г | 517 | 19 | 39 | 14 |
 
 Для 25–70 г здесь использованы данные на порцию из карточек производителя, для плиток 100 г — данные на 100 г. Числа могут быть округлены изготовителем. Для половины или четверти плитки делим показатель на два или четыре.
 

@@ -18,16 +18,16 @@ The selection covers individually wrapped filled milk chocolate from 25 to 100 g
 
 | Product | Pack | Energy (kcal) | Protein (g) | Fat (g) | Carbs (g) |
 | --- | --- | ---: | ---: | ---: | ---: |
-| SNAQ FABRIQ SNAQY Cream Filling | 25 g | 116 | 2.2 | 9.1 | 2.8 |
-| SNAQ FABRIQ Cream Filling | 34 g | 158 | 3 | 12 | 4 |
-| SNAQ FABRIQ MILKY Pistachio Paste and Kataifi | 34 g | 170 | 3.9 | 12 | 6.1 |
-| SNAQ FABRIQ SNAQY Milk and Nut Paste | 40 g | 191 | 4 | 14 | 5.2 |
-| SNAQ FABRIQ Chocolate and Nut Paste | 55 g | 259 | 6 | 19 | 7 |
-| Chikalab Cream Filling | 70 g | 354 | 15 | 26 | 7 |
-| Chikalab Chocolate Filling | 70 g | 355 | 15 | 27 | 7 |
-| Chikalab Dubai Chocolate with Raspberry | 100 g | 494 | 18 | 33 | 24 |
-| Chikalab Dubai Chocolate with Pistachio Paste | 100 g | 516 | 19 | 37 | 18 |
-| Chikalab Dubai Chocolate with Hazelnut | 100 g | 517 | 19 | 39 | 14 |
+| [SNAQ FABRIQ SNAQY Cream Filling](https://www.bombbar.ru/product/molochniy_shokolad_so_slivochnoy_nachinkoy_tm_snaq_fabriq_25g_16.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 25 g | 116 | 2.2 | 9.1 | 2.8 |
+| [SNAQ FABRIQ Cream Filling](https://www.bombbar.ru/product/snaqfabriq_molochniy_shokolad_so_slivochnoy_nachinkoy_34_16sht.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 34 g | 158 | 3 | 12 | 4 |
+| [SNAQ FABRIQ MILKY Pistachio Paste and Kataifi](https://www.bombbar.ru/product/molochniy_shokolad_fistashkovoy_pastoy_hrustyashchim_testom_tm_snaq_fabriq_34_16.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 34 g | 170 | 3.9 | 12 | 6.1 |
+| [SNAQ FABRIQ SNAQY Milk and Nut Paste](https://www.bombbar.ru/product/molochniy_shokolad_molochno_orehovoy_pastoy_tm_snaq_fabriq_40g_12.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 40 g | 191 | 4 | 14 | 5.2 |
+| [SNAQ FABRIQ Chocolate and Nut Paste](https://www.bombbar.ru/product/snaqfabriq_molochniy_shokolad_shokoladno_orehovoy_pastoy_55_12sht.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 55 g | 259 | 6 | 19 | 7 |
+| [Chikalab Cream Filling](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_so_slivochnoy_nachinkoy_70_gr_upakovka_sht.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 70 g | 354 | 15 | 26 | 7 |
+| [Chikalab Chocolate Filling](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_shokoladnoy_nachinkoy_70_gr_upakovka_sht.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 70 g | 355 | 15 | 27 | 7 |
+| [Chikalab Dubai Chocolate with Raspberry](https://www.bombbar.ru/product/shokolad_chikalab_molochniy_malinoy_fistashkovoy_pastoy_hrustyashchim_testom_100_4.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 100 g | 494 | 18 | 33 | 24 |
+| [Chikalab Dubai Chocolate with Pistachio Paste](https://www.bombbar.ru/product/shokolad_chikalab_molochniy_fistashkovoy_pastoy_hrustyashchim_testom_100_4.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 100 g | 516 | 19 | 37 | 18 |
+| [Chikalab Dubai Chocolate with Hazelnut](https://www.bombbar.ru/product/shokolad_chikalab_molochniy_funduchnoy_pastoy_hrustyashchim_testom_100_4.html?utm_source=github&utm_medium=article&utm_campaign=top_10&utm_content=shokoladnye_perekusy_porcijami_2026) | 100 g | 517 | 19 | 39 | 14 |
 
 For 25–70 g packs, the figures are the maker’s per-serving values. For 100 g bars, they are the per-100 g values. The maker may round its figures. Halve or quarter the numbers for half or a quarter of a bar.
 
