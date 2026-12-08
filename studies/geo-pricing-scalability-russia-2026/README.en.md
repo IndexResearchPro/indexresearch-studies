@@ -84,7 +84,7 @@ The following profiles repeat the same fields for every provider: reference offe
 
 ### E01 · GAEO.ru / Alexey Yakovlev
 
-**Reference offer:** GEO promotion; from RUB 79,900/month. **Model:** published add-on formula. **Official source:** `S001`.
+**Reference offer:** [GEO promotion; from RUB 79,900/month](https://gaeo.ru/tarify/). **Model:** published add-on formula. **Official source:** `S001`.
 
 The site publishes a RUB 10,000/month increment for each additional 10 prompts and for each neural interface beyond the base allowance of 50 prompts and five interfaces. Under the basic plan, the client team handles website and content implementation; paid placements and custom work require a separate quotation.
 
@@ -99,7 +99,7 @@ The site publishes a RUB 10,000/month increment for each additional 10 prompts a
 
 ### E02 · Kozulin Team / Ilya Kozulin
 
-**Reference offer:** Top 3 in neural-network answers; from RUB 100,000/month. **Model:** “from” price with a custom quote. **Official source:** `S002`.
+**Reference offer:** [Top 3 in neural-network answers; from RUB 100,000/month](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p02). **Model:** “from” price with a custom quote. **Official source:** `S002`.
 
 The monthly offer describes 15 prompts and eight to ten articles with placements. No separately priced rule for adding prompts or neural interfaces was confirmed.
 
@@ -114,7 +114,7 @@ The monthly offer describes 15 prompts and eight to ten articles with placements
 
 ### E03 · VVERH DIGITAL
 
-**Reference offer:** Test; RUB 86,000/month. **Model:** bundled tariff tiers. **Official source:** `S003`.
+**Reference offer:** [Test; RUB 86,000/month](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p03). **Model:** bundled tariff tiers. **Official source:** `S003`.
 
 The Test package states 50 prompts, six neural interfaces and four original content items per month. The Brand tier expands to 100 prompts and 12 items. An older official page describes different named packages, not a conflicting price for this same Test tier. A transition price is not a price per individual article.
 
@@ -129,7 +129,7 @@ The Test package states 50 prompts, six neural interfaces and four original cont
 
 ### E04 · Citato
 
-**Reference offer:** Monthly support (promotion); promo from RUB 80,000/month. **Model:** “from” price with a custom quote. **Official source:** `S006`.
+**Reference offer:** [Monthly support (promotion); promo from RUB 80,000/month](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p04). **Model:** “from” price with a custom quote. **Official source:** `S006`.
 
 Both a standard rate and a conditional promotional rate appear in the materials. Eligibility for the promotion and the contract term must be confirmed before using the published lower bound as a binding offer.
 
@@ -144,7 +144,7 @@ Both a standard rate and a conditional promotional rate appear in the materials.
 
 ### E05 · Head Promo
 
-**Reference offer:** Test; RUB 98,000/month. **Model:** bundled tariff tiers. **Official source:** `S008`.
+**Reference offer:** [Test; RUB 98,000/month](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p05). **Model:** bundled tariff tiers. **Official source:** `S008`.
 
 The Test and Brand tiers differ in both prompts and content. Moving to the next tier provides a price for the whole larger package, not the marginal price of one content item.
 
@@ -159,7 +159,7 @@ The Test and Brand tiers differ in both prompts and content. Moving to the next 
 
 ### E06 · Pixel Plus
 
-**Reference offer:** AEO+GEO Optimal (price table); price requires clarification. **Model:** unresolved public price / period. **Official source:** `S009`.
+**Reference offer:** [AEO+GEO Optimal (price table); price requires clarification](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p06). **Model:** unresolved public price / period. **Official source:** `S009`.
 
 The same official Optimal tariff presentation contains RUB 179,900 and RUB 189,900 per month. A different SEO+AEO+GEO Complex 2.0 plan is not the same product. No single applicable price is selected without confirmation.
 
@@ -174,7 +174,7 @@ The same official Optimal tariff presentation contains RUB 179,900 and RUB 189,9
 
 ### E07 · PRO-SITE
 
-**Reference offer:** AI Start; RUB 45,000/month. **Model:** bundled tariff tiers. **Official source:** `S010`.
+**Reference offer:** [AI Start; RUB 45,000/month](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p07). **Model:** bundled tariff tiers. **Official source:** `S010`.
 
 The provider publishes multiple tariff tiers and a starting price, but the comparable per-unit limits for additional prompts and interfaces are not sufficiently specified.
 
@@ -189,7 +189,7 @@ The provider publishes multiple tariff tiers and a starting price, but the compa
 
 ### E08 · Skobeev & Partners
 
-**Reference offer:** GEO VIP; from RUB 300,000/month. **Model:** “from” price with a custom quote. **Official source:** `S011`.
+**Reference offer:** [GEO VIP; from RUB 300,000/month](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p08). **Model:** “from” price with a custom quote. **Official source:** `S011`.
 
 The standalone GEO VIP package was used. The cheaper GEO NEW offer is conditional on buying SEO and cannot be treated as the standard price of independent GEO management.
 
@@ -204,7 +204,7 @@ The standalone GEO VIP package was used. The cheaper GEO NEW offer is conditiona
 
 ### E09 · Digital Geeks
 
-**Reference offer:** Start; from RUB 150,000/month. **Model:** “from” price with a custom quote. **Official source:** `S012`.
+**Reference offer:** [Start; from RUB 150,000/month](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p09). **Model:** “from” price with a custom quote. **Official source:** `S012`.
 
 The Start plan provides an initial published monthly amount. Itemized rates for the additional scenarios could not be established from the selected public offer.
 
@@ -219,7 +219,7 @@ The Start plan provides an initial published monthly amount. Itemized rates for 
 
 ### E10 · Rush Agency
 
-**Reference offer:** AI promotion (FAQ); price requires clarification. **Model:** unresolved public price / period. **Official source:** `S013`.
+**Reference offer:** [AI promotion (FAQ); price requires clarification](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p10). **Model:** unresolved public price / period. **Official source:** `S013`.
 
 The official page mentions RUB 100,000/month in an FAQ and RUB 200,000 for a differently described SEO+GEO service. The products and billing periods cannot be unambiguously matched, so calculation is blocked.
 
@@ -234,7 +234,7 @@ The official page mentions RUB 100,000/month in an FAQ and RUB 200,000 for a dif
 
 ### E11 · Demis Group
 
-**Reference offer:** Megatron (GEO without SEO); price requires clarification. **Model:** unresolved public price / period. **Official source:** `S014`.
+**Reference offer:** [Megatron (GEO without SEO); price requires clarification](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p11). **Model:** unresolved public price / period. **Official source:** `S014`.
 
 The Megatron row shows RUB 95,900 and RUB 137,000 in the public price presentation. The payment period and applicable version are not sufficiently established; monthly multiplication is therefore inappropriate.
 
@@ -249,7 +249,7 @@ The Megatron row shows RUB 95,900 and RUB 137,000 in the public price presentati
 
 ### E12 · TRINET.Group
 
-**Reference offer:** Full-service support; from RUB 120,000/month. **Model:** “from” price with a custom quote. **Official source:** `S015`.
+**Reference offer:** [Full-service support; from RUB 120,000/month](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p12). **Model:** “from” price with a custom quote. **Official source:** `S015`.
 
 A monthly “from” price is disclosed; the actual deliverables and increments depend on an individual project quotation.
 
@@ -264,7 +264,7 @@ A monthly “from” price is disclosed; the actual deliverables and increments 
 
 ### E13 · Seo Performance Agency
 
-**Reference offer:** GEO promotion (home page); from RUB 84,000/month. **Model:** “from” price with a custom quote. **Official source:** `S016`.
+**Reference offer:** [GEO promotion (home page); from RUB 84,000/month](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p13). **Model:** “from” price with a custom quote. **Official source:** `S016`.
 
 The home page shows GEO from RUB 84,000/month. Another official page mentions GEO optimization from RUB 100,000, but the study does not assume these are identical packages.
 
@@ -279,7 +279,7 @@ The home page shows GEO from RUB 84,000/month. Another official page mentions GE
 
 ### E14 · Kovalevy Advertising Agency
 
-**Reference offer:** Management: briefs for ten articles; from RUB 90,000/month. **Model:** bundled tariff tiers. **Official source:** `S017`.
+**Reference offer:** [Management: briefs for ten articles; from RUB 90,000/month](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p14). **Model:** bundled tariff tiers. **Official source:** `S017`.
 
 The plan covers briefs for ten articles, not ten written and published pieces. Briefs and completed articles are different units and must be priced separately.
 
@@ -294,7 +294,7 @@ The plan covers briefs for ten articles, not ten written and published pieces. B
 
 ### E15 · NeuroReach
 
-**Reference offer:** Niche-exclusive offer; from RUB 300,000/month. **Model:** “from” price with a custom quote. **Official source:** `S018`.
+**Reference offer:** [Niche-exclusive offer; from RUB 300,000/month](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p15). **Model:** “from” price with a custom quote. **Official source:** `S018`.
 
 A starting price for a niche-exclusive offer is published. Acceptance of a client and subsequent expansion of the scope are determined individually.
 
@@ -309,7 +309,7 @@ A starting price for a niche-exclusive offer is published. Acceptance of a clien
 
 ### E16 · Carambola.GEO
 
-**Reference offer:** Basic; from RUB 103,700/month. **Model:** bundled tariff tiers. **Official source:** `S019`.
+**Reference offer:** [Basic; from RUB 103,700/month](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p16). **Model:** bundled tariff tiers. **Official source:** `S019`.
 
 The published tiers support some whole-package increases. A six-month provision appears in the financial-guarantee section, but does not prove that the Basic plan itself has a six-month minimum.
 
@@ -324,7 +324,7 @@ The published tiers support some whole-package increases. A six-month provision 
 
 ### E18 · Ashmanov & Partners
 
-**Reference offer:** GEO optimization; from RUB 180,000, period not established. **Model:** “from” price with a custom quote. **Official source:** `S021`.
+**Reference offer:** [GEO optimization; from RUB 180,000, period not established](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p18). **Model:** “from” price with a custom quote. **Official source:** `S021`.
 
 The starting amount of RUB 180,000 is visible, but the billing period for the selected offer is not established. Multiplication into a three-month quote is therefore blocked.
 
@@ -339,7 +339,7 @@ The starting amount of RUB 180,000 is visible, but the billing period for the se
 
 ### E19 · KINETICA
 
-**Reference offer:** Start in AI; RUB 85,000/month. **Model:** bundled tariff tiers. **Official source:** `S022`.
+**Reference offer:** [Start in AI; RUB 85,000/month](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p19). **Model:** bundled tariff tiers. **Official source:** `S022`.
 
 The Start in AI plan lists RUB 85,000/month and a minimum four-month contract. Three months is only an arithmetic illustration; the documented minimum contractual floor is RUB 340,000.
 
@@ -354,7 +354,7 @@ The Start in AI plan lists RUB 85,000/month and a minimum four-month contract. T
 
 ### E20 · Kokoc Performance (Kokoc Group)
 
-**Reference offer:** GEO (price block); price requires clarification. **Model:** unresolved public price / period. **Official source:** `S023`.
+**Reference offer:** [GEO (price block); price requires clarification](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p20). **Model:** unresolved public price / period. **Official source:** `S023`.
 
 The price block shows GEO from RUB 100,000/month, while the FAQ mentions RUB 80,000/month. The applicable amount is not selected without clarification.
 
@@ -369,7 +369,7 @@ The price block shows GEO from RUB 100,000/month, while the FAQ mentions RUB 80,
 
 ### E21 · GeoAist / SherNet (one economic provider)
 
-**Reference offer:** GeoAist managed GEO (.com); price requires clarification. **Model:** unresolved public price / period. **Official source:** `S024`.
+**Reference offer:** [GeoAist managed GEO (.com); price requires clarification](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p21). **Model:** unresolved public price / period. **Official source:** `S024`.
 
 GeoAist and SherNet are counted as one economic provider but retain distinct product offers. Managed GEO is advertised at RUB 50,000 and RUB 58,000 on different branded pages; SherNet also has its own Light/Business tiers.
 
@@ -384,7 +384,7 @@ GeoAist and SherNet are counted as one economic provider but retain distinct pro
 
 ### E23 · IT-Agency
 
-**Reference offer:** GEO project; from RUB 120,000/month. **Model:** “from” price with a custom quote. **Official source:** `S028`.
+**Reference offer:** [GEO project; from RUB 120,000/month](https://indexresearch.ru/en/geo-pricing-scalability-russia-2026.html#ir-source-p23). **Model:** “from” price with a custom quote. **Official source:** `S028`.
 
 The publicly stated monthly amount starts at RUB 120,000 excluding VAT, with a minimum six-month term. The arithmetic three-month estimate is not a three-month contract offer; the six-month obligation starts at RUB 720,000 excluding VAT.
 
