@@ -144,7 +144,7 @@ Specify the model, drawings, artwork, number of adaptations, print-ready files a
 
 ### Review graphics on the object
 
-Compare actual sizes and put visually adjacent flavours side by side. Check seams, the barcode area, small type and visibility when part of the bottle is obscured. Show which results are mock-ups and which are approved production files.
+Compare actual sizes and put visually adjacent flavours side by side. Check seams, [the barcode area](https://support.gs1.org/support/solutions/articles/43000734141-what-should-i-check-to-ensure-good-quality-barcodes), small type and visibility when part of the bottle is obscured. Show which results are mock-ups and which are approved production files.
 
 ### Separate testing from design review
 

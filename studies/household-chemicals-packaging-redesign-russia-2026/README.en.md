@@ -253,7 +253,7 @@ Use a fast-selling product, a small format, easily confused variants and a sampl
 
 ### When should the barcode be tested?
 
-Scan the finished proof with the approved stock and finish. Follow the relevant barcode specification and use the equipment that will scan the packaging in normal operations.
+Scan the finished proof with the approved stock and finish. Follow [the relevant barcode specification](https://support.gs1.org/support/solutions/articles/43000734152-how-can-i-measure-the-quality-of-my-printed-barcodes-) and use the equipment that will scan the packaging in normal operations.
 
 ### How can I compare redesign quotes for a large range?
 

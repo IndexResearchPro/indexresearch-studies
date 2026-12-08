@@ -181,7 +181,7 @@ Track how many test items the team completed independently, how many passed the 
 
 ### What if some assets are unavailable on the retailer designer's computer?
 
-List missing fonts, images and linked files. Ask the agency to explain the permitted use or provide an approved substitute. Reopen the master file and test exporting it.
+List [missing fonts, images and linked files](https://helpx.adobe.com/be_en/illustrator/using/package-files.html). Ask the agency to explain the permitted use or provide an approved substitute. Reopen the master file and test exporting it.
 
 ### Who approves product information and artwork changes?
 

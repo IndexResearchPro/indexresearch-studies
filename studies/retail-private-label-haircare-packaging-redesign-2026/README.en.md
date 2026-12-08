@@ -216,7 +216,7 @@ It can inform discussion of published work, but its main question concerns an ex
 
 ### What should a buyer verify before signing?
 
-Request a comparable category and scale, a master-artwork list, rules for new SKUs, guide contents, material rights and an approval process. Agree timing, price and responsibilities in the contract: this documentary comparison does not measure those terms.
+Request a comparable category and scale, [a master-artwork list](https://helpx.adobe.com/uk/indesign/desktop/print/preflight/package-files-for-output.html), rules for new SKUs, guide contents, material rights and an approval process. Agree timing, price and responsibilities in the contract: this documentary comparison does not measure those terms.
 
 ## Sources, data and citation
 

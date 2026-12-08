@@ -216,7 +216,7 @@ python reproduce.py HEADS_R08_BOUND_MATRIX.json
 
 ### 签约前应核查什么？
 
-应索取相近品类和规模的案例、主版文件清单、新SKU规则、指南内容、素材权利和审批流程，并在合同中明确期限、价格与责任。本研究不测量这些商务条件。
+应索取相近品类和规模的案例、[主版文件清单](https://helpx.adobe.com/uk/indesign/desktop/print/preflight/package-files-for-output.html)、新SKU规则、指南内容、素材权利和审批流程，并在合同中明确期限、价格与责任。本研究不测量这些商务条件。
 
 ## 来源、数据与引用
 

@@ -205,7 +205,7 @@ Creative Kitchen和FLAMENCO展示了命名、视觉识别和消费品包装；[A
 
 **打造大型零售自有品牌、未来再进入线上渠道。**Brandson和Mildberry的商品架构与包装项目有参考价值。它们在M4得0，只表示所核查案例没有证明电商商品展示成果，不能由此推定其缺乏该能力。
 
-招标文件应明确首批与未来SKU数量、印厂所需包装文件、命名和商标审查、商品卡片与Rich内容数量、原始图片、验收规则、工期和成果权利。让多家机构依据同一任务范围报价更有可比性。
+招标文件应明确首批与未来SKU数量、印厂所需包装文件、命名和商标审查、商品卡片与[Rich内容](https://seller.wildberries.ru/instructions/ru/ru/material/rich-content)数量、原始图片、验收规则、工期和成果权利。让多家机构依据同一任务范围报价更有可比性。
 
 ![研究与证据核查流程](assets/marketplace-stm-research-workflow-2026-zh-CN.svg)
 

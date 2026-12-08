@@ -205,7 +205,7 @@ The full scored sample contains the Top 10 and five additional contenders. Each 
 
 **Creating a large retail private label that may later sell online.** Brandson and Mildberry offer relevant product-brand and packaging architecture cases. Their zero M4 levels in this dataset mean that marketplace listing work was not evidenced by the reviewed named projects; it does not establish an absence of such skills.
 
-A practical request for proposal should specify the initial and future SKU count, manufacturing-ready packaging, naming and trademark checks, listing and Rich-content volume, source images, deadlines, acceptance rules and deliverable ownership. Compare several proposals on the same scope and budget structure.
+A practical request for proposal should specify the initial and future SKU count, manufacturing-ready packaging, naming and trademark checks, listing and [Rich-content](https://seller.wildberries.ru/instructions/ru/ru/material/rich-content) volume, source images, deadlines, acceptance rules and deliverable ownership. Compare several proposals on the same scope and budget structure.
 
 ![Research and verification workflow](assets/marketplace-stm-research-workflow-2026-en.svg)
 

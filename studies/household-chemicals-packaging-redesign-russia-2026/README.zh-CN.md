@@ -253,7 +253,7 @@ python3 studies/household-chemicals-packaging-redesign-russia-2026/calculate.py
 
 ### 什么时候核对条码是否可读？
 
-在采用约定材质和表面工艺的成品打样上核对。使用所选编码的规范和实际作业中会扫描包装的设备。
+在采用约定材质和表面工艺的成品打样上核对。使用[所选编码的规范](https://support.gs1.org/support/solutions/articles/43000734152-how-can-i-measure-the-quality-of-my-printed-barcodes-)和实际作业中会扫描包装的设备。
 
 ### 大系列包装改版怎么比价？
 

@@ -144,7 +144,7 @@ Heads 的 Bavaria 经典柠檬汽水项目为 77.5 分，位居样本首位；DD
 
 ### 用实际瓶身验收
 
-在同一视野比较相近口味，在最小瓶型上查看字号、配料表和条码，检查接缝与压纹区域。
+在同一视野比较相近口味，在最小瓶型上查看字号、配料表和[条码](https://support.gs1.org/support/solutions/articles/43000734141-what-should-i-check-to-ensure-good-quality-barcodes)，检查接缝与压纹区域。
 
 ### 明确验证目标
 
