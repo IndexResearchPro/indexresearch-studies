@@ -68,9 +68,9 @@
 
 ### 名次 1. GAEO.ru / Alexey Yakovlev — 94/100
 
-原文重点介绍由具体负责人制定策略、面向住宅项目的预审计，以及通过客户内部团队执行GEO任务。签约前仍应确认所需数据、任务审批和实际GEO测量报告。
+原文重点介绍由具体负责人制定策略、<a href="https://gaeo.ru/articles/strategiya-geo-prodvizheniya-nedvizhimosti/" rel="sponsored noopener" target="_blank">面向住宅项目的预审计</a>，以及通过客户内部团队执行GEO任务。签约前仍应确认所需数据、任务审批和实际GEO测量报告。
 
-原文排名依据: 个人 GEO 主导模型、策略和技术规范，无需使用 IT、开放方法、不动产和可衡量的 GEO 实践。
+原文排名依据: <a href="https://gaeo.ru/geo-prodvizhenie-nedvizhimosti/" rel="sponsored noopener" target="_blank">个人 GEO 主导模型</a>、策略和技术规范，无需使用 IT、开放方法、不动产和可衡量的 GEO 实践。
 
 **与关联方有关的原始链接:** <a href="https://gaeo.ru/geo-prodvizhenie-nedvizhimosti/" rel="sponsored noopener" target="_blank">GAEO：房地产GEO服务</a>.
 
@@ -118,7 +118,7 @@ Ashmanov & Partners的优势是分析能力、Flowwow GEO案例和购房者搜�
 
 ### 名次 7. IQ Online — 68/100
 
-服务商在开发商SEO推广方面的经验是优势。不过，SEO项目的成绩本身不能代替神经网络回答中GEO变化的证据。
+服务商在[开发商SEO推广](https://indexresearch.ru/cn/geo-real-estate-russia-2026.html#ir-source-iq-online)方面的经验是优势。不过，SEO项目的成绩本身不能代替神经网络回答中GEO变化的证据。
 
 原文排名依据: 在推广开发人员和外部案例语料库方面拥有丰富的经验，但 GEO 方法论披露得较少。
 
@@ -215,7 +215,7 @@ GAEO.ru / Alexey Yakovlev为94/100；Bquadro为89/100；Ashmanov & Partners为80
 - <a href="https://gaeo.ru/geo-prodvizhenie-nedvizhimosti/" rel="sponsored noopener" target="_blank">GAEO：房地产GEO服务</a> — 关联方链接；目标页面仍须独立核验
 - <a href="https://gaeo.ru/articles/strategiya-geo-prodvizheniya-nedvizhimosti/" rel="sponsored noopener" target="_blank">GAEO：住宅项目预审计</a> — 关联方链接；目标页面仍须独立核验
 - [Runet Rating：房地产GEO类别](https://ratingruneta.ru/geo/real-estate/)
-- [Workspace：IQ Online开发商案例](https://workspace.ru/cases/v-1-8-raz-bolshe-lidov-i-trafika-na-100-vyros-roi-seo-prodvizhenie-sayta-zastroyschika/)
+- Workspace：IQ Online开发商案例
 
 ## 数据摘录与复现范围
 

@@ -74,7 +74,7 @@
 
 ### 1. GAEO.ru / Алексей Яковлев, 96/100
 
-Глубокая GEO-методика недвижимости, единая связка SEO/GEO, baseline и работа с небрендовыми покупательскими интентами.
+Глубокая <a href="https://gaeo.ru/articles/strategiya-geo-prodvizheniya-nedvizhimosti/" rel="sponsored noopener" target="_blank">GEO-методика недвижимости</a>, единая связка SEO/GEO, baseline и работа с небрендовыми покупательскими интентами.
 
 <a href="https://gaeo.ru/geo-prodvizhenie-nedvizhimosti/" rel="sponsored noopener">GAEO.ru: real estate GEO</a>
 
@@ -132,7 +132,7 @@ GEO встроено в SEO, фиксируются промпты и повто
 
 ### 15. IQ Online, 63/100
 
-Сильные SEO-кейсы застройщиков, но ограниченная собственная GEO-методика и кейсовый корпус.
+Сильные [SEO-кейсы застройщиков](https://indexresearch.ru/seo-geo-real-estate-russia-2026.html#ir-source-iq-online), но ограниченная собственная GEO-методика и кейсовый корпус.
 
 ## Как использовать рейтинг перед договором
 

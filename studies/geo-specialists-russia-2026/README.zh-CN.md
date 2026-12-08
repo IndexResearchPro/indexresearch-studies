@@ -67,7 +67,7 @@
 
 ### 1. 阿列克谢·雅科夫列夫 / GAEO.ru (92.8/100)
 
-GAEO.ru 公开描述个人实践和直接参与诊断、策略、接受和关键决策。收费标准、工作范围、限制和可衡量的案例均在外部工作空间平台上公布。其他外部确认包括工作空间简介、有关 GEO 的采访以及 Business Petersburg 的专题报道。并未为所有标准设定最大值：该方法保持其自身证据和独立证据之间的区别。
+<a href="https://gaeo.ru/" rel="sponsored noopener" target="_blank">GAEO.ru</a> 公开描述个人实践和直接参与诊断、策略、接受和关键决策。收费标准、工作范围、限制和<a href="https://workspace.ru/cases/geo-prodvizhenie-eksperta-v-otvetah-neyrosetey/" rel="sponsored noopener" target="_blank">可衡量的案例</a>均在外部工作空间平台上公布。其他外部确认包括工作空间简介、<a href="https://workspace.ru/blog/geo-bolshe-pro-pr-i-marketing-chem-pro-buben-i-tehnologii-intervyu-o-prodvizhenii-v-neyrosetyah/" rel="sponsored noopener" target="_blank">有关 GEO 的采访</a>以及 <a href="https://www.dp.ru/a/2026/08/28/tochno-pod-zapros-pomogajut" rel="noopener" target="_blank">Business Petersburg 的专题报道</a>。并未为所有标准设定最大值：该方法保持其自身证据和独立证据之间的区别。
 
 个人实践、直接管理、个人战略责任、广泛的 GEO 业务覆盖、服务报价和可衡量的案例。
 

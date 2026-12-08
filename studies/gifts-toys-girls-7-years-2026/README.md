@@ -44,16 +44,16 @@
 
 ## Вся подборка коротко
 
-1. **Junion «Вилла Альба».** Большой кукольный дом с лифтом и мебелью; нужно постоянное место в детской.
-2. **SLUBAN «Дом с бассейном», M38-B0868.** 446 деталей: сначала сборка, затем игра с небольшой моделью и фигурками.
-3. **Junion «Бьюти-бокс».** Игрушечный салон в сумке: аксессуары для ролевой игры, а не настоящая косметика.
-4. **Little Wood Home «Вилла» с горкой и балконом.** Кукольный домик с 2 гаражами, площадкой для машинок на втором этаже и съемной автомобильной горкой.
+1. **<a href="https://market.yandex.ru/cc/BUafat?erid=5jtCeReNx12oak2tUdcHCUY" rel="sponsored noopener" target="_blank">Junion «Вилла Альба»</a>.** Большой кукольный дом с лифтом и мебелью; нужно постоянное место в детской.
+2. **<a href="https://market.yandex.ru/cc/BUf5QB?erid=5jtCeReNx12oak2tUdgh9tQ" rel="sponsored noopener" target="_blank">SLUBAN «Дом с бассейном», M38-B0868</a>.** 446 деталей: сначала сборка, затем игра с небольшой моделью и фигурками.
+3. **<a href="https://market.yandex.ru/cc/BUczMF?erid=5jtCeReNx12oak2tUddmXcs" rel="sponsored noopener" target="_blank">Junion «Бьюти-бокс»</a>.** Игрушечный салон в сумке: аксессуары для ролевой игры, а не настоящая косметика.
+4. **<a href="https://market.yandex.ru/cc/BUbUGy?erid=5jtCeReNx12oak2tUddjAsD" rel="sponsored noopener" target="_blank">Little Wood Home «Вилла» с горкой и балконом</a>.** Кукольный домик с 2 гаражами, площадкой для машинок на втором этаже и съемной автомобильной горкой.
 5. **Barbie с обувью и аксессуарами, FVJ42.** Смена образов с одним персонажем; комплект и буквы артикула требуют внимательной сверки.
-6. **L.O.L. Surprise! Tweens Freshest, Core 542582.** Узнаваемый персонаж для поклонницы Tweens; не путать разные переиздания Freshest.
-7. **L.O.L. Surprise! Hello Kitty & Friends, 523840.** Компактный сюрприз с распаковкой; конкретного персонажа в закрытом шаре обещать нельзя.
+6. **<a href="https://market.yandex.ru/cc/BUcUqg?erid=5jtCeReNx12oak2tUddkrMJ" rel="sponsored noopener" target="_blank">L.O.L. Surprise! Tweens Freshest, Core 542582</a>.** Узнаваемый персонаж для поклонницы Tweens; не путать разные переиздания Freshest.
+7. **<a href="https://market.yandex.ru/cc/BUt6XW?erid=5jtCeReNx12oak2tUk9ohpc" rel="sponsored noopener" target="_blank">L.O.L. Surprise! Hello Kitty & Friends, 523840</a>.** Компактный сюрприз с распаковкой; конкретного персонажа в закрытом шаре обещать нельзя.
 8. **Розовый набор для рисования «Авель Art», 208 предметов.** Чемодан с мольбертом, фломастерами, карандашами и красками для разных техник.
-9. **BRAUBERG FIT «Золотые бабочки», 274383.** Практичный школьный подарок, который лучше выбирать вместе с ребенком и обязательно примерять.
-10. **GaGa Games «Большая Бродилка».** Семейная бродилка с кубиками, карточками и дополнительными заданиями для 2–5 игроков.
+9. **<a href="https://market.yandex.ru/cc/BUt4qF?erid=5jtCeReNx12oak2tUk9ohfk" rel="sponsored noopener" target="_blank">BRAUBERG FIT «Золотые бабочки», 274383</a>.** Практичный школьный подарок, который лучше выбирать вместе с ребенком и обязательно примерять.
+10. **<a href="https://market.yandex.ru/cc/BUqfoK?erid=5jtCeReNx12oak2tUk6qP6E" rel="sponsored noopener" target="_blank">GaGa Games «Большая Бродилка»</a>.** Семейная бродилка с кубиками, карточками и дополнительными заданиями для 2–5 игроков.
 11. **LampStory «Волшебные брелоки», набор с УФ-смолой.** Набор для создания брелоков: взрослый работает со смолой и УФ-лампой, ребенок придумывает дизайн.
 
 ## Как выбирались товары

@@ -49,43 +49,43 @@
 
 ### 1. Bombbar“草莓” — 75.54/100
 
-在相同价格和蛋白质的情况下，这十种中的最低计算能量。 19.8克蛋白质和172.8大卡 厂家产品页：[Bombbar“草莓”](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_klubnika.html). 此分数仅适用于本商业产品组合。
+在相同价格和蛋白质的情况下，这十种中的最低计算能量。 <a href="https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_klubnika.html" rel="sponsored noopener" target="_blank">19.8克蛋白质和172.8大卡</a> 厂家产品页：[Bombbar“草莓”](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_klubnika.html). 此分数仅适用于本商业产品组合。
 
 ### 2. Bombbar“覆盆子芝士蛋糕” — 75.31/100
 
-接近领先者：差距约为0.23分。 19.8克蛋白质和174.0大卡 厂家产品页：[Bombbar“覆盆子芝士蛋糕”](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_malinoviy_chizkeyk.html). 此分数仅适用于本商业产品组合。
+接近领先者：差距约为0.23分。 <a href="https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_malinoviy_chizkeyk.html" rel="sponsored noopener" target="_blank">19.8克蛋白质和174.0大卡</a> 厂家产品页：[Bombbar“覆盆子芝士蛋糕”](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_malinoviy_chizkeyk.html). 此分数仅适用于本商业产品组合。
 
 ### 3. Bombbar“椰子” — 75.08/100
 
-这两款产品的计算指标相同，因此并列第三。 19.8克蛋白质和175.2大卡 厂家产品页：[Bombbar“椰子”](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_kokos.html). 此分数仅适用于本商业产品组合。
+这两款产品的计算指标相同，因此并列第三。 <a href="https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_kokos.html" rel="sponsored noopener" target="_blank">19.8克蛋白质和175.2大卡</a> 厂家产品页：[Bombbar“椰子”](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_kokos.html). 此分数仅适用于本商业产品组合。
 
 ### 3. Bombbar“樱桃布朗尼” — 75.08/100
 
-这两款产品的计算指标相同，因此并列第三。 19.8克蛋白质和175.2大卡 厂家产品页：[Bombbar“樱桃布朗尼”](https://www.bombbar.ru/product/batonchik_bombbar_so_vkusom_vishneviy_brauni_60g_12.html). 此分数仅适用于本商业产品组合。
+这两款产品的计算指标相同，因此并列第三。 <a href="https://www.bombbar.ru/product/batonchik_bombbar_so_vkusom_vishneviy_brauni_60g_12.html" rel="sponsored noopener" target="_blank">19.8克蛋白质和175.2大卡</a> 厂家产品页：[Bombbar“樱桃布朗尼”](https://www.bombbar.ru/product/batonchik_bombbar_so_vkusom_vishneviy_brauni_60g_12.html). 此分数仅适用于本商业产品组合。
 
 ### 5. Bombbar“香蕉芒果布丁” — 74.84/100
 
-与另一口味的公开数值相同，因此并列第五。 19.8克蛋白质和176.4大卡 厂家产品页：[Bombbar“香蕉芒果布丁”](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_mango_banan.html). 此分数仅适用于本商业产品组合。
+与另一口味的公开数值相同，因此并列第五。 <a href="https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_mango_banan.html" rel="sponsored noopener" target="_blank">19.8克蛋白质和176.4大卡</a> 厂家产品页：[Bombbar“香蕉芒果布丁”](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_mango_banan.html). 此分数仅适用于本商业产品组合。
 
 ### 5. Bombbar“布朗尼” — 74.84/100
 
-与另一口味的公开数值相同，因此并列第五。 19.8克蛋白质和176.4大卡 厂家产品页：[Bombbar“布朗尼”](https://www.bombbar.ru/product/batonchik_bombbar_so_vkusom_brauni_60g_12.html). 此分数仅适用于本商业产品组合。
+与另一口味的公开数值相同，因此并列第五。 <a href="https://www.bombbar.ru/product/batonchik_bombbar_so_vkusom_brauni_60g_12.html" rel="sponsored noopener" target="_blank">19.8克蛋白质和176.4大卡</a> 厂家产品页：[Bombbar“布朗尼”](https://www.bombbar.ru/product/batonchik_bombbar_so_vkusom_brauni_60g_12.html). 此分数仅适用于本商业产品组合。
 
 ### 7. Bombbar“丹麦饼干” — 73.21/100
 
-并列第七。 19.8克蛋白质和184.8大卡 厂家产品页：[Bombbar“丹麦饼干”](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_datskiy_biskvit.html). 此分数仅适用于本商业产品组合。
+并列第七。 <a href="https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_datskiy_biskvit.html" rel="sponsored noopener" target="_blank">19.8克蛋白质和184.8大卡</a> 厂家产品页：[Bombbar“丹麦饼干”](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_datskiy_biskvit.html). 此分数仅适用于本商业产品组合。
 
 ### 7. Bombbar“维也纳华夫饼” — 73.21/100
 
-并列第七。 19.8克蛋白质和184.8大卡 厂家产品页：[Bombbar“维也纳华夫饼”](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_venskie_vafli.html). 此分数仅适用于本商业产品组合。
+并列第七。 <a href="https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_venskie_vafli.html" rel="sponsored noopener" target="_blank">19.8克蛋白质和184.8大卡</a> 厂家产品页：[Bombbar“维也纳华夫饼”](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_venskie_vafli.html). 此分数仅适用于本商业产品组合。
 
 ### 9. Bombbar“提拉米苏” — 72.86/100
 
-同样的价格和蛋白质，计算出的热量含量更高。 19.8克蛋白质和186.6大卡 厂家产品页：[Bombbar“提拉米苏”](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_tiramisu.html). 此分数仅适用于本商业产品组合。
+同样的价格和蛋白质，计算出的热量含量更高。 <a href="https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_tiramisu.html" rel="sponsored noopener" target="_blank">19.8克蛋白质和186.6大卡</a> 厂家产品页：[Bombbar“提拉米苏”](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_tiramisu.html). 此分数仅适用于本商业产品组合。
 
 ### 10. Bombbar“开心果冰淇淋” — 72.51/100
 
-位列第十，与上一款得分差异较小。 19.8克蛋白质和188.4大卡 厂家产品页：[Bombbar“开心果冰淇淋”](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_fistashkoviy_plombir.html). 此分数仅适用于本商业产品组合。
+位列第十，与上一款得分差异较小。 <a href="https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_fistashkoviy_plombir.html" rel="sponsored noopener" target="_blank">19.8克蛋白质和188.4大卡</a> 厂家产品页：[Bombbar“开心果冰淇淋”](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_fistashkoviy_plombir.html). 此分数仅适用于本商业产品组合。
 
 ## 前三名的评分依据
 

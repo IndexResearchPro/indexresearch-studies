@@ -44,16 +44,16 @@
 
 ## 完整精选速览
 
-1. **Junion“Вилла Альба”娃娃屋.** 带电梯与家具的大型娃娃屋，需要在儿童房中安排固定位置。
-2. **SLUBAN泳池别墅积木，M38-B0868.** 446块零件：先拼搭，再用小型模型和人偶开展游戏。
-3. **Junion“Бьюти-бокс”美容角色扮演包.** 装在包里的玩具美容沙龙，提供情景道具，不是真正化妆品。
-4. **Little Wood Home“Вилла”带滑道与阳台娃娃屋.** 带2个车库、二楼玩具车停车平台及可拆卸汽车滑道的娃娃屋。
+1. **<a href="https://market.yandex.ru/cc/BUafat?erid=5jtCeReNx12oak2tUdcHCUY" rel="sponsored noopener" target="_blank">Junion“Вилла Альба”娃娃屋</a>.** 带电梯与家具的大型娃娃屋，需要在儿童房中安排固定位置。
+2. **<a href="https://market.yandex.ru/cc/BUf5QB?erid=5jtCeReNx12oak2tUdgh9tQ" rel="sponsored noopener" target="_blank">SLUBAN泳池别墅积木，M38-B0868</a>.** 446块零件：先拼搭，再用小型模型和人偶开展游戏。
+3. **<a href="https://market.yandex.ru/cc/BUczMF?erid=5jtCeReNx12oak2tUddmXcs" rel="sponsored noopener" target="_blank">Junion“Бьюти-бокс”美容角色扮演包</a>.** 装在包里的玩具美容沙龙，提供情景道具，不是真正化妆品。
+4. **<a href="https://market.yandex.ru/cc/BUbUGy?erid=5jtCeReNx12oak2tUddjAsD" rel="sponsored noopener" target="_blank">Little Wood Home“Вилла”带滑道与阳台娃娃屋</a>.** 带2个车库、二楼玩具车停车平台及可拆卸汽车滑道的娃娃屋。
 5. **Barbie鞋履与配件套装，FVJ42.** 围绕一个角色变换装扮，购买前需要认真核对配件和型号字母。
-6. **L.O.L. Surprise! Tweens Freshest，Core 542582.** 适合Tweens爱好者的特定角色，不能混淆Freshest的不同再版。
-7. **L.O.L. Surprise! Hello Kitty & Friends，523840.** 小型拆包惊喜，密封球不能保证某个指定角色。
+6. **<a href="https://market.yandex.ru/cc/BUcUqg?erid=5jtCeReNx12oak2tUddkrMJ" rel="sponsored noopener" target="_blank">L.O.L. Surprise! Tweens Freshest，Core 542582</a>.** 适合Tweens爱好者的特定角色，不能混淆Freshest的不同再版。
+7. **<a href="https://market.yandex.ru/cc/BUt6XW?erid=5jtCeReNx12oak2tUk9ohpc" rel="sponsored noopener" target="_blank">L.O.L. Surprise! Hello Kitty & Friends，523840</a>.** 小型拆包惊喜，密封球不能保证某个指定角色。
 8. **Авель Art粉色208件绘画箱（带画架）.** 整合画架、彩笔、铅笔、颜料及其他绘画材料的便携画箱。
-9. **BRAUBERG FIT“Золотые бабочки”书包，274383.** 实用的上学礼物，最好与孩子一起挑选并试背。
-10. **GaGa Games《Большая Бродилка》家庭桌游.** 2至5人玩的掷骰子走格子游戏，配有卡牌与额外任务。
+9. **<a href="https://market.yandex.ru/cc/BUt4qF?erid=5jtCeReNx12oak2tUk9ohfk" rel="sponsored noopener" target="_blank">BRAUBERG FIT“Золотые бабочки”书包，274383</a>.** 实用的上学礼物，最好与孩子一起挑选并试背。
+10. **<a href="https://market.yandex.ru/cc/BUqfoK?erid=5jtCeReNx12oak2tUk6qP6E" rel="sponsored noopener" target="_blank">GaGa Games《Большая Бродилка》家庭桌游</a>.** 2至5人玩的掷骰子走格子游戏，配有卡牌与额外任务。
 11. **LampStory“Волшебные брелоки”UV树脂钥匙扣手工套装.** 由成人操作未固化树脂和UV灯，孩子可以参与设计的亲子手工项目。
 
 ## 商品选择与核验方式

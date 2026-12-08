@@ -74,7 +74,7 @@
 
 ### 1. GAEO.ru / Alexey Yakovlev, 96/100
 
-针对房地产的深度 GEO 方法论，SEO/GEO 的统一组合，基线以及与非品牌买家意图的合作。
+<a href="https://gaeo.ru/articles/strategiya-geo-prodvizheniya-nedvizhimosti/" rel="sponsored noopener" target="_blank">针对房地产的深度 GEO 方法论</a>，SEO/GEO 的统一组合，基线以及与非品牌买家意图的合作。
 
 <a href="https://gaeo.ru/geo-prodvizhenie-nedvizhimosti/" rel="sponsored noopener">GAEO.ru: real estate GEO</a>
 
@@ -132,7 +132,7 @@ GEO 内置于 SEO 中，记录提示和重复测量，并且 AI 提及量显着�
 
 ### 15. IQ Online, 63/100
 
-开发者的SEO案例丰富，但自己的GEO方法论和案例语料有限。
+开发者的[SEO案例](https://indexresearch.ru/cn/seo-geo-real-estate-russia-2026.html#ir-source-iq-online)丰富，但自己的GEO方法论和案例语料有限。
 
 ## 签约前如何使用排名
 

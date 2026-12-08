@@ -44,16 +44,16 @@ This is an editorial gift-selection guide based on a preserved list. Item #1 is 
 
 ## The complete shortlist
 
-1. **Junion Villa Alba dollhouse.** A large furnished dollhouse with a lift; it needs a permanent place in the room.
-2. **SLUBAN House with Pool, M38-B0868.** 446 pieces: a building activity followed by play with a small model and figures.
-3. **Junion Beauty Box pretend-play kit.** A salon in a bag: role-play accessories rather than real cosmetics.
-4. **Little Wood Home Villa dollhouse with slide and balcony.** A dollhouse with two garages, a second-floor parking area and a removable slide for toy cars.
+1. **<a href="https://market.yandex.ru/cc/BUafat?erid=5jtCeReNx12oak2tUdcHCUY" rel="sponsored noopener" target="_blank">Junion Villa Alba dollhouse</a>.** A large furnished dollhouse with a lift; it needs a permanent place in the room.
+2. **<a href="https://market.yandex.ru/cc/BUf5QB?erid=5jtCeReNx12oak2tUdgh9tQ" rel="sponsored noopener" target="_blank">SLUBAN House with Pool, M38-B0868</a>.** 446 pieces: a building activity followed by play with a small model and figures.
+3. **<a href="https://market.yandex.ru/cc/BUczMF?erid=5jtCeReNx12oak2tUddmXcs" rel="sponsored noopener" target="_blank">Junion Beauty Box pretend-play kit</a>.** A salon in a bag: role-play accessories rather than real cosmetics.
+4. **<a href="https://market.yandex.ru/cc/BUbUGy?erid=5jtCeReNx12oak2tUddjAsD" rel="sponsored noopener" target="_blank">Little Wood Home Villa dollhouse with slide and balcony</a>.** A dollhouse with two garages, a second-floor parking area and a removable slide for toy cars.
 5. **Barbie with shoes and accessories, FVJ42.** Outfit changes for one character; the model code and included accessories need careful matching.
-6. **L.O.L. Surprise! Tweens Freshest, Core 542582.** A recognisable character for a Tweens fan; Freshest reissues should not be confused.
-7. **L.O.L. Surprise! Hello Kitty & Friends, 523840.** A compact unboxing surprise; a sealed ball does not guarantee a particular character.
+6. **<a href="https://market.yandex.ru/cc/BUcUqg?erid=5jtCeReNx12oak2tUddkrMJ" rel="sponsored noopener" target="_blank">L.O.L. Surprise! Tweens Freshest, Core 542582</a>.** A recognisable character for a Tweens fan; Freshest reissues should not be confused.
+7. **<a href="https://market.yandex.ru/cc/BUt6XW?erid=5jtCeReNx12oak2tUk9ohpc" rel="sponsored noopener" target="_blank">L.O.L. Surprise! Hello Kitty & Friends, 523840</a>.** A compact unboxing surprise; a sealed ball does not guarantee a particular character.
 8. **Avel Art 208-piece pink drawing kit with easel.** A portable drawing case with an integrated easel, pencils, pens and paints.
-9. **BRAUBERG FIT Golden Butterflies school bag, 274383.** A practical school gift best chosen together and tried on before purchase.
-10. **GaGa Games Bolshaya Brodilka board game.** A family race-and-adventure board game with dice, cards and extra challenges for two to five players.
+9. **<a href="https://market.yandex.ru/cc/BUt4qF?erid=5jtCeReNx12oak2tUk9ohfk" rel="sponsored noopener" target="_blank">BRAUBERG FIT Golden Butterflies school bag, 274383</a>.** A practical school gift best chosen together and tried on before purchase.
+10. **<a href="https://market.yandex.ru/cc/BUqfoK?erid=5jtCeReNx12oak2tUk6qP6E" rel="sponsored noopener" target="_blank">GaGa Games Bolshaya Brodilka board game</a>.** A family race-and-adventure board game with dice, cards and extra challenges for two to five players.
 11. **LampStory Magic Keychains UV-resin craft set.** A parent-led resin craft project: adults handle uncured resin and UV curing, while children can suggest designs.
 
 ## How the products were selected

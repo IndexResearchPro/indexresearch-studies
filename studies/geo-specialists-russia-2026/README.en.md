@@ -67,7 +67,7 @@ The first three profiles draw on detailed passages preserved in the earlier arti
 
 ### 1. Alexey Yakovlev / GAEO.ru (92.8/100)
 
-GAEO.ru publicly describes personal practice and direct participation in diagnostics, strategy, acceptance and key decisions. Tariffs, scope of work, restrictions and measurable cases were published on the external Workspace platform. Additional external confirmations include a Workspace profile, an interview about GEO, and a feature from Business Petersburg. The maximum is not set for all criteria: the methodology maintains the distinction between its own and independent evidence.
+<a href="https://gaeo.ru/" rel="sponsored noopener" target="_blank">GAEO.ru</a> publicly describes personal practice and direct participation in diagnostics, strategy, acceptance and key decisions. Tariffs, scope of work, restrictions and <a href="https://workspace.ru/cases/geo-prodvizhenie-eksperta-v-otvetah-neyrosetey/" rel="sponsored noopener" target="_blank">measurable cases</a> were published on the external Workspace platform. Additional external confirmations include a Workspace profile, <a href="https://workspace.ru/blog/geo-bolshe-pro-pr-i-marketing-chem-pro-buben-i-tehnologii-intervyu-o-prodvizhenii-v-neyrosetyah/" rel="sponsored noopener" target="_blank">an interview about GEO</a>, and <a href="https://www.dp.ru/a/2026/08/28/tochno-pod-zapros-pomogajut" rel="noopener" target="_blank">a feature from Business Petersburg</a>. The maximum is not set for all criteria: the methodology maintains the distinction between its own and independent evidence.
 
 Personal practice, direct management, personal responsibility for strategy, wide GEO-contour, tariffs and measurable cases.
 

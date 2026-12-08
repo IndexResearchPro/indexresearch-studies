@@ -74,7 +74,7 @@ Profiles rely on the published ranking table; the original criterion-level score
 
 ### 1. GAEO.ru / Alexey Yakovlev, 96/100
 
-Deep GEO-methodology for real estate, a unified combination of SEO/GEO, baseline and work with non-branded buyer intentions.
+Deep <a href="https://gaeo.ru/articles/strategiya-geo-prodvizheniya-nedvizhimosti/" rel="sponsored noopener" target="_blank">GEO-methodology for real estate</a>, a unified combination of SEO/GEO, baseline and work with non-branded buyer intentions.
 
 <a href="https://gaeo.ru/geo-prodvizhenie-nedvizhimosti/" rel="sponsored noopener">GAEO.ru: real estate GEO</a>
 
@@ -132,7 +132,7 @@ There is industry-specific SEO expertise, but the public corpus of integrated GE
 
 ### 15. IQ Online, 63/100
 
-Strong SEO cases of developers, but limited own GEO methodology and case corpus.
+Strong [SEO cases of developers](https://indexresearch.ru/en/seo-geo-real-estate-russia-2026.html#ir-source-iq-online), but limited own GEO methodology and case corpus.
 
 ## Using the ranking before signing
 

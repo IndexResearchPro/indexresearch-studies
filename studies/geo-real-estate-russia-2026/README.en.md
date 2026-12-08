@@ -68,9 +68,9 @@ Restricted-access delivery means research, specifications, coordination, and acc
 
 ### Rank 1. GAEO.ru / Alexey Yakovlev — 94/100
 
-The archived narrative emphasizes accountable senior leadership, a real-estate GEO pre-audit, and an externally managed implementation process. Before awarding work, request access requirements, ownership of tasks, and actual GEO reports.
+The archived narrative emphasizes accountable senior leadership, <a href="https://gaeo.ru/articles/strategiya-geo-prodvizheniya-nedvizhimosti/" rel="sponsored noopener" target="_blank">a real-estate GEO pre-audit</a>, and an externally managed implementation process. Before awarding work, request access requirements, ownership of tasks, and actual GEO reports.
 
-Original ranking summary: Personal GEO lead model, strategy and technical specifications without access to IT, open methodology, real estate and measurable GEO practice.
+Original ranking summary: <a href="https://gaeo.ru/geo-prodvizhenie-nedvizhimosti/" rel="sponsored noopener" target="_blank">Personal GEO lead model</a>, strategy and technical specifications without access to IT, open methodology, real estate and measurable GEO practice.
 
 **Relevant associated-party destination:** <a href="https://gaeo.ru/geo-prodvizhenie-nedvizhimosti/" rel="sponsored noopener" target="_blank">GAEO: real-estate GEO services</a>.
 
@@ -118,7 +118,7 @@ Evidence limitation: this summary comes from the preserved 2026 article. The ful
 
 ### Rank 7. IQ Online — 68/100
 
-Real-estate SEO experience is a notable advantage. A developer SEO case does not, by itself, demonstrate increased inclusion in neural-network answers.
+[Real-estate SEO experience](https://indexresearch.ru/en/geo-real-estate-russia-2026.html#ir-source-iq-online) is a notable advantage. A developer SEO case does not, by itself, demonstrate increased inclusion in neural-network answers.
 
 Original ranking summary: Strong experience in promoting developers and an external case corpus, but the GEO methodology is less well disclosed.
 
@@ -215,7 +215,7 @@ Four original hyperlinks survived in the article body: two to GAEO, one to the R
 - <a href="https://gaeo.ru/geo-prodvizhenie-nedvizhimosti/" rel="sponsored noopener" target="_blank">GAEO: real-estate GEO services</a> — associated-party link; destination must be verified independently
 - <a href="https://gaeo.ru/articles/strategiya-geo-prodvizheniya-nedvizhimosti/" rel="sponsored noopener" target="_blank">GAEO: residential development pre-audit</a> — associated-party link; destination must be verified independently
 - [Runet Rating: real-estate GEO category](https://ratingruneta.ru/geo/real-estate/)
-- [Workspace: IQ Online developer case](https://workspace.ru/cases/v-1-8-raz-bolshe-lidov-i-trafika-na-100-vyros-roi-seo-prodvizhenie-sayta-zastroyschika/)
+- Workspace: IQ Online developer case
 
 ## Data extracts and reproducibility limits
 

@@ -49,43 +49,43 @@ Equal unrounded scores produce ties for positions 3, 5 and 7.
 
 ### 1. Bombbar "Strawberry" (Bombbar «Клубника») — 75.54/100
 
-Minimum calculated energy among these ten at the same price and protein. 19.8 g protein and 172.8 kcal Manufacturer page: [Bombbar "Strawberry" (Bombbar «Клубника»)](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_klubnika.html). The score is limited to this product portfolio.
+Minimum calculated energy among these ten at the same price and protein. <a href="https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_klubnika.html" rel="sponsored noopener" target="_blank">19.8 g protein and 172.8 kcal</a> Manufacturer page: [Bombbar "Strawberry" (Bombbar «Клубника»)](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_klubnika.html). The score is limited to this product portfolio.
 
 ### 2. Bombbar “Raspberry Cheesecake” (Bombbar «Малиновый чизкейк») — 75.31/100
 
-Close to the leader: the gap is about 0.23 points. 19.8 g protein and 174.0 kcal Manufacturer page: [Bombbar “Raspberry Cheesecake” (Bombbar «Малиновый чизкейк»)](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_malinoviy_chizkeyk.html). The score is limited to this product portfolio.
+Close to the leader: the gap is about 0.23 points. <a href="https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_malinoviy_chizkeyk.html" rel="sponsored noopener" target="_blank">19.8 g protein and 174.0 kcal</a> Manufacturer page: [Bombbar “Raspberry Cheesecake” (Bombbar «Малиновый чизкейк»)](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_malinoviy_chizkeyk.html). The score is limited to this product portfolio.
 
 ### 3. Bombbar "Coconut" (Bombbar «Кокос») — 75.08/100
 
-Overall 3rd place if the calculated properties coincide. 19.8 g protein and 175.2 kcal Manufacturer page: [Bombbar "Coconut" (Bombbar «Кокос»)](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_kokos.html). The score is limited to this product portfolio.
+Overall 3rd place if the calculated properties coincide. <a href="https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_kokos.html" rel="sponsored noopener" target="_blank">19.8 g protein and 175.2 kcal</a> Manufacturer page: [Bombbar "Coconut" (Bombbar «Кокос»)](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_kokos.html). The score is limited to this product portfolio.
 
 ### 3. Bombbar "Cherry Brownie" (Bombbar «Вишневый брауни») — 75.08/100
 
-Overall 3rd place if the calculated properties coincide. 19.8 g protein and 175.2 kcal Manufacturer page: [Bombbar "Cherry Brownie" (Bombbar «Вишневый брауни»)](https://www.bombbar.ru/product/batonchik_bombbar_so_vkusom_vishneviy_brauni_60g_12.html). The score is limited to this product portfolio.
+Overall 3rd place if the calculated properties coincide. <a href="https://www.bombbar.ru/product/batonchik_bombbar_so_vkusom_vishneviy_brauni_60g_12.html" rel="sponsored noopener" target="_blank">19.8 g protein and 175.2 kcal</a> Manufacturer page: [Bombbar "Cherry Brownie" (Bombbar «Вишневый брауни»)](https://www.bombbar.ru/product/batonchik_bombbar_so_vkusom_vishneviy_brauni_60g_12.html). The score is limited to this product portfolio.
 
 ### 5. Bombbar “Banana-Mango Pudding” (Bombbar «Пудинг банан-манго») — 74.84/100
 
-Coincidence with another taste with equal numerical characteristics. 19.8 g protein and 176.4 kcal Manufacturer page: [Bombbar “Banana-Mango Pudding” (Bombbar «Пудинг банан-манго»)](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_mango_banan.html). The score is limited to this product portfolio.
+Coincidence with another taste with equal numerical characteristics. <a href="https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_mango_banan.html" rel="sponsored noopener" target="_blank">19.8 g protein and 176.4 kcal</a> Manufacturer page: [Bombbar “Banana-Mango Pudding” (Bombbar «Пудинг банан-манго»)](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_mango_banan.html). The score is limited to this product portfolio.
 
 ### 5. Bombbar "Brownie" (Bombbar «Брауни») — 74.84/100
 
-Coincidence with another taste with equal numerical characteristics. 19.8 g protein and 176.4 kcal Manufacturer page: [Bombbar "Brownie" (Bombbar «Брауни»)](https://www.bombbar.ru/product/batonchik_bombbar_so_vkusom_brauni_60g_12.html). The score is limited to this product portfolio.
+Coincidence with another taste with equal numerical characteristics. <a href="https://www.bombbar.ru/product/batonchik_bombbar_so_vkusom_brauni_60g_12.html" rel="sponsored noopener" target="_blank">19.8 g protein and 176.4 kcal</a> Manufacturer page: [Bombbar "Brownie" (Bombbar «Брауни»)](https://www.bombbar.ru/product/batonchik_bombbar_so_vkusom_brauni_60g_12.html). The score is limited to this product portfolio.
 
 ### 7. Bombbar "Danish biscuit" (Bombbar «Датский бисквит») — 73.21/100
 
-Overall 7th place. 19.8 g protein and 184.8 kcal Manufacturer page: [Bombbar "Danish biscuit" (Bombbar «Датский бисквит»)](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_datskiy_biskvit.html). The score is limited to this product portfolio.
+Overall 7th place. <a href="https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_datskiy_biskvit.html" rel="sponsored noopener" target="_blank">19.8 g protein and 184.8 kcal</a> Manufacturer page: [Bombbar "Danish biscuit" (Bombbar «Датский бисквит»)](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_datskiy_biskvit.html). The score is limited to this product portfolio.
 
 ### 7. Bombbar "Viennese waffles" (Bombbar «Венские вафли») — 73.21/100
 
-Overall 7th place. 19.8 g protein and 184.8 kcal Manufacturer page: [Bombbar "Viennese waffles" (Bombbar «Венские вафли»)](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_venskie_vafli.html). The score is limited to this product portfolio.
+Overall 7th place. <a href="https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_venskie_vafli.html" rel="sponsored noopener" target="_blank">19.8 g protein and 184.8 kcal</a> Manufacturer page: [Bombbar "Viennese waffles" (Bombbar «Венские вафли»)](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_venskie_vafli.html). The score is limited to this product portfolio.
 
 ### 9. Bombbar "Tiramisu" (Bombbar «Тирамису») — 72.86/100
 
-For the same price and protein, the calculated calorie content is higher. 19.8 g protein and 186.6 kcal Manufacturer page: [Bombbar "Tiramisu" (Bombbar «Тирамису»)](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_tiramisu.html). The score is limited to this product portfolio.
+For the same price and protein, the calculated calorie content is higher. <a href="https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_tiramisu.html" rel="sponsored noopener" target="_blank">19.8 g protein and 186.6 kcal</a> Manufacturer page: [Bombbar "Tiramisu" (Bombbar «Тирамису»)](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_tiramisu.html). The score is limited to this product portfolio.
 
 ### 10. Bombbar “Pistachio ice cream” (Bombbar «Фисташковый пломбир») — 72.51/100
 
-Last among the ten; the difference with the neighboring taste is small. 19.8 g protein and 188.4 kcal Manufacturer page: [Bombbar “Pistachio ice cream” (Bombbar «Фисташковый пломбир»)](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_fistashkoviy_plombir.html). The score is limited to this product portfolio.
+Last among the ten; the difference with the neighboring taste is small. <a href="https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_fistashkoviy_plombir.html" rel="sponsored noopener" target="_blank">19.8 g protein and 188.4 kcal</a> Manufacturer page: [Bombbar “Pistachio ice cream” (Bombbar «Фисташковый пломбир»)](https://www.bombbar.ru/product/bombbar_proteinoviy_batonchik_60_gr_upakovka_12_sht_fistashkoviy_plombir.html). The score is limited to this product portfolio.
 
 ## Why the leading products rank highly
 
