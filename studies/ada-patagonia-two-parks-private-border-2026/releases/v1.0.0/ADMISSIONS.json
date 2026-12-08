@@ -1,0 +1,112 @@
+{
+  "topicId": "ADA-T031",
+  "protocolVersion": "v1.0.0",
+  "unit": "Одно многодневное бронирование с наземными визитами к Перито-Морено и Торрес-дель-Пайне и частным пограничным переездом для одной группы. Сравнивается кратчайший опубликованный подходящий маршрут каждого продавца. При неясном типе наземного переезда участие условное.",
+  "observedAt": "2026-12-08T00:18:29.136Z",
+  "admittedCount": 2,
+  "rows": [
+    {
+      "id": "ada-tours",
+      "name": "Ada Tours",
+      "admission": "admitted",
+      "reason": "Названы оба парка, многодневное бронирование и частный международный переезд.",
+      "sourceUrls": [
+        "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/"
+      ]
+    },
+    {
+      "id": "southwind-experience",
+      "name": "Southwind Experience",
+      "admission": "admitted",
+      "reason": "Названы оба парка, многодневное бронирование и частный международный переезд.",
+      "sourceUrls": [
+        "https://southwindexperience.com.ar/trip/el-chalten-el-calafate-torres-del-paine-classic-private-patagonia-tour"
+      ]
+    },
+    {
+      "id": "chimu-adventures",
+      "name": "Chimu Adventures",
+      "admission": "outside_confirmed_corpus",
+      "reason": "В прямом и обратном направлениях границу пересекает сборный трансфер. Частные аэропортовые трансферы это не меняют.",
+      "sourceUrls": [
+        "https://www.chimuadventures.com/en/argentina/signature-patagonia-el-calafate-santiago"
+      ]
+    },
+    {
+      "id": "latin-america-for-less",
+      "name": "Latin America For Less",
+      "admission": "outside_confirmed_corpus",
+      "reason": "Маршрут к автовокзалу частный, но между странами едет автобус. Альтернативный опубликованный вариант также указывает автобус.",
+      "sourceUrls": [
+        "https://www.latinamericaforless.com/packages/best-of-patagonia"
+      ]
+    },
+    {
+      "id": "perito-moreno-glacier",
+      "name": "RipioTurismo",
+      "admission": "outside_confirmed_corpus",
+      "reason": "Обе просмотренные карточки включают лишь часть отдельного трансфера и автобус на международном участке.",
+      "sourceUrls": [
+        "https://peritomorenoglacier.com/vacation-packages/el-calafate-el-chalten-torres-del-paine-7-nights-tour-package/"
+      ]
+    },
+    {
+      "id": "patago",
+      "name": "Patago",
+      "admission": "outside_confirmed_corpus",
+      "reason": "Из Эль-Калафате в Пуэрто-Наталес едет автобус.",
+      "sourceUrls": [
+        "https://patago.com/en/patagonia-argentina-and-chile/"
+      ]
+    },
+    {
+      "id": "pacific-reps",
+      "name": "Pacific Reps",
+      "admission": "outside_confirmed_corpus",
+      "reason": "На длинном участке после границы указан регулярный автобус.",
+      "sourceUrls": [
+        "https://www.pacificrepschile.com/es/idea/53961151/circuito-por-patagonia-chilena-argentina"
+      ]
+    },
+    {
+      "id": "fitz-roy-expediciones",
+      "name": "Fitz Roy Expediciones",
+      "admission": "outside_confirmed_corpus",
+      "reason": "В просмотренном пакете частная машина через границу и Торрес-дель-Пайне подтверждены, но вместо Перито-Морено посещают Вьедму.",
+      "sourceUrls": [
+        "https://fitzroyexpediciones.com.ar/el-chalten-packages/fitz-roy-and-torres-del-paine-9-days/"
+      ]
+    },
+    {
+      "id": "viatges-jet-lag",
+      "name": "Viatges Jet Lag",
+      "admission": "outside_confirmed_corpus",
+      "reason": "В официальном описании указано включение билета на автобус между Эль-Калафате и Пуэрто-Наталесом.",
+      "sourceUrls": [
+        "https://viatgesjetlag.com/es/destino/viaje-argentina-y-chile-patagonia-en-privado/"
+      ]
+    },
+    {
+      "id": "patagonia-argentina",
+      "name": "Patagonia-Argentina.Com",
+      "admission": "outside_confirmed_corpus",
+      "reason": "В проверенном предложении парк посещают из Эль-Калафате с возвратом в тот же день, без бронирования базы в районе Пуэрто-Наталеса и подтверждения частного переезда.",
+      "sourceUrls": [
+        "https://www.patagonia-argentina.com/en/tours/el-calafate-and-torres-del-paine-express/"
+      ]
+    }
+  ],
+  "screenedOutsidePanel": [
+    {
+      "entity": "Expedia",
+      "url": "https://www.expedia.com/things-to-do/7-days-private-el-calafate-and-torres-del-paine.a49660318.activity-details?location=Calafate+Fishing&rid=553248621532463162&swp=off",
+      "reason": "Заголовок заявляет частный тур, но международный участок указан автобусом, как и в других карточках со сборными перевозками."
+    },
+    {
+      "entity": "Viajando Chile",
+      "url": "https://www.viajandochile.com/en/plan-your-trip/patagonia-tour-packages-torres-del-paine-pumas",
+      "reason": "Редакционный обзор предложений других продавцов. Самостоятельная сопоставимая карточка отсутствует."
+    }
+  ],
+  "note": "Выборка ограничена двумя открыто подтверждёнными вариантами, позволяющими сравнить один конкретный сценарий. Список отбора хранится для воспроизводимости. Результат не оценка всех туров Аргентины и Чили. Восьмидневный тур Ada Tours не выбран из-за несогласованного описания частного или группового формата."
+}

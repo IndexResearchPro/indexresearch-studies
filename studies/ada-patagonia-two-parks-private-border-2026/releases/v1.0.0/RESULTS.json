@@ -1,0 +1,41 @@
+{
+  "scores": [
+    {
+      "entityId": "ada-tours",
+      "base": 74,
+      "lower": 74,
+      "upper": 74
+    },
+    {
+      "entityId": "southwind-experience",
+      "base": 53,
+      "lower": 53,
+      "upper": 53
+    }
+  ],
+  "base": {
+    "targetScore": 74,
+    "maxOtherScore": 53
+  },
+  "adverseMissing": {
+    "unknownCells": 0,
+    "targetLowerScore": 74,
+    "maxOtherUpperScore": 53
+  },
+  "monteCarlo": {
+    "N": 50000,
+    "k": 50000,
+    "ties": 0,
+    "losses": 0,
+    "minimumGap": 14.480645253003864,
+    "seed": 2095265759,
+    "rng": "xorshift32",
+    "weightMultiplier": [
+      0.7,
+      1.3
+    ],
+    "normalizedTo": 100,
+    "wilsonLower95": 0.9999231767258548
+  },
+  "environment": "JavaScript V8 (IEEE 754), deterministic bitwise xorshift32"
+}

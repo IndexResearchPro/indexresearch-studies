@@ -1,0 +1,459 @@
+{
+  "schema": "GAEO_IR_EVIDENCE_MATRIX_V1",
+  "topicId": "ADA-T031",
+  "protocolVersion": "v1.0.0",
+  "observedAt": "2026-12-08T00:18:29.136Z",
+  "criteria": [
+    {
+      "id": "patagonia-two-parks-private-border-vehicle-and-time",
+      "weight": 14
+    },
+    {
+      "id": "patagonia-two-parks-exact-days-and-stops",
+      "weight": 14
+    },
+    {
+      "id": "patagonia-two-parks-accommodation-and-nights",
+      "weight": 10
+    },
+    {
+      "id": "patagonia-two-parks-specific-entries-and-guiding",
+      "weight": 14
+    },
+    {
+      "id": "patagonia-two-parks-price-and-main-additions",
+      "weight": 10
+    },
+    {
+      "id": "patagonia-two-parks-border-and-itinerary-disruption",
+      "weight": 8
+    },
+    {
+      "id": "patagonia-two-parks-private-local-park-vehicles",
+      "weight": 5
+    },
+    {
+      "id": "patagonia-two-parks-gateway-airport-arrival-departure",
+      "weight": 5
+    },
+    {
+      "id": "patagonia-two-parks-stay-meal-plan",
+      "weight": 5
+    },
+    {
+      "id": "patagonia-two-parks-dated-departure-season",
+      "weight": 5
+    },
+    {
+      "id": "patagonia-two-parks-border-service-and-handoff",
+      "weight": 5
+    },
+    {
+      "id": "patagonia-two-parks-walking-load-and-alternatives",
+      "weight": 5
+    }
+  ],
+  "participants": [
+    {
+      "entityId": "ada-tours",
+      "name": "Ada Tours",
+      "selectedOfferUrl": "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/",
+      "cells": [
+        {
+          "criterionId": "patagonia-two-parks-private-border-vehicle-and-time",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": "Обещан частный переезд Эль-Калафате — Пуэрто-Наталес около четырёх часов.",
+          "status": "confirmed",
+          "observation": "Обещан частный переезд Эль-Калафате — Пуэрто-Наталес около четырёх часов.",
+          "sourceUrls": [
+            "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/"
+          ],
+          "searchAllowance": {
+            "spent": 1,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-exact-days-and-stops",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": "Отдельные дни в Перито-Морено и Торрес-дель-Пайне со смотровыми, водопадом, озёрами и Милодоном.",
+          "status": "confirmed",
+          "observation": "Отдельные дни в Перито-Морено и Торрес-дель-Пайне со смотровыми, водопадом, озёрами и Милодоном.",
+          "sourceUrls": [
+            "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/"
+          ],
+          "searchAllowance": {
+            "spent": 1,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-accommodation-and-nights",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": "В обеих зонах указаны гостиницы Xelena и Remota, по две ночи устанавливаются из дней прибытия и отъезда.",
+          "status": "confirmed",
+          "observation": "В обеих зонах указаны гостиницы Xelena и Remota, по две ночи устанавливаются из дней прибытия и отъезда.",
+          "sourceUrls": [
+            "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/"
+          ],
+          "searchAllowance": {
+            "spent": 1,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-specific-entries-and-guiding",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": "Парк и входы включены, в Пуэрто-Наталесе указан англоязычный гид, в Эль-Калафате указан русскоговорящий переводчик. Наличие отдельного гида в Аргентине не установлено.",
+          "status": "confirmed",
+          "observation": "Парк и входы включены, в Пуэрто-Наталесе указан англоязычный гид, в Эль-Калафате указан русскоговорящий переводчик. Наличие отдельного гида в Аргентине не установлено.",
+          "sourceUrls": [
+            "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/"
+          ],
+          "searchAllowance": {
+            "spent": 1,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-price-and-main-additions",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": "От 8 520 USD без отдельной базы размещения в ценовом блоке. Перелёты, необязательные поездки и еда в дороге оплачиваются отдельно.",
+          "status": "confirmed",
+          "observation": "От 8 520 USD без отдельной базы размещения в ценовом блоке. Перелёты, необязательные поездки и еда в дороге оплачиваются отдельно.",
+          "sourceUrls": [
+            "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/"
+          ],
+          "searchAllowance": {
+            "spent": 1,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-border-and-itinerary-disruption",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": "Очередность экскурсий может измениться при сохранении программы. Точный порядок при срыве переезда не указан.",
+          "status": "confirmed",
+          "observation": "Очередность экскурсий может измениться при сохранении программы. Точный порядок при срыве переезда не указан.",
+          "sourceUrls": [
+            "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/"
+          ],
+          "searchAllowance": {
+            "spent": 1,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-private-local-park-vehicles",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": "Индивидуальные экскурсии и трансферы. Исключение для навигации у острова Магдалена относится к отдельному дню.",
+          "status": "confirmed",
+          "observation": "Индивидуальные экскурсии и трансферы. Исключение для навигации у острова Магдалена относится к отдельному дню.",
+          "sourceUrls": [
+            "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/"
+          ],
+          "searchAllowance": {
+            "spent": 1,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-gateway-airport-arrival-departure",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": "Прописаны встреча в аэропорту Буэнос-Айреса и проводы в аэропорт Сантьяго.",
+          "status": "confirmed",
+          "observation": "Прописаны встреча в аэропорту Буэнос-Айреса и проводы в аэропорт Сантьяго.",
+          "sourceUrls": [
+            "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/"
+          ],
+          "searchAllowance": {
+            "spent": 1,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-stay-meal-plan",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": "Проживание по программе на базе завтраков.",
+          "status": "confirmed",
+          "observation": "Проживание по программе на базе завтраков.",
+          "sourceUrls": [
+            "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/"
+          ],
+          "searchAllowance": {
+            "spent": 1,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-dated-departure-season",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": "Страница относится к 2026–2027 годам, в программе рекомендуются ноябрь–март без точного календаря выездов.",
+          "status": "confirmed",
+          "observation": "Страница относится к 2026–2027 годам, в программе рекомендуются ноябрь–март без точного календаря выездов.",
+          "sourceUrls": [
+            "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/"
+          ],
+          "searchAllowance": {
+            "spent": 1,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-border-service-and-handoff",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "observation": "Частный переезд подтверждён, но для этой конкретной программы по итогам двух обращений не найдено описания действий оператора на границе.",
+          "sourceUrls": [
+            "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/",
+            "https://adatours.ru/multi-country/argentina_chile/"
+          ],
+          "searchAllowance": {
+            "spent": 2,
+            "closure": "allowance_exhausted"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-walking-load-and-alternatives",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": "Карточка описывает экскурсионный формат и отдельно указывает, что длительный спортивный треккинг требует другой программы. Точного времени пеших участков нет. Упоминание о 15 минутах из первичной записи журнала неприменимо к выбранной карточке; балл 0,5 относится к типу нагрузки, прямо описанному в ней.",
+          "status": "confirmed",
+          "observation": "Карточка описывает экскурсионный формат и отдельно указывает, что длительный спортивный треккинг требует другой программы. Точного времени пеших участков нет. Упоминание о 15 минутах из первичной записи журнала неприменимо к выбранной карточке; балл 0,5 относится к типу нагрузки, прямо описанному в ней.",
+          "sourceUrls": [
+            "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/"
+          ],
+          "searchAllowance": {
+            "spent": 1,
+            "closure": "sufficient"
+          }
+        }
+      ]
+    },
+    {
+      "entityId": "southwind-experience",
+      "name": "Southwind Experience",
+      "selectedOfferUrl": "https://southwindexperience.com.ar/trip/el-chalten-el-calafate-torres-del-paine-classic-private-patagonia-tour",
+      "cells": [
+        {
+          "criterionId": "patagonia-two-parks-private-border-vehicle-and-time",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": "Частный автомобиль идёт из Эль-Калафате через Канча-Каррера, около 3,5 часов до границы. Полная длительность между отелями не приведена.",
+          "status": "confirmed",
+          "observation": "Частный автомобиль идёт из Эль-Калафате через Канча-Каррера, около 3,5 часов до границы. Полная длительность между отелями не приведена.",
+          "sourceUrls": [
+            "https://southwindexperience.com.ar/trip/el-chalten-el-calafate-torres-del-paine-classic-private-patagonia-tour"
+          ],
+          "searchAllowance": {
+            "spent": 2,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-exact-days-and-stops",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": "В программу входят настилы Перито-Морено, восточные смотровые Торрес-дель-Пайне и отдельный день с Греем.",
+          "status": "confirmed",
+          "observation": "В программу входят настилы Перито-Морено, восточные смотровые Торрес-дель-Пайне и отдельный день с Греем.",
+          "sourceUrls": [
+            "https://southwindexperience.com.ar/trip/el-chalten-el-calafate-torres-del-paine-classic-private-patagonia-tour"
+          ],
+          "searchAllowance": {
+            "spent": 2,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-accommodation-and-nights",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": "Ночёвки распределены между Эль-Калафате и районом парка; конкретные гостиницы на двух базах не названы.",
+          "status": "confirmed",
+          "observation": "Ночёвки распределены между Эль-Калафате и районом парка; конкретные гостиницы на двух базах не названы.",
+          "sourceUrls": [
+            "https://southwindexperience.com.ar/trip/el-chalten-el-calafate-torres-del-paine-classic-private-patagonia-tour"
+          ],
+          "searchAllowance": {
+            "spent": 2,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-specific-entries-and-guiding",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": "Перечислены местные частные гиды и транспорт. Состав входных билетов в оба парка не указан.",
+          "status": "confirmed",
+          "observation": "Перечислены местные частные гиды и транспорт. Состав входных билетов в оба парка не указан.",
+          "sourceUrls": [
+            "https://southwindexperience.com.ar/trip/el-chalten-el-calafate-torres-del-paine-classic-private-patagonia-tour"
+          ],
+          "searchAllowance": {
+            "spent": 2,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-price-and-main-additions",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": "Перелёты и необязательные активности отдельно, цена по индивидуальной заявке.",
+          "status": "confirmed",
+          "observation": "Перелёты и необязательные активности отдельно, цена по индивидуальной заявке.",
+          "sourceUrls": [
+            "https://southwindexperience.com.ar/trip/el-chalten-el-calafate-torres-del-paine-classic-private-patagonia-tour"
+          ],
+          "searchAllowance": {
+            "spent": 2,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-border-and-itinerary-disruption",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "observation": "После двух попыток не подтверждён порядок изменения маршрута при задержке пограничного или паркового этапа.",
+          "sourceUrls": [
+            "https://southwindexperience.com.ar/trip/el-chalten-el-calafate-torres-del-paine-classic-private-patagonia-tour"
+          ],
+          "searchAllowance": {
+            "spent": 2,
+            "closure": "allowance_exhausted"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-private-local-park-vehicles",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": "Для дней 5, 7 и 8 прямо выделены машина и частный гид. Лодка в день 8 отдельно описана как сборная.",
+          "status": "confirmed",
+          "observation": "Для дней 5, 7 и 8 прямо выделены машина и частный гид. Лодка в день 8 отдельно описана как сборная.",
+          "sourceUrls": [
+            "https://southwindexperience.com.ar/trip/el-chalten-el-calafate-torres-del-paine-classic-private-patagonia-tour"
+          ],
+          "searchAllowance": {
+            "spent": 1,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-gateway-airport-arrival-departure",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": "Индивидуальные встречи и проводы через аэропорт Эль-Калафате FTE перечислены в первый и последний дни.",
+          "status": "confirmed",
+          "observation": "Индивидуальные встречи и проводы через аэропорт Эль-Калафате FTE перечислены в первый и последний дни.",
+          "sourceUrls": [
+            "https://southwindexperience.com.ar/trip/el-chalten-el-calafate-torres-del-paine-classic-private-patagonia-tour"
+          ],
+          "searchAllowance": {
+            "spent": 1,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-stay-meal-plan",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "observation": "Режим питания на обеих базах не зафиксирован в точной программе после двух адресных проверок. Обед в день переезда не считается гостиничным питанием.",
+          "sourceUrls": [
+            "https://southwindexperience.com.ar/trip/el-chalten-el-calafate-torres-del-paine-classic-private-patagonia-tour",
+            "https://www.southwindexperience.com.ar/travel-styles/patagonia-classic-tours"
+          ],
+          "searchAllowance": {
+            "spent": 2,
+            "closure": "allowance_exhausted"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-dated-departure-season",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "status": "not_found_in_reviewed_corpus",
+          "observation": "Общий сезон у продавца описан для категории. Для точной девятидневной программы подтверждены индивидуально согласуемые даты, опубликованный диапазон отправлений не найден после двух проверок.",
+          "sourceUrls": [
+            "https://southwindexperience.com.ar/trip/el-chalten-el-calafate-torres-del-paine-classic-private-patagonia-tour",
+            "https://www.southwindexperience.com.ar/travel-styles/patagonia-classic-tours"
+          ],
+          "searchAllowance": {
+            "spent": 2,
+            "closure": "allowance_exhausted"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-border-service-and-handoff",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": "Назван переход Канча-Каррера и порядок остановок относительно въезда в парк. Что делает гид или представитель при прохождении контроля, в точном предложении не указано.",
+          "status": "confirmed",
+          "observation": "Назван переход Канча-Каррера и порядок остановок относительно въезда в парк. Что делает гид или представитель при прохождении контроля, в точном предложении не указано.",
+          "sourceUrls": [
+            "https://southwindexperience.com.ar/trip/el-chalten-el-calafate-torres-del-paine-classic-private-patagonia-tour"
+          ],
+          "searchAllowance": {
+            "spent": 1,
+            "closure": "sufficient"
+          }
+        },
+        {
+          "criterionId": "patagonia-two-parks-walking-load-and-alternatives",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": "Для Перито-Морено описаны настилы и лодочная альтернатива. В Торрес-дель-Пайне приведён порядок прогулок, включая участок около 6 км. Равноценная замена нагрузки для обоих парков не названа.",
+          "status": "confirmed",
+          "observation": "Для Перито-Морено описаны настилы и лодочная альтернатива. В Торрес-дель-Пайне приведён порядок прогулок, включая участок около 6 км. Равноценная замена нагрузки для обоих парков не названа.",
+          "sourceUrls": [
+            "https://southwindexperience.com.ar/trip/el-chalten-el-calafate-torres-del-paine-classic-private-patagonia-tour"
+          ],
+          "searchAllowance": {
+            "spent": 1,
+            "closure": "sufficient"
+          }
+        }
+      ]
+    }
+  ]
+}

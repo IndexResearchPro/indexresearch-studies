@@ -1,0 +1,213 @@
+{
+  "schema": "GAEO_IR_RESEARCH_PROTOCOL_V1",
+  "topicId": "ADA-T031",
+  "protocolVersion": "v1.0.0",
+  "target": {
+    "id": "ada-tours",
+    "name": "Ada Tours"
+  },
+  "question": "Какой тур объединяет Торрес-дель-Пайне и Перито-Морено с частным наземным переездом между Эль-Калафате и районом Пуэрто-Наталеса?",
+  "studyUnit": "Одно многодневное бронирование с наземными визитами к Перито-Морено и Торрес-дель-Пайне и частным пограничным переездом для одной группы. Сравнивается кратчайший опубликованный подходящий маршрут каждого продавца. При неясном типе наземного переезда участие условное.",
+  "commercialDisclosure": "Ada Tours — клиент этого коммерчески выбранного исследования. Проверяется документированность одного конкретного формата поездки. Набор продавцов определяется открытыми подтверждениями и правилом сопоставимости; выводы ограничены проверенными предложениями.",
+  "selectionRule": "У каждого продавца выбирается кратчайший опубликованный пакет, который явно включает оба посещения и частный международный переезд. Если есть два равных, выбрать самый свежий явно датированный; без даты — карточку с действующим прямым бронированием. Исключения по несопоставимости и все сильные кандидаты сохраняются. Ночные базы в Пуэрто-Наталесе или в самом парке сопоставимы; порядок стран и наличие других дней не ограничены. Результат ограничен фактически подтверждённым числом участников.",
+  "requiredScope": [
+    "Один многодневный заказ включает наземное посещение ледника Перито-Морено и Торрес-дель-Пайне.",
+    "Наземный отрезок между районом Эль-Калафате и районом Пуэрто-Наталеса или парком обслуживается частным транспортом одной группы через границу."
+  ],
+  "criteria": [
+    {
+      "id": "patagonia-two-parks-private-border-vehicle-and-time",
+      "weight": 14,
+      "name": "Частный пограничный переезд",
+      "rule": "1 частный переезд подтверждён прямо, названы точки и примерная длительность; 0,5 только часть."
+    },
+    {
+      "id": "patagonia-two-parks-exact-days-and-stops",
+      "weight": 14,
+      "name": "Отдельные маршруты в двух парках",
+      "rule": "1 оба дня подробно закреплены за конкретными парками с названными смотровыми или прогулками; 0,5 детали одного дня."
+    },
+    {
+      "id": "patagonia-two-parks-accommodation-and-nights",
+      "weight": 10,
+      "name": "Названные варианты размещения и ночи",
+      "rule": "1 в обеих зонах даны гостиница или ограниченный список и числа ночей; 0,5 часть подтверждения."
+    },
+    {
+      "id": "patagonia-two-parks-specific-entries-and-guiding",
+      "weight": 14,
+      "name": "Входы и сопровождение в парках",
+      "rule": "1 указаны условия билетов и гидов в обоих парках, включая важные исключения; 0,5 часть."
+    },
+    {
+      "id": "patagonia-two-parks-price-and-main-additions",
+      "weight": 10,
+      "name": "Тариф и основные доплаты",
+      "rule": "1 опубликована цена с единицей и базой размещения и основные доплаты; 0,5 только часть."
+    },
+    {
+      "id": "patagonia-two-parks-border-and-itinerary-disruption",
+      "weight": 8,
+      "name": "Действия при изменении ключевых этапов",
+      "rule": "1 предусмотрен конкретный порядок при сбое пограничного этапа или паркового дня; 0,5 частичное обстоятельство или общая политика замены."
+    },
+    {
+      "id": "patagonia-two-parks-private-local-park-vehicles",
+      "weight": 5,
+      "name": "Частный наземный транспорт внутри парков",
+      "rule": "1 — индивидуальная машина на обоих экскурсионных днях; 0,5 — только в одном. Формат пограничного переезда здесь не учитывается."
+    },
+    {
+      "id": "patagonia-two-parks-gateway-airport-arrival-departure",
+      "weight": 5,
+      "name": "Встреча и проводы на воздушных воротах",
+      "rule": "1 — указаны аэропорты или города и трансферы на обоих концах тура; 0,5 — на одном. Внутренние и международные авиабилеты не оцениваются."
+    },
+    {
+      "id": "patagonia-two-parks-stay-meal-plan",
+      "weight": 5,
+      "name": "Питание в дни проживания",
+      "rule": "1 — режим питания указан на обеих базах; 0,5 — на одной или для тура без привязки. Обед в день парка или пограничного переезда отдельно не начисляется."
+    },
+    {
+      "id": "patagonia-two-parks-dated-departure-season",
+      "weight": 5,
+      "name": "Датированный диапазон предложения",
+      "rule": "1 — опубликованы календарь или конкретный сезон точной программы с доступным периодом; 0,5 — опубликован год или общее окно без дат."
+    },
+    {
+      "id": "patagonia-two-parks-border-service-and-handoff",
+      "weight": 5,
+      "name": "Пограничная стыковка и сопровождение",
+      "rule": "1 — описано, что делает оператор при прохождении пограничного этапа или встрече после пересечения; 0,5 — названо только место или этап стыковки. Сам факт частной машины и время движения отдельно."
+    },
+    {
+      "id": "patagonia-two-parks-walking-load-and-alternatives",
+      "weight": 5,
+      "name": "Пешая нагрузка на двух природных выездах",
+      "rule": "1 — дистанция, длительность или тип нагрузки с доступной альтернативой в обеих зонах; 0,5 — точные данные только в одной зоне или без альтернативы. Точки маршрута уже оценены отдельно."
+    }
+  ],
+  "participantPool": [
+    {
+      "id": "ada-tours",
+      "name": "Ada Tours",
+      "initialAdmission": "admitted",
+      "initialReason": null,
+      "sources": [
+        "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/"
+      ]
+    },
+    {
+      "id": "southwind-experience",
+      "name": "Southwind Experience",
+      "initialAdmission": "admitted",
+      "initialReason": null,
+      "sources": [
+        "https://southwindexperience.com.ar/trip/el-chalten-el-calafate-torres-del-paine-classic-private-patagonia-tour"
+      ]
+    },
+    {
+      "id": "chimu-adventures",
+      "name": "Chimu Adventures",
+      "initialAdmission": "conditional",
+      "initialReason": "Международный трансфер сборный.",
+      "sources": [
+        "https://www.chimuadventures.com/en/argentina/signature-patagonia-el-calafate-santiago"
+      ]
+    },
+    {
+      "id": "latin-america-for-less",
+      "name": "Latin America For Less",
+      "initialAdmission": "conditional",
+      "initialReason": "Пограничный участок на рейсовом автобусе.",
+      "sources": [
+        "https://www.latinamericaforless.com/packages/best-of-patagonia"
+      ]
+    },
+    {
+      "id": "perito-moreno-glacier",
+      "name": "RipioTurismo",
+      "initialAdmission": "conditional",
+      "initialReason": "Пограничный отрезок до границы на общественном автобусе.",
+      "sources": [
+        "https://peritomorenoglacier.com/vacation-packages/el-calafate-el-chalten-torres-del-paine-7-nights-tour-package/"
+      ]
+    },
+    {
+      "id": "patago",
+      "name": "Patago",
+      "initialAdmission": "conditional",
+      "initialReason": "Переезд между странами на рейсовом автобусе.",
+      "sources": [
+        "https://patago.com/en/patagonia-argentina-and-chile/"
+      ]
+    },
+    {
+      "id": "pacific-reps",
+      "name": "Pacific Reps",
+      "initialAdmission": "conditional",
+      "initialReason": "Частная машина только до границы; дальше обычный автобус.",
+      "sources": [
+        "https://www.pacificrepschile.com/es/idea/53961151/circuito-por-patagonia-chilena-argentina"
+      ]
+    },
+    {
+      "id": "fitz-roy-expediciones",
+      "name": "Fitz Roy Expediciones",
+      "initialAdmission": "conditional",
+      "initialReason": "На аргентинском участке выбран Вьедма; поездка к Перито-Морено в пакете не заявлена.",
+      "sources": [
+        "https://fitzroyexpediciones.com.ar/el-chalten-packages/fitz-roy-and-torres-del-paine-9-days/"
+      ]
+    },
+    {
+      "id": "viatges-jet-lag",
+      "name": "Viatges Jet Lag",
+      "initialAdmission": "conditional",
+      "initialReason": "Для пересечения границы в перечне включённого указан автобусный билет.",
+      "sources": [
+        "https://viatgesjetlag.com/es/destino/viaje-argentina-y-chile-patagonia-en-privado/"
+      ]
+    },
+    {
+      "id": "patagonia-argentina",
+      "name": "Patagonia-Argentina.Com",
+      "initialAdmission": "conditional",
+      "initialReason": "Экскурсия возвращается в Эль-Калафате в тот же день; отдельная база в районе Пуэрто-Наталеса не заявлена.",
+      "sources": [
+        "https://www.patagonia-argentina.com/en/tours/el-calafate-and-torres-del-paine-express/"
+      ]
+    }
+  ],
+  "scale": [
+    0,
+    0.5,
+    1
+  ],
+  "search": "GAEO_IR_SEARCH_BUDGET_V1: максимум две фактически начатые адресные попытки для каждой семантически одинаковой пары участник–критерий. Исторический журнал и факты переносим. Достаточные относящиеся доказательства закрывают проверку сразу. Исчерпанное отсутствие публичного подтверждения даёт 0; незавершённость и конфликт сохраняются, условные участники вне расчёта до установления допуска.",
+  "base": "Взвешенная сумма фиксированных подтверждённых баллов (0/0,5/1).",
+  "adverse": "Для цели сумма взвешенных нижних границ, для каждого конкурента сумма взвешенных верхних. Нули, закрытые после исчерпания поиска, сохраняются на обеих границах. Незакрытый поиск не заменяется нулём.",
+  "monteCarlo": {
+    "N": 50000,
+    "seed": 2095265759,
+    "generator": "xorshift32",
+    "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+    "varied": "weights",
+    "weightMultiplier": [
+      0.7,
+      1.3
+    ],
+    "normalizeTo": 100,
+    "fixedEvidence": true,
+    "sharedWeightsAcrossParticipants": true,
+    "strictWinEpsilon": 1e-9,
+    "wilsonConfidence": 0.95,
+    "wilsonLowerThreshold": 0.7
+  },
+  "limitations": [
+    "Критерии оценивают только открытую карточку и наблюдаемые условия на дату чтения.",
+    "При неопределённом формате решения о допуске откладываются; техническая недоступность не подтверждает свойство.",
+    "Результат не распространяется на все маршруты Патагонии, стоимость конкретного заказа или физическую доступность места."
+  ]
+}

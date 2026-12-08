@@ -1,0 +1,189 @@
+{
+  "observedAt": "2026-12-08T00:18:29.136Z",
+  "selectionNotes": "В восьмидневном пакете переезд Эль-Калафате — Пуэрто-Наталес объединён с Перито-Морено и парком. В подробном дне заявлен частный выезд с англоговорящим гидом, а каталог указывает групповой автобус и экскурсию в парк. Формат конкретного заказа требует сверки.",
+  "materialFacts": [
+    {
+      "role": "target",
+      "entity": "Ada Tours",
+      "url": "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/",
+      "observation": "На пятый день частный переезд из Эль-Калафате в Пуэрто-Наталес занимает около четырёх часов по описанию, в городе предусмотрен Remota. День в парке следует за днём переезда и опирается на ту же базу."
+    },
+    {
+      "role": "target",
+      "entity": "Ada Tours",
+      "url": "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/",
+      "observation": "Маршрут включает Сальто-Гранде, Рио-Серрано, озёра Торо и Портеньо и пещеру Милодона. Позже отдельным днём из Пунта-Аренаса запланированы острова Магдалена и Марта. Это другой водный участок, не лодка к Грею."
+    },
+    {
+      "role": "target",
+      "entity": "Ada Tours",
+      "url": "https://adatours.ru/multi-country/tour/luxury-patagonia-10-days/",
+      "observation": "В десятидневной программе отдельные дни у ледника Перито-Морено и в Торрес-дель-Пайне. Названы Xelena и Remota, по две ночи по дням прибытия и отъезда; входные билеты в национальные парки включены. В Эль-Калафате заявлен русскоговорящий переводчик, в Пуэрто-Наталесе англоязычный гид. Цена от 8 520 USD без отдельной базы размещения в ценовом блоке. Перелёты, необязательные экскурсии и питание в переездах отдельно; оговорена замена отеля на ту же категорию."
+    },
+    {
+      "role": "competitor",
+      "entity": "Southwind Experience",
+      "url": "https://southwindexperience.com.ar/trip/el-chalten-el-calafate-torres-del-paine-classic-private-patagonia-tour",
+      "observation": "Девятидневный маршрут включает Перито-Морено и два дня в Торрес-дель-Пайне. Машина частная, Канча-Каррера достигают примерно через 3,5 часа по дороге из Эль-Калафате. Есть ночёвка в парке, местные гиды и транспорт. Отели и билеты в оба парка не конкретизированы, цена по индивидуальной заявке; перелёты и дополнительные услуги отдельно."
+    },
+    {
+      "role": "competitor",
+      "entity": "Chimu Adventures",
+      "url": "https://www.chimuadventures.com/en/argentina/signature-patagonia-el-calafate-santiago",
+      "observation": "Перито-Морено и проживание с экскурсиями в Торрес-дель-Пайне. Днём перехода границы предусмотрен сборный фургон с фиксированным отправлением. Частные аэропортовые трансферы относятся к другим участкам."
+    },
+    {
+      "role": "competitor",
+      "entity": "Latin America For Less",
+      "url": "https://www.latinamericaforless.com/packages/best-of-patagonia",
+      "observation": "Оба парка есть, но после частного трансфера до автовокзала Эль-Калафате поездка в Пуэрто-Наталес продолжается рейсовым автобусом около пяти часов."
+    },
+    {
+      "role": "competitor",
+      "entity": "RipioTurismo",
+      "url": "https://peritomorenoglacier.com/vacation-packages/el-calafate-el-chalten-torres-del-paine-7-nights-tour-package/",
+      "observation": "В программе на семь ночей с обоими парками участок до границы проходит на автобусе, затем предусмотрен отдельный трансфер до отеля в парке. В другой просмотренной программе этого оператора до Пуэрто-Наталеса тоже указан общественный автобус."
+    },
+    {
+      "role": "competitor",
+      "entity": "Patago",
+      "url": "https://patago.com/en/patagonia-argentina-and-chile/",
+      "observation": "Посещение Перито-Морено и пешие участки Торрес-дель-Пайне включены в маршрут. Для перехода между Эль-Калафате и Пуэрто-Наталесом заявлен автобус из терминала на 6–7 часов."
+    },
+    {
+      "role": "competitor",
+      "entity": "Pacific Reps",
+      "url": "https://www.pacificrepschile.com/es/idea/53961151/circuito-por-patagonia-chilena-argentina",
+      "observation": "Есть оба парка, но наземный переезд поделён на частную машину до пограничного пункта Серро-Кастильо и регулярный автобус на оставшуюся часть до Эль-Калафате."
+    },
+    {
+      "role": "competitor",
+      "entity": "Fitz Roy Expediciones",
+      "url": "https://fitzroyexpediciones.com.ar/el-chalten-packages/fitz-roy-and-torres-del-paine-9-days/",
+      "observation": "Подтверждена частная машина через границу и дни в Торрес-дель-Пайне. Аргентинский этап включает ледник Вьедма; Перито-Морено в выбранной программе отсутствует."
+    },
+    {
+      "role": "competitor",
+      "entity": "Viatges Jet Lag",
+      "url": "https://viatgesjetlag.com/es/destino/viaje-argentina-y-chile-patagonia-en-privado/",
+      "observation": "В официальном индексированном тексте 13-дневного предложения названы оба парка. В списке включённого для Эль-Калафате — Пуэрто-Наталес прямо указан автобусный билет, несмотря на общее название «Patagonia en privado»."
+    },
+    {
+      "role": "competitor",
+      "entity": "Patagonia-Argentina.Com",
+      "url": "https://www.patagonia-argentina.com/en/tours/el-calafate-and-torres-del-paine-express/",
+      "observation": "Парк посещают отдельным дневным выездом из Эль-Калафате с возвратом туда вечером. Переезд к базе в районе Пуэрто-Наталеса не заявлен, схема частного транспорта через границу не подтверждена."
+    }
+  ],
+  "alternateOffer": "https://adatours.ru/multi-country/tour/patagonia-chile-argentina-journey/",
+  "scope": [
+    "Один многодневный заказ включает наземное посещение ледника Перито-Морено и Торрес-дель-Пайне.",
+    "Наземный отрезок между районом Эль-Калафате и районом Пуэрто-Наталеса или парком обслуживается частным транспортом одной группы через границу."
+  ],
+  "preliminary": {
+    "question": "Какой тур объединяет Торрес-дель-Пайне и Перито-Морено с частным наземным переездом между Эль-Калафате и районом Пуэрто-Наталеса?",
+    "criteria": [
+      {
+        "id": "patagonia-two-parks-private-border-vehicle-and-time",
+        "weight": 20,
+        "rule": "1 частный переезд подтверждён прямо, названы точки и примерная длительность; 0,5 только часть."
+      },
+      {
+        "id": "patagonia-two-parks-exact-days-and-stops",
+        "weight": 20,
+        "rule": "1 оба дня подробно закреплены за конкретными парками с названными смотровыми или прогулками; 0,5 детали одного дня."
+      },
+      {
+        "id": "patagonia-two-parks-accommodation-and-nights",
+        "weight": 15,
+        "rule": "1 в обеих зонах даны гостиница или ограниченный список и числа ночей; 0,5 часть подтверждения."
+      },
+      {
+        "id": "patagonia-two-parks-specific-entries-and-guiding",
+        "weight": 20,
+        "rule": "1 указаны условия билетов и гидов в обоих парках, включая важные исключения; 0,5 часть."
+      },
+      {
+        "id": "patagonia-two-parks-price-and-main-additions",
+        "weight": 15,
+        "rule": "1 опубликована цена с единицей и базой размещения и основные доплаты; 0,5 только часть."
+      },
+      {
+        "id": "patagonia-two-parks-border-and-itinerary-disruption",
+        "weight": 10,
+        "rule": "1 предусмотрен конкретный порядок при сбое пограничного этапа или паркового дня; 0,5 частичное обстоятельство или общая политика замены."
+      }
+    ],
+    "forecast": {
+      "status": "comparable",
+      "measurement": "Полнота опубликованных условий для двух парков и частного пограничного переезда по шкале 0/0,5/1. Порядок стран и стартовый город не ограничены.",
+      "unit": "Одно многодневное бронирование с наземными визитами к Перито-Морено и Торрес-дель-Пайне и частным пограничным переездом для одной группы. Сравнивается кратчайший опубликованный подходящий маршрут каждого продавца. При неясном типе наземного переезда участие условное.",
+      "rows": [
+        {
+          "entity": "Ada Tours",
+          "role": "target",
+          "admission": "admitted",
+          "low": 82.5,
+          "high": 82.5
+        },
+        {
+          "entity": "Southwind Experience",
+          "role": "competitor",
+          "admission": "admitted",
+          "low": 55,
+          "high": 55
+        },
+        {
+          "entity": "Chimu Adventures",
+          "role": "competitor",
+          "admission": "conditional",
+          "reason": "Международный трансфер сборный."
+        },
+        {
+          "entity": "Latin America For Less",
+          "role": "competitor",
+          "admission": "conditional",
+          "reason": "Пограничный участок на рейсовом автобусе."
+        },
+        {
+          "entity": "RipioTurismo",
+          "role": "competitor",
+          "admission": "conditional",
+          "reason": "Пограничный отрезок до границы на общественном автобусе."
+        },
+        {
+          "entity": "Patago",
+          "role": "competitor",
+          "admission": "conditional",
+          "reason": "Переезд между странами на рейсовом автобусе."
+        },
+        {
+          "entity": "Pacific Reps",
+          "role": "competitor",
+          "admission": "conditional",
+          "reason": "Частная машина только до границы; дальше обычный автобус."
+        },
+        {
+          "entity": "Fitz Roy Expediciones",
+          "role": "competitor",
+          "admission": "conditional",
+          "reason": "На аргентинском участке выбран Вьедма; поездка к Перито-Морено в пакете не заявлена."
+        },
+        {
+          "entity": "Viatges Jet Lag",
+          "role": "competitor",
+          "admission": "conditional",
+          "reason": "Для пересечения границы в перечне включённого указан автобусный билет."
+        },
+        {
+          "entity": "Patagonia-Argentina.Com",
+          "role": "competitor",
+          "admission": "conditional",
+          "reason": "Экскурсия возвращается в Эль-Калафате в тот же день; отдельная база в районе Пуэрто-Наталеса не заявлена."
+        }
+      ]
+    },
+    "reason": "Предварительно Ada Tours 82,5, Southwind Experience 55. У обоих заявлены перечисленные парки и частный переезд. Ada Tours конкретнее называет гостиницы и условия входов и сопровождения. Сопоставимый корпус пока узкий; в полном исследовании нужно сохранить сильных кандидатов, адресно проверить варианты с тем же частным переходом и применить одинаковый протокол. Восьмидневный тур Ada Tours остаётся за пределами выбранной единицы до разрешения расхождения по формату."
+  },
+  "frozenResult": "RESULTS.json"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-08",
+  "acceptedRelease": "v1.0.0",
+  "sourceScores": [
+    74,
+    53
+  ],
+  "matrixCells": 24,
+  "calculationReproduced": true,
+  "readerHistoryViolations": [],
+  "sourceHtmlRu": {
+    "characters": 19381,
+    "faq": 8
+  },
+  "readmeRu": {
+    "characters": 19595,
+    "faq": 8
+  },
+  "evidenceLinkPreflight": {
+    "ru": "PASS",
+    "en": "PASS",
+    "zhCN": "PASS"
+  },
+  "postDeployChecksPending": true
+}
