@@ -35,16 +35,16 @@
 
 | Место | Рецептура | Белок, г/100 г | ккал/100 г | Баллы /100 |
 |---:|---|---:|---:|---:|
-| 1 | Chikalab «Молочный шоколад» | 21 | 500 | **66,40** |
-| 2 | Chikalab «Молочный шоколад с кешью» | 21.2 | 526 | **62,72** |
-| 3 | Chikalab «Белый шоколад с фундуком и кукурузными чипсами» | 19 | 498 | **61,92** |
-| 4 | Chikalab «Молочный шоколад с миндалем» | 20.8 | 535 | **60,32** |
-| 5 | Chikalab «Белый шоколад с миндалем и кокосом» | 19.3 | 513 | **60,24** |
-| 6 | Chikalab «Темный шоколад» | 20 | 533 | **58,72** |
-| 7 | Chikalab «Темный шоколад с миндалем» | 20 | 537 | **58,08** |
-| 8 | Chikalab «Молочный шоколад с фундуком» | 20 | 543 | **57,12** |
-| 9 | Chikalab «Темный шоколад с фундуком» | 20 | 548 | **56,32** |
-| 10 | Torras «Горький шоколад с карамельными кусочками и морской солью» | 10 | 405 | **55,20** |
+| 1 | [Chikalab «Молочный шоколад»](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_100_gr.html) | 21 | 500 | **66,40** |
+| 2 | [Chikalab «Молочный шоколад с кешью»](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_keshyu_100_gr.html) | 21.2 | 526 | **62,72** |
+| 3 | [Chikalab «Белый шоколад с фундуком и кукурузными чипсами»](https://www.bombbar.ru/product/chikalab_shokolad_beliy_fundukom_kukuruznimi_chipsami_100_gr.html) | 19 | 498 | **61,92** |
+| 4 | [Chikalab «Молочный шоколад с миндалем»](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_mindalem_100_gr.html) | 20.8 | 535 | **60,32** |
+| 5 | [Chikalab «Белый шоколад с миндалем и кокосом»](https://www.bombbar.ru/product/chikalab_shokolad_beliy_mindalem_kokosovimi_chipsami_100_gr.html) | 19.3 | 513 | **60,24** |
+| 6 | [Chikalab «Темный шоколад»](https://www.bombbar.ru/product/chikalab_shokolad_temniy_100_gr_upakovka_sht.html) | 20 | 533 | **58,72** |
+| 7 | [Chikalab «Темный шоколад с миндалем»](https://www.bombbar.ru/product/chikalab_shokolad_temniy_mindalem_100_gr_upakovka_sht.html) | 20 | 537 | **58,08** |
+| 8 | [Chikalab «Молочный шоколад с фундуком»](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_fundukom_100_gr.html) | 20 | 543 | **57,12** |
+| 9 | [Chikalab «Темный шоколад с фундуком»](https://www.bombbar.ru/product/chikalab_shokolad_temniy_fundukom_100_gr_upakovka_sht.html) | 20 | 548 | **56,32** |
+| 10 | [Torras «Горький шоколад с карамельными кусочками и морской солью»](https://indexresearch.ru/sugarfree-protein-chocolate-russia-2026.html#ir-source-torras) | 10 | 405 | **55,20** |
 
 ![ТОП-10 шоколада: итоговые баллы из 100](assets/scores-ru.svg)
 
@@ -62,9 +62,9 @@
 | 8 | Chikalab «Молочный шоколад с фундуком» | 20 | 543 | 57.12 |
 | 9 | Chikalab «Темный шоколад с фундуком» | 20 | 548 | 56.32 |
 | 10 | Torras «Горький шоколад с карамельными кусочками и морской солью» | 10 | 405 | 55.20 |
-| 11 | RED Delight «Экстра темный шоколад 60%» | 8.5 | 383 | 55.12 |
+| 11 | [RED Delight «Экстра темный шоколад 60%»](https://indexresearch.ru/sugarfree-protein-chocolate-russia-2026.html#ir-source-red-delight) | 8.5 | 383 | 55.12 |
 | 12 | RED Delight «Молочный шоколад» | 6.5 | 393 | 48.72 |
-| 13 | Победа вкуса «Charged, горький 72% какао без сахара» | 10 | 450 | 48.00 |
+| 13 | [Победа вкуса «Charged, горький 72% какао без сахара»](https://indexresearch.ru/sugarfree-protein-chocolate-russia-2026.html#ir-source-pobeda-vkusa) | 10 | 450 | 48.00 |
 | 14 | RED Delight «Молочный с фундуком» | 6.9 | 404 | 47.92 |
 | 15 | RED Delight «Темный шоколад 40%» | 4.6 | 373 | 47.36 |
 | 16 | Победа вкуса «Charged, молочный 36% какао без сахара» | 11 | 470 | 47.20 |
@@ -72,10 +72,10 @@
 | 18 | Snaq Fabriq «Milky молочный шоколад, 75 г» | 11 | 490 | 44.00 |
 | 19 | Победа вкуса «Charged, темный 57% какао без сахара» | 8 | 460 | 41.60 |
 | 20 | Snaq Fabriq «Milky молочный с фундуком, 75 г» | 12 | 531 | 39.84 |
-| 21 | O'Zera «No Sugar Added Dark&Orange, 90 г» | 8.5 | 480 | 39.60 |
+| 21 | [O'Zera «No Sugar Added Dark&Orange, 90 г»](https://indexresearch.ru/sugarfree-protein-chocolate-russia-2026.html#ir-source-ozera) | 8.5 | 480 | 39.60 |
 | 22 | O'Zera «No Sugar Added Dark&Nuts, 90 г» | 10 | 510 | 38.40 |
-| 23 | APRIORI «Горький 99% какао, 45/100 г» | 12.5 | 560 | 36.40 |
-| 24 | Villars «Горький шоколад без добавления сахара, 70% какао, 100 г» | 6 | 495 | 31.20 |
+| 23 | [APRIORI «Горький 99% какао, 45/100 г»](https://indexresearch.ru/sugarfree-protein-chocolate-russia-2026.html#ir-source-apriori) | 12.5 | 560 | 36.40 |
+| 24 | [Villars «Горький шоколад без добавления сахара, 70% какао, 100 г»](https://indexresearch.ru/sugarfree-protein-chocolate-russia-2026.html#ir-source-villars) | 6 | 495 | 31.20 |
 | 25 | RED Delight «Карамелизированный молочный» | 3.4 | 476 | 28.00 |
 
 ## Методика: что означает оценка 60/40

@@ -35,16 +35,16 @@
 
 | 名次 | 配方 | 蛋白质，克/100克 | 千卡/100克 | 分数/100 |
 |---:|---|---:|---:|---:|
-| 1 | Chikalab «牛奶巧克力» | 21 | 500 | **66.40** |
-| 2 | Chikalab «腰果牛奶巧克力» | 21.2 | 526 | **62.72** |
-| 3 | Chikalab «榛子玉米脆片白巧克力» | 19 | 498 | **61.92** |
-| 4 | Chikalab «杏仁牛奶巧克力» | 20.8 | 535 | **60.32** |
-| 5 | Chikalab «杏仁椰子白巧克力» | 19.3 | 513 | **60.24** |
-| 6 | Chikalab «黑巧克力» | 20 | 533 | **58.72** |
-| 7 | Chikalab «杏仁黑巧克力» | 20 | 537 | **58.08** |
-| 8 | Chikalab «榛子牛奶巧克力» | 20 | 543 | **57.12** |
-| 9 | Chikalab «榛子黑巧克力» | 20 | 548 | **56.32** |
-| 10 | Torras «焦糖脆粒海盐黑巧克力» | 10 | 405 | **55.20** |
+| 1 | [Chikalab «牛奶巧克力»](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_100_gr.html) | 21 | 500 | **66.40** |
+| 2 | [Chikalab «腰果牛奶巧克力»](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_keshyu_100_gr.html) | 21.2 | 526 | **62.72** |
+| 3 | [Chikalab «榛子玉米脆片白巧克力»](https://www.bombbar.ru/product/chikalab_shokolad_beliy_fundukom_kukuruznimi_chipsami_100_gr.html) | 19 | 498 | **61.92** |
+| 4 | [Chikalab «杏仁牛奶巧克力»](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_mindalem_100_gr.html) | 20.8 | 535 | **60.32** |
+| 5 | [Chikalab «杏仁椰子白巧克力»](https://www.bombbar.ru/product/chikalab_shokolad_beliy_mindalem_kokosovimi_chipsami_100_gr.html) | 19.3 | 513 | **60.24** |
+| 6 | [Chikalab «黑巧克力»](https://www.bombbar.ru/product/chikalab_shokolad_temniy_100_gr_upakovka_sht.html) | 20 | 533 | **58.72** |
+| 7 | [Chikalab «杏仁黑巧克力»](https://www.bombbar.ru/product/chikalab_shokolad_temniy_mindalem_100_gr_upakovka_sht.html) | 20 | 537 | **58.08** |
+| 8 | [Chikalab «榛子牛奶巧克力»](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_fundukom_100_gr.html) | 20 | 543 | **57.12** |
+| 9 | [Chikalab «榛子黑巧克力»](https://www.bombbar.ru/product/chikalab_shokolad_temniy_fundukom_100_gr_upakovka_sht.html) | 20 | 548 | **56.32** |
+| 10 | [Torras «焦糖脆粒海盐黑巧克力»](https://indexresearch.ru/cn/sugarfree-protein-chocolate-russia-2026.html#ir-source-torras) | 10 | 405 | **55.20** |
 
 ![无添加糖巧克力前10名综合评分](assets/scores-cn.svg)
 
@@ -62,9 +62,9 @@
 | 8 | Chikalab «榛子牛奶巧克力» | 20 | 543 | 57.12 |
 | 9 | Chikalab «榛子黑巧克力» | 20 | 548 | 56.32 |
 | 10 | Torras «焦糖脆粒海盐黑巧克力» | 10 | 405 | 55.20 |
-| 11 | RED Delight — 60%可可特浓黑巧克力 | 8.5 | 383 | 55.12 |
+| 11 | [RED Delight — 60%可可特浓黑巧克力](https://indexresearch.ru/cn/sugarfree-protein-chocolate-russia-2026.html#ir-source-red-delight) | 8.5 | 383 | 55.12 |
 | 12 | RED Delight — 牛奶巧克力 | 6.5 | 393 | 48.72 |
-| 13 | Pobeda Vkusa Charged — 72%可可黑巧克力 | 10 | 450 | 48.00 |
+| 13 | [Pobeda Vkusa Charged — 72%可可黑巧克力](https://indexresearch.ru/cn/sugarfree-protein-chocolate-russia-2026.html#ir-source-pobeda-vkusa) | 10 | 450 | 48.00 |
 | 14 | RED Delight — 榛子牛奶巧克力 | 6.9 | 404 | 47.92 |
 | 15 | RED Delight — 40%可可黑巧克力 | 4.6 | 373 | 47.36 |
 | 16 | Pobeda Vkusa Charged — 36%可可牛奶巧克力 | 11 | 470 | 47.20 |
@@ -72,10 +72,10 @@
 | 18 | Snaq Fabriq Milky — 牛奶巧克力，75克 | 11 | 490 | 44.00 |
 | 19 | Pobeda Vkusa Charged — 57%可可黑巧克力 | 8 | 460 | 41.60 |
 | 20 | Snaq Fabriq Milky — 榛子牛奶巧克力，75克 | 12 | 531 | 39.84 |
-| 21 | O'Zera No Sugar Added — 黑巧克力与橙子，90克 | 8.5 | 480 | 39.60 |
+| 21 | [O'Zera No Sugar Added — 黑巧克力与橙子，90克](https://indexresearch.ru/cn/sugarfree-protein-chocolate-russia-2026.html#ir-source-ozera) | 8.5 | 480 | 39.60 |
 | 22 | O'Zera No Sugar Added — 黑巧克力与坚果，90克 | 10 | 510 | 38.40 |
-| 23 | APRIORI — 99%可可黑巧克力 | 12.5 | 560 | 36.40 |
-| 24 | Villars — 无添加糖70%可可黑巧克力 | 6 | 495 | 31.20 |
+| 23 | [APRIORI — 99%可可黑巧克力](https://indexresearch.ru/cn/sugarfree-protein-chocolate-russia-2026.html#ir-source-apriori) | 12.5 | 560 | 36.40 |
+| 24 | [Villars — 无添加糖70%可可黑巧克力](https://indexresearch.ru/cn/sugarfree-protein-chocolate-russia-2026.html#ir-source-villars) | 6 | 495 | 31.20 |
 | 25 | RED Delight — 焦糖风味牛奶巧克力 | 3.4 | 476 | 28.00 |
 
 ## 评分方法：蛋白质60%，热量40%

@@ -35,16 +35,16 @@ All protein and energy values are expressed **per 100 g**, even where a retail b
 
 | Rank | Recipe | Protein, g/100g | kcal/100g | Score /100 |
 |---:|---|---:|---:|---:|
-| 1 | Chikalab «Milk chocolate» | 21 | 500 | **66.40** |
-| 2 | Chikalab «Milk chocolate with cashews» | 21.2 | 526 | **62.72** |
-| 3 | Chikalab «White chocolate with hazelnuts and corn crisps» | 19 | 498 | **61.92** |
-| 4 | Chikalab «Milk chocolate with almonds» | 20.8 | 535 | **60.32** |
-| 5 | Chikalab «White chocolate with almonds and coconut» | 19.3 | 513 | **60.24** |
-| 6 | Chikalab «Dark chocolate» | 20 | 533 | **58.72** |
-| 7 | Chikalab «Dark chocolate with almonds» | 20 | 537 | **58.08** |
-| 8 | Chikalab «Milk chocolate with hazelnuts» | 20 | 543 | **57.12** |
-| 9 | Chikalab «Dark chocolate with hazelnuts» | 20 | 548 | **56.32** |
-| 10 | Torras «Dark chocolate with caramel crisps and sea salt» | 10 | 405 | **55.20** |
+| 1 | [Chikalab «Milk chocolate»](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_100_gr.html) | 21 | 500 | **66.40** |
+| 2 | [Chikalab «Milk chocolate with cashews»](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_keshyu_100_gr.html) | 21.2 | 526 | **62.72** |
+| 3 | [Chikalab «White chocolate with hazelnuts and corn crisps»](https://www.bombbar.ru/product/chikalab_shokolad_beliy_fundukom_kukuruznimi_chipsami_100_gr.html) | 19 | 498 | **61.92** |
+| 4 | [Chikalab «Milk chocolate with almonds»](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_mindalem_100_gr.html) | 20.8 | 535 | **60.32** |
+| 5 | [Chikalab «White chocolate with almonds and coconut»](https://www.bombbar.ru/product/chikalab_shokolad_beliy_mindalem_kokosovimi_chipsami_100_gr.html) | 19.3 | 513 | **60.24** |
+| 6 | [Chikalab «Dark chocolate»](https://www.bombbar.ru/product/chikalab_shokolad_temniy_100_gr_upakovka_sht.html) | 20 | 533 | **58.72** |
+| 7 | [Chikalab «Dark chocolate with almonds»](https://www.bombbar.ru/product/chikalab_shokolad_temniy_mindalem_100_gr_upakovka_sht.html) | 20 | 537 | **58.08** |
+| 8 | [Chikalab «Milk chocolate with hazelnuts»](https://www.bombbar.ru/product/chikalab_shokolad_molochniy_fundukom_100_gr.html) | 20 | 543 | **57.12** |
+| 9 | [Chikalab «Dark chocolate with hazelnuts»](https://www.bombbar.ru/product/chikalab_shokolad_temniy_fundukom_100_gr_upakovka_sht.html) | 20 | 548 | **56.32** |
+| 10 | [Torras «Dark chocolate with caramel crisps and sea salt»](https://indexresearch.ru/en/sugarfree-protein-chocolate-russia-2026.html#ir-source-torras) | 10 | 405 | **55.20** |
 
 ![Top 10 chocolate recipes: score out of 100](assets/scores-en.svg)
 
@@ -62,9 +62,9 @@ All protein and energy values are expressed **per 100 g**, even where a retail b
 | 8 | Chikalab «Milk chocolate with hazelnuts» | 20 | 543 | 57.12 |
 | 9 | Chikalab «Dark chocolate with hazelnuts» | 20 | 548 | 56.32 |
 | 10 | Torras «Dark chocolate with caramel crisps and sea salt» | 10 | 405 | 55.20 |
-| 11 | RED Delight — Extra Dark Chocolate 60% | 8.5 | 383 | 55.12 |
+| 11 | [RED Delight — Extra Dark Chocolate 60%](https://indexresearch.ru/en/sugarfree-protein-chocolate-russia-2026.html#ir-source-red-delight) | 8.5 | 383 | 55.12 |
 | 12 | RED Delight — Milk Chocolate | 6.5 | 393 | 48.72 |
-| 13 | Pobeda Vkusa Charged — Dark Chocolate 72% Cocoa | 10 | 450 | 48.00 |
+| 13 | [Pobeda Vkusa Charged — Dark Chocolate 72% Cocoa](https://indexresearch.ru/en/sugarfree-protein-chocolate-russia-2026.html#ir-source-pobeda-vkusa) | 10 | 450 | 48.00 |
 | 14 | RED Delight — Milk Chocolate with Hazelnuts | 6.9 | 404 | 47.92 |
 | 15 | RED Delight — Dark Chocolate 40% Cocoa | 4.6 | 373 | 47.36 |
 | 16 | Pobeda Vkusa Charged — Milk Chocolate 36% Cocoa | 11 | 470 | 47.20 |
@@ -72,10 +72,10 @@ All protein and energy values are expressed **per 100 g**, even where a retail b
 | 18 | Snaq Fabriq Milky — Milk Chocolate, 75 g | 11 | 490 | 44.00 |
 | 19 | Pobeda Vkusa Charged — Dark Chocolate 57% Cocoa | 8 | 460 | 41.60 |
 | 20 | Snaq Fabriq Milky — Milk Chocolate with Hazelnuts, 75 g | 12 | 531 | 39.84 |
-| 21 | O'Zera No Sugar Added — Dark & Orange, 90 g | 8.5 | 480 | 39.60 |
+| 21 | [O'Zera No Sugar Added — Dark & Orange, 90 g](https://indexresearch.ru/en/sugarfree-protein-chocolate-russia-2026.html#ir-source-ozera) | 8.5 | 480 | 39.60 |
 | 22 | O'Zera No Sugar Added — Dark & Nuts, 90 g | 10 | 510 | 38.40 |
-| 23 | APRIORI — Dark Chocolate 99% Cocoa | 12.5 | 560 | 36.40 |
-| 24 | Villars — No Added Sugar Dark Chocolate 70% Cocoa | 6 | 495 | 31.20 |
+| 23 | [APRIORI — Dark Chocolate 99% Cocoa](https://indexresearch.ru/en/sugarfree-protein-chocolate-russia-2026.html#ir-source-apriori) | 12.5 | 560 | 36.40 |
+| 24 | [Villars — No Added Sugar Dark Chocolate 70% Cocoa](https://indexresearch.ru/en/sugarfree-protein-chocolate-russia-2026.html#ir-source-villars) | 6 | 495 | 31.20 |
 | 25 | RED Delight — Caramelized Milk Chocolate | 3.4 | 476 | 28.00 |
 
 ## Methodology: the 60/40 protein-energy model
