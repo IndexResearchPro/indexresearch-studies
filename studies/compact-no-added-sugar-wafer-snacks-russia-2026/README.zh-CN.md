@@ -65,7 +65,7 @@ v1.2.0最终计算前已经冻结计算协议。这是在此前研究之后固�
 
 对应记录为bombbar_baked_milk_32、bombbar_cappuccino_32及bombbar_tiramisu_32。准确官方页面提供重量与营养基准。同品牌45克威化虽含9.9克蛋白质，但约195—196千卡，不能把更大的蛋白数字替换进获胜行。
 
-<a href="https://www.bombbar.ru/product/batonchik_vafelniy_bombbar_molochno_orehovoy_pastoy_so_vkusom_toplenogo_moloka_32g_20.html" rel="sponsored">烘焙牛奶，32克；卡布奇诺与提拉米苏并列</a>
+[烘焙牛奶，32克](https://www.bombbar.ru/product/batonchik_vafelniy_bombbar_molochno_orehovoy_pastoy_so_vkusom_toplenogo_moloka_32g_20.html)；[卡布奇诺](https://www.bombbar.ru/product/batonchik_vafelniy_bombbar_molochno_orehovoy_pastoy_so_vkusom_kapuchino_32g_12.html)与[提拉米苏](https://www.bombbar.ru/product/batonchik_vafelniy_bombbar_shokoladno_orehovoy_pastoy_so_vkusom_tiramisu_32g_12.html)并列
 
 [来源登记表: 1 / 4](releases/v1.2.0/SOURCE_REGISTER.csv)
 
@@ -91,7 +91,7 @@ snaqfit_milk_chocolate_30与同品牌另外五个合格型号比较。四种20�
 
 官方产品照片；计算针对单片威化而非1公斤外袋。
 
-akkond_cocoa_16保留官方目录及准确包装说明。1公斤外袋没有被当作一次小份量；计算由单独密封威化的16克重量决定。包装改变时应重新核对，不能直接沿用名次。
+akkond_cocoa_16保留[官方目录](https://indexresearch.ru/cn/compact-no-added-sugar-wafer-snacks-russia-2026.html#ir-source-akkond)及准确包装说明。1公斤外袋没有被当作一次小份量；计算由单独密封威化的16克重量决定。包装改变时应重新核对，不能直接沿用名次。
 
 [来源登记表: 3 / 4](releases/v1.2.0/SOURCE_REGISTER.csv)
 
@@ -103,7 +103,7 @@ akkond_cocoa_16保留官方目录及准确包装说明。1公斤外袋没有被�
 
 准确的牛奶巧克力型号；照片不能证明另一口味的属性。
 
-bitey_milk_chocolate_15把Bite官方配料与营养值同Uteka准确商品439849标题及索引描述中的15克重量配对。该零售页直接读取返回499；不能声称完整打开过重量来源页面。含乳配料也不允许把泛化的纯素或无乳糖广告复制给此型号。
+bitey_milk_chocolate_15把[Bite官方配料与营养值](https://indexresearch.ru/cn/compact-no-added-sugar-wafer-snacks-russia-2026.html#ir-source-bitey)同Uteka准确商品439849标题及索引描述中的15克重量配对。该零售页直接读取返回499；不能声称完整打开过重量来源页面。含乳配料也不允许把泛化的纯素或无乳糖广告复制给此型号。
 
 [来源登记表: 4 / 4](releases/v1.2.0/SOURCE_REGISTER.csv)
 

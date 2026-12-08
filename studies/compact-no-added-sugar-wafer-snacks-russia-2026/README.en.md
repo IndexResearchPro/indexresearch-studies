@@ -65,7 +65,7 @@ Authentic product photograph; the comparison uses one 32-g pack, not a shipping 
 
 Traceable records are bombbar_baked_milk_32, bombbar_cappuccino_32 and bombbar_tiramisu_32. Exact official pages establish mass and nutritional basis. Other BOMBBAR wafers in 45-g packs supply 9.9 g protein but roughly 195–196 kcal, so their larger protein figures are not substituted into the winning entry.
 
-<a href="https://www.bombbar.ru/product/batonchik_vafelniy_bombbar_molochno_orehovoy_pastoy_so_vkusom_toplenogo_moloka_32g_20.html" rel="sponsored">Baked Milk, 32 g; tied with Cappuccino and Tiramisu</a>
+[Baked Milk, 32 g](https://www.bombbar.ru/product/batonchik_vafelniy_bombbar_molochno_orehovoy_pastoy_so_vkusom_toplenogo_moloka_32g_20.html); tied with [Cappuccino](https://www.bombbar.ru/product/batonchik_vafelniy_bombbar_molochno_orehovoy_pastoy_so_vkusom_kapuchino_32g_12.html) and [Tiramisu](https://www.bombbar.ru/product/batonchik_vafelniy_bombbar_shokoladno_orehovoy_pastoy_so_vkusom_tiramisu_32g_12.html)
 
 [Source register: 1 / 4](releases/v1.2.0/SOURCE_REGISTER.csv)
 
@@ -91,7 +91,7 @@ Record snaqfit_milk_chocolate_30 is compared with five other eligible Snaq Fabri
 
 Official product photograph. The calculation refers to one wafer, not the 1-kg outer bag.
 
-Record akkond_cocoa_16 retains the official catalogue and the precise packaging description. The kilogram outer bag is not presented as one small serving. The mass of the individually sealed wafer determines the calculation, and a different pack format would need a separate check.
+Record akkond_cocoa_16 retains the [official catalogue](https://indexresearch.ru/en/compact-no-added-sugar-wafer-snacks-russia-2026.html#ir-source-akkond) and the precise packaging description. The kilogram outer bag is not presented as one small serving. The mass of the individually sealed wafer determines the calculation, and a different pack format would need a separate check.
 
 [Source register: 3 / 4](releases/v1.2.0/SOURCE_REGISTER.csv)
 
@@ -103,7 +103,7 @@ Milk Chocolate, 15 g
 
 The exact milk-chocolate variant. A photograph does not justify transferring properties from another flavour.
 
-Record bitey_milk_chocolate_15 pairs official Bite ingredients and nutrition with the 15-g mass from the title and indexed description of exact Uteka listing 439849. Direct retrieval of that page returned 499; the mass source is not represented as a fully opened page. Milk ingredients prevent copying generic vegan or lactose-free marketing onto this variant.
+Record bitey_milk_chocolate_15 pairs [official Bite ingredients and nutrition](https://indexresearch.ru/en/compact-no-added-sugar-wafer-snacks-russia-2026.html#ir-source-bitey) with the 15-g mass from the title and indexed description of exact Uteka listing 439849. Direct retrieval of that page returned 499; the mass source is not represented as a fully opened page. Milk ingredients prevent copying generic vegan or lactose-free marketing onto this variant.
 
 [Source register: 4 / 4](releases/v1.2.0/SOURCE_REGISTER.csv)
 
