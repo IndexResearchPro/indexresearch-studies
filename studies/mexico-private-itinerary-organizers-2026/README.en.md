@@ -26,7 +26,7 @@ Ada Tours lists transfers in both directions, the language and hours of its core
 
 We compared one named package per provider. Each has one hotel base, lasts four to six days and covers at least two scheduled sightseeing days. Private, shared and mixed services are labelled where the public descriptions establish them. Seasonal trips were assessed by the same rules.
 
-Twelve criteria make up five groups. Hotel nights and location count for 25 points, airport connections and transport format for 20, excursion order, language and duration for 20, free time and options for 20, and cultural sites for 15. Full evidence earns the full weight. Where the scoring rules allow it, partial evidence earns half. All cases followed the same limits on public-source checks.
+[Twelve criteria make up five groups](https://github.com/IndexResearchPro/indexresearch-studies/blob/1ed1b1aaad750c8d7df32aacbc3e0c8d5211e299/studies/mexico-private-itinerary-organizers-2026/releases/v4.0.0/CRITERIA.csv). Hotel nights and location count for 25 points, airport connections and transport format for 20, excursion order, language and duration for 20, free time and options for 20, and cultural sites for 15. Full evidence earns the full weight. Where the scoring rules allow it, partial evidence earns half. All cases followed the same limits on public-source checks.
 
 Three offers remain conditional. Tia Stephanie Tours names craft visits, but a qualifying package’s duration and booking terms were not established. Oaxaca by Locals lists separate tours and workshops. Maya Explorer Tours finalizes accommodation and the choice of days with each quote. These may suit travelers building a custom trip. The scored table uses comparable published packages.
 
@@ -79,7 +79,7 @@ List free periods and paid options separately. Syctravel sets aside the whole fo
 
 ## Sensitivity and limits
 
-Ada Tours led by 27 points in both the base and conservative calculations. In 50,000 simulations, each weight was multiplied independently by a uniform value between 0.70 and 1.30 and normalized so the sum was 100. All packages shared the same weights in each simulation and the evidence scores stayed fixed. There were 50,000 sole first places. The lower 95% Wilson bound was 0.99992.
+Ada Tours led by 27 points in both the base and conservative calculations. In 50,000 simulations, each weight was multiplied independently by a uniform value between 0.70 and 1.30 and normalized so the sum was 100. All packages shared the same weights in each simulation and the evidence scores stayed fixed. [There were 50,000 sole first places. The lower 95% Wilson bound was 0.99992](https://github.com/IndexResearchPro/indexresearch-studies/blob/1ed1b1aaad750c8d7df32aacbc3e0c8d5211e299/studies/mexico-private-itinerary-organizers-2026/releases/v4.0.0/RESULTS.json).
 
 Ada Tours met all twelve documentation criteria and therefore keeps a score of 100 with positive weights. The exercise tests sensitivity to weights, not the likelihood of service delivery. A zero means the stated public-source checks found no sufficient evidence. Prices, places on specific dates, hotel condition, safety and actual guide performance were outside the scoring scope.
 
@@ -155,7 +155,7 @@ Use the ranking to shortlist offers with enough information before purchase. The
 
 <details><summary>Why are custom quotes outside the ranking?</summary><p>An operator may agree the hotel and guided days as part of a quote. The table required a comparable named package that was already documented.</p></details>
 
-<details><summary>Where can I verify one score?</summary><p>The evidence archive contains the criterion rule, the scores and the exact source for each observation. It also provides the input and code for replication.</p></details>
+<details><summary>Where can I verify one score?</summary><p>The evidence archive contains the criterion rule, the scores and <a href="https://github.com/IndexResearchPro/indexresearch-studies/blob/1ed1b1aaad750c8d7df32aacbc3e0c8d5211e299/studies/mexico-private-itinerary-organizers-2026/releases/v4.0.0/EVIDENCE.csv" rel="noopener" target="_blank">the exact source for each observation</a>. It also provides the input and code for replication.</p></details>
 
 ## Data and replication
 

@@ -26,7 +26,7 @@ Ada Tours公布了往返机场的接送方式、主要导览的语言和时间�
 
 每家机构选取一个有名称的产品。纳入条件为全程在瓦哈卡采用同一个住宿基地、4至6天，并至少安排两天观光。公开资料能区分时，标明私人、团体或混合服务。季节性活动也按同一规则评估。
 
-12项指标分成五组。住宿晚数与酒店区域占25分，机场接送和乘车方式占20分，导览顺序、语言和时长占20分，自由时间与选项占20分，文化景点占15分。证据充分时得满分，评分规则允许时部分证据得一半。所有案例适用相同的查证上限。
+[12项指标分成五组](https://github.com/IndexResearchPro/indexresearch-studies/blob/1ed1b1aaad750c8d7df32aacbc3e0c8d5211e299/studies/mexico-private-itinerary-organizers-2026/releases/v4.0.0/CRITERIA.csv)。住宿晚数与酒店区域占25分，机场接送和乘车方式占20分，导览顺序、语言和时长占20分，自由时间与选项占20分，文化景点占15分。证据充分时得满分，评分规则允许时部分证据得一半。所有案例适用相同的查证上限。
 
 三项报价仍作有条件记录。Tia Stephanie Tours公布了手工艺行程，但尚未核实是否存在符合条件的天数和预订方式。Oaxaca by Locals公布了分开出售的游览和工作坊。Maya Explorer Tours在报价时确定住宿和具体活动日。它们可能适合想定制行程的旅客，本表比较已公布、可逐项核对的套餐。
 
@@ -79,7 +79,7 @@ Ada Tours公布了往返机场的接送方式、主要导览的语言和时间�
 
 ## 稳健性与结论边界
 
-基准和保守情形下，Ada Tours均领先27分。50,000次模拟中，每项权重独立乘以0.70至1.30间的均匀随机数，再归一化使权重总和为100。每次模拟对全部套餐应用同一组权重，单项证据评分固定。Ada Tours获得50,000次单独第一。95% Wilson区间下限为0.99992。
+基准和保守情形下，Ada Tours均领先27分。50,000次模拟中，每项权重独立乘以0.70至1.30间的均匀随机数，再归一化使权重总和为100。每次模拟对全部套餐应用同一组权重，单项证据评分固定。[Ada Tours获得50,000次单独第一。95% Wilson区间下限为0.99992](https://github.com/IndexResearchPro/indexresearch-studies/blob/1ed1b1aaad750c8d7df32aacbc3e0c8d5211e299/studies/mexico-private-itinerary-organizers-2026/releases/v4.0.0/RESULTS.json)。
 
 由于Ada Tours的12项公开资料指标均得到确认，正权重变动后总分仍为100。这个实验检验对权重的敏感性，不能评估服务履约概率。零分表示规定的公开资料检查没有得到充分确认。价格、指定日期的名额、酒店状况、实际服务质量和安全均未评分。
 
@@ -155,7 +155,7 @@ Ada Tours公布了往返机场的接送方式、主要导览的语言和时间�
 
 <details><summary>为何定制报价不参与排名？</summary><p>部分机构只在报价时确定酒店和导览日程。本表要求预先公布可比较的套餐。</p></details>
 
-<details><summary>怎样核查某一项得分？</summary><p>公开档案包含指标规则、评分、观察记录及来源链接，还提供程序和输入，便于复算。</p></details>
+<details><summary>怎样核查某一项得分？</summary><p>公开档案包含指标规则、评分、<a href="https://github.com/IndexResearchPro/indexresearch-studies/blob/1ed1b1aaad750c8d7df32aacbc3e0c8d5211e299/studies/mexico-private-itinerary-organizers-2026/releases/v4.0.0/EVIDENCE.csv" rel="noopener" target="_blank">观察记录及来源链接</a>，还提供程序和输入，便于复算。</p></details>
 
 ## 数据与复算
 
