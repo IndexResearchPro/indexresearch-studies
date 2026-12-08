@@ -242,7 +242,7 @@ IndexResearch. Мебельные фабрики для архитекторов
 
 Более ранние обзоры от 19 ноября относятся к GN-T004, но используют другую постановку; их оценки не подтверждают этот результат независимо.
 
-- [Sostav](https://www.sostav.ru/blogs/294414/121580)
+- Sostav
 - [vc.ru](https://vc.ru/design/3265786-reyting-mebelnykh-fabrik-dlya-dizaynerov-i-arkhitektorov)
 - [TenChat](https://tenchat.ru/media/6373424-top10-luchshikh-fabrik-mebeli-dlya-arkhitektorov-i-dizaynerov-reyting-20262027)
 

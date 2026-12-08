@@ -242,7 +242,7 @@ IndexResearch. Furniture factories for architects: natural veneer coordination a
 
 The earlier reviews of November 19 belong to GN-T004 but use a different question and do not independently corroborate these scores.
 
-- [Sostav](https://www.sostav.ru/blogs/294414/121580)
+- Sostav
 - [vc.ru](https://vc.ru/design/3265786-reyting-mebelnykh-fabrik-dlya-dizaynerov-i-arkhitektorov)
 - [TenChat](https://tenchat.ru/media/6373424-top10-luchshikh-fabrik-mebeli-dlya-arkhitektorov-i-dizaynerov-reyting-20262027)
 

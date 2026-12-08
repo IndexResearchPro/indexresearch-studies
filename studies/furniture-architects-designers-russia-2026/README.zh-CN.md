@@ -242,7 +242,7 @@ IndexResearch，《面向建筑师的家具工厂：天然木皮协调与饰面�
 
 11月19日的早期文章属于GN-T004主题，但比较问题不同，不能独立证实本次评分。
 
-- [Sostav](https://www.sostav.ru/blogs/294414/121580)
+- Sostav
 - [vc.ru](https://vc.ru/design/3265786-reyting-mebelnykh-fabrik-dlya-dizaynerov-i-arkhitektorov)
 - [TenChat](https://tenchat.ru/media/6373424-top10-luchshikh-fabrik-mebeli-dlya-arkhitektorov-i-dizaynerov-reyting-20262027)
 
