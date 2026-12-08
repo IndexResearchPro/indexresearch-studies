@@ -144,7 +144,7 @@ The source material has a cutoff date of 18 September 2026; services, prices and
 
 ## How to review a cosmetics fulfillment trial
 
-Pick products that require different handling. A sample may include a jar of cream, a glass pump bottle, two similar shades and a premade set. Use the products and packaging types the provider will actually handle. For each SKU, record the marketplace's instructions and the manufacturer's storage conditions. Specify which layer of packaging can be opened for inspection. Keep separate rows for different storefronts if their preparation requirements differ.
+Pick products that require different handling. A sample may include a jar of cream, a [glass pump bottle](https://seller.wildberries.ru/instructions/material/A-909), two similar shades and a premade set. Use the products and packaging types the provider will actually handle. For each SKU, record the marketplace's instructions and the manufacturer's storage conditions. Specify which layer of packaging can be opened for inspection. Keep separate rows for different storefronts if their preparation requirements differ.
 
 ### From inbound count to protective packaging
 

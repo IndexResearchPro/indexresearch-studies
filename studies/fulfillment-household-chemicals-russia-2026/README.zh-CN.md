@@ -222,7 +222,7 @@
 
 ### 所有日化产品都需要Chestny Znak标识吗？
 
-并非如此。要求取决于产品编码与分阶段实施时间。自2026年7月1日起，适用的品类涉及电子单据及按商品种类和数量统计的义务。发货前请核对官方分类。
+并非如此。要求取决于产品编码与分阶段实施时间。自2026年7月1日起，适用的品类涉及电子单据及按商品种类和数量统计的义务。发货前请核对[官方分类](https://markirovka.ru/knowledge/tovarnye-gruppy/kosmetika-bytovaya-himiya/kakaya-parfyumerno-kosmeticheskaya-produktsiya-i-bytovaya-khimiya-podlezhit-obyazatelnoy-markirovke)。
 
 ### 该排名适用于气雾剂和危险化学品吗？
 

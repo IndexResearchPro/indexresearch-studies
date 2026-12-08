@@ -125,7 +125,7 @@ The charts visualize the published scores and weights only. They are not a subst
 
 - Send the operator a safety data sheet, container photographs, SKU list, volumes and storage requirements. Dangerous or flammable chemicals need a separate admission check.
 - Request a documented incoming-inspection routine for seals, leaks, deformation, batch identity and rejected units.
-- Test shrink film, bubble wrap, sealed bags and transport boxes on a real sample. Check barcode readability after final packaging.
+- Test [shrink film, bubble wrap, sealed bags and transport boxes](https://seller-edu.ozon.ru/libra/fbo/gruzomesta-i-podgotovka-k-otgruzke/package) on a real sample. Check barcode readability after final packaging.
 - Break quotations into receiving, quality checks, packing, labelling, storage and transport, including handling of defective units.
 - Define acceptance evidence: completed boxes or pallets, marketplace hand-off and any exceptions.
 - Ask for a comparable reference case where the original publication lacks one. Missing evidence is not evidence of incapability.

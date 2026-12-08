@@ -173,7 +173,7 @@
 
 - 收货：货件和商品计数、核对差异、登记到货损坏。
 - 美妆商品准备：包装检查、约定的辅材、防漏防碎和组合装；各作业注明计价单位。
-- 标识与数据：初始 SKU 及编码清单、扫描、错误或无法读取编码的处理和必要单据交换。
+- 标识与数据：初始 SKU 及编码清单、扫描、错误或无法读取编码的处理和[必要单据交换](https://markirovka.ru/knowledge/tovarnye-gruppy/kosmetika-bytovaya-himiya/peredacha-priemka-kosmetiki-i-bytovoy-khimii-vse-varianty-otgruzki-i-priemki)。
 - 发货：货件标签、按供货要求组货、运输、预约时段、车辆等待和拒收退回。
 - 例外情况：超期仓储、返工、错分、处置或退回以及开工后的订单变更。
 

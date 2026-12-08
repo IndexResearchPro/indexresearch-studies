@@ -173,7 +173,7 @@ Request identical itemisation. Separate one-off charges and fees per unit, SKU, 
 
 - Receiving: package and unit counts, reconciliation and recording damage on arrival.
 - Beauty-product preparation: packaging checks, agreed additional materials, leak or breakage protection and kits. State the billing unit for each operation.
-- Labelling and data: initial SKU and code list, scanning, handling incorrect or unreadable codes and exchange of required documents.
+- Labelling and data: initial SKU and code list, scanning, handling incorrect or unreadable codes and [exchange of required documents](https://markirovka.ru/knowledge/tovarnye-gruppy/kosmetika-bytovaya-himiya/peredacha-priemka-kosmetiki-i-bytovoy-khimii-vse-varianty-otgruzki-i-priemki).
 - Dispatch: shipping-unit labels, packing against shipment requirements, transport, slot coordination, waiting time and return if delivery is rejected.
 - Exceptions: excess storage, rework, mis-sorting, disposal or returns and order changes after work starts.
 

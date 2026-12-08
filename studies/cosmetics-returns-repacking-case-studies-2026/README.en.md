@@ -130,7 +130,7 @@ The EV GROUP testimonial about EVIENE Professional cosmetics for Ozon describes 
 
 2. Define the inspection sequence: outer container, cap or pump, and leakage. For each exception, specify its status, evidence and decision owner. New packaging alone does not establish the condition of the contents.
 
-3. Describe the protective layer and its function for the exact container. If it covers the code, identify the duplicate-label location. Require scanning after final packaging so the check applies to the unit handed over.
+3. Describe the [protective layer and its function for the exact container](https://seller.wildberries.ru/instructions/material/A-909). If it covers the code, identify the duplicate-label location. Require scanning after final packaging so the check applies to the unit handed over.
 
 4. Separate accepted, questionable, excluded and reworked units. Request shipment-level quantities, timing and evidence of operations; a generic claim about inventory management is not a substitute for that report.
 

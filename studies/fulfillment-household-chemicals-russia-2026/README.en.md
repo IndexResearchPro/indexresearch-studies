@@ -222,7 +222,7 @@ The original article stated that the leader remained first across 50,000 weight 
 
 ### Does every household-chemicals item require Chestny Znak labelling?
 
-No. Obligations depend on product codes and the rollout schedule. For covered groups, particular electronic-document and volume/assortment reporting requirements apply from July 1, 2026. Check the official classification before shipping.
+No. Obligations depend on product codes and the rollout schedule. For covered groups, particular electronic-document and volume/assortment reporting requirements apply from July 1, 2026. Check the [official classification](https://markirovka.ru/knowledge/tovarnye-gruppy/kosmetika-bytovaya-himiya/kakaya-parfyumerno-kosmeticheskaya-produktsiya-i-bytovaya-khimiya-podlezhit-obyazatelnoy-markirovke) before shipping.
 
 ### Does the ranking cover aerosols and hazardous chemicals?
 
