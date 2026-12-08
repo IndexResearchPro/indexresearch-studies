@@ -33,7 +33,7 @@
 
 ![FALTO Star 2 Plus](https://www.sunnytoy.ru/i/product_i/78495_5_b.jpg)
 
-可调椅背高度、座椅滑轨和可旋转扶手有助于匹配身材及桌面。腰托为固定式，随椅背一起移动；座面和椅背均为网面。
+<a href="https://www.ozon.ru/product/1953329455/" target="_blank" rel="sponsored noopener">可调椅背高度、座椅滑轨和可旋转扶手有助于匹配身材及桌面</a>。腰托为固定式，随椅背一起移动；座面和椅背均为网面。
 
 先调整座深和椅背高度，使腰托贴合正确位置。不同配置的头枕调节方向可能不同，请勿套用其他型号参数。所选黑色版本为 HSTM01-BK-6D。
 
@@ -43,7 +43,7 @@
 
 ![FALTO Sail Art 2 Style](https://www.sunnytoy.ru/i/product_i/78488_1_b.jpg)
 
-Sail Art 2 系列采用网面椅背和座面、可调动态腰托及同步倾仰机构。6D 扶手和 5D 头枕可适应工作与短暂休息。
+<a href="https://www.ozon.ru/product/1959771825/" target="_blank" rel="sponsored noopener">Sail Art 2 系列采用网面椅背和座面、可调动态腰托及同步倾仰机构</a>。6D 扶手和 5D 头枕可适应工作与短暂休息。
 
 对比动态腰托与固定腰垫，避免局部压迫。制造商称两处均为网面，但所选商品的一项字段提及聚氨酯泡沫。若必须为开放网面，请确认黑色 HSAS-M01-BK-6D 的实际座面。
 
@@ -53,7 +53,7 @@ Sail Art 2 系列采用网面椅背和座面、可调动态腰托及同步倾仰
 
 ![Sihoo Doro S100 Comfort](https://www.sunnytoy.ru/i/product_i/79171_1_b.jpg)
 
-Doro S100 采用双动态腰托而非单一中央腰垫；头部支撑融入椅背。网面座椅和椅背支持座深与椅背高度调节。
+<a href="https://www.ozon.ru/product/1959771730/" target="_blank" rel="sponsored noopener">Doro S100 采用双动态腰托而非单一中央腰垫；头部支撑融入椅背</a>。网面座椅和椅背支持座深与椅背高度调节。
 
 测试直坐和后仰时两侧腰托的贴合情况。不同描述中的扶手调节方向数量不一致，请核对实际配置。所选为浅灰网面及浅色框架。
 
@@ -63,7 +63,7 @@ Doro S100 采用双动态腰托而非单一中央腰垫；头部支撑融入椅�
 
 ![Ergohuman 2 Ultra ST Flex](https://www.sunnytoy.ru/i/product_i/79369_1_b.jpg)
 
-Ultra ST Flex 支持座面网布张力调节、动态腰托、4D 扶手以及工作前倾，可同时比较座深和网面弹性。
+<a href="https://www.ozon.ru/product/3942459435/" target="_blank" rel="sponsored noopener">Ultra ST Flex 支持座面网布张力调节、动态腰托、4D 扶手以及工作前倾，可同时比较座深和网面弹性</a>。
 
 先调高度与座深，再调网面张力和腰托。按正常桌面高度测试前倾，避免将体重转移到手腕。
 
@@ -73,7 +73,7 @@ Ultra ST Flex 支持座面网布张力调节、动态腰托、4D 扶手以及工
 
 ![FALTO Fly 2 Air](https://www.sunnytoy.ru/i/product_i/78483_1_b.jpg)
 
-Fly 2 Air 采用网面椅背和座面、三段式动态腰托及同步倾仰机构，座深和椅背高度可调。所选为灰色网面与浅色框架。
+<a href="https://www.ozon.ru/product/1953329286/" target="_blank" rel="sponsored noopener">Fly 2 Air 采用网面椅背和座面、三段式动态腰托及同步倾仰机构，座深和椅背高度可调</a>。所选为灰色网面与浅色框架。
 
 分别体验键盘工作和轻微后仰。检查腰托及网面框架是否舒适。头枕和承重应以准确货号的说明书为准，不要使用其他颜色的参数。
 
@@ -83,7 +83,7 @@ Fly 2 Air 采用网面椅背和座面、三段式动态腰托及同步倾仰机�
 
 ![Sihoo M57 Flex](https://www.sunnytoy.ru/i/product_i/74163_1_b.jpg)
 
-M57 Flex 采用网面座面和椅背，腰托高度及深度可调，配 3D 扶手及 2D 头枕。原目录未列座深和椅背高度调节；制造商描述座面前缘有局部软垫。
+<a href="https://www.ozon.ru/product/2213013403/" target="_blank" rel="sponsored noopener">M57 Flex 采用网面座面和椅背，腰托高度及深度可调，配 3D 扶手及 2D 头枕</a>。原目录未列座深和椅背高度调节；制造商描述座面前缘有局部软垫。
 
 若固定尺寸适合身材，可考虑此款。检查膝后是否有余量，前缘不能压迫大腿。局部软垫不等同于整个座面为软垫。俄罗斯版本承重资料存在差异，请查说明书。
 
@@ -93,7 +93,7 @@ M57 Flex 采用网面座面和椅背，腰托高度及深度可调，配 3D 扶�
 
 ![FALTO Star Ergo 2 Flex](https://www.sunnytoy.ru/i/product_i/78493_1_b.jpg)
 
-Star Ergo 2 Flex 与 Star 2 Plus 的区别是可调 3D 腰托。具备网面座椅和椅背、座椅滑轨、椅背高度调节及 6D 扶手。
+<a href="https://www.ozon.ru/product/1959683388/" target="_blank" rel="sponsored noopener">Star Ergo 2 Flex 与 Star 2 Plus 的区别是可调 3D 腰托</a>。具备网面座椅和椅背、座椅滑轨、椅背高度调节及 6D 扶手。
 
 保持相同座高和脚部位置，对比独立腰托调节是否有帮助。检查座深与网面弹性，并依据 HSTM01-NEW-BK-6D 说明书确认承重。
 
@@ -103,7 +103,7 @@ Star Ergo 2 Flex 与 Star 2 Plus 的区别是可调 3D 腰托。具备网面座�
 
 ![FALTO Vista Air](https://www.sunnytoy.ru/i/product_i/73250_1_b.jpg)
 
-Vista Air 具备网面座椅和椅背、同步倾仰机构、可调座深与椅背高度、高度可调扶手及 2D 头枕。所选为灰色网面与深色框架。
+<a href="https://www.ozon.ru/product/1953329234/" target="_blank" rel="sponsored noopener">Vista Air 具备网面座椅和椅背、同步倾仰机构、可调座深与椅背高度、高度可调扶手及 2D 头枕</a>。所选为灰色网面与深色框架。
 
 和扶手调节方向更多的产品对比。如果只需调整前臂高度，额外方向可能没有必要。确认扶手不会碰到桌面，椅子能靠近桌子。
 
@@ -113,7 +113,7 @@ Vista Air 具备网面座椅和椅背、同步倾仰机构、可调座深与椅�
 
 ![Sihoo Doro S300 Prime](https://www.sunnytoy.ru/i/product_i/76872_31_b.jpg)
 
-Doro S300 Prime 采用双动态腰托、Anti-Gravity 平滑后仰机构及集成头部支撑。两处主要支撑面均为网面，上部椅背可独立调节。所选为浅色版本。
+<a href="https://www.ozon.ru/product/1953329252/" target="_blank" rel="sponsored noopener">Doro S300 Prime 采用双动态腰托、Anti-Gravity 平滑后仰机构及集成头部支撑</a>。两处主要支撑面均为网面，上部椅背可独立调节。所选为浅色版本。
 
 平稳地在直坐和后仰之间切换，并检查上部椅背按身高调节后腰托是否仍舒适。国外商品页的承重数据不可直接用于俄罗斯版本。
 
@@ -123,7 +123,7 @@ Doro S300 Prime 采用双动态腰托、Anti-Gravity 平滑后仰机构及集成
 
 ![Ergohuman 2 ST Elite Prime](https://www.sunnytoy.ru/i/product_i/79373_1_b.jpg)
 
-ST Elite Prime 配网面座面和椅背、可调座面网布张力、动态腰托、5D 扶手、可调座深和椅背高度，并使用浮动同步倾仰机构。
+<a href="https://www.ozon.ru/product/3723156972/" target="_blank" rel="sponsored noopener">ST Elite Prime 配网面座面和椅背、可调座面网布张力、动态腰托、5D 扶手、可调座深和椅背高度，并使用浮动同步倾仰机构</a>。
 
 主要与 Ultra ST Flex 比较网面弹性、腰托和扶手舒适性。该货号的伸缩脚托尚未得到确认，也不是本次选择条件。请参考准确商品链接。
 

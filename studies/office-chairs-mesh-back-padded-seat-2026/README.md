@@ -26,16 +26,16 @@
 
 | Модель | Настройки и особенности |
 |---|---|
-| 1. FALTO Star Office Ergo 3 Pro | Сдвиг сиденья, подголовник 5D, регулируемая спинка |
-| 2. Sihoo M18 Comfort | Мягкое сиденье фиксированной глубины, подлокотники 2D |
-| 3. FALTO Promax Prime | Сдвиг сиденья, синхронный механизм, металлическая крестовина |
-| 4. FALTO Neo Mini | Подголовник и подлокотники 2D, синхронный механизм |
-| 5. FALTO Sany Comfort | Формованное сиденье, сетчатая спинка, подлокотники 3D |
-| 6. FALTO G-1 Flex | Сдвиг сиденья, регулируемые опоры рук и головы |
-| 7. FALTO X-Trans Move | Сдвиг сиденья, подлокотники 4D, металлическая крестовина |
-| 8. FALTO G2-PRO Flex | Сдвиг сиденья, анатомическая форма мягкой подушки |
-| 9. FALTO Olimp Start | Встроенный подголовник, стационарные подлокотники |
-| 10. FALTO Elevate Plus | Формованное сиденье, подлокотники 6D, сдвиг сиденья |
+| 1. <a href="https://www.ozon.ru/product/2496421094/" target="_blank" rel="sponsored noopener">FALTO Star Office Ergo 3 Pro</a> | Сдвиг сиденья, подголовник 5D, регулируемая спинка |
+| 2. <a href="https://www.ozon.ru/product/1953329332/" target="_blank" rel="sponsored noopener">Sihoo M18 Comfort</a> | Мягкое сиденье фиксированной глубины, подлокотники 2D |
+| 3. <a href="https://www.ozon.ru/product/1959771882/" target="_blank" rel="sponsored noopener">FALTO Promax Prime</a> | Сдвиг сиденья, синхронный механизм, металлическая крестовина |
+| 4. <a href="https://www.ozon.ru/product/1959772421/" target="_blank" rel="sponsored noopener">FALTO Neo Mini</a> | Подголовник и подлокотники 2D, синхронный механизм |
+| 5. <a href="https://www.ozon.ru/product/4403124704/" target="_blank" rel="sponsored noopener">FALTO Sany Comfort</a> | Формованное сиденье, сетчатая спинка, подлокотники 3D |
+| 6. <a href="https://www.ozon.ru/product/1959683609/" target="_blank" rel="sponsored noopener">FALTO G-1 Flex</a> | Сдвиг сиденья, регулируемые опоры рук и головы |
+| 7. <a href="https://www.ozon.ru/product/1953329174/" target="_blank" rel="sponsored noopener">FALTO X-Trans Move</a> | Сдвиг сиденья, подлокотники 4D, металлическая крестовина |
+| 8. <a href="https://www.ozon.ru/product/1959683429/" target="_blank" rel="sponsored noopener">FALTO G2-PRO Flex</a> | Сдвиг сиденья, анатомическая форма мягкой подушки |
+| 9. <a href="https://www.ozon.ru/product/6391301195/" target="_blank" rel="sponsored noopener">FALTO Olimp Start</a> | Встроенный подголовник, стационарные подлокотники |
+| 10. <a href="https://www.ozon.ru/product/6391289428/" target="_blank" rel="sponsored noopener">FALTO Elevate Plus</a> | Формованное сиденье, подлокотники 6D, сдвиг сиденья |
 
 ## Что проверить перед выбором
 

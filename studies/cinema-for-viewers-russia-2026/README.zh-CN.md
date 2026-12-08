@@ -66,7 +66,7 @@
 
 ### 1. Synchronize（Синхронизация）—《如何欣赏电影》 — 95/100
 
-**电影语言入门 · SRC013, SRC014**. 存档描述记录了7节课、18项练习和4项测试。五项内容指标均为4/4；课程被列入订阅方案，但单独购买尚无充分证据（C6=0）。
+**电影语言入门 · SRC013, SRC014**. 存档描述记录了<a href="https://online.synchronize.ru/movies/cinema" target="_blank" rel="sponsored noopener">7节课、18项练习和4项测试</a>。五项内容指标均为4/4；课程被列入订阅方案，但单独购买尚无充分证据（C6=0）。
 
 
 ### 2. Level One —《学会欣赏并讨论电影》 — 70/100
@@ -91,7 +91,7 @@
 
 ### 6. Synchronize —《导演眼中的电影》 — 53.75/100
 
-**专题课程 · SRC015**. 侧重导演视角；保留评分为C1=4、C2=3、C6=4，独立练习与理解检测未获证实。
+**专题课程 · SRC015**. <a href="https://online.synchronize.ru/movies/directors_new" target="_blank" rel="sponsored noopener">侧重导演视角</a>；保留评分为C1=4、C2=3、C6=4，独立练习与理解检测未获证实。
 
 
 ### 7. Pravoe Polusharie Introverta —《读懂电影语言》 — 52.5/100

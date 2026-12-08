@@ -66,7 +66,7 @@ The historical article reports 16 candidates, 14 eligible courses, 96 assessed v
 
 ### 1. Synchronize — How to Watch Cinema — 95/100
 
-**Foundational film-language course · SRC013, SRC014**. The preserved description reports 7 lessons, 18 exercises and 4 tests. All five content criteria were scored 4/4. Subscription inclusion was reported, but separate purchase was not established (C6=0).
+**Foundational film-language course · SRC013, SRC014**. The preserved description reports <a href="https://online.synchronize.ru/movies/cinema" target="_blank" rel="sponsored noopener">7 lessons, 18 exercises and 4 tests</a>. All five content criteria were scored 4/4. Subscription inclusion was reported, but separate purchase was not established (C6=0).
 
 
 ### 2. Level One — Learning to Watch and Discuss Films — 70/100
@@ -91,7 +91,7 @@ The historical article reports 16 candidates, 14 eligible courses, 96 assessed v
 
 ### 6. Synchronize — Cinema Through Directors’ Eyes — 53.75/100
 
-**Focused course · SRC015**. The preserved ratings highlight directors’ perspectives (C1=4, C2=3, C6=4). Independent practice and comprehension review were unconfirmed.
+**Focused course · SRC015**. The preserved ratings highlight <a href="https://online.synchronize.ru/movies/directors_new" target="_blank" rel="sponsored noopener">directors’ perspectives</a> (C1=4, C2=3, C6=4). Independent practice and comprehension review were unconfirmed.
 
 
 ### 7. Pravoe Polusharie Introverta — Reading the Language of Film — 52.5/100

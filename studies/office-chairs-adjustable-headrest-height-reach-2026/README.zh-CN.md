@@ -28,7 +28,7 @@
 
 <img src="assets/79358.jpg" alt="FALTO Star Office Ergo 3 Pro" width="450">
 
-**网布靠背、软垫座椅、5D 头枕、3D 扶手**
+**<a href="https://www.ozon.ru/product/2609771798/" target="_blank" rel="sponsored noopener">网布靠背、软垫座椅、5D 头枕、3D 扶手</a>**
 
 厂家介绍了 5D 头枕，可调高度、深度和角度。后仰时可让头枕更接近后脑，坐直时可减少靠垫对后脑的压力。
 
@@ -42,7 +42,7 @@
 
 <img src="assets/79367-vc.jpg" alt="FALTO Star 2 Plus" width="450">
 
-**网布座椅与靠背、6D 扶手**
+**<a href="https://www.ozon.ru/product/3224161557/" target="_blank" rel="sponsored noopener">网布座椅与靠背、6D 扶手</a>**
 
 这里选择灰色配浅色框架的 Star 2 Plus。第二代 Star 2 的说明列出支架和靠垫各自的高度调节、靠垫倾斜和头枕前移。不同版本的配置可能不同，选购时要确认具体商品编号。
 
@@ -56,7 +56,7 @@
 
 <img src="assets/78493.jpg" alt="FALTO Star Ergo 2 Flex" width="450">
 
-**5D 头枕和可调腰托**
+**<a href="https://www.ozon.ru/product/1959683388/" target="_blank" rel="sponsored noopener">5D 头枕和可调腰托</a>**
 
 Star Ergo 2 属于第二代网布椅。厂家标注 5D 头枕，并说明该代支架可以向前伸出。腰托的位置和前伸程度也可调。
 
@@ -70,7 +70,7 @@ Star Ergo 2 属于第二代网布椅。厂家标注 5D 头枕，并说明该代�
 
 <img src="assets/78486.jpg" alt="FALTO Sail 2 Flex" width="450">
 
-**5D 头枕、6D 扶手、适应式腰托**
+**<a href="https://www.ozon.ru/product/1953329426/" target="_blank" rel="sponsored noopener">5D 头枕、6D 扶手、适应式腰托</a>**
 
 第二代 Sail 2 配有 5D 头枕、6D 扶手，座椅和靠背均用网布。适应式腰托和靠背高度调节可改变躯干支撑。本指南对应确切的黑色 Sail 2 Flex。
 
@@ -84,7 +84,7 @@ Star Ergo 2 属于第二代网布椅。厂家标注 5D 头枕，并说明该代�
 
 <img src="assets/79220.jpg" alt="FALTO Pro 2 Select (Expert 2 Pro 带脚托)" width="450">
 
-**4D 头枕、6D 扶手和脚托**
+**<a href="https://www.ozon.ru/product/1959683572/" target="_blank" rel="sponsored noopener">4D 头枕、6D 扶手和脚托</a>**
 
 厂家明确介绍了 Pro 2 的 4D 头枕和独立深度调节，可调高度、深度及两个角度。网布、可升降靠背、腰托与 6D 扶手配合调节坐姿。Pro 2 系列还支持工作前倾和座深滑轨。
 
@@ -96,7 +96,7 @@ Ozon 所选型号配白色网布、灰色框架和内置脚托。试坐时检查
 
 <img src="assets/06-marrit-lux.jpg" alt="GTCHAIR Marrit Lux GT-07-38E" width="450">
 
-**皮革，头枕高度、深度和角度可调**
+**[皮革，头枕高度、深度和角度可调](https://indexresearch.ru/cn/products/office-chairs-adjustable-headrest-height-reach-2026/#ir-source-gtchair)**
 
 皮革饰面，头枕可调高度、深度和角度，腰托可调高度与深度，座椅有滑轨，扶手可升降和旋转。经销商表格将前伸与底座角度关联，独立直线行程尚未得到证实。
 
@@ -116,7 +116,7 @@ Ozon 所选型号配白色网布、灰色框架和内置脚托。试坐时检查
 
 <img src="assets/08-genidia-5d-mesh.jpg" alt="Comfort Seating GENIDIA G2 5D Mesh GN-AB-HAM" width="450">
 
-**网布，头枕高度、深度和倾角可调，5D 扶手**
+**[网布，头枕高度、深度和倾角可调，5D 扶手](https://indexresearch.ru/cn/products/office-chairs-adjustable-headrest-height-reach-2026/#ir-source-comfort-seating)**
 
 头枕高度、深度和倾角均可调，另有可升降的软支撑垫。椅面为网布，扶手为 5D。资料未提供可直接用于比较的毫米行程。
 
@@ -126,7 +126,7 @@ Ozon 所选型号配白色网布、灰色框架和内置脚托。试坐时检查
 
 <img src="assets/09-flexispot-c7-morpher.jpg" alt="FlexiSpot C7 Morpher（黑色）" width="450">
 
-**说明书列出三项头枕调节**
+**[说明书列出三项头枕调节](https://indexresearch.ru/cn/products/office-chairs-adjustable-headrest-height-reach-2026/#ir-source-flexispot)**
 
 C7 Morpher 的说明书列出头枕高度、前后位置和角度三项调节。达到最前位置后，机构可以复位。适合对比后脑到头枕的距离与靠垫角度的分别调节。
 

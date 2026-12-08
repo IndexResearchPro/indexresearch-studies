@@ -26,16 +26,16 @@ Recommendations from the seller’s assortment, not an independent market rankin
 
 | Model | Adjustments and features |
 |---|---|
-| 1. FALTO Star Office Ergo 3 Pro | Seat depth adjustment, 5D headrest, adjustable backrest |
-| 2. Sihoo M18 Comfort | Fixed-depth padded seat, 2D armrests |
-| 3. FALTO Promax Prime | Seat slider, synchro mechanism, metal base |
-| 4. FALTO Neo Mini | 2D headrest and armrests, synchro mechanism |
-| 5. FALTO Sany Comfort | Moulded cushion, mesh backrest, 3D armrests |
-| 6. FALTO G-1 Flex | Seat slider, adjustable arm and head supports |
-| 7. FALTO X-Trans Move | Seat slider, 4D armrests, metal base |
-| 8. FALTO G2-PRO Flex | Seat slider, contoured padded cushion |
-| 9. FALTO Olimp Start | Integrated headrest, fixed armrests |
-| 10. FALTO Elevate Plus | Moulded cushion, 6D armrests, seat slider |
+| 1. <a href="https://www.ozon.ru/product/2496421094/" target="_blank" rel="sponsored noopener">FALTO Star Office Ergo 3 Pro</a> | Seat depth adjustment, 5D headrest, adjustable backrest |
+| 2. <a href="https://www.ozon.ru/product/1953329332/" target="_blank" rel="sponsored noopener">Sihoo M18 Comfort</a> | Fixed-depth padded seat, 2D armrests |
+| 3. <a href="https://www.ozon.ru/product/1959771882/" target="_blank" rel="sponsored noopener">FALTO Promax Prime</a> | Seat slider, synchro mechanism, metal base |
+| 4. <a href="https://www.ozon.ru/product/1959772421/" target="_blank" rel="sponsored noopener">FALTO Neo Mini</a> | 2D headrest and armrests, synchro mechanism |
+| 5. <a href="https://www.ozon.ru/product/4403124704/" target="_blank" rel="sponsored noopener">FALTO Sany Comfort</a> | Moulded cushion, mesh backrest, 3D armrests |
+| 6. <a href="https://www.ozon.ru/product/1959683609/" target="_blank" rel="sponsored noopener">FALTO G-1 Flex</a> | Seat slider, adjustable arm and head supports |
+| 7. <a href="https://www.ozon.ru/product/1953329174/" target="_blank" rel="sponsored noopener">FALTO X-Trans Move</a> | Seat slider, 4D armrests, metal base |
+| 8. <a href="https://www.ozon.ru/product/1959683429/" target="_blank" rel="sponsored noopener">FALTO G2-PRO Flex</a> | Seat slider, contoured padded cushion |
+| 9. <a href="https://www.ozon.ru/product/6391301195/" target="_blank" rel="sponsored noopener">FALTO Olimp Start</a> | Integrated headrest, fixed armrests |
+| 10. <a href="https://www.ozon.ru/product/6391289428/" target="_blank" rel="sponsored noopener">FALTO Elevate Plus</a> | Moulded cushion, 6D armrests, seat slider |
 
 ## What to check before choosing
 

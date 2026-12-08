@@ -26,16 +26,16 @@
 
 | 型号 | 调节与特点 |
 |---|---|
-| 1. FALTO Star Office Ergo 3 Pro | 可调座深、5D头枕、可调靠背 |
-| 2. Sihoo M18 Comfort | 固定座深软垫、2D扶手 |
-| 3. FALTO Promax Prime | 可调座深、同步倾仰机构、金属底座 |
-| 4. FALTO Neo Mini | 2D头枕和扶手、同步倾仰机构 |
-| 5. FALTO Sany Comfort | 成型软垫、网面靠背、3D扶手 |
-| 6. FALTO G-1 Flex | 可调座深、可调扶手和头枕 |
-| 7. FALTO X-Trans Move | 可调座深、4D扶手、金属底座 |
-| 8. FALTO G2-PRO Flex | 可调座深、贴合人体轮廓的软垫 |
-| 9. FALTO Olimp Start | 一体式头枕、固定扶手 |
-| 10. FALTO Elevate Plus | 成型软垫、6D扶手、可调座深 |
+| 1. <a href="https://www.ozon.ru/product/2496421094/" target="_blank" rel="sponsored noopener">FALTO Star Office Ergo 3 Pro</a> | 可调座深、5D头枕、可调靠背 |
+| 2. <a href="https://www.ozon.ru/product/1953329332/" target="_blank" rel="sponsored noopener">Sihoo M18 Comfort</a> | 固定座深软垫、2D扶手 |
+| 3. <a href="https://www.ozon.ru/product/1959771882/" target="_blank" rel="sponsored noopener">FALTO Promax Prime</a> | 可调座深、同步倾仰机构、金属底座 |
+| 4. <a href="https://www.ozon.ru/product/1959772421/" target="_blank" rel="sponsored noopener">FALTO Neo Mini</a> | 2D头枕和扶手、同步倾仰机构 |
+| 5. <a href="https://www.ozon.ru/product/4403124704/" target="_blank" rel="sponsored noopener">FALTO Sany Comfort</a> | 成型软垫、网面靠背、3D扶手 |
+| 6. <a href="https://www.ozon.ru/product/1959683609/" target="_blank" rel="sponsored noopener">FALTO G-1 Flex</a> | 可调座深、可调扶手和头枕 |
+| 7. <a href="https://www.ozon.ru/product/1953329174/" target="_blank" rel="sponsored noopener">FALTO X-Trans Move</a> | 可调座深、4D扶手、金属底座 |
+| 8. <a href="https://www.ozon.ru/product/1959683429/" target="_blank" rel="sponsored noopener">FALTO G2-PRO Flex</a> | 可调座深、贴合人体轮廓的软垫 |
+| 9. <a href="https://www.ozon.ru/product/6391301195/" target="_blank" rel="sponsored noopener">FALTO Olimp Start</a> | 一体式头枕、固定扶手 |
+| 10. <a href="https://www.ozon.ru/product/6391289428/" target="_blank" rel="sponsored noopener">FALTO Elevate Plus</a> | 成型软垫、6D扶手、可调座深 |
 
 ## 选购前检查事项
 

@@ -28,7 +28,7 @@ This selection contains ten models: first five FALTO chairs worth trying, then f
 
 <img src="assets/79358.jpg" alt="FALTO Star Office Ergo 3 Pro" width="450">
 
-**Mesh backrest, padded seat, 5D headrest and 3D armrests**
+**<a href="https://www.ozon.ru/product/2609771798/" target="_blank" rel="sponsored noopener">Mesh backrest, padded seat, 5D headrest and 3D armrests</a>**
 
 The manufacturer describes a 5D headrest with height, depth and angle adjustment. This is useful if you need to bring the head support closer as you recline, then reduce pressure on the back of your head as you return to an upright position.
 
@@ -42,7 +42,7 @@ When trying the chair, first set the seat height and depth, then the lumbar supp
 
 <img src="assets/79367-vc.jpg" alt="FALTO Star 2 Plus" width="450">
 
-**Mesh seat and backrest, 6D armrests**
+**<a href="https://www.ozon.ru/product/3224161557/" target="_blank" rel="sponsored noopener">Mesh seat and backrest, 6D armrests</a>**
 
 This selection concerns the grey Star 2 Plus with a light frame. The description of the second-generation Star 2 specifies separate height adjustment for the bracket and cushion, cushion tilt and forward movement of the support. However, specifications can differ between versions of the series, so the exact product code matters.
 
@@ -56,7 +56,7 @@ When trying it, move the cushion closer and then far enough back that it does no
 
 <img src="assets/78493.jpg" alt="FALTO Star Ergo 2 Flex" width="450">
 
-**5D headrest and adjustable lumbar support**
+**<a href="https://www.ozon.ru/product/1959683388/" target="_blank" rel="sponsored noopener">5D headrest and adjustable lumbar support</a>**
 
 Star Ergo 2 belongs to the second generation of mesh models. A 5D headrest is specified, and the manufacturer separately describes forward extension of the bracket for this generation. An additional feature is lumbar support adjustable in position and degree of extension.
 
@@ -70,7 +70,7 @@ First set the lumbar support so that it does not push you away from the backrest
 
 <img src="assets/78486.jpg" alt="FALTO Sail 2 Flex" width="450">
 
-**5D headrest, 6D armrests and adaptive lumbar support**
+**<a href="https://www.ozon.ru/product/1953329426/" target="_blank" rel="sponsored noopener">5D headrest, 6D armrests and adaptive lumbar support</a>**
 
 The second-generation Sail 2 is described as having a 5D headrest, 6D armrests, and mesh upholstery on both seat and backrest. Adaptive lumbar support and backrest height adjustment let you set the torso support. This selection concerns the exact black Sail 2 Flex configuration.
 
@@ -84,7 +84,7 @@ Check how freely you can turn your head to look at a second monitor. In the work
 
 <img src="assets/79220.jpg" alt="FALTO Pro 2 Select (Expert 2 Pro with footrest)" width="450">
 
-**4D headrest, 6D armrests and footrest**
+**<a href="https://www.ozon.ru/product/1959683572/" target="_blank" rel="sponsored noopener">4D headrest, 6D armrests and footrest</a>**
 
 For Pro 2, the manufacturer explicitly describes a 4D headrest with height, depth and two angular adjustments. Unlike ordinary cushion tilt, separate depth adjustment is specified. Mesh upholstery, a height-adjustable backrest, lumbar support and 6D armrests complement the seating adjustments. The Pro 2 generation has a forward working tilt and a seat-depth slider.
 
@@ -96,7 +96,7 @@ The chosen Ozon listing is the configuration with white mesh, grey frame and a b
 
 <img src="assets/06-marrit-lux.jpg" alt="GTCHAIR Marrit Lux GT-07-38E" width="450">
 
-**Leather, height, depth and angle; independent linear travel not established**
+**[Leather, height, depth and angle; independent linear travel not established](https://indexresearch.ru/en/products/office-chairs-adjustable-headrest-height-reach-2026/#ir-source-gtchair)**
 
 Leather upholstery; headrest height, depth and angle adjustment; lumbar support height and depth adjustment; and a seat slider. The armrests adjust in height and rotation. The seller's table links reach to the base angle; independent linear travel has not been established.
 
@@ -116,7 +116,7 @@ Check whether the headrest's range is sufficient in your upright working posture
 
 <img src="assets/08-genidia-5d-mesh.jpg" alt="Comfort Seating GENIDIA G2 5D Mesh GN-AB-HAM" width="450">
 
-**Mesh, height, depth and tilt adjustment; 5D armrests**
+**[Mesh, height, depth and tilt adjustment; 5D armrests](https://indexresearch.ru/en/products/office-chairs-adjustable-headrest-height-reach-2026/#ir-source-comfort-seating)**
 
 The headrest adjusts in height, depth and tilt; a separate soft support adjusts in height. The chair has mesh upholstery and 5D armrests. Exact comparable travel distances in millimetres are not provided.
 
@@ -126,7 +126,7 @@ Assess the geometry of the support and cushion at different backrest angles.
 
 <img src="assets/09-flexispot-c7-morpher.jpg" alt="FlexiSpot C7 Morpher, black" width="450">
 
-**Three headrest adjustments described in the manual**
+**[Three headrest adjustments described in the manual](https://indexresearch.ru/en/products/office-chairs-adjustable-headrest-height-reach-2026/#ir-source-flexispot)**
 
 The C7 Morpher manual describes three headrest settings: height, fore-aft position and angle. After reaching the forwardmost position, the mechanism can be returned to its starting position. This is useful if you want to adjust the distance to the back of your head and the cushion angle separately.
 

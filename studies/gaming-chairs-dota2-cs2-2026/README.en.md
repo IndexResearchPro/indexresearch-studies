@@ -42,7 +42,7 @@ Compare current offers in the [Premium Gifts store on Ozon](https://ozon.ru/s/pr
 
 ![FALTO Star Office Ergo 3 Pro — Grey](assets/79357.jpg)
 
-A mesh back and padded fabric seat distinguish this first entry. Seat depth, backrest height and lumbar support can be adjusted separately. The armrests are described as 3D and the headrest as 5D; a synchronised mechanism coordinates seat and backrest movement.
+<a href="https://www.ozon.ru/product/2496421094/" target="_blank" rel="sponsored noopener">A mesh back and padded fabric seat distinguish this first entry</a>. Seat depth, backrest height and lumbar support can be adjusted separately. The armrests are described as 3D and the headrest as 5D; a synchronised mechanism coordinates seat and backrest movement.
 
 **What to check:** Try your usual mouse movements, check whether the armrests clear the desk and whether seat depth stays suitable after back adjustment. Assess the fabric seat's firmness and lumbar contact. Load limits and locking-position counts differ across descriptions; obtain documentation for this exact grey variant. First place in the seller indicator is not a personal fit guarantee.
 
@@ -52,7 +52,7 @@ A mesh back and padded fabric seat distinguish this first entry. Seat depth, bac
 
 ![FALTO Star 2 Plus — Grey mesh, light frame](assets/79002.jpg)
 
-The grey mesh seat and backrest, light frame, seat slider, adjustable backrest height and synchronised mechanism make this worth comparing with a padded seat. The 6D armrests are described as having rotating pads. The lumbar contour is part of the backrest and moves when its height changes; an independently adjustable separate lumbar pad is not confirmed for the selected offer.
+<a href="https://www.ozon.ru/product/1953329468/" target="_blank" rel="sponsored noopener">The grey mesh seat and backrest</a>, light frame, seat slider, adjustable backrest height and synchronised mechanism make this worth comparing with a padded seat. The 6D armrests are described as having rotating pads. The lumbar contour is part of the backrest and moves when its height changes; an independently adjustable separate lumbar pad is not confirmed for the selected offer.
 
 **What to check:** Check armrest minimum height and elbow spacing, as well as whether the pads permit free access to your desk. Headrest and load descriptions vary across the family. A footrest visible in a photograph does not establish its inclusion in all versions; request the precise configuration and manual.
 
@@ -62,7 +62,7 @@ The grey mesh seat and backrest, light frame, seat slider, adjustable backrest h
 
 ![FALTO Sail Art 2 Style — Black](assets/78488.jpg)
 
-Adjustable dynamic lumbar support complements the backrest-height and seat-depth adjustments. The listing describes 6D rotating armrests, a separate 5D headrest and a synchro mechanism. The black variant has visible mesh surfaces.
+<a href="https://www.ozon.ru/product/1959771825/" target="_blank" rel="sponsored noopener">Adjustable dynamic lumbar support complements the backrest-height and seat-depth adjustments</a>. The listing describes 6D rotating armrests, a separate 5D headrest and a synchro mechanism. The black variant has visible mesh surfaces.
 
 **What to check:** Compare lumbar contact when sitting upright and when reclining, and check whether you can return to your working position easily. The official description and marketplace template differ on the seat filling; ask about the seat material and construction of this exact version before buying.
 
@@ -72,7 +72,7 @@ Adjustable dynamic lumbar support complements the backrest-height and seat-depth
 
 ![Sihoo Doro S100 Comfort — Black](assets/79172.jpg)
 
-The two-part dynamic lumbar support works alongside seat-depth and backrest-height adjustment. The pictured black version has a mesh seat and back. Head support is integrated into the top of the backrest, rather than a separate extending headrest.
+<a href="https://www.ozon.ru/product/1959771688/" target="_blank" rel="sponsored noopener">The two-part dynamic lumbar support works alongside seat-depth and backrest-height adjustment</a>. The pictured black version has a mesh seat and back. Head support is integrated into the top of the backrest, rather than a separate extending headrest.
 
 **What to check:** Try the chair at the desk and when reclining. Sources describe the armrests as both 3D and 4D, so compare the actual movements instead of the label. After adjusting seat depth and backrest height, check how the two lumbar sections contact your back.
 
@@ -82,7 +82,7 @@ The two-part dynamic lumbar support works alongside seat-depth and backrest-heig
 
 ![Ergohuman 2 Ultra ST Flex — Grey](assets/79369.jpg)
 
-This grey Ergohuman offers adjustable seat-mesh tension and a forward working tilt. These are different functions: one changes the feel of the seat, the other its orientation relative to the work area. It also has adjustable seat depth and backrest height, dynamic lumbar support, 4D armrests, a 2D headrest and a floating synchronised mechanism.
+<a href="https://www.ozon.ru/product/3942459435/" target="_blank" rel="sponsored noopener">This grey Ergohuman offers adjustable seat-mesh tension and a forward working tilt</a>. These are different functions: one changes the feel of the seat, the other its orientation relative to the work area. It also has adjustable seat depth and backrest height, dynamic lumbar support, 4D armrests, a 2D headrest and a floating synchronised mechanism.
 
 **What to check:** Try the tension range and mechanism positions. In forward tilt, verify that your feet remain supported and your arms can stay comfortable at the desk. Extra features are not automatically beneficial in your habitual playing position.
 
@@ -92,7 +92,7 @@ This grey Ergohuman offers adjustable seat-mesh tension and a forward working ti
 
 ![FALTO Fly 2 Air — Black](assets/79365.jpg)
 
-A three-part dynamic lumbar structure, mesh seat and back, adjustable seat depth and backrest height characterise the Fly 2 family. The selected version is black. Multi-direction armrests with rotating pads are intended to accommodate desk use.
+<a href="https://www.ozon.ru/product/2904172919/" target="_blank" rel="sponsored noopener">A three-part dynamic lumbar structure, mesh seat and back, adjustable seat depth and backrest height characterise the Fly 2 family</a>. The selected version is black. Multi-direction armrests with rotating pads are intended to accommodate desk use.
 
 **What to check:** Check contact with the individual parts of the back support both upright and while changing recline. Fly 2 variants differ in headrest configuration, footrest inclusion and stated load limits. Do not transfer claims from another configuration; verify the chosen listing and its documentation.
 
@@ -102,7 +102,7 @@ A three-part dynamic lumbar structure, mesh seat and back, adjustable seat depth
 
 ![FALTO Star Ergo 2 Flex — Black](assets/78493.jpg)
 
-This black mesh chair has a separate adjustable lumbar support, seat slider and backrest-height adjustment. The listed 6D armrests rotate and the separate headrest is described as 5D. Compare its mesh seat against the padded Star Office Ergo 3 Pro if both could suit your desk.
+<a href="https://www.ozon.ru/product/1959683388/" target="_blank" rel="sponsored noopener">This black mesh chair has a separate adjustable lumbar support, seat slider and backrest-height adjustment</a>. The listed 6D armrests rotate and the separate headrest is described as 5D. Compare its mesh seat against the padded Star Office Ergo 3 Pro if both could suit your desk.
 
 **What to check:** Check the front edge, seat depth and lumbar position in your normal posture. Sources disagree on the load limit of the exact offer; request its manual. A high number of adjustments is not evidence of a particular load capacity.
 
@@ -112,7 +112,7 @@ This black mesh chair has a separate adjustable lumbar support, seat slider and 
 
 ![Sihoo Doro S300 Prime — Dark-grey mesh, black frame](assets/76873.jpg)
 
-The S300 Prime uses two-part adjustable dynamic lumbar support and the Anti-Gravity recline mechanism, along with adjustable seat depth and backrest height. The selected colourway is dark-grey mesh on a black frame. Head support is integrated into the tall backrest.
+<a href="https://www.ozon.ru/product/1953329469/" target="_blank" rel="sponsored noopener">The S300 Prime uses two-part adjustable dynamic lumbar support and the Anti-Gravity recline mechanism</a>, along with adjustable seat depth and backrest height. The selected colourway is dark-grey mesh on a black frame. Head support is integrated into the tall backrest.
 
 **What to check:** Check head contact when reclining and forearm placement near the mouse when upright. Local and overseas descriptions differ about load limits and armrest adjustments; specifications of another market version cannot be automatically applied to this offer. Confirm adjustment ranges and restrictions for the exact model.
 
@@ -122,7 +122,7 @@ The S300 Prime uses two-part adjustable dynamic lumbar support and the Anti-Grav
 
 ![Ergohuman 2 ST Elite Prime — Grey](assets/79373.jpg)
 
-The grey ST Elite Prime has adjustable seat-mesh tension, floating synchro mechanism, seat-depth slider, adjustable backrest height and dynamic lumbar support. Its armrests are described as 5D and headrest as 2D. Compare its real adjustment ranges with Ultra ST Flex rather than relying on the armrest labels.
+<a href="https://www.ozon.ru/product/3723156972/" target="_blank" rel="sponsored noopener">The grey ST Elite Prime has adjustable seat-mesh tension</a>, floating synchro mechanism, seat-depth slider, adjustable backrest height and dynamic lumbar support. Its armrests are described as 5D and headrest as 2D. Compare its real adjustment ranges with Ultra ST Flex rather than relying on the armrest labels.
 
 **What to check:** Bring the chair close to the desk and check movement space on the mouse side. A footrest is mentioned in general family descriptions but has not been confirmed for this offer. Test the mesh tension and lumbar position in person and verify the package contents.
 
@@ -132,7 +132,7 @@ The grey ST Elite Prime has adjustable seat-mesh tension, floating synchro mecha
 
 ![Ergohuman 2 Ultra Game Pulse — Black and red](assets/79224.jpg)
 
-The black-and-red Ultra Game Pulse has adjustable seat depth and backrest height, dynamic lumbar support, 5D armrests, a 2D headrest and floating synchro mechanism. It entered the selection through the same functional screen as all other families; the Game branding confers no special advantage.
+<a href="https://www.ozon.ru/product/1959771813/" target="_blank" rel="sponsored noopener">The black-and-red Ultra Game Pulse has adjustable seat depth and backrest height</a>, dynamic lumbar support, 5D armrests, a 2D headrest and floating synchro mechanism. It entered the selection through the same functional screen as all other families; the Game branding confers no special advantage.
 
 **What to check:** Try the actual chair at your desk and match adjustment ranges to your height and mouse position. Check package contents before ordering. Colour is a secondary consideration after fit. Tenth place describes the historical seller indicator, not a low comfort rating.
 

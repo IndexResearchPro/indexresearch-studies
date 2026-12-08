@@ -33,7 +33,7 @@ A mesh back alone does not make a chair fully mesh. Check whether a continuous f
 
 ![FALTO Star 2 Plus](https://www.sunnytoy.ru/i/product_i/78495_5_b.jpg)
 
-The height-adjustable backrest, seat slider and swivelling armrests help adapt the chair to the user's body and desk. The lumbar pad is static and moves with the backrest; both support surfaces are mesh.
+<a href="https://www.ozon.ru/product/1953329455/" target="_blank" rel="sponsored noopener">The height-adjustable backrest, seat slider and swivelling armrests help adapt the chair to the user's body and desk</a>. The lumbar pad is static and moves with the backrest; both support surfaces are mesh.
 
 Start by setting seat depth and backrest height so the lumbar pad contacts the correct area. Do not assume the headrest adjustment count of another variant applies. The selected black version is HSTM01-BK-6D.
 
@@ -43,7 +43,7 @@ Start by setting seat depth and backrest height so the lumbar pad contacts the c
 
 ![FALTO Sail Art 2 Style](https://www.sunnytoy.ru/i/product_i/78488_1_b.jpg)
 
-The Sail Art 2 family has a mesh back and seat, adjustable dynamic lumbar support and a synchronous mechanism. The 6D armrests and 5D headrest allow changes between work and brief rest.
+<a href="https://www.ozon.ru/product/1959771825/" target="_blank" rel="sponsored noopener">The Sail Art 2 family has a mesh back and seat, adjustable dynamic lumbar support and a synchronous mechanism</a>. The 6D armrests and 5D headrest allow changes between work and brief rest.
 
 Compare the lumbar mechanism with a fixed pad; avoid uncomfortable local pressure. Although the manufacturer describes both surfaces as mesh, one field in the selected listing mentions polyurethane foam. Confirm the seat material for black HSAS-M01-BK-6D.
 
@@ -53,7 +53,7 @@ Compare the lumbar mechanism with a fixed pad; avoid uncomfortable local pressur
 
 ![Sihoo Doro S100 Comfort](https://www.sunnytoy.ru/i/product_i/79171_1_b.jpg)
 
-Doro S100 has dual dynamic lumbar supports rather than a single central pad. The head support is integrated into the backrest; the mesh seat and backrest have adjustable seat depth and back height.
+<a href="https://www.ozon.ru/product/1959771730/" target="_blank" rel="sponsored noopener">Doro S100 has dual dynamic lumbar supports rather than a single central pad</a>. The head support is integrated into the backrest; the mesh seat and backrest have adjustable seat depth and back height.
 
 Check contact with both lumbar sections when upright and reclined. Armrest adjustment counts differ between descriptions; check the actual variant. The selected model has light grey mesh and a light frame.
 
@@ -63,7 +63,7 @@ Check contact with both lumbar sections when upright and reclined. Armrest adjus
 
 ![Ergohuman 2 Ultra ST Flex](https://www.sunnytoy.ru/i/product_i/79369_1_b.jpg)
 
-Ultra ST Flex offers adjustable seat mesh tension, dynamic lumbar support, 4D armrests and forward work tilt. It is a useful option for comparing both seat depth and surface resilience.
+<a href="https://www.ozon.ru/product/3942459435/" target="_blank" rel="sponsored noopener">Ultra ST Flex offers adjustable seat mesh tension, dynamic lumbar support, 4D armrests and forward work tilt</a>. It is a useful option for comparing both seat depth and surface resilience.
 
 Adjust height and depth first, then mesh tension and lumbar position. Test forward tilt at your normal desk height; it should not force your weight onto your wrists.
 
@@ -73,7 +73,7 @@ Adjust height and depth first, then mesh tension and lumbar position. Test forwa
 
 ![FALTO Fly 2 Air](https://www.sunnytoy.ru/i/product_i/78483_1_b.jpg)
 
-Fly 2 Air combines a mesh seat and back with a three-part dynamic lumbar mechanism and synchronous movement. Seat depth and backrest height are adjustable. The selected version combines grey mesh and a light frame.
+<a href="https://www.ozon.ru/product/1953329286/" target="_blank" rel="sponsored noopener">Fly 2 Air combines a mesh seat and back with a three-part dynamic lumbar mechanism and synchronous movement</a>. Seat depth and backrest height are adjustable. The selected version combines grey mesh and a light frame.
 
 Try the chair at the keyboard and slightly reclined. Check lumbar contact and whether the mesh frame presses against you. Verify the headrest and load limit in the manual for the exact variant, not a different colour.
 
@@ -83,7 +83,7 @@ Try the chair at the keyboard and slightly reclined. Check lumbar contact and wh
 
 ![Sihoo M57 Flex](https://www.sunnytoy.ru/i/product_i/74163_1_b.jpg)
 
-M57 Flex has mesh seat and back surfaces, lumbar height and depth adjustments, 3D armrests and a 2D headrest. Seat depth and backrest height adjustments are not specified in the source catalogue. The manufacturer describes a local padded insert at the front seat edge.
+<a href="https://www.ozon.ru/product/2213013403/" target="_blank" rel="sponsored noopener">M57 Flex has mesh seat and back surfaces, lumbar height and depth adjustments, 3D armrests and a 2D headrest</a>. Seat depth and backrest height adjustments are not specified in the source catalogue. The manufacturer describes a local padded insert at the front seat edge.
 
 Consider it if the standard geometry already suits your body. Check clearance behind your knees without a seat slider. Local padding does not mean a fully padded seat. The Russian variant's load rating differs across sources; consult its manual.
 
@@ -93,7 +93,7 @@ Consider it if the standard geometry already suits your body. Check clearance be
 
 ![FALTO Star Ergo 2 Flex](https://www.sunnytoy.ru/i/product_i/78493_1_b.jpg)
 
-Star Ergo 2 Flex differs from Star 2 Plus in its adjustable 3D lumbar support. It has mesh seat and back, a seat slider, adjustable backrest height and 6D armrests.
+<a href="https://www.ozon.ru/product/1959683388/" target="_blank" rel="sponsored noopener">Star Ergo 2 Flex differs from Star 2 Plus in its adjustable 3D lumbar support</a>. It has mesh seat and back, a seat slider, adjustable backrest height and 6D armrests.
 
 Compare the two chairs with seat height and foot position held constant to assess the benefit of separate lumbar adjustment. Check seat depth and mesh tension; confirm the load rating for HSTM01-NEW-BK-6D.
 
@@ -103,7 +103,7 @@ Compare the two chairs with seat height and foot position held constant to asses
 
 ![FALTO Vista Air](https://www.sunnytoy.ru/i/product_i/73250_1_b.jpg)
 
-Vista Air has a mesh back and seat, a synchronous mechanism, adjustable seat depth and back height, height-adjustable armrests and a 2D headrest. The selected version has grey mesh and a dark frame.
+<a href="https://www.ozon.ru/product/1953329234/" target="_blank" rel="sponsored noopener">Vista Air has a mesh back and seat, a synchronous mechanism, adjustable seat depth and back height, height-adjustable armrests and a 2D headrest</a>. The selected version has grey mesh and a dark frame.
 
 Compare it with chairs with more armrest adjustments. Extra directions may be unnecessary if you only need to set forearm height. Check that the chair can move close to the desk without hitting the desktop.
 
@@ -113,7 +113,7 @@ Compare it with chairs with more armrest adjustments. Extra directions may be un
 
 ![Sihoo Doro S300 Prime](https://www.sunnytoy.ru/i/product_i/76872_31_b.jpg)
 
-Doro S300 Prime has two dynamic lumbar supports, an Anti-Gravity reclining mechanism and integrated head support. Both main surfaces are mesh, with independent adjustment of the upper backrest. A light variant is selected.
+<a href="https://www.ozon.ru/product/1953329252/" target="_blank" rel="sponsored noopener">Doro S300 Prime has two dynamic lumbar supports, an Anti-Gravity reclining mechanism and integrated head support</a>. Both main surfaces are mesh, with independent adjustment of the upper backrest. A light variant is selected.
 
 Move between upright and reclined positions smoothly. Check whether lumbar support remains comfortable when the upper backrest is adjusted. Do not automatically transfer foreign listing load ratings to the Russian version.
 
@@ -123,7 +123,7 @@ Move between upright and reclined positions smoothly. Check whether lumbar suppo
 
 ![Ergohuman 2 ST Elite Prime](https://www.sunnytoy.ru/i/product_i/79373_1_b.jpg)
 
-ST Elite Prime combines mesh seat and back, adjustable seat mesh tension, dynamic lumbar support, 5D armrests, adjustable seat depth and back height, and a floating synchronous mechanism.
+<a href="https://www.ozon.ru/product/3723156972/" target="_blank" rel="sponsored noopener">ST Elite Prime combines mesh seat and back</a>, adjustable seat mesh tension, dynamic lumbar support, 5D armrests, adjustable seat depth and back height, and a floating synchronous mechanism.
 
 Compare it with Ultra ST Flex for mesh resilience, lumbar behaviour and armrest comfort. A retractable footrest is not confirmed for this SKU and is not a selection criterion. Use the exact product link.
 
