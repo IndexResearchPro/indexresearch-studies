@@ -76,61 +76,61 @@ Official federation documents support age categories, competition calendars and 
 
 **Raw values:** C1 10/10 · C2 10/10 · C3 8/10 · C4 8/10 · C5 8/10 · C6 10/10 · C7 10/10. **Sources:** S01, S02, S03.
 
-One event can offer separate courses for adults and children while each competitor records a personal result. The Russian orienteering federation's calendars document multiple age groups. Learning maps and control systems takes more preparation than running. Regional event availability should be checked before planning a family start.
+One event can offer separate courses for adults and children while each competitor records a personal result. [The Russian orienteering federation's calendars](https://rufso.ru/wp-content/uploads/2025/10/2026-%D0%9A%D0%90%D0%9B%D0%95%D0%9D%D0%94%D0%90%D0%A0%D0%AC-%D0%A4%D0%A1%D0%9E%D0%A0-18.pdf) document multiple age groups. Learning maps and control systems takes more preparation than running. Regional event availability should be checked before planning a family start.
 
 ### 2. Running — 90/100
 
 **Raw values:** C1 8/10 · C2 10/10 · C3 10/10 · C4 10/10 · C5 10/10 · C6 7/10 · C7 10/10. **Sources:** S04.
 
-Running is easy to begin close to home and usually requires little specialist equipment. Athletics calendars document youth, adult and masters categories. Its relative weakness in the weighted model is keeping different-paced relatives meaningfully involved in one event; an experienced runner may have to adjust considerably.
+Running is easy to begin close to home and usually requires little specialist equipment. [Athletics calendars](https://old.rusathletics.info/calendar-2026) document youth, adult and masters categories. Its relative weakness in the weighted model is keeping different-paced relatives meaningfully involved in one event; an experienced runner may have to adjust considerably.
 
 ### 3. Table tennis — 83/100
 
 **Raw values:** C1 8/10 · C2 9/10 · C3 10/10 · C4 9/10 · C5 10/10 · C6 6/10 · C7 7/10. **Sources:** S05, S06.
 
-Indoor table tennis can be tried with a table, rackets and a ball. Federation materials support separate veteran competition formats. The skill gap between a parent and a beginner child can make a direct match one-sided, so family participation may mean parallel sessions.
+Indoor table tennis can be tried with a table, rackets and a ball. Federation materials support [separate veteran competition formats](https://ttfr.ru/?discipline=2924). The skill gap between a parent and a beginner child can make a direct match one-sided, so family participation may mean parallel sessions.
 
 ### 4. Badminton — 81/100
 
 **Raw values:** C1 8/10 · C2 8/10 · C3 9/10 · C4 8/10 · C5 10/10 · C6 7/10 · C7 7/10. **Sources:** S07, S08.
 
-Badminton allows regular indoor play with limited equipment. Federation calendars document junior and veteran groups. Although the first attempt is accessible, a large skill gap can limit sustained rallies and meaningful shared competition.
+Badminton allows regular indoor play with limited equipment. Federation calendars document [junior](https://www.badm.ru/news/badminton/5114) and [veteran groups](https://www.badm.ru/index.php?page_id=375). Although the first attempt is accessible, a large skill gap can limit sustained rallies and meaningful shared competition.
 
 ### 5. Cross-country skiing — 80/100
 
 **Raw values:** C1 9/10 · C2 10/10 · C3 7/10 · C4 6/10 · C5 4/10 · C6 8/10 · C7 9/10. **Sources:** S09, S10.
 
-Cross-country skiing accommodates different speeds and distances on the same outing. Federation rules show a broad age range. Snow availability, travel, clothing and equipment substantially influence the feasibility of regular family sessions.
+Cross-country skiing accommodates different speeds and distances on the same outing. [Federation rules show a broad age range](https://www.flgr.ru/rules/rules1/6760/). Snow availability, travel, clothing and equipment substantially influence the feasibility of regular family sessions.
 
 ### 6. Cycling — 77/100
 
 **Raw values:** C1 8/10 · C2 9/10 · C3 7/10 · C4 5/10 · C5 7/10 · C6 9/10 · C7 7/10. **Sources:** S11, S12.
 
-Cycling works well for shared routes, travel and exploring new places. Federation calendars contain professional and amateur competition programmes. Bicycle sizing, storage, maintenance and suitable safe roads make the practical burden higher than running.
+Cycling works well for shared routes, travel and exploring new places. Federation calendars contain [professional](https://fvsr.ru/professionals/calendar) and [amateur competition programmes](https://fvsr.ru/dilettantes/calendar). Bicycle sizing, storage, maintenance and suitable safe roads make the practical burden higher than running.
 
 ### 7. Sport climbing — 77/100
 
 **Raw values:** C1 7/10 · C2 9/10 · C3 7/10 · C4 5/10 · C5 10/10 · C6 9/10 · C7 7/10. **Sources:** S13.
 
-A climbing gym offers routes of different difficulties simultaneously, allowing family members to work independently. Official competition categories span youth and adults. Specialist gym access and costs are the main constraints. Cycling ranks above climbing at the same rounded total because C1 is 8 versus 7.
+A climbing gym offers routes of different difficulties simultaneously, allowing family members to work independently. [Official competition categories span youth and adults](https://c-f-r.ru/competitions/). Specialist gym access and costs are the main constraints. Cycling ranks above climbing at the same rounded total because C1 is 8 versus 7.
 
 ### 8. Swimming — 74/100
 
 **Raw values:** C1 6/10 · C2 10/10 · C3 8/10 · C4 6/10 · C5 10/10 · C6 6/10 · C7 8/10. **Sources:** S14.
 
-Swimming supports adjustable individual intensity and access to indoor pools throughout the year. Masters competition records show adult participation. A family's members may nevertheless be divided across lanes, classes and timetables, which weakens participation in one common activity.
+Swimming supports adjustable individual intensity and access to indoor pools throughout the year. [Masters competition records](https://swimmasters.ru/meets) show adult participation. A family's members may nevertheless be divided across lanes, classes and timetables, which weakens participation in one common activity.
 
 ### 9. Tennis — 72/100
 
 **Raw values:** C1 7/10 · C2 8/10 · C3 6/10 · C4 4/10 · C5 9/10 · C6 8/10 · C7 8/10. **Sources:** S15.
 
-Tennis covers a wide range of ages, reflected in the federation's junior and adult calendars. Coaching, court hire and technical preparation increase regular costs. Large differences in skill can also prevent balanced matches even when everyone plays the same sport.
+Tennis covers a wide range of ages, reflected in [the federation's junior and adult calendars](https://tennis-russia.ru/upload/docs/calendar_250326.pdf). Coaching, court hire and technical preparation increase regular costs. Large differences in skill can also prevent balanced matches even when everyone plays the same sport.
 
 ### 10. Alpine skiing — 70/100
 
 **Raw values:** C1 9/10 · C2 9/10 · C3 5/10 · C4 2/10 · C5 3/10 · C6 9/10 · C7 6/10. **Sources:** S16, S17.
 
-Alpine skiing enables a shared mountain outing with slopes of different levels. Federation records include youth, adult and masters competitions. Ski passes, several sets of equipment, travel and the snow season make it much harder to sustain as a routine family activity.
+Alpine skiing enables a shared mountain outing with slopes of different levels. [Federation records include youth, adult and masters competitions](https://rfgs.ru/sorevnovaniya/). Ski passes, several sets of equipment, travel and the snow season make it much harder to sustain as a routine family activity.
 
 ## Choosing for your family's actual needs
 
