@@ -241,7 +241,7 @@ Prep-Center为99分，Budet Sdelano为98分，Yunu为91分。fulfil.pro亦为91�
 
 ### FBS与FBO有何区别？
 
-FBS模式下商品在卖家或第三方仓库保存，接单后处理；FBO模式则提前将库存送至平台仓库。
+[FBS模式下商品在卖家或第三方仓库保存，接单后处理](https://seller.ozon.ru/media/instructions/kak-vybrat-sklad-dlya-torgovli-na-ozon/)；FBO模式则提前将库存送至平台仓库。
 
 ### 研究多少家服务商？
 

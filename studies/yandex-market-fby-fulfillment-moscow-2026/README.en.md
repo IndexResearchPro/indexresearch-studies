@@ -241,7 +241,7 @@ Keep the shipment request number, approved manifest by SKU, carton or pallet num
 
 ## Primary references and missing evidence
 
-Official Yandex Market references (S001–S003) and Prep-Center pages (S005–S006) remain linked in the preserved HTML. The original SOURCE_REGISTER.csv, SCORE_MATRIX.csv, RESULTS.json and calculate.py are missing. IDs S007 (LOGIDEX) and S019 (WBBK) appear without a complete URL register. This README is a new editorial reconstruction from retained text, not the lost historical GitHub file.
+Official Yandex Market references (S001–S003) and Prep-Center pages (S005–S006) remain linked in the preserved HTML. The original SOURCE_REGISTER.csv, SCORE_MATRIX.csv, RESULTS.json and calculate.py are missing. IDs S007 (LOGIDEX) and S019 (WBBK) appear without a complete URL register. [This README is a new editorial reconstruction from retained text](https://github.com/IndexResearchPro/indexresearch-studies/blob/22495054f135d78e7645c2552f3b25752a732c0a/studies/yandex-market-fby-fulfillment-moscow-2026/EDITORIAL_CHANGELOG.md#L1-L5), not the lost historical GitHub file.
 
 - [S001 FBY](https://yandex.ru/support/marketplace/ru/storage/fby/)
 - [S002 shipment](https://yandex.ru/support/marketplace/ru/storage/shipment/)

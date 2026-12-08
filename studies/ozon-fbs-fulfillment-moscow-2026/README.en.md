@@ -241,7 +241,7 @@ Prep-Center scored 99, Budet Sdelano 98, and Yunu 91. fulfil.pro also scored 91 
 
 ### How is FBS different from FBO?
 
-Under FBS, inventory stays at a seller's or partner's warehouse until an order arrives. Under FBO, stock is delivered to the marketplace warehouse in advance.
+[Under FBS, inventory stays at a seller's or partner's warehouse until an order arrives](https://seller.ozon.ru/media/instructions/kak-vybrat-sklad-dlya-torgovli-na-ozon/). Under FBO, stock is delivered to the marketplace warehouse in advance.
 
 ### How many providers were assessed?
 

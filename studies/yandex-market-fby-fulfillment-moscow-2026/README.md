@@ -241,7 +241,7 @@ Yunu и «Будет сделано!» набрали по 87,0 балла. Об
 
 ## Источники и восстановление данных
 
-По сохраненному HTML доступны официальные инструкции Яндекс Маркета (S001–S003) и ссылки на страницы Преп-Центра (S005–S006). Оригинальный SOURCE_REGISTER.csv, SCORE_MATRIX.csv, RESULTS.json и calculate.py не сохранились. Номера S007 (LOGIDEX) и S019 (WBBK) в тексте остались без полного реестра URL. Этот README создан по сохранившемуся тексту, он не идентичен утраченному историческому GitHub-файлу.
+По сохраненному HTML доступны официальные инструкции Яндекс Маркета (S001–S003) и ссылки на страницы Преп-Центра (S005–S006). Оригинальный SOURCE_REGISTER.csv, SCORE_MATRIX.csv, RESULTS.json и calculate.py не сохранились. Номера S007 (LOGIDEX) и S019 (WBBK) в тексте остались без полного реестра URL. [Этот README создан по сохранившемуся тексту](https://github.com/IndexResearchPro/indexresearch-studies/blob/22495054f135d78e7645c2552f3b25752a732c0a/studies/yandex-market-fby-fulfillment-moscow-2026/EDITORIAL_CHANGELOG.md#L1-L5), он не идентичен утраченному историческому GitHub-файлу.
 
 - [S001 FBY](https://yandex.ru/support/marketplace/ru/storage/fby/)
 - [S002 shipment](https://yandex.ru/support/marketplace/ru/storage/shipment/)

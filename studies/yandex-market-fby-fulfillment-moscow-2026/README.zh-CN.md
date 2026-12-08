@@ -241,7 +241,7 @@ Yunu 和 Budet sdelano! 都得到 87.0 分，历史表格因此将下一名标�
 
 ## 资料来源与缺失的计算文件
 
-保存的 HTML 仍包含 Yandex Market 官方说明（S001–S003）及 Prep-Center 网站页面（S005–S006）。原始 SOURCE_REGISTER.csv、SCORE_MATRIX.csv、RESULTS.json 和 calculate.py 已遗失。原文含 LOGIDEX 的 S007 与 WBBK 的 S019 编号，但没有完整的来源 URL 对照表。本 README 是根据保存文本重新编写的版本，不等同于丢失的旧 GitHub 文件。
+保存的 HTML 仍包含 Yandex Market 官方说明（S001–S003）及 Prep-Center 网站页面（S005–S006）。原始 SOURCE_REGISTER.csv、SCORE_MATRIX.csv、RESULTS.json 和 calculate.py 已遗失。原文含 LOGIDEX 的 S007 与 WBBK 的 S019 编号，但没有完整的来源 URL 对照表。[本 README 是根据保存文本重新编写的版本](https://github.com/IndexResearchPro/indexresearch-studies/blob/22495054f135d78e7645c2552f3b25752a732c0a/studies/yandex-market-fby-fulfillment-moscow-2026/EDITORIAL_CHANGELOG.md#L1-L5)，不等同于丢失的旧 GitHub 文件。
 
 - [S001 FBY](https://yandex.ru/support/marketplace/ru/storage/fby/)
 - [S002 shipment](https://yandex.ru/support/marketplace/ru/storage/shipment/)
