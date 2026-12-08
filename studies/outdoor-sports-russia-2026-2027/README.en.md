@@ -74,7 +74,7 @@ Methodology
 
 ### 1. Orienteering - 85.75/100
 
-Orienteering came out on top for its combination of the natural environment, variety of tasks and independent wayfinding. At the starting distance, the athlete reads the map, correlates it with the terrain and paths, and decides how to go between checkpoints. For an adult who enjoys getting to know the area, that's where most of the fun is. At the next start, the map and the placement of points change, so the usual mechanical sequence of movements does not replace the new task.
+Orienteering came out on top for its combination of the natural environment, variety of tasks and independent wayfinding. At the starting distance, [the athlete reads the map, correlates it with the terrain and paths, and decides how to go between checkpoints](https://rufso.ru/pravila/). For an adult who enjoys getting to know the area, that's where most of the fun is. At the next start, the map and the placement of points change, so the usual mechanical sequence of movements does not replace the new task.
 
 In the model, it received the maximum 4/4 for 3 main criteria: natural environment, route solutions and variety of distances. At the same time, an organized mark, a prepared map and safety rules remain mandatory conditions. A person without experience should look for an open group or training with a mentor. Availability of a suitable card at a particular park is not guaranteed. Therefore, the first place reflects precisely the given priorities, and not universal availability.
 
@@ -88,25 +88,25 @@ The separation from orientation is formed mainly due to independent navigation. 
 
 ### 3. Sports radio direction finding - 71.50/100
 
-Sports radio direction finding is also based on independent search, but instead of control points on the map, the participant is guided by transmitter signals. Such a distance requires making spatial decisions along the way and adjusting the direction. The natural environment and variety of tasks brought this discipline closer to the leaders of the rating.
+Sports radio direction finding is also based on independent search, but instead of control points on the map, [the participant is guided by transmitter signals](https://srr.ru/struktura/komitety/sportivnaya-radiopelengatsiya/). Such a distance requires making spatial decisions along the way and adjusting the direction. The natural environment and variety of tasks brought this discipline closer to the leaders of the rating.
 
 Moreover, the first year of training significantly depends on the availability of a direction finder receiver and a qualified mentor. If there is a suitable club nearby and equipment is provided, some of the obstacles are removed. When starting a sport on your own, more special knowledge and technology is required than for the open distance of conventional orienteering. The final score is therefore lower. The result does not measure the difficulty of the sport for professionals or the number of regional competitions.
 
 ### 4. Nordic walking (Северная ходьба) — 67,50/100
 
-Affordable initial format and regular training. Nordic walking offers a regular, relatively gentle start. Its lower emphasis on independent route-finding need not be a disadvantage.
+Affordable initial format and regular training. [Nordic walking offers a regular, relatively gentle start](https://tssr.ru/main/docs/rules/). Its lower emphasis on independent route-finding need not be a disadvantage.
 
 ### 5. Sports tourism: walking route 1st category (Спортивный туризм: пешеходный маршрут 1-й категории) — 63,75/100
 
-Category route requiring experience and preparation of the group. Walking sports tourism is evaluated as a first-category route. It requires group preparation and is less spontaneous than a short individual session.
+Category route requiring experience and preparation of the group. [Walking sports tourism is evaluated as a first-category route](https://www.consultant.ru/document/cons_doc_LAW_546769/). It requires group preparation and is less spontaneous than a short individual session.
 
 ### 6. Disc golf (Диск-гольф) — 63,25/100
 
-Throwing technique and solutions in an open natural area. Disc golf combines throwing technique with decisions on an open course. Availability of suitable facilities in each city was not measured.
+Throwing technique and solutions in an open natural area. [Disc golf combines throwing technique with decisions on an open course](https://www.rfdf.ru/disc-golf). Availability of suitable facilities in each city was not measured.
 
 ### 6. Sports tourism: distance-combined (Спортивный туризм: дистанция-комбинированная) — 63,25/100
 
-Various motor and technical tasks, difficult entry. Combined-distance sports tourism brings diverse physical and technical tasks. Beginners need an organized introduction.
+Various motor and technical tasks, difficult entry. [Combined-distance sports tourism](https://www.minsport.gov.ru/neolimpijskie-vidy-sporta-2026/sportivnyj-turizm-2026/) brings diverse physical and technical tasks. Beginners need an organized introduction.
 
 ### 8. Mountain bike (Маунтинбайк) — 58,75/100
 
