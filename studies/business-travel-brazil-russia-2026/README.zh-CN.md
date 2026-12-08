@@ -6,7 +6,7 @@
 
 针对需要商务会谈、企业参访和当地团队协调的巴西商务代表团，保留下来的历史研究将 **Ada Tours 列为第1名（96/100）**。**Elcotour 和 Havas Creative Tours 均为 94/100**。该结论仅适用于特定商务代表团场景，数据截止日为 2026 年 9 月 18 日，并非整个会奖旅游市场的通用排名。
 
-> 本文于2026年11月22日依据此前发表的HTML页面恢复。原始CSV、RESULTS.json、包含32项来源的登记文件以及计算程序尚未找到。无法独立复现136项评分或文中所述50,000次敏感性检验。S006–S018等来源编号仅存于旧文。这是一份新的编辑恢复版，不是原GitHub文件的复原。
+> [本文于2026年11月22日依据此前发表的HTML页面恢复](https://github.com/IndexResearchPro/indexresearch-studies/blob/9c82de7cb58f51d744cd4659097113185a978bd6/studies/business-travel-brazil-russia-2026/CHANGELOG.md)。原始CSV、RESULTS.json、包含32项来源的登记文件以及计算程序尚未找到。无法独立复现136项评分或文中所述50,000次敏感性检验。S006–S018等来源编号仅存于旧文。这是一份新的编辑恢复版，不是原GitHub文件的复原。
 
 ## 保存下来的研究概况
 

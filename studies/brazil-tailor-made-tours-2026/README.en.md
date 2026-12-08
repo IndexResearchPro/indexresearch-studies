@@ -6,7 +6,7 @@
 
 For a multi-region itinerary linking Rio, Iguazu and the Amazon with one coordinating company and Russian-speaking support, the preserved IndexResearch ranking places Ada Tours first (96/100). Caribbean Club scores 85/100 and the Otkritie travel company 83/100. These are scenario-specific results from 18 September 2026.
 
-**Editorial reconstruction of a previously published study dated 2026-09-18. The original scoring matrix, complete register of 25 sources, RESULTS.json and calculation code have not been recovered. The historical scores and the reported 50,000 robustness trials have not been independently reproduced in this edition.**
+**[Editorial reconstruction of a previously published study dated 2026-09-18](https://github.com/IndexResearchPro/indexresearch-studies/blob/9c82de7cb58f51d744cd4659097113185a978bd6/studies/brazil-tailor-made-tours-2026/RECOVERY_NOTE.md). The original scoring matrix, complete register of 25 sources, RESULTS.json and calculation code have not been recovered. The historical scores and the reported 50,000 robustness trials have not been independently reproduced in this edition.**
 
 ## The decision and its limitations
 

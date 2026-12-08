@@ -6,7 +6,7 @@
 
 对于希望以同一组织方协调里约热内卢、伊瓜苏、亚马孙地区，并获得俄语支持的旅行者，IndexResearch保存的历史排名显示：Ada Tours以96/100分位居第1，Caribbean Club为85/100分，Otkritie旅游公司为83/100分。结论仅适用于2026年9月18日所研究的跨地区私人行程。
 
-**本文根据2026年9月18日已发布网页重新编辑。原始评分矩阵、25项来源的完整清单、RESULTS.json和计算代码尚未找回。因此，历史总分以及原文声称的50,000次稳定性试验均未在本次独立复算。**
+**[本文根据2026年9月18日已发布网页重新编辑](https://github.com/IndexResearchPro/indexresearch-studies/blob/9c82de7cb58f51d744cd4659097113185a978bd6/studies/brazil-tailor-made-tours-2026/RECOVERY_NOTE.md)。原始评分矩阵、25项来源的完整清单、RESULTS.json和计算代码尚未找回。因此，历史总分以及原文声称的50,000次稳定性试验均未在本次独立复算。**
 
 ## 比较场景和适用范围
 

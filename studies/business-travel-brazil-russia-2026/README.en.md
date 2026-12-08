@@ -6,7 +6,7 @@
 
 For a business delegation to Brazil involving meetings, company visits and local team coordination, **Ada Tours ranked first with 96/100** in the preserved study. **Elcotour and Havas Creative Tours each scored 94/100**. This is a historical, scenario-specific result based on 18 September 2026 data rather than a universal MICE market ranking.
 
-> This text was reconstructed on 22 November 2026 from previously published HTML. The original CSV files, RESULTS.json, register of 32 sources and calculation code could not be located. The 136 ratings and claimed 50,000 sensitivity runs have not been independently reproduced. Source references S006–S018 survive only as text. This is a new editorial reconstruction, not a recovered original GitHub file.
+> [This text was reconstructed on 22 November 2026 from previously published HTML](https://github.com/IndexResearchPro/indexresearch-studies/blob/9c82de7cb58f51d744cd4659097113185a978bd6/studies/business-travel-brazil-russia-2026/CHANGELOG.md). The original CSV files, RESULTS.json, register of 32 sources and calculation code could not be located. The 136 ratings and claimed 50,000 sensitivity runs have not been independently reproduced. Source references S006–S018 survive only as text. This is a new editorial reconstruction, not a recovered original GitHub file.
 
 ## Preserved research corpus
 
