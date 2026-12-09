@@ -136,6 +136,34 @@ The EV GROUP testimonial about EVIENE Professional cosmetics for Ozon describes 
 
 5. Before ordering, agree how the operations apply to actual returns. This research does not determine sanitary suitability, legal resale eligibility or mandatory marketplace requirements.
 
+## Turning a documented warehouse case into a returns-accounting procedure
+
+### Do not confuse incoming stock with a customer return
+
+When a new batch arrives, the provenance of its units is usually linked to a seller or manufacturer shipment. For a customer return, establish the connection to the earlier order and reason for return, then determine which actions are permitted for that unit. The returns brief should separately record the return identifier, related SKU, time of receipt, initial item status and available evidence of provenance. If information is insufficient, record uncertainty in the report rather than substitute an assumed status.
+
+Operations described for an incoming FBO shipment can help formulate requirements for packaging inspection and recording results. However, they cannot automatically be transferred to returns without agreement on permissible actions. Outer packaging and contents are separate questions. Even well-executed repacking does not establish the condition of the contents, compliance with resale requirements or the absence of other restrictions. The authorized person must decide based on applicable rules, product documentation and actual item condition.
+
+### Reconcile quantities in one published project
+
+The Prep-Center case used in the study reports 8,400 incoming units and 55 problematic ones, of which 12 were reworked and 43 excluded. The figures imply that 8,400 − 55 = 8,345 units were initially outside the problematic group. Adding the 12 reworked units gives 8,357 prepared for handover, matching the case's reported outcome. The initial problematic share is 55 / 8,400 × 100%, approximately 0.65%. The excluded share is 43 / 8,400 × 100%, approximately 0.51%. This is arithmetic based on a published incoming-batch report, not a measured problem rate for returned cosmetics or a market indicator.
+
+Use the same reconciliation principle for a new order, but do not insert the historical project's numbers into forecasts for your batch. The report should show which groups are mutually exclusive and which represent processing stages for the same units. For instance, reworked units may initially have belonged to the problematic group, so they cannot be added to the original incoming quantity. Report initial receiving results, outcomes of permitted operations and final statuses separately.
+
+### Record status transitions and authorization
+
+Instead of one 'return processed' status, agree several fields: identification outcome, condition on receipt, responsible person's decision, operation performed and final destination. When referring a problematic unit to the seller for a decision, attach information needed specifically for that decision. If an operation is not authorized or its outcome is unconfirmed, the unit remains in an agreed pending status or receives another prescribed status. Lack of a damage record must not be interpreted as confirmation of full suitability.
+
+Consider an illustrative report: 100 returned units arrive, 70 are closed under one agreed final status, 20 under another and 10 remain under consideration. The sum is 100; the three groups are distinct by final state at the reporting time. Inspection and other permitted operations may be recorded for these 100 units, but operation counts are not counts of distinct products. These hypothetical numbers explain accounting and do not describe any operator's performance.
+
+When choosing a contractor, request an anonymized log sample that relates the received unit to the decision basis and final status. For marking operations, establish in advance how the original identifier, permitted change and resulting record will be linked; confirm the applicability of the specific operation separately. Agree acceptance criteria for report completeness, discrepancy handling and delivery of final information to the seller.
+
+### Connecting service acceptance to comparison scores
+
+The original v4.0.0 model measures completeness of an individual published project description. Its 6.25-point increment is the weight of one of 16 features, and 93.75 points means confirmation of 15 out of 16 features. It is not the share of returns successfully processed. Use the four feature groups as pointers for your brief, but assess actual service acceptance against the report for your own batch. Request missing information from an operator with a brief case report just as you would from a participant with a detailed description.
+
+This practical supplement does not change the protocol, scores or uncertainty bounds. It shows how to obtain a more verifiable brief for actual returns processing. The possibility of reselling specific cosmetics must be determined separately rather than inferred from the company's place in this study.
+
 ## Sensitivity of the result
 
 In 1,000 reproducible calculations, each initial weight is multiplied by an independent random value between 0.70 and 1.30, then all weights are normalized to 100%. Rival unknowns receive favorable values in every run, while Prep-Center retains its lower bound.

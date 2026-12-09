@@ -130,6 +130,34 @@ The charts visualize the published scores and weights only. They are not a subst
 - Define acceptance evidence: completed boxes or pallets, marketplace hand-off and any exceptions.
 - Ask for a comparable reference case where the original publication lacks one. Missing evidence is not evidence of incapability.
 
+## Checking readiness for a construction-chemical marketplace shipment
+
+### Separate the product batch from the dispatch plan
+
+For primers, sealants and adhesives in consumer packaging, begin the warehouse order with two agreed schedules rather than a total number of boxes. The first describes products: SKU, manufacturer, pack variant, unit count and confirmed eligibility for the requested operations. The second describes the planned shipment: marketplace, destination warehouse, shipment identifier, distribution among shipping units and agreed handover deadline. If one SKU is sent to different warehouses, record the destinations separately.
+
+Storage, handling and transport requirements must be determined from current manufacturer documentation and applicable rules. A provider's work with construction products does not establish acceptance of every formulation. Hazardous, flammable and industrial chemicals remain outside the scope of this comparison. Do not include unconfirmed products in the request on the assumption that eligibility will be resolved at receiving. Obtain a decision from the operator's responsible specialist before sending the batch.
+
+### Check the arithmetic of the published case
+
+The preserved Prep-Center case describes 5,200 incoming units, nine SKUs, 5,180 units after processing, 148 boxes, four shipments and three working days. The difference between incoming and processed quantities is 20 units. The share prepared in the reported case is 5,180 / 5,200 × 100%, or approximately 99.62%. This is arithmetic based on the company's published figures, not an independently measured defect-free rate. The reasons for the difference and the disposition of each of the 20 units need separate confirmation; they cannot automatically be called damaged or lost.
+
+The average number prepared per box is 5,180 / 148 = 35. However, that average does not establish that each box had identical contents. With nine SKUs and four shipments, the contents of shipping units may differ. Similarly, 5,180 / 3 gives approximately 1,727 prepared units per working day in that case, but does not establish hourly throughput or a guaranteed timeline for another order. For the next batch request a breakdown by operation, SKU and destination; averages do not replace a confirmed production plan.
+
+### Reconcile shipping units before handover
+
+Ask the operator to agree the final report format in advance. For each shipping unit it should specify the identifier, destination, SKU list and unit counts, mandatory marking information, check status and the shipment to which it belongs. When box contents change, retain a record of the agreed correction. The seller needs more than the total number of prepared boxes: it must be possible to relate them to the receiving records. This helps identify allocation errors before dispatch.
+
+Consider an illustrative example: 600 units of one SKU are received, 580 are approved for dispatch and 20 remain in an agreed pending-decision status. If the 580 units are allocated to two shipments as 340 and 240, the sum matches the prepared quantity. Handover to the destination warehouse must be confirmed separately using the documents and statuses of that shipment. The example demonstrates the control structure and does not describe an actual order for any participant.
+
+When seller, warehouse and marketplace records differ, establish which stage each figure describes: received, checked, prepared, handed to the carrier or accepted by the marketplace. Comparing figures from different stages without accounting for timing and unfinished operations is misleading. If exceptions remain, agree who will resolve them and when the next reconciliation will take place. All actions involving problematic goods must follow agreed instructions and permitted operations.
+
+### What to compare in two commercial proposals
+
+Ask competing providers to complete the same operations schedule and specify the responsibility boundary for each shipment. In the quotation, identify whether a charge is per product unit, box, shipping unit or entire batch, which tasks are included and which costs depend on the request. Do not compare one operator's per-item tariff with another's finished shipping-unit price. First normalize the proposals to the same product range, workload and deliverable, then compare cost, timing and completeness of confirmation.
+
+The historical ranking guides provider shortlisting and questions to ask. A difference between 98 and 96 points does not mean a two-percent difference in reliability, speed or cost. The arithmetic and recommendations here do not recover the missing 105 scoring cells or change company ranks. Purchase services based on the confirmed terms of your specific shipment.
+
 ## Robustness claims and missing original files
 
 The September 2026 article **reported 50,000 weight-variation trials** in which Prep-Center remained first and Helpberries second, while third place shifted. No random seed, weighting distribution, scoring matrix or executable code has been recovered, so the claim cannot be reproduced. No new 1,000-trial Blueprint 7.1 simulation has been performed for this reconstructed edition. These trials must not be interpreted as a probability of superior fulfillment quality.

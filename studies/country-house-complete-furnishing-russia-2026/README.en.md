@@ -160,6 +160,30 @@ This describes documented capabilities. Verify pricing, service region, material
 
 Prepare a room-by-room furniture schedule covering the kitchen-living area, bedrooms, children’s rooms, wardrobes, bathrooms, study and utility rooms. Include drawings, wall elevations, roof slopes, staircase niches and service connections. Require a single material and finish schedule for furniture, interior doors and wall panels. Before signing, establish which party takes measurements, owns shop drawings, coordinates installation and remedies mismatched joints or veneers. If doors and panels are outside your scope, use a different weighting model.
 
+## Coordinating furniture, doors and panels before manufacturing begins
+
+### Create a shared finish and junction register
+
+For a complex interior, maintain two linked schedules. The first lists items by room: kitchen, cupboards, cabinets, doors, panels and other elements in your specific order. The second describes finishes: agreed material, color, texture, sample, pattern direction, surface characteristics and place of use. Each item in the first schedule should refer to a specific entry in the second. If a material merely resembles the chosen sample, record that before approval rather than treating visual similarity as material identity.
+
+In the reviewed Giulia Novars project No. 285, the same 'Northern Oak' veneer with custom toning is specified for several furniture and architectural elements. For a buyer, this evidence matters because it links materials within one project rather than demonstrating catalogue breadth alone. However, a completed project's description does not guarantee that the same material is available for your order. Ask the manufacturer to confirm finish composition, supply availability, sample approval procedure and possible substitution terms. Include approved changes in the shared register so that different contractors do not work from different project revisions.
+
+### Check responsibility boundaries at complex junctions
+
+Pay particular attention to places where one type of item meets another: a cupboard against a wall panel, a doorway beside a tall furniture unit, or under-stair furniture dependent on architectural geometry. For each junction, ask for a drawing showing dimensions, the agreed connection, responsibility for final measurement and responsibility for installation. Establish separately who checks compatibility with building services and room readiness.
+
+Suppose, in an illustrative order, a wall panel meets a door frame and a built-in wardrobe sits on the adjacent wall. If door and furniture drawings are prepared by different contractors using different reference dimensions, the conflict may be discovered too late. Request joint approval of the junction before parts are manufactured: dimension reference points, installation sequence and acceptance criteria for the finished connection. This illustrates an organizational risk, not an observed defect at any of the ten manufacturers.
+
+Document post-measurement changes so that contractors receive the same approved revision. When a finish or dimension changes, identify affected items, whether a sample needs renewed approval, and changes to cost or timeline. The approval procedure should be clear to the owner and designer. Even one responsible supplier does not eliminate the need to coordinate interfaces between furniture and other construction work.
+
+### Normalize quotations and define acceptance stages
+
+An illustrative comprehensive quotation may include the kitchen, storage in other rooms, interior doors, wall panels, delivery and installation. If one proposal gives a total price for four types of items and another covers furniture alone, their totals are not directly comparable. Prepare a common item schedule and mark which items, materials and services each proposal includes, which are charged separately and which are not yet agreed. Request separate prices for adjustable options and the procedure for changing the quotation. The study did not measure comparable prices for complete-house orders.
+
+Divide acceptance into checkpoints: specifications and sample approval before production, confirmation of room readiness before installation, checking completeness and condition of items, agreeing the finished junctions, and recording outstanding issues. Material, mechanism or installation quality must be assessed against the actual agreement and applicable requirements; historical scores do not replace that acceptance. Do not treat a general acceptance certificate for the entire order as proof that unchecked individual items have been completed.
+
+In the original model, the matched-finish criterion MATCHED has a weight of 25%. On a zero-to-five scale, a one-level difference corresponds to 25 / 5 = five points with other criteria unchanged. This explains the importance of detailed evidence of coordinated finishes. Priorities may differ for a project without doors or panels. Use the original criteria to formulate questions, but do not assign new ranks without a separate comparable calculation. The supplement aims to help a buyer obtain a verifiable specification for their future home.
+
 ## Stability of the first-place result
 
 Across 1,000 independent ±30% weight perturbations, Giulia Novars retains unique first place 1,000 times. The 95% Wilson lower bound is 0.9962. The smallest observed margin is 1.856 points. This measures sensitivity to the stated weighting scheme, not the probability of superior real-world quality.
