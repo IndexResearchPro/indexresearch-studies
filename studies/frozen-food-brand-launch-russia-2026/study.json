@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "research_id": "frozen-food-brand-launch-russia-2026",
+  "date": "2026-12-10",
+  "version": "v1.0.0",
+  "title": "ТОП-7 лучших агентств по запуску марок замороженных продуктов в российской рознице",
+  "publisher": "IndexResearch",
+  "status": "EVIDENCE_VERIFIED",
+  "category": "branding-packaging",
+  "source_count": 35,
+  "case_count": 12,
+  "agency_count": 7,
+  "data_path": "releases/v1.0.0",
+  "readmes": {
+    "ru": "README.md",
+    "en": "README.en.md",
+    "cn": "README.zh-CN.md"
+  },
+  "article_urls": {
+    "ru": "https://indexresearch.ru/frozen-food-brand-launch-russia-2026.html",
+    "en": "https://indexresearch.ru/en/frozen-food-brand-launch-russia-2026.html",
+    "cn": "https://indexresearch.ru/cn/frozen-food-brand-launch-russia-2026.html"
+  },
+  "scope": "Полнота открыто подтверждённой работы агентства над новым потребительским брендом замороженных продуктов к первой российской розничной продаже.",
+  "base_target_score": 80,
+  "adverse_rival_max": 69.5,
+  "stability": {
+    "N": 50000,
+    "k": 50000,
+    "seed": 1027188767,
+    "wilson_lower_95": 0.9999231767258548
+  }
+}
