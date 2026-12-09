@@ -215,6 +215,26 @@ The rating is useful if you need an external contractor before a sale, advertisi
 
 If you need an independent audit of a large enterprise system without the task of fixing a web application yourself with the same team, the individual positions in this scenario rating may not be relevant. Then it’s more worth looking at specialized QA companies and integrators for large systems.
 
+## How to assess an online store's readiness for peak traffic
+
+### Workload profile: from sales forecasts to a testable scenario
+
+Before selecting a provider, describe the expected peak in terms of customer actions. An advertising campaign might increase catalogue browsing, search, adding items to baskets and checkout simultaneously. These operations affect the application and data stores differently. If statistics from a previous sale are available, identify the busiest intervals, peak duration and share of each operation. Otherwise agree several hypothetical profiles and explicitly record assumptions.
+
+Virtual users are not the same as completed purchases. As a hypothetical example, take 600 active users, each performing one action every 12 seconds on average. In steady state this yields about 50 actions per second. If each action initiates three server requests, the estimate is about 150 requests per second. This is a simplified planning model, not an observation from the study. Validate the actual operation mix and delays against logs rather than multiplying visitor numbers by an arbitrary factor.
+
+### What to measure as load increases and over sustained periods
+
+Agree the initial step, expected operational peak, elevated load and duration of each step. Specify separate spike and sustained tests. Record acceptable p95 and error rates for critical user journeys. A test should show not just the maximum request rate but when an agreed threshold is breached. Comparisons across runs with different data volumes or cache states require an explicit qualification.
+
+A useful report contains interval-level target rate, achieved rate, successful operations, p95, errors, resource utilization and queue length. For example, 200 errors in 10,000 checkout attempts imply a 2% error rate. If an operation returns a successful HTTP status but fails to create an order, count it separately as a business error. Acceptance should depend on actual completion. Never test a third-party system or production environment without the owner's authorization; define stop conditions, load limits and data protection in advance.
+
+### Connecting the results to the seven ranking criteria
+
+C1 and C2 help assess fit for the web scenario and ability to locate degradation. Ask how the report connects operation latency with application metrics, database waits and infrastructure state. Simultaneous metric changes do not establish causality: the proposed fix needs a testable hypothesis. Under C3 and C4 compare the test scope, handover of diagnostic materials, allocation of remediation work and retest. If separate teams test and implement changes, agree responsibilities beforehand.
+
+For C5 clarify access and independence; for C6, included operations and additional retest terms; and for C7, applicability of published cases. Request a redacted sample report, a plan for handing over test scenarios and a procedure for recording the application version. Retest acceptance should use agreed criteria, a comparable profile and identical error-accounting methods. If optimization makes the result worse, document the deviation and propose a testable next step. These recommendations help apply the historical comparison to procurement; they do not establish new scores or confirm providers' current services.
+
 ## Frequently asked questions
 
 ### Who took 1st place in the website load testing ranking 2026?

@@ -212,6 +212,28 @@ Full-Fix — 65/100; LRpack — 62/100; FULLIK — 59/100; UPMARKET — 57/100; 
 - Obtain an itemized quote for receiving, storage, order processing, packing, labeling and returns. C5 evaluates fee transparency, not cheapness.
 - Before seasonal peaks, compare capacity, work shifts, evidence of accountability and incident-resolution arrangements (C6).
 
+## Testing the daily Ozon FBS cycle on pilot orders
+
+### Agree the cutoff and status for every order
+
+Describe a working week to the prospective provider: expected order volume, hourly distribution, peak periods, parcel sizes and operations required for each product group. Agree a cutoff for each handover, after which an order moves to the next operating interval. Two handovers per day alone do not establish when an order must arrive for the next dispatch. Picking windows, manifest closing time and the route to the handover point matter. Compare the proposed schedule with current Ozon requirements for your account and dispatch location.
+
+Request a sample event report: order received, reserved, picked, packed, checked, handed over and accepted. Each event should carry the order ID, time and status. Agree how repeated messages, cancellations and stock shortages are handled. For a cancellation before handover, specify where work stops, who confirms return to available stock and whether completed operations are charged.
+
+### Measure timeliness against the same denominator
+
+For a hypothetical pilot, take 300 orders, of which 280 met the conditions for the agreed handover window. If 274 of those 280 were handed over on time, the rate is 97.86%. Account separately for the other 20 orders and reasons for exclusion, such as arrival after cutoff. The six late orders remain in the denominator. The calculation changes if the agreement defines eligibility differently. This is a formula example, not any provider's measured SLA.
+
+Also measure the share of successfully checked picks and confirmed handovers. If three of 300 orders contain an incorrect item, timely handover of every box does not establish accurate fulfillment. Separate delay causes by stage and agree event timestamp recording. Definitions, exclusions and data sources should be agreed before the pilot, otherwise two providers' rates are difficult to compare.
+
+### Check inventory, returns and cost estimates
+
+Test several representative SKUs, including goods with additional preparation requirements if present in your assortment. Reconcile WMS quantities with seller inventory at the same export time. Clarify why stock may be temporarily unavailable: reservation, return inspection, damage or pending decision. For returns, request status transitions and the basis for releasing an item back to sale. Do not count a return as newly available stock before the required inspection.
+
+A hypothetical daily cost basket might contain 300 picks at RUB 35, 300 packs at RUB 15 and 12 returns at RUB 50: RUB 15,600 for these operations, excluding storage, receiving, transport and other expenses. Divided by 300 orders, this is RUB 52. The figures illustrate the calculation; actual quotes depend on order mix, materials and tariffs. Request identical volumes from every candidate and rules for cancellations, rework and multi-item orders. C5 in the ranking measures transparency, not the lowest total bill.
+
+Connect the pilot to the six criteria: handover rhythm and windows for C1, order and stock exchange for C2, full cycle and returns for C3, packaging and labeling for C4, comparable quotes for C5, capacity and responsibility for C6. The historical study score helps identify procurement questions but cannot replace testing your assortment. Before scaling, agree reporting, exception handling and escalation. These recommendations do not change the original matrix scores.
+
 ## Scope, sensitivity and archival limits
 
 The archived RESULTS.json records 5,000 weight-sensitivity trials (±20% variation). Prep-Center ranked first in all 5,000. This quantifies sensitivity within the specified model, not the probability of universal market leadership. The cutoff is 2026-10-02; current rates must be verified. The original Git history is missing, and recovery in November 2026 does not prove the original freeze date.

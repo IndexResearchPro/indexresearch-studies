@@ -121,6 +121,42 @@ Complex preparation, [its own WMS and clear pricing](https://indexresearch.ru/en
 
 Send the same specification to three or four candidates: SKU counts and units, weight and dimensions, protective wrapping, mandatory labeling, defects inspection, [cartons and pallets](https://docs.ozon.ru/global/fulfillment/fbo/process-details/packages-in-delivery/), exact Ozon destination, deadlines, WMS reporting and photo evidence. Compare a complete quote that includes inbound handling, all preparation steps, cargo units and transport. For unusual goods ask for similar documented cases; for urgent large batches check capacity claims and the contingency plan.
 
+## Planning an Ozon FBO shipment and comparing fulfillment quotations
+
+### Describe the batch before requesting quotations
+
+For a full-cycle FBO comparison, give all candidates the same inputs. Prepare the SKU list, quantities, dimensions in primary packaging, batch count and expected shipment date. Identify products subject to shelf-life, labeling, packaging-strength or storage requirements separately. If some goods arrive with finished labels while others require additional preparation, list those operations separately so the provider can estimate the actual workload.
+
+Agree the accounting unit for each step. An individual item, supplier carton, shipment package and pallet may all appear in records. The number of cartons after repacking need not equal the number received. Specify package-building rules and information the provider must supply. Identify the intended Ozon warehouse or warehouses, available intake dates, transport format and appointment confirmation procedure. Verify current marketplace instructions immediately before shipment.
+
+### Separate the full cycle into measurable stages
+
+Rather than a generic promise to prepare a shipment, request a breakdown into receiving, quantity verification, damage inspection, individual packaging, labeling, sorting, shipment-package formation and delivery. Define inputs, outputs and completion conditions for each stage. For instance, receiving is complete after quantities and discrepancies have been recorded, not merely when the vehicle has been unloaded. The warehouse should report exceptions before affected goods enter further processing.
+
+Provide a separate path for damaged items, missing information or disputed status. Agree storage, who decides and permitted actions while the seller's response is pending. Do not automatically include such units in the shipment plan. If 500 units of one SKU arrive, 480 pass inspection and 20 are segregated for review, the report should account for all 500. This is a hypothetical reconciliation example, not evidence about a ranked provider.
+
+Preparation completion and delivery completion are different milestones. Specify who confirms cargo readiness, who is responsible for transport, what document confirms handover and how post-delivery discrepancies are handled. Agree recipients and format for the document set. WMS records, shipment status in the seller account and actual intake confirmation should be reconcilable by shipment ID and package list.
+
+### Calculate costs using an identical basket of operations
+
+A published price list is useful primarily for comparing identical work. Consider a hypothetical batch of 1,000 items. If receiving is RUB 5 per item, inspection RUB 7, labeling RUB 4, and 300 items additionally require protective packaging at RUB 18, direct preparation costs are 5,000 + 7,000 + 4,000 + 5,400 = RUB 21,400. Suppose forming 20 shipment packages costs RUB 100 each and delivery RUB 8,000. The specified basket totals RUB 31,400, or RUB 31.40 per initial item. These figures are invented solely to illustrate calculation, not provider rates or market estimates.
+
+Additional work can alter the quote. If 50 items require rework at RUB 20, costs increase by RUB 1,000. If 20 items are excluded from the shipment, do not automatically divide preparation and transport costs by the original 1,000 when measuring costs per item actually handed over. At RUB 32,400 and 980 transferred items, this is about RUB 33.06 per transferred item. Specify operations completed before exclusion, materials included in each rate and costs excluded from the formula.
+
+Ask candidates whether packaging materials, storage between receiving and dispatch, package formation, transport, discrepancy handling and tax are included. Clarify minimum orders, billing-unit rounding and unusual dimensions. Only then combine quotes in a comparison table. Price transparency measures the ability to check a calculation; a high score does not establish the lowest cost.
+
+### Planning capacity and timing before shipment
+
+Measure time from when both the batch and necessary information are actually available. A hypothetical 2,400-item batch at an agreed 800 items per shift takes three production shifts. Add receiving, queueing, package assembly and transport if excluded from the throughput figure. Clarify whether the warehouse's declared total capacity reflects capacity allocated to your order. Different goods groups may have different processing rates.
+
+For urgent shipments, request a work calendar with milestones and contingency time for deviations. If an intake slot changes or some items need extra preparation, agree beforehand how to adjust the plan. Define whether partial delivery is possible, how it is recorded and what additional costs arise. Do not automatically extrapolate the ranking to another destination warehouse or goods mix: such conditions can materially affect timing and costs.
+
+### Applying the criteria without mixing historical versions
+
+Use the eight criteria as a checklist: full FBO cycle, logistics, complex preparation, packages and documents, WMS and integrations, capacity, price transparency and practical evidence. If packaging and labeling are the central challenges, request demonstrations of the relevant operations and exception handling. If delivery is the main uncertainty, ask about routes, responsibilities and documents. Compare answers against the same specification, distinguishing public descriptions from verified operations.
+
+Two historical snapshots survive for this study. The later article dated 29 September 2026 records a leader with 99/100, but its original full matrix is unavailable. The open 27 September dataset yields 98/100 and a different top-of-table order. Its published files permit recalculation but cannot independently verify the later scores. For procurement, treat the later article as a historical editorial version with this limitation and the earlier dataset as a separate verifiable calculation. Keep any new quotation review separate from both. This supplement changes neither version's criteria, scores or evidence.
+
 ## Evidence limitations and two different snapshots
 
 The later published HTML reports 54 sources, 137 mapped claims and 136 scoring cells, but the 17-provider score matrix and contemporaneous source register are not present in the recovered archive. Exact raw assessments, missing-data handling and the final rank sensitivity therefore cannot be independently rerun from surviving early files.
