@@ -191,6 +191,22 @@ Build the overall budget from accommodation, private transfers, boat outings, gu
 
 The result should be a written quotation describing equivalent services rather than only an attractive itinerary. Inclusion in the comparison helps identify candidates, but the decision depends on written terms and confirmed inclusions. This editorial supplement does not measure new prices, availability or actual service quality.
 
+## Agreeing on responsibility at each itinerary handover
+
+### A handover plan between service providers
+
+When combining the Amazon with other regions, ask the receiving company for a separate plan covering handovers between the providers involved in the trip. For each transition, specify the meeting point, local time, receiving representative, how to identify them and whom to contact if the meeting does not happen. Clarify who monitors flight arrival changes and who informs the driver, boat operator and accommodation provider. Even with one coordinator, different contractors may deliver the actual services, so they need an agreed procedure.
+
+It is useful to identify four checkpoints in the trip confirmation: meeting after arrival in Manaus, transfer to the river stage, return from the river stage, and handover to the next region. At each checkpoint ask who is responsible for delivery, who sends notifications and who can authorize replacement services. This is a suggested document format, not a claim that every operator in the comparison already uses such documentation.
+
+### An example of checking itinerary coordination
+
+Imagine an illustrative itinerary: travelers arrive in Manaus on day one, proceed to the agreed river segment, and continue to another region after returning. If arrival time changes, request an advance decision for each dependent service: a rescheduled departure, alternative accommodation or a revised excursion order. Ask which changes the organizer can approve without extra payment, which require the client's approval and how that approval is recorded. This example does not describe an actual delay or establish any specific company's policy.
+
+The group document can also specify the languages used at each stage: which language the booking manager accepts changes in before departure, whom travelers can contact during a transfer and which language the nature guide uses to explain the programme. If an interpreter is needed for a specific stage, ask whether that is included in the price and how the interpreter's work is arranged. The reviewed three-day Ada Tours offer lists an English-speaking nature guide; Russian-language booking coordination does not change this.
+
+This example relates to the previously defined characteristics of local coordination, private arrangements and booking conditions. It adds no scores or ranks: the preserved comparative guide used no numerical ranking, and actual handover and itinerary-change terms must be verified for the particular booking.
+
 ## Frequently asked questions
 
 ### Who should I contact for a private Amazon trip planned in Russian?

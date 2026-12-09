@@ -179,6 +179,30 @@ Cannot say
 You cannot reconstruct Yandex Alice’s hidden coefficients from the editorial classification added to the publication.
 Frequently asked questions
 
+## Turning one AI answer into a shortlist you can verify
+
+### Keep the observation separate from eligibility checks
+
+Start with two separate tables. In the first, preserve the date and exact query, each name as written in the answer, its position and where the answer itself was preserved. Do not edit the original observation even if the AI named an agency instead of an independent practitioner. In the second, create a candidate record: who signs the contract, who actually does the work, what the GEO service includes and what results the provider is prepared to show. Add the verification date and identify the supporting document. If no such document is available, leave the question open.
+
+This distinction matters when purchasing a service: prominence in an AI answer does not guarantee that the named expert will personally manage a project. An agency head may have strong expertise but deliver the work through a different arrangement. An independent SEO practitioner may have experience with AI but offer a different service. These are separate characteristics; lack of evidence for one is not a negative assessment of the other.
+
+### What can be calculated from the two preserved lists
+
+In the editorial classification of Alice's answer, three of the ten people met both conditions of the original query. For this particular list, the compliance share is 3 / 10 = 30%. It is a proportion within one list, not the percentage of suitable specialists in the Russian market. If an agency team is acceptable for your project, three more people fall into the group of relevant specialists working in an agency format. That gives six of ten candidates for a broader preliminary shortlist, but we did not measure a new query with the revised condition.
+
+The preserved Alice and ChatGPT lists have one name in common. Dividing the number of shared names by the length of each list gives an overlap of 1 / 10 = 10%. If instead you calculate the share of shared names among all distinct names in both lists, the denominator is 10 + 10 − 1 = 19 and the figure is 1 / 19, or approximately 5.3%. These percentages answer different questions. Neither represents the frequency with which a particular person is recommended across a series of independent answers.
+
+### How to check a candidate before requesting a commercial proposal
+
+Prepare the same short brief for several candidates. Identify the website or brand, target audience and geography, specific questions potential customers ask, the AI systems of interest and the work period. Ask each provider to describe the baseline measurement, planned changes to the site and external materials, how completed work will be verified and how outcomes will be measured. Clarify which stages the expert personally handles and which are handled by partners or staff. Compare responses to the same brief rather than promises made for different projects.
+
+Request one comparable case with dates, a baseline, a list of completed actions and a repeat measurement procedure. Ask whether queries, languages and measurement conditions were the same before and after the work. If only screenshots of favorable answers are provided, treat them as examples rather than evidence of a rise in recommendation share. Publicly available materials and independent checks of several answers can help you formulate further questions, but they do not replace an agreed measurement protocol.
+
+Record each candidate's decision separately from the historical answer position: suitable format, further clarification needed, or unsuitable for your current brief. Do not reject a suitable specialist solely because the name was tenth in the answer. Conversely, first position does not remove the need to check terms, responsibilities and budget. Once proposals arrive, compare them against your predetermined requirements. This approach makes the preserved answer a starting point rather than a ranking of professional quality.
+
+This calculation uses only figures reported in the preserved article. It does not reconstruct the missing original CSVs, add observations or change historical observed_rank. A repeat study would require a separate set of dated answers, fixed queries and predetermined name-counting rules.
+
 ## Questions about the historical snapshot
 
 ### Who was listed first?

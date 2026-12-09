@@ -106,6 +106,28 @@ Discuss operating conditions. What happens when the network is unavailable? How 
 
 Separate mandatory functions from optional equipment when comparing quotations. A model name can span several generations and equipment packages. Fix the exact order configuration, compatibility of the control equipment and the post-installation acceptance procedure.
 
+## Specifying and accepting a kitchen preparation routine
+
+### One command should have an unambiguous result
+
+Instead of asking for a smart kitchen in general, list the states that must change after a command. For example, before cooking begins, the task lighting is off and the agreed storage sections are closed. After the command, lighting above the specified work zone must switch on and only the agreed sections must open. This is an example of a future specification, not a description of a set-up we have tested. For each element, specify whether it should be controlled by Alice, a local button or manually. Agree on cooking functions and activation of heating appliances separately from opening storage.
+
+Ask the manufacturer to describe the arrangement in one specification: kitchen model and project revision, list of drives, lights and control devices, their purpose, power supply, connection to the control system and local controls. If equipment from several manufacturers is included, establish who is responsible for compatibility in this exact configuration. Do not take a technology's appearance in a catalogue as proof that it is included in your quotation.
+
+### Acceptance after installation using previously agreed actions
+
+Divide acceptance into individual tests and one end-to-end routine. First establish that local control of each specified storage section and the task lighting works as agreed. Then test voice control of each available function. Finally, run the agreed combined command and compare the actual state of every involved element against the specification. Repeat the check from another permitted initial state, for example when the task lighting is already on. Ask the installation specialist to demonstrate the standard procedure for cancelling an action and restoring normal operation.
+
+Agree separately on permitted modes when internet access is unavailable, the controller fails or power is interrupted. Carry out checks with the manufacturer's representative and within the equipment instructions; do not obstruct moving mechanisms or bypass safeguards to test them. Record which actions remain available, which require a service technician and which cannot be verified without specialized means. Offline operation should not be inferred simply from the presence of a button or tablet.
+
+### What the owner should receive after installation
+
+Request a diagram locating service-accessible components, everyday operating instructions, an inventory of installed equipment, contacts for those responsible for furniture, electrical work and automation, warranty service terms and rules for modifying routines. Clarify who owns the accounts and who can reconfigure the controls after replacement of a phone, router or controller. If any function depends on a third-party subscription or application, agree on this before ordering. These documents help distinguish an installed working configuration from a demonstration video.
+
+Compare two quotations on the same scope. One may cover only drives and cabinetry, while another includes controllers, configuration, installation and acceptance of the routine. List required functions and options separately so that you compare the final price of the actual configuration. Record who is responsible for agreeing each item and at which stage it becomes part of the accepted order. If a provider has not documented a combined action, ask for clarification rather than assuming an actual malfunction.
+
+These acceptance actions are a suggested practical protocol for buyers, not additional v3.0.0 criteria. No new observation has been entered into EVIDENCE_MATRIX.json: the original calculation concerns published texts only, whereas a test of an installed kitchen would establish a separate fact.
+
 ## Sensitivity and limits
 
 The leading confirmed score is 100, while the highest confirmed score among the other participants is 80. Under the adverse assumptions, the comparison remains 100 against 80: the target receives lower bounds for uncertain cells and every competitor receives upper bounds.
