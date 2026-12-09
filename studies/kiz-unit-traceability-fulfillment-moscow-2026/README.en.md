@@ -170,6 +170,28 @@ In the original weights, each of the five C1 features contributes eight points; 
 
 Check current marking rules for your product category and the applicable Wildberries and Ozon instructions immediately before launch. The study is not a legal determination that a specific code operation is permitted. The goods owner should agree the procedure and the operator should demonstrate it through a test.
 
+## Reconciling unit-level accounting events and resolving discrepancies
+
+### Distinguish unit identity from a warehouse-operation record
+
+When agreeing a report, separate product data from events involving that product. The product record contains the SKU and verified identifier of a specific unit; an event log records the operation, time, warehouse task, related order, outcome and basis for changes. In this proposed structure, one unit may have several event rows. The number of rows therefore cannot automatically be treated as the number of products. Actual fields and the reporting procedure must conform to applicable rules and the capabilities of the agreed accounting system.
+
+If a worker checks a unit again after packaging correction, another event appears in the log. It does not create another product. Ask the operator how repeat checks are represented and which records determine the stock balance. Link each disputed operation to its original task; when information is corrected, record the reason and the person authorized to confirm the correction. A repeated operation must not look like a second distinct unit becoming ready.
+
+### Compare identifier lists, not just quantities
+
+Consider an illustrative acceptance test with 50 already marked units. Seller and warehouse receive reports with the same number of rows, 50 each. Comparing authorized identifiers shows that one expected unit is missing from the final list and another record does not match the original list. Matching quantities do not establish matching contents. First determine the reasons for the discrepancy and correct the records by an authorized method. The example contains no real codes and does not describe a test of any actual operator.
+
+Agree on the expected-unit list, the list of units identified after processing and the exception list. Check that every original item is in one agreed final state and that none is counted twice. If the system exports events as separate rows, establish which information represents final state and which is needed for history. Do not remove repeat-operation records merely to make row totals match. Discrepancies should remain visible until a resolution is confirmed.
+
+### Separate information transmission from outcome confirmation
+
+In FBS workflows, preparing order data, attempting transmission and obtaining a confirmed transmission result are distinct events. Request an example authorized interaction log for a test process. It should distinguish the original task, execution attempt, returned status, time and any subsequent agreed action. For repeated transmission, establish how duplicate counting of the same operation is prevented. The principle applies to both marketplaces, but actual formats, transmission methods and available statuses should be confirmed separately for Wildberries and Ozon.
+
+The published model confirms five of five C1 features for Prep-Center, five for C2, four for C3 and four for C4. The arithmetic is 40 + 20 + 16 + 16 = 92 points. Independent confirmation of actual marketplace acceptance and the precise report columns cannot be inferred from that overall result. Other operators have different feature distributions, and acceptance requirements must follow the seller's needs. Use the four-stage scheme to identify missing confirmations rather than independently changing the historical scores.
+
+This reconciliation procedure applies only within agreed operations and does not authorize issuing, replacing or reusing codes. Current requirements for a particular product and sales model must be confirmed separately. The 200-feature matrix, intervals and v3.0.0 results remain unchanged.
+
 ## FAQ
 
 ### Does a zero score mean a service is unavailable?
@@ -195,6 +217,14 @@ No. Only official documentation was reviewed.
 ### What changed from v2 to v3?
 
 Weights; the corpus, definitions and corrected bounds are unchanged.
+
+### Why do equal export row counts not establish that the batch matches?
+
+A unit may have several recorded operations, and lists of equal size may contain different identifiers. Reconcile individual units and their final statuses separately from event counts.
+
+### Is sending code information to the marketplace sufficient?
+
+Acceptance depends on which transmission result is confirmed under the agreed process. Sending a request and obtaining a confirmed outcome are distinct; check permitted transmission methods and statuses under each marketplace's current rules.
 
 ## Sources and reproduction
 

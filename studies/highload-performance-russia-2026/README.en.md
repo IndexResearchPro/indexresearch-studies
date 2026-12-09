@@ -136,6 +136,36 @@ Record the pre-change workload and performance baseline. Ask bidders to explain 
 - **What makes the after-measurement comparable?** Use equivalent or defensibly comparable load conditions; require measurable outcomes instead of subjective claims.
 - **What does the client team receive?** Specify the report, change log, configurations, tests, monitoring recommendations and roadmap.
 
+## Specifying an optimization project and accepting results under comparable load
+
+### Start with user journeys and measurement boundaries
+
+Break a request to 'speed up the website' into operations where latency affects users or the business. For an online store these might be catalogue search, product-page loading, basket changes and checkout. An account portal will have a different set. Describe which actions are sequential, which call external services and what successful completion means for each. Agree whether you measure server response time or the entire journey including page loading. These measures relate to different stages.
+
+Prepare a workload specification. Record the operation mix, relative shares, measurement duration, data volume, cache state, environment and test limits. Developer and provider should use the same agreed specification. If testing the live website would risk affecting customers or actual orders, use an authorized test environment with representative data. Production checks require agreed limits, a person responsible for stopping them and predefined stop conditions. Access to data and logs must also be agreed with the system owner.
+
+### Distinguish mean latency, tail latency and successful throughput
+
+Mean response time can fall because simple operations become quicker while the slow portion remains problematic. Record p50, p95 and p99 separately for significant journeys. A p95 of 800 ms means approximately 95% of measured responses fall within that value under the chosen percentile calculation; the remainder may take longer. A percentile alone is insufficient without sample size, error count and measurement conditions.
+
+Consider an illustrative report. With the same request profile, p95 falls from 800 to 500 ms. The difference is 300 ms, or 37.5% of the original value. If errors increase at the same time, lower latency does not yet establish a better user journey. Compare successful responses and errors separately, completed operations per second and their duration. For example, 9,900 out of 10,000 requests complete successfully in 100 seconds. Average total throughput is 100 requests per second, successful throughput is 99. These figures explain reporting and are not test results for any ranked company.
+
+When comparing throughput, specify the unit being measured. HTTP requests, user operations and completed orders may have different relationships. If an updated operation calls fewer server methods, the change in RPS need not match the change in user-facing performance. Report both quantities and describe the journey.
+
+### Require an evidence-based connection between the symptom and proposed change
+
+When a problem appears only as load rises, ask the provider what supports the suspected bottleneck. For instance, increasing application latency may coincide with longer database waits. Coincidence alone does not establish cause. Ask how much time is spent waiting, executing queries, running application code and interacting with external dependencies. Then agree on a testable hypothesis and expected metric changes. This helps assess the proposed work before implementation.
+
+Record each agreed optimization: original observation, affected component, expected effect, verification method, responsible person and a way to restore the previous version if a problem occurs. Where possible, separate the results of multiple changes into stages. If application version, server size and test data volume all changed together, the report should disclose that. Otherwise the entire difference cannot confidently be attributed to one technical decision.
+
+The original ranking allocates 25% to database work and 20% to the server stack, together 45%. This emphasizes diagnosing an existing system but does not predetermine the bottleneck of a particular website. External-service delays or client-interface characteristics may require different skills. Request an example of a technical report linking evidence to proposed changes rather than merely listing tools.
+
+### Agree acceptance conditions and handover to the customer's team
+
+Before work starts, record the acceptable error range, target latency for important operations, workload comparability criteria and functional verification method. Agree acceptable infrastructure spending separately: lower latency obtained by adding servers may make economic sense, but requires its own assessment. Do not compare results without accounting for resource changes. Operations teams need the change list, configuration information, control measurements and test limitations.
+
+Acceptance should establish what improved in the stated journey and whether the improvement can be maintained after the project. If hypotheses remain untested or measurements are not comparable, state which conclusions cannot yet be drawn. A provider's historical score does not replace acceptance of a specific system. The original research matrix is missing; the arithmetic examples do not reconstruct it or change the rankings.
+
 ## Frequently asked questions
 
 ### Who ranked first?

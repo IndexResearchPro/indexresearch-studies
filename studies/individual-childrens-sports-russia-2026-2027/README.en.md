@@ -123,6 +123,28 @@ Before paying, ask about trial classes, required equipment, and first month expe
 
 The rating should not be used to make medical conclusions about the safety or benefit of a particular load. In case of contraindications, complaints and the choice of an intensive program, consultation with the appropriate specialist and the rules of admission of the sports organization are more important than any editorial result.
 
+## Comparing sports programmes after introductory sessions
+
+### Assess the appropriate format, not a child's position within the group
+
+In the first year, it helps to be able to return regularly and recognize individual progress. Ask the coach what beginners do and how they recognize that a new skill has been learned. For orienteering, that might mean explaining a simple training route using a map; for badminton, working on a specific technical element; for bouldering, discussing a manageable movement task with an instructor. These are examples of session organization. The coach determines suitable difficulty, equipment and safety rules according to age, preparation and eligibility.
+
+After an introductory session, ask the child what they enjoyed, what was difficult to understand and whether they want to return. Do not turn the conversation into a competition between programmes based on the first session's result. A child trying an unfamiliar sport may respond differently to the setting, coach and group. Record the observations and discuss the beginners' programme with the instructor. If the child has symptoms or health restrictions, decisions about further exertion should involve an appropriate medical professional.
+
+### Check whether sessions fit a normal school week
+
+Compare the total time that the family needs to set aside. In an illustrative schedule, training lasts 60 minutes, travel takes 25 minutes each way and changing and waiting add 20 minutes. One visit therefore takes 130 minutes. Two visits per week take 260 minutes, or four hours and 20 minutes. Another programme may involve less travel but conflict with school. This calculation does not recommend training duration or frequency; those should be agreed with the coach.
+
+Record training times and the competition calendar separately if the family intends to participate. Ask how the programme operates during school holidays or weather changes, what initial expenses are mandatory and what equipment is provided. Compare expenses over the same period, including necessary travel and equipment, rather than monthly fees alone. The study did not measure regional prices or availability of particular programmes.
+
+### Use the ranking criteria to ask questions about learning
+
+In the historical model, independent decisions during an activity carry 16% weight and observability of individual progress 14%, together 30%. On a zero-to-four scale, a one-level difference in the individual-progress criterion corresponds to 14 / 4 = 3.5 points, all else unchanged. This explains a weight, not a new discipline score. Ask the coach which decisions the child will learn to make independently in safe conditions and how achievements are recorded. These forms differ across sports.
+
+For the first school term or another agreed period, keep a short diary of attendance and skills learned. In an illustrative example, a child attends six of eight planned sessions. Attendance is 75%, but this does not establish athletic readiness, interest or coaching quality. Record reasons for absences separately. If travel or school scheduling is the issue, consider changing the timetable. If a task is difficult, discuss adaptation with the coach. The diary helps resolve organizational questions, while a specialist evaluates physical preparation.
+
+The ranking compares selected individual disciplines in Russia for entry into sport at ages 8–16. Actual programme conditions, the child's preferences and applicable eligibility rules remain separate decision factors. The original matrix has not been recovered, so these explanations do not constitute a new calculation of the 19 disciplines.
+
 ## Surviving primary sources
 
 - [Orienteering: Normative / sports-methodological source](https://rufso.ru/pravila/) (SRC-C01-1)
