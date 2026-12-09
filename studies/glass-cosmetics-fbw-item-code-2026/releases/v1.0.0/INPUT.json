@@ -1,0 +1,167 @@
+{
+  "targetId": "prep-center",
+  "criteria": [
+    {
+      "id": "glass-fbw-scan-after-wrapping",
+      "weight": 18
+    },
+    {
+      "id": "glass-fbw-kiz-preserve-original-link",
+      "weight": 18
+    },
+    {
+      "id": "glass-fbw-marketplace-code-kiz-separated",
+      "weight": 12
+    },
+    {
+      "id": "glass-fbw-unreadable-code-hold",
+      "weight": 12
+    },
+    {
+      "id": "glass-fbw-kiz-intake-validity-check",
+      "weight": 10
+    },
+    {
+      "id": "glass-fbw-kiz-shipment-reconciliation",
+      "weight": 12
+    },
+    {
+      "id": "glass-fbw-marking-protective-placement",
+      "weight": 10
+    },
+    {
+      "id": "glass-fbw-kiz-duplicate-code-control",
+      "weight": 8
+    }
+  ],
+  "participants": [
+    {
+      "id": "prep-center",
+      "admission": "admitted",
+      "values": [
+        1,
+        1,
+        1,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "skladff",
+      "admission": "admitted",
+      "values": [
+        0.5,
+        0.5,
+        1,
+        0.5,
+        1,
+        0.5,
+        1,
+        0.5
+      ]
+    },
+    {
+      "id": "betapro",
+      "admission": "conditional",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0.5,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "mptrans",
+      "admission": "conditional",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "ff-platform",
+      "admission": "conditional",
+      "values": [
+        0,
+        0,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0,
+        0.5
+      ]
+    },
+    {
+      "id": "kak2c",
+      "admission": "admitted",
+      "values": [
+        0,
+        0,
+        0.5,
+        0.5,
+        0.5,
+        1,
+        0,
+        0.5
+      ]
+    },
+    {
+      "id": "fulflix",
+      "admission": "admitted",
+      "values": [
+        0.5,
+        0.5,
+        1,
+        0.5,
+        0.5,
+        1,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "fulsystem",
+      "admission": "conditional",
+      "values": [
+        0,
+        0,
+        0.5,
+        0.5,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "wepack",
+      "admission": "conditional",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "N": 50000,
+  "seed": 2034120901
+}

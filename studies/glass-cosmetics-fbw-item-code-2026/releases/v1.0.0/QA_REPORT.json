@@ -1,0 +1,23 @@
+{
+  "protocolVersion": "v1.0.0",
+  "source": "frozen documented evidence",
+  "rankedCount": 4,
+  "locales": [
+    "ru",
+    "en",
+    "zh-CN"
+  ],
+  "checks": {
+    "localReaderRankAndHistory": true,
+    "editorialEvidenceLinks": true,
+    "faqCount": {
+      "ru": 9,
+      "en": 9,
+      "zh-CN": 9
+    },
+    "sourceReadback": true
+  },
+  "inputSha256": "df94287ee33f25a69ee260c44201324e9e9a7594b62b8ba3f836857f9a2f9d49",
+  "resultSha256": "8ccdab96fcf7e36255cd820149192d078630f75ddd34f9c47c5a1f20dee8ab58",
+  "originalCodeSha256": "beef0d542a9f60cfa16cce10405abcfc487369e64960b121f7e647a999053314"
+}

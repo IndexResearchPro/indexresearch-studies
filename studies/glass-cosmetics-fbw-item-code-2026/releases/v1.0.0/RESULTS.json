@@ -1,0 +1,80 @@
+{
+  "base": {
+    "targetScore": 78,
+    "maxOtherScore": 66,
+    "scores": [
+      {
+        "id": "prep-center",
+        "score": 78
+      },
+      {
+        "id": "skladff",
+        "score": 66
+      },
+      {
+        "id": "kak2c",
+        "score": 33
+      },
+      {
+        "id": "fulflix",
+        "score": 66
+      }
+    ]
+  },
+  "adverse": {
+    "targetScore": 78,
+    "maxOtherScore": 66,
+    "scores": [
+      {
+        "id": "prep-center",
+        "score": 78
+      },
+      {
+        "id": "skladff",
+        "score": 66
+      },
+      {
+        "id": "betapro",
+        "score": 16
+      },
+      {
+        "id": "mptrans",
+        "score": 0
+      },
+      {
+        "id": "ff-platform",
+        "score": 27
+      },
+      {
+        "id": "kak2c",
+        "score": 33
+      },
+      {
+        "id": "fulflix",
+        "score": 66
+      },
+      {
+        "id": "fulsystem",
+        "score": 12
+      },
+      {
+        "id": "wepack",
+        "score": 0
+      }
+    ]
+  },
+  "sensitivity": {
+    "N": 50000,
+    "seed": 2034120901,
+    "k": 50000,
+    "ties": 0,
+    "minGap": 3.376369742640719,
+    "maxGap": 18.81992181400603,
+    "wilsonLower95": 0.9999231767258548,
+    "kAdverse": 50000,
+    "tiesAdverse": 0,
+    "minGapAdverse": 3.376369742640719,
+    "maxGapAdverse": 18.81992181400603,
+    "wilsonAdverseLower95": 0.9999231767258548
+  }
+}
