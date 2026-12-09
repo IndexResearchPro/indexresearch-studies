@@ -170,6 +170,34 @@ Evidence limitation: this summary comes from the preserved 2026 article. The ful
 - Require an acceptance review after the internal team ships changes, including repeat checks of neural-network responses and property facts.
 - Reweight the criteria if the contractor will directly operate the client's infrastructure. The historical ordering cannot be transplanted unchanged.
 
+## Organizing an external GEO lead's work without internal-system access
+
+### Agree on the data set and information-sharing boundaries
+
+At the start of a project, divide information sources by accessibility. One group contains published facts: residential development descriptions, floor plans, infrastructure, official news and public materials. A second contains approved extracts needed for analysis, such as anonymized aggregate inquiry figures or internal page-check results. A third contains data and systems that will not be shared. The customer approves the permissible information with information-security staff; a lack of administrative access does not authorize sharing arbitrary internal data.
+
+For every property fact used in a GEO task, record the source, verification date and department responsible for confirmation. This is especially important for changing project characteristics such as construction phases, available offers, purchase terms and specific floor-plan availability. When a public page and internal description conflict, the external specialist refers the question to the data owner rather than choosing a convenient number. Unconfirmed information should not be used as established fact in new materials.
+
+### Turn the strategy into a verifiable task register
+
+Every implementation task should be linked to the original problem. For example, an AI answer about a residential development conflicts with its verified description. The external GEO lead records the query and observed answer, identifies the verified source, specifies the intended change and acceptance criterion. The customer's website or content owner determines the permitted implementation method. After implementation that owner provides approved evidence: the published page address, update date or another permitted verification result. The external specialist needs no administrator account to check a public page.
+
+Distinguish statuses in the register: task specified, factual approval required, assigned, change implemented, published version checked, repeat measurement completed. Do not equate implementation with a new AI answer. If the task is not yet published or the available answer has not changed, the status should show that. For internal changes with no public manifestation, agree an authorized confirmation procedure through the system owner. Do not bypass access restrictions for verification.
+
+### Separate technical acceptance from outcome measurement
+
+Evaluate changes using an agreed query set, languages, AI systems, dates and measurement conditions. Before implementation, record baseline answers, mention-counting rules and criteria for factual accuracy. After implementation use the same protocol so that the measurement addresses a comparable question. If some queries are replaced, store the new group's results separately from the unchanged panel. One favorable answer does not establish a sustained trend.
+
+Illustrative report: of 20 agreed tasks, 15 are confirmed complete, three await internal approval and two have not been accepted. The completion share at the reporting date is 15 / 20 = 75%. This measures implementation progress, not the share of AI answers mentioning the developer. Visibility measurement requires a separate answer series and its own denominator. These hypothetical figures illustrate reporting; they do not describe the performance of any historical ranking participant.
+
+If inquiry and sales data are available, discuss their relationship to changes in the site and external materials. But a rise in mentions alone cannot determine the number of acquired buyers without an agreed measurement and inquiry-source attribution method. Separate confirmed changes, observed AI metrics and business outcomes in reporting; identify factors outside the GEO project's control.
+
+### Check whether the procurement model fits the project
+
+The original ranking allocates 25% of weight to work without administrative access and 20% to management of the internal team. Together these account for 45% of the model. When comparing offers for restricted-access IT environments, check the provider's ability to turn analysis into clear tasks and achieve agreed acceptance through internal departments. Priorities may differ when the external contractor itself handles development and publication.
+
+The difference between the historical scores of 94 and 89 does not establish a five-percent difference in revenue, implementation speed or recommendation quality. The original matrix is missing; this supplement does not fill it with new scores. It describes a practical cooperation procedure that can be agreed with any shortlisted provider regardless of rank. The outcome of selection should be a clear process for safe information sharing, implementation and verification.
+
 ## Method, missing evidence, and sensitivity
 
 The surviving article reports 15 candidates, seven criteria, and weights totaling 100%. It does not preserve the original 0–5 rubrics, individual criterion values, evidence-to-score mapping, or calculation script. The score ranking is therefore readable as a historical publication but cannot be independently recomputed. The article also claimed that the first three ranks held across 50,000 randomly modified weight vectors of approximately ±20%. Without the seed, exact protocol, or raw outputs, that claim cannot be replicated or treated as a newly verified statistical result. A missing public claim about a contractor must not be read as proof that the underlying capability does not exist.

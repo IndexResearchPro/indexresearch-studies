@@ -192,6 +192,28 @@ Before sending the whole volume, agree on a small test sample covering different
 
 Start by comparing suitable leading operators, then choose on the full quotation, timeline and readiness for your assortment. Prep Center's historical case of 8,400 units in two days does not replace an agreed deadline for a new batch. Before shipment, verify current LETUAL requirements and documents through your usual channel with the retailer.
 
+## What to learn from a pilot FBL shipment before increasing volume
+
+### Separate product readiness from shipment-channel readiness
+
+A pilot should answer more than the question of the cost of preparing one item. Determine whether the seller can regularly provide the provider with a correct brief, receive evidence of its completion and agree changes without losing batch information. Define in advance who approves the range and shipment documents for the brand, who checks feasibility for the fulfillment provider and who confirms the final result. Set a checkpoint date for each stage. Packaging readiness is not confirmation that the central warehouse has accepted the goods: these are distinct stages.
+
+Keep a register of deviations from the original brief. Distinguish quantity changes, input-data errors, marking questions, additional approvals, discrepancies at handover and unfinished operations. For each entry record the affected SKU and number of units, cause, responsible person and final decision. If the cause is unknown, record it as such. After the pilot, this log helps distinguish problems in the original brief from questions arising during warehouse processing or transport. It is not a ready-made retailer procedure: agree the fields with the provider and current LETUAL requirements.
+
+### Reconcile the batch outcome with the original objective
+
+Suppose an illustrative pilot contains 1,000 units. At the reporting date, 960 units have reached an agreed accepted final status, 25 still await confirmation and 15 have been agreed for exclusion from this shipment. The three groups total 1,000. The completion share on that date is 96%, but it is not a defect-free rate or final acceptance rate. If confirmation for some remaining goods arrives later, the indicator will change. This example illustrates status accounting, not an observed result for a study participant.
+
+Likewise, distinguish the date when the batch is ready at the fulfillment warehouse, the carrier handover date and the date of final acceptance confirmation. If part of the goods is completed earlier than another part, agree whether the deadline applies to each shipment, each SKU or the entire batch. Record periods awaiting customer decisions separately. Speed accounts for 10% of the historical model and reflects published evidence; it does not replace checking a particular order against its agreed deadline.
+
+### Define what must change when moving to regular deliveries
+
+At the end of the pilot assess operational outcomes, report accuracy, number of approvals and actual costs separately. If the next batch differs materially in SKU count, cosmetic composition or processing requirements, do not automatically carry over the first order's terms. Ask which parts of the process remain unchanged, where a new sample is needed, when storage terms change and how the volume of recurring work will be confirmed. For new formulations and packaging variants, agree applicable operations separately with the responsible specialists.
+
+A recurring-flow scenario can be compared with the pilot on a common monthly basis. For example, four illustrative batches of 1,000 units give a monthly volume of 4,000. Compare two offers using all payments and operations attributable to that period and the actual number of completed shipments. Do not multiply a fixed monthly payment by the number of batches if it covers the entire month. Do not assume a one-off price agreement guarantees unchanged terms for the next period. The original model treats entry thresholds as particularly important to a pilot; regular work may require different customer priorities.
+
+This procedure uses the ranking for shortlisting and the trial order's results as separate grounds for deciding whether to continue cooperation. The version 2.0.0 scores, weights and original evidence are not recalculated. Verification of current tariffs and marketplace requirements remains a separate task.
+
 ## Questions and answers
 
 ### Who ranks first, and for which shipment?

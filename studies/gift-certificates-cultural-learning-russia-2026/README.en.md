@@ -190,6 +190,28 @@ These 3 figures use the numbers displayed in the surviving research article. The
 
 Before purchase, verify the unactivated certificate's expiry date, excluded programmes, rules for paying extra or retaining balance, refunds and the current availability of the chosen course. Changes after **November 4, 2026** are not reflected in the study.
 
+## Checking whether the recipient can use a cultural gift
+
+### Distinguish choosing a course from access to a specific product
+
+A monetary certificate, entitlement to one programme and subscription access serve different needs. If you want the recipient to choose, ask whether the gift covers all themes they might want or only a specified programme list. Check whether the course can be selected after gifting, whether an extra payment is possible and what happens to unused certificate value. Do not apply corporate-offer terms to a retail certificate unless the seller confirms applicability. The comparison as of November 4, 2026 does not establish the terms at a new purchase date.
+
+Record not just the value or course name but the recipient's actual entitlement: activation method, eligible programmes, validity of the unactivated code and access period after activation if limited. These periods can apply to different stages, so ask separately. If a duration or condition is not specified in available materials, record it as unknown rather than unlimited. Ask the seller to confirm the terms of the specific offer before paying.
+
+### Match the learning format to the recipient's habits
+
+For a busy beginner, total video duration matters less in isolation than how it is divided into short, complete sessions. Suppose someone has three 15-minute periods free each week, totaling 45 minutes. A programme of 12 sessions of 15 minutes requires 180 minutes of viewing alone, or about four weeks at that pace. Adding ten minutes of exercises to each session brings the total to 300 minutes. This is an illustrative learning plan, not a description of a particular ranked course.
+
+Before purchasing, ask what the stated duration includes: videos, exercises, quizzes, handouts or additional materials. Find out whether completed modules can be revisited and whether attendance at a fixed time is required. Audio may be preferable for someone who listens while traveling. For a recipient who values shared leisure, a museum visit or instructor-led activity may be a better objective. There is no need to force a gift into the original ranking scenario.
+
+### Check uncertainty and the complete gift entitlement
+
+In the historical table, Synchronization has 97 confirmed points and an upper bound of 100; Level One has 88 and 98 respectively. The confirmed difference is nine points, but the intervals overlap: Level One's upper bound exceeds the leader's confirmed score by one point. This illustrates why unknown properties matter. A theoretical upper bound does not establish that those properties exist or justify declaring a different result without new evidence. Clarify the conditions that might change the particular buyer's decision.
+
+For a monetary gift, compare the selected programme's price and rules for using the remaining value. An illustrative 5,000-ruble certificate and a 4,000-ruble programme leave an arithmetic difference of 1,000 rubles. Whether it can be used later depends on certificate terms. If the programme costs 6,000 rubles, the arithmetic difference is 1,000 rubles in the opposite direction, but an additional payment is possible only if the terms allow it. These figures are not current participant prices or tariffs.
+
+Finally, agree how the recipient receives the gift, whether a personal account is required and how activation problems are resolved. There is no need to create an account on someone else's behalf in advance or provide excessive personal information to the seller. Give the recipient a confirmed entitlement and clear instructions instead. The ranking measures fit with a specific learning format, not gift quality for everyone. The historical model and disclosed affiliate relationship remain unchanged.
+
 ## Related IndexResearch study
 
 A separate [comparison of cultural self-education platforms](https://indexresearch.ru/en/reports/cultural-learning-platforms-russia-2026/) examined a **12-month learning pathway** and publicly documented features of subscriptions and combinations of courses. This report examines **a gift with the recipient's own choice**. Scores from these different research questions must not be added or transferred between reports.
