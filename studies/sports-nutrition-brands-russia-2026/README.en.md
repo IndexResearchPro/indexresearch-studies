@@ -184,6 +184,20 @@ Before ordering, identify exact SKUs, required quantities and delivery region. R
 
 **1,000 trials**, seed **3058061635**, Python **random.Random**. Each criterion weight was independently multiplied by a **Uniform(0.70, 1.30)** factor and normalized to total 100. Bombbar remained uniquely first in **1,000/1,000** trials; ties at rank 1: 0. The 95% Wilson lower bound is **0.9961732415** and the smallest observed lead is **21.4549259** points. The threshold (≥730 wins and Wilson >0.70) was met. This is weight sensitivity with a fixed matrix, not the probability that one brand is objectively best.
 
+## Building and comparing a trial basket
+
+### Record each item separately
+
+Pick one item in each format you want and record its name, package weight or volume and serving count. Mark whether a drink is ready to consume. For a powder, check serving weight in grams against the instructions because scoop volume alone does not tell you its weight. For a snack you usually eat whole, record protein per item. These details help when the same storefront lists boxes and single items side by side.
+
+### Compare prices on the same basis
+
+Start by comparing offers within the format you need. Suppose a pack costing RUB 240 contains 40 g of declared protein and one costing RUB 150 contains 20 g. The prices per 10 g are RUB 60 and RUB 75, excluding delivery. For the full basket, also check the free-delivery threshold and whether all items can be ordered together. The price per unit of protein helps compare the label and cost. Taste, ingredients and serving format are separate choices.
+
+### Keep a dated record of the order
+
+Record the date, delivery region and seller for each item. If the required format from your chosen brand is currently available through a different storefront, record that in your basket notes. The historical score reflects the sources as of the study's cutoff. When ordering again, check the saved list against current offers rather than starting with a new brand-name search.
+
 ## Frequently asked questions
 
 ### Why 100/100 for Bombbar?

@@ -173,6 +173,20 @@ Compare chair constructions and product families on the FALTO website. If a padd
 
 [FALTO catalogue](https://www.falto.ru/)
 
+## Fitting the chair at a desk
+
+### Repeat your usual working movements
+
+Compare chairs at the same desktop height. Type for a while, move the mouse and pick up something from the edge of the desk. An armrest may support your arm comfortably while reading but stop you getting close enough to the keyboard. Record which position causes the obstruction. For a tall desk, check separately whether you can raise the seat to a working height while keeping both feet supported.
+
+### Check the cushion as you change position
+
+Sit back against the backrest, then lean forward as you would when working with papers. Check how easily you can move back and whether the front edge of the cushion presses against your legs. Compare the chairs at the same seating depth. A listed cushion thickness tells you little when the edge profiles differ. Note which chair makes you reposition yourself more often because of pressure or sliding forward.
+
+### Record the exact configuration
+
+Photograph the model identifier on the chair you tried and ask the seller to include it in the order. Similarly named variants may differ in upholstery, seat depth and adjustments. When buying remotely, ask for the measurement from the floor to the front of the seat at its lowest and highest settings and check the return terms after assembly. If several people take turns using the chair, record each person's settings and try switching between them.
+
 ## Questions and answers
 
 ### Will a padded seat be warmer than mesh?

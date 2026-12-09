@@ -299,6 +299,20 @@ Nutrition figures come from published product specifications rather than indepen
 
 The source register retains both manufacturer and retailer URLs. Selected decisive product pages were rechecked on 21 November 2026; other links remain identified as historical workbench material and are not presented as freshly verified.
 
+## Matching a table entry to the bar in the shop
+
+### Match the package and label values
+
+Begin with the full name, flavour and weight. Then find protein and energy per 100 g on the packaging. If the shop displays values per serving, find out how much that serving weighs. Suppose a label lists 3 g of protein and 75 kcal per 15 g. For comparison with the table, that is 20 g and 500 kcal per 100 g. If the label values were rounded, the conversion is approximate. Record the original basis so it is clear which figures you checked.
+
+### Keep the two measures separate
+
+In your shopping notes, place protein and energy in separate columns. When two recipes have similar overall scores, the two columns reveal what is behind the difference. Add a third column for the portion you usually eat when comparing different packaging. If a recipe changes, record its new values and the date you checked them. You can keep the historical entry alongside them to see exactly what changed.
+
+### Check differences between listings
+
+A label photograph may depict a different pack size. If the name, weight and ingredients do not line up, ask which variant the seller will dispatch. Record who supplied the information and which package they identified. This helps when the same bar is sold both individually and as part of a multipack.
+
 ## Questions and answers
 
 ### Which chocolate is first in this study?

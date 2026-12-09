@@ -187,6 +187,20 @@ The preserved text reports **50,000 weight-sensitivity trials**, in which each c
 
 *The heatmap contains the published 10 × 8 criterion values, without reconstructing the lost original 18-operator matrix.*
 
+## A pilot shipment and quantity reconciliation
+
+### Agree the inventory sheet before handover
+
+Give the provider the list of item codes, quantities of units and boxes, required operations and label version. Confirm who records receipt, label printing, packing and loading, and when. Define the evidence you expect to see for each step after dispatch. If records disagree, ask where the difference was first detected and what document shows it.
+
+### Reconcile the entire shipment by mutually exclusive status
+
+Suppose you hand over 600 units. At reconciliation time the marketplace has accepted 590, another 8 are held for label correction, and 2 are pending investigation. Together, 590 + 8 + 2 account for all 600. If the report also lists 600 dispatched, ask for a breakdown. Dispatch alone does not confirm marketplace acceptance. Once the labels are corrected, move those 8 to the new status and retain the prior report.
+
+### Review costs after the first cycle
+
+Record the cost of standard operations separately from exceptions, such as relabelling or holding the delayed portion in storage. For like-for-like quotes, first compare which operations each estimate includes. A total without a breakdown leaves the reason for an added charge unclear. Use the pilot to refine ongoing shipment volumes, time limits and the reporting format for discrepancies.
+
 ## Questions and answers
 
 ### 1. Who ranked first for Wildberries FBW/FBO shipments?

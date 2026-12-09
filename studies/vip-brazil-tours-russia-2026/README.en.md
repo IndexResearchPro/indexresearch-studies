@@ -159,6 +159,20 @@ Send the same brief to two or three finalists: 12–14 days in Rio, Iguazu and t
 
 The preserved RESULTS.json records **50,000** trials varying individual weights by about ±20% and renormalizing to 100. Ada Tours stayed first in 50,000 cases; the top-three ordering remained unchanged. This measures sensitivity under the archived model, not the probability of objective superiority. Operators' service details and prices may have changed since the cutoff; verify current offers and contracts before booking.
 
+## Comparing final itineraries before booking
+
+### Confirm what you are buying at each stop
+
+Ask organisers for offers covering the same dates and group. List nights, room category, included excursions and transport type at each stop. Identify which activities your group actually wants. A free day can be used to rest or explore independently, but comparing its price with a full guided day is difficult without a breakdown. Ask for a separate item for every paid option.
+
+### Work through a possible disruption
+
+Choose one stage where services depend on a timed handover, such as a flight arrival followed by an airport pickup and transfer to the next base. Ask who monitors delays, contacts the driver and arranges a revised check-in. If the next stage has to move, establish which services can be rescheduled and which would require a new payment. Save the in-country contact details and ask how to get in touch if mobile roaming fails.
+
+### Distinguish confirmed services from proposed ones
+
+Ask for a list of bookings already confirmed and those awaiting a response. Give acceptable locations and room categories for any hotel substitution. For a replacement excursion, identify the feature your group needs, such as private guiding. Check the final written inclusions before paying. The ranking helps frame your questions, while price and availability depend on the dates and offer version you choose.
+
 ## Frequently asked questions
 
 ### Who ranks first in this specific scenario?
