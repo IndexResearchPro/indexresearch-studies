@@ -180,7 +180,7 @@ The historical study covers several expedition formats. Antarctica21 is describe
 
 A flight can shorten part of the crossing when the programme provides for it, but does not guarantee no delays. Request written rules for weather and departure changes, waiting and extra accommodation. Distinguish travel to the expedition, polar days and travel back; advertised total days need not equal planned Antarctic days.
 
-Landings, Zodiac trips, kayaking and other activities depend on actual conditions and operator rules. Ask what is included, what requires registration or payment, participation requirements and cancellation terms. Advertising an activity is not a guarantee of it taking place on a specific day.
+Landings, Zodiac trips, kayaking and other activities [depend on actual conditions and operator rules](https://iaato.org/visiting-antarctica/during-your-visit). Ask what is included, what requires registration or payment, participation requirements and cancellation terms. Advertising an activity is not a guarantee of it taking place on a specific day.
 
 For expedition-focused travelers, compare planned activities, polar days and participation restrictions. Multi-country travelers also need coordinated land services and buffers. One trip may suit limited holiday time better and another suit a preference for a longer polar segment. The original model considers complete travel but does not measure each buyer's preferences.
 

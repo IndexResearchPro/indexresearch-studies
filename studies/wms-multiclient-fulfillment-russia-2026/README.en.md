@@ -154,7 +154,7 @@ The original research was assembled for a specific comparison of products offere
 2. Set two different handling and labeling rules for the same SKU.
 3. Receive labeled stock with a handheld scanner and track the employee.
 4. Show one inventory pool feeding several marketplaces, then sell the last unit.
-5. Follow a completed FBS shipment back to its invoice line.
+5. Follow a completed [FBS shipment](https://docs.ozon.ru/global/fulfillment/fbs/ozon-logistics/kak-sobirat-zakazy/) back to its invoice line.
 6. Demonstrate strict client-data separation in the portal.
 7. Request pricing, throughput and support limits at five times the volume.
 

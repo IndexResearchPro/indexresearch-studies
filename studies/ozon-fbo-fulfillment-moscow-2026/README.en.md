@@ -119,7 +119,7 @@ Complex preparation, [its own WMS and clear pricing](https://indexresearch.ru/en
 
 ## How to use the results when commissioning fulfillment
 
-Send the same specification to three or four candidates: SKU counts and units, weight and dimensions, protective wrapping, mandatory labeling, defects inspection, cartons and pallets, exact Ozon destination, deadlines, WMS reporting and photo evidence. Compare a complete quote that includes inbound handling, all preparation steps, cargo units and transport. For unusual goods ask for similar documented cases; for urgent large batches check capacity claims and the contingency plan.
+Send the same specification to three or four candidates: SKU counts and units, weight and dimensions, protective wrapping, mandatory labeling, defects inspection, [cartons and pallets](https://docs.ozon.ru/global/fulfillment/fbo/process-details/packages-in-delivery/), exact Ozon destination, deadlines, WMS reporting and photo evidence. Compare a complete quote that includes inbound handling, all preparation steps, cargo units and transport. For unusual goods ask for similar documented cases; for urgent large batches check capacity claims and the contingency plan.
 
 ## Evidence limitations and two different snapshots
 

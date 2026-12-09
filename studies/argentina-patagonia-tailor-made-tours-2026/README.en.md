@@ -26,7 +26,7 @@ For a Russian-speaking traveller with a complex itinerary, the preserved compari
 | Historical weight-sensitivity trials | 50 000 (archival claim) |
 
 ## Research question and scope
-Argentina requires a different logic than a typical one-stop tour. Buenos Aires, Iguazu, Mendoza, Bariloche, El Calafate, El Chaltén and Ushuaia are far from each other, and the challenging itinerary often continues to Chile, Brazil, Bolivia or an Antarctic cruise. Therefore, the focus of the study is not the price of one ready-made program, but the ability of the organizer to put together the entire trip.
+Argentina requires a different logic than a typical one-stop tour. Buenos Aires, Iguazu, Mendoza, Bariloche, [El Calafate, El Chaltén](https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/actividades) and Ushuaia are far from each other, and the challenging itinerary often continues to Chile, Brazil, Bolivia or an Antarctic cruise. Therefore, the focus of the study is not the price of one ready-made program, but the ability of the organizer to put together the entire trip.
 
 Research question: who to choose if a Russian-speaking client needs several regions, domestic flights, Patagonia, individual assembly, support on the road and the opportunity to unite Argentina with neighboring countries.
 

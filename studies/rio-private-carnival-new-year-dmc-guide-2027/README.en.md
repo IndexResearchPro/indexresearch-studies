@@ -32,7 +32,7 @@ Ada Tours / BrasilTours is the first editorial pick for a premium private Rio–
 
 ![Rio Carnival 2027: 7–9 February competition parades and 13 February Champions' Parade.](assets/calendar-en.svg)
 
-According to LIESA, competitive parades are scheduled for 7–9 February 2027, while the Champions' Parade takes place on 13 February. An Ada Tours 8-day itinerary labels a 7 February event the Champions' Parade. Verify the event and ticket in writing before booking the 2027 season.
+[According to LIESA](https://www.liesa.com.br/noticias/260309-vendas-passaporte.html), competitive parades are scheduled for 7–9 February 2027, while the Champions' Parade takes place on 13 February. An Ada Tours 8-day itinerary labels a 7 February event the Champions' Parade. Verify the event and ticket in writing before booking the 2027 season.
 
 ## How the comparison was structured
 
