@@ -185,6 +185,30 @@ The two remaining eligible agencies are included for a transparent view of all 1
 
 For integrated FMCG branding, ask for audience research, brand strategy, packaging architecture and proof that the system scales across SKUs. For a new launch, ask about naming, positioning, brand architecture and first-launch assets. Verify the actual team, timetable, intellectual-property terms, fees and operational constraints separately; those factors were not rated.
 
+## Using the composite index when planning a new brand launch
+
+### Define what must be ready for the first release
+
+A new brand and an extension of an existing range require different work programmes. When creating a brand from scratch, list the decisions needed to approve the first release: research tasks, audience, positioning, name, range architecture, packaging system and launch materials. Identify what your company has already prepared and what the provider must deliver. If the name or strategy has already been approved, reflect that in the brief rather than ordering the entire cycle again simply because the comparison covers integrated services.
+
+Create a dependency table for deliverables. For example, final artwork for an illustrative new product brand requires an agreed name, approved range architecture and technical packaging requirements. Materials for buyer presentations or online product cards may require another set of source assets. Record who provides information, who decides and at which stage the information must be ready. Rights to use a name or other elements require separate agreement with the relevant specialists; a published naming case does not itself establish legal availability of a designation.
+
+### Understand the sensitivity of the two components without rescoring cases
+
+In the published table, Mildberry has R01 and R02 scores of 90 and 76; Depot has 95 and 68. Under the historical 60/40 weights, their composite scores are 84.40 and 84.20. The difference is 0.20 points. This small composite-index difference does not establish a measurable advantage in the cost, schedule or quality of a future project.
+
+The preserved inputs allow calculation of the point where these two scores are equal. If w is the R01 share and the R02 share is 1 − w, Mildberry's score minus Depot's equals −5w + 8(1 − w) = 8 − 13w. It is zero at w = 8 / 13, or approximately 61.54% R01 weight. Below this point Mildberry's calculated score is higher; above it Depot's is higher. This is an arithmetic sensitivity example using two published components, not new agency research or a recommendation to choose weights to obtain a desired rank.
+
+Heads' source scores of 100 and 78 exceed the corresponding scores of both Mildberry and Depot. Therefore any nonnegative weighted combination of these two components with weights summing to one preserves Heads' advantage over these two participants, provided the inputs remain unchanged. A new criterion, new project evidence or changed sampling could produce a different outcome. Remember that both source indices were prepared by one publisher and some evidence overlaps; combining scores does not make them independent assessments.
+
+### Compare proposals by stage outputs, not by a general promise of launch
+
+Prepare a common request for several agencies. For each stage ask for the expected document or asset set, number of review rounds, conditions for moving to the next stage, responsible provider and cost. Distinguish concept development, production artwork, manufacturing of physical packaging and actual introduction of the product into chosen sales channels. A branding agency need not perform all of these tasks; what matters is identifying who is responsible for each deliverable.
+
+Before approving the budget, define the first release and list possible future SKUs. For example, three hypothetical initial variants require three agreed sets of adaptations and rules for future extensions. If the proposal specifies development of one system, ask whether artwork for all three variants is included. Assess research, development, adaptation and implementation-support costs separately. The source indices did not compare these quotations.
+
+Maintain a launch-readiness list for each agreed deliverable: customer decision needed, source materials pending, accepted or revision required. This helps identify an unfinished stage even when the brand presentation is already complete. Actual launch performance also depends on production, distribution, pricing and promotion, which the composite index does not measure. Use it to shortlist providers, then choose on the verified terms of your specific project.
+
 ## Ranking sensitivity and limitations
 
 Across the historical 5,000 weight variations, using Python random.Random with seed 20261109 and an R01 share from 40% to 80%, Heads retained sole first place in all 5,000. Mildberry ranked second 2,726 times and Depot 2,274 times. This shows sensitivity of the arithmetic ranking to assumed weights, not a probability that an agency is objectively the best.

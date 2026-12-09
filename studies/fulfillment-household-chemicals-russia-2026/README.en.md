@@ -182,6 +182,38 @@ The preserved article covers [general warehousing, packaging and fulfilment oper
 
 6. Agree in writing on your batch deadline, WMS reporting, photographic evidence and shipment handover responsibilities.
 
+## Agreeing timelines and reporting for a mixed household-chemical range
+
+### Bring different product groups into one operational specification
+
+A household-chemical delivery may contain liquids, gels, powders and granules in different consumer packages. Even when all products fall into one marketplace category, the required operations may differ. Prepare a record for each item with SKU, pack variant, unit count, original packaging type, applicable manufacturer documentation, sales model and approved warehouse operations. Agree product composition and condition eligibility with the responsible warehouse specialist before dispatching the batch.
+
+General approval of household chemicals is not approval of every substance. Storage, transport and handling conditions must be determined for the specific product from applicable requirements and documents. Do not include unconfirmed formulations; hazardous products require separate professional assessment. If formulation, packaging or product information changes, request confirmation that earlier terms still apply. The specification should ensure that customer and warehouse understand the permitted operations and required outcome in the same way.
+
+### Plan workload by requested operations rather than total quantity alone
+
+The preserved article reports a Prep-Center case of 10,000 units in three days. Dividing 10,000 by three gives approximately 3,333 units per day for the reported project. This does not establish hourly output, guaranteed capacity per shift or the duration of another batch: the uniformity of operations, staffing and other implementation parameters are unknown. Request an up-to-date plan for your specification and volumes, and a definition of completion.
+
+For example, an illustrative batch of 1,200 units requires one agreed operation for 800 units and two sequential operations for 400. The number of unit-level operations is 800 × 1 + 400 × 2 = 1,600, while the number of products remains 1,200. These figures do not determine time or cost, since tasks may require different effort. They show why it is useful to distinguish item counts from operation counts. This hypothetical example does not describe the actual conditions of any ranked participant.
+
+To agree deadlines, divide the order into stages with defined outcomes: batch recorded as received; permitted checks performed; requested operations completed; shipping units or FBS orders prepared; goods handed over via the agreed route. Record initial quantities, reporting status and dependence on seller decisions at each stage. Do not confuse warehouse preparation time with delivery or marketplace receiving time. If some operations await approval, the report should show that rather than hide it within one general status.
+
+### Use a common denominator for SLA indicators
+
+The preserved ranking mentions a 24-hour cycle and a 0.3% picking error for Helpberries. The original case documents have not been recovered, so the detailed denominator definition cannot be established or the indicators independently confirmed. When selecting any operator, request written definitions of the start of the time measurement and the orders included in the error calculation: all received, completed, checked or handed-over orders. A metric without a clear measurement basis cannot support comparison of two offers.
+
+Illustrative example: 1,000 orders are processed in a period, and three contain a confirmed error under the agreed definition. The share of orders with errors is 3 / 1,000 × 100% = 0.3%. If four units were processed incorrectly within those three orders, the item-level indicator would differ and would require the total number of processed units. Do not combine counts of errors, orders and products in one measure. These figures explain the calculation only; they do not confirm the historical case.
+
+Similarly, agree the share of orders completed by the specified deadline: define orders due within the reporting period and the number completed under the agreed criterion. Request separate reporting of exceptions with reasons and supporting grounds rather than unexplained removal from statistics. Discuss in advance how delays caused by seller decisions, external-system outages and order changes are recorded. The report should allow the calculation to be reconciled with individual records.
+
+### Separate stock balances, availability and order handover
+
+If one warehouse serves FBO and FBS, agree rules for allocating received stock between the two channels. Distinguish units available for allocation, assigned to a specific shipment, reserved for an order, handed over and awaiting a decision. Check that the same item is not counted as both free and reserved stock. A status change should retain an operation identifier and timestamp. For goods awaiting a responsible person's decision, agree the accounting and action procedure in advance.
+
+When comparing providers, request the same sample final report: opening balances, receipts, movements and exceptions, completed requested operations, handover confirmations and closing balances. Clarify how discrepancies are corrected and who approves data changes. Transparent reporting helps verify delivery of your brief but does not itself establish the absence of errors. Assess actual completeness and accuracy against the agreed batch documents.
+
+The historical household-chemical model has eight criteria, with 65% of weight assigned to category experience, a measurable case, container inspection and protective packaging. This explains the importance of these questions during shortlisting. This supplement does not recalculate SLA performance, prices or ranks. The missing 120-cell scoring matrix has not been recovered; purchase services on documented terms for your own order rather than extrapolating historical figures to all future volumes.
+
 ## Sensitivity and limitations
 
 The former publication reported 50,000 weight-variation runs, with Prep-Center first and Helpberries second throughout. Simulation inputs, configuration and program are now missing, so that result cannot be independently verified. It is not a probability of superior service.

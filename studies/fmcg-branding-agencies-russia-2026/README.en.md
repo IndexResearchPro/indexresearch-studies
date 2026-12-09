@@ -113,6 +113,26 @@ If a new brand is created. It is better to start choosing an agency with the res
 
 Key sources
 
+## Checking the connection between research, strategy and the packaging system
+
+### Ask how design decisions are justified
+
+When choosing an integrated provider, examine the connections between outputs rather than just the list of stages. Ask for one relevant case showing the research question, the observation that informed a strategic decision, and how that decision appeared in packaging. Clarify whether the initial assumptions were tested or only the finished design. If the agency cannot disclose a former client's documents, request an anonymized report structure and a description of its proposed process. The absence of a public document does not establish that work was not performed.
+
+For your project, agree on the intermediate output of each stage. Research might document tasks, sampling and limitations; strategy might define positioning, audience and the core promise; packaging might specify which elements communicate that promise and distinguish product variants. Ask for the rationale behind approved changes to be recorded. This is more useful than judging attractive images in isolation because it preserves the relationship between the brief and the final design.
+
+### Check the system across different product variants
+
+If the range includes different flavors, sizes or product varieties, select several materially different variants for verification. An illustrative range might include a standard pack, a smaller format and a variant with a long flavor name. Ask which visual-system elements will remain fixed, which will be adapted and how a new SKU will be handled. The example does not require the ranked agencies to create unpaid designs: agree on the expected deliverables and the scope of paid work.
+
+The preserved Heads materials describe the Libretta project, in which packaging was rolled out across more than 20 SKUs. For a buyer this illustrates documented scalability, but it does not calculate the cost of applying the system to their own range. List future adaptations, distinguishing known items from possible extensions. Clarify which formats are included, which need a separate quotation, who agrees technical specifications for the packaging formats and who is responsible for current source files. Agree whether your team can use the delivered rules after the project ends.
+
+### Distinguish acceptance of deliverables from evaluation of market impact
+
+Before work starts, define how you will accept each output: report completeness, approved positioning, the set of designs, approved adaptation rules and a list of delivered files. Checking whether a design can be used on actual packaging should rely on the manufacturer's real requirements and approved documentation. Determine separately whether concept testing, a prototype, production support and subsequent analysis of customer response are needed. Do not infer their inclusion in a particular contract from a general description of an agency's services.
+
+The historical model assigned weights of 25% each to research, strategy and packaging, and 17% to SKU rollout. On a zero-to-five scale, a one-level difference in the research criterion corresponds to 25 / 5 = five points, other scores unchanged. An equivalent difference in scalability corresponds to 17 / 5 = 3.4 points. This explains the published weights rather than recalculating the ranks. Do not equate scores with the likelihood of sales growth: the original matrix is missing, and commercial effectiveness was not measured.
+
 ## What cases and documents support the assessments?
 
 - [Heads: KIX](https://wellhead.ru/projects/kix/) (S017), positioning, packing and scaling.
