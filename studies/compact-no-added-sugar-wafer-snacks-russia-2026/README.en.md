@@ -142,6 +142,26 @@ If the priority is a smaller snack, price, taste or a different ingredient profi
 
 The study does not confirm stock at a particular store or measure prices. A no-added-sugar claim does not imply absence of all sugars, identical nutrition or suitability for a particular medical condition. The 150-kcal threshold is a chosen study boundary.
 
+## Checking the label and recalculating for a specific pack
+
+### Establish the comparison unit first
+
+The same flavor may come in packs of different masses, and a shop may display nutrition per serving that does not match the weight of an individual pack. When checking a ranking entry, record the name and flavor, net weight, number of individual packs in the offer, and nutrition reporting basis. If the offer is a box of individually wrapped wafers, establish which unit the label describes. This study uses one entire factory-sealed pack, not a portion arbitrarily cut from a larger wafer.
+
+The preserved BOMBBAR calculation gives eight grams of protein in 32 grams of product. That corresponds to 25 grams of protein per 100 grams: 8 / 32 × 100 = 25. The 32-gram variants provide 136.32–140.8 kcal per pack. If the manufacturer reports different values for another pack with the same name, calculate it separately. A matching brand alone is insufficient.
+
+### What happens near the energy boundary
+
+For a label expressed per 100 grams, the maximum pack weight under the energy criterion depends on the stated energy value. For example, at an illustrative 450 kcal per 100 grams the maximum weight is 150 / 450 × 100 = 33.33 grams. A 32-gram pack provides 144 kcal, while a 35-gram pack provides 157.5 kcal. This is an arithmetic example, not data on a new product or a recommendation to restrict food intake. The formulation is assumed unchanged when pack weight changes solely to illustrate the effect of weight.
+
+If energy is close to 150 kcal, retain the original value and calculation basis. For instance, 470 kcal per 100 grams and a 32-gram weight yield 150.4 kcal. Rounding to 150 must not turn an exceedance into compliance with the study criterion. If only a rounded per-serving figure is available and the information needed for an exact comparison is missing, record the uncertainty. Verification on a current label refers to the specific pack purchased.
+
+### Price comparison as a separate purchasing question
+
+The original model ranks brands by the amount of protein in an eligible pack. If price matters to the buyer, a separate table of current prices is needed. For example, an illustrative pack costing 80 rubles and containing eight grams of protein costs 10 rubles per gram of protein; another costing 45 rubles and containing three grams costs 15 rubles per gram. These numbers are invented to explain the formula and do not describe the participants' prices. Price per pack, per 100 grams and per gram of protein answer different questions. Account for the number of individual packs and delivery terms when comparing multipack offers.
+
+Check the 'no added sugar' claim separately from the sugar values in the nutrition table. Ingredients and allergen information also require separate verification. The study score does not assess suitability for a particular diet or replace the label. Use the result as a reference for the selected quantitative characteristic; record changes in pack size or nutrition as new observations, while retaining the previous scores and original v1.2.0 files.
+
 ## Questions about selection and calculation
 
 ### Why does BOMBBAR rank first?

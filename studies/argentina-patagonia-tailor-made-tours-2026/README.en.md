@@ -180,6 +180,32 @@ In 2026, separate rating materials on difficult routes to Argentina and Patagoni
 - [Trip to Antarctica via South America](https://indexresearch.ru/en/antarctica-tours-russia-2026.html): A separate challenge with maritime logistics and entry points through Argentina/Chile.
 - [Motorcycle tours in Latin America](https://indexresearch.ru/en/moto-tours-latin-america-russia-2026.html): A scenario where motorcycle expertise is added to tourist logistics.
 
+## Turning a Patagonia itinerary into a workable travel calendar
+
+### Choose the essential experiences first
+
+A list of cities in a programme does not yet show how much time travelers will have in each region. Divide the proposed itinerary into the places you are traveling to experience and the points you need to pass through to reach them. For instance, if glaciers and mountain landscapes are your main goal, ask how many full days you will have around El Calafate and El Chaltén. Count arrival or transfer days separately from excursion days. Discuss adding Ushuaia, Bariloche or Iguazú after allocating time for the essential experiences.
+
+Ask two or three organizers to draw up programmes of the same duration. In a daily table, request the overnight location, scheduled activity and time spent on transport, including the journey to the airport. Compare the number of genuinely free or excursion days. If one itinerary covers more regions, check how many hours are spent traveling and whether an excursion can be rescheduled within the same region.
+
+### Check the most vulnerable connections in the calendar
+
+Consider an illustrative 12-day itinerary in which four days are entirely taken up by flights and transfers and one more day is reserved for possible changes. Seven days remain for sightseeing and rest. If another 12-day programme has three transport days and one reserve day, eight such days remain. This is an example of accounting for time, not an advertised tour or an actual company's schedule. It helps compare programmes that offer different amounts of usable time within the same total duration.
+
+Pay particular attention to activities tied to a specific time: a prepaid excursion, vessel boarding or onward travel to another country. Ask the organizer to show how the schedule would work if a domestic flight were rescheduled. Agree which days can be swapped, which activity might need replacing and who will confirm the change. If onward travel is paid for separately, both providers' arrangements should specify the same traveler handover point.
+
+### Match the activity level and arrangements to your group
+
+The same excursion programme may suit an active traveler but require changes for a family with children or someone who finds long walks difficult. State your preferred walking duration, tolerance for early departures, need for free time and special accommodation requirements. Ask for an accessible alternative to each main activity if part of the group decides against a lengthy walk. For nature excursions, establish current restrictions and participant requirements with the organizer in advance.
+
+In each quotation, identify transport, accommodation, compulsory excursions and optional service costs. Record separately who purchases domestic tickets, the flight class included and expenses that depend on date changes. When comparing a Russian-language proposal, clarify where a Russian-speaking manager merely coordinates the trip and where a Russian-speaking guide is provided. This helps apply the language criterion from the preserved study without making assumptions about a particular booking.
+
+### How to use the historical ranking scores
+
+The difference between Ada Tours and PAM Travel in the preserved table is three points, and the difference between PAM Travel and Aletea is four. These figures apply to the original scenario and scale. They cannot establish differences in price, free days or the probability of missing a connection. Russian-language support carries up to 15 points, so a client comfortable communicating in English or Spanish can broaden the shortlist while using the same new brief for all candidates. The original matrix is needed to recalculate the ranks.
+
+The preliminary decision should yield comparable daily plans and a list of conditions that still need written confirmation. An individual traveler's priorities may differ from the historical model's weights. This practical supplement helps readers interpret the ranking and select questions for organizers; it is not a new market measurement.
+
 ## Frequently asked questions
 
 ### Who ranked 1 among the organizers of individual tours in Argentina and Patagonia in 2026?

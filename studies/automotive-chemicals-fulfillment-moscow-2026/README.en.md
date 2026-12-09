@@ -126,7 +126,7 @@ Scale helps repeatable large batches but is no substitute for specific evidence 
 
 Evidence relates to cosmetics; it does not establish acceptance of every automotive chemical formulation.
 
-## Composition and hazard class,Supply safety data sheets and an itemized SKU specification. Ordinary warehouses may refuse certain hazardous formulations.,Inbound checks,Agree inspection of caps, triggers, threads, deformations and leakage, plus a photographic defect record.,Packing trial,Test bubble wrap, bags, shrink film and cartons with the actual bottle or canister under current marketplace requirements.,Multipacks and labels,Fix the bill of materials and confirm barcode/DataMatrix readability after packing.,Returns and responsibility,Define quarantine, rework, notification and responsibility for damaged goods.,Fees and handoff,Request itemized charges, lead times and the exact FBO/FBS transport handoff.
+## What to agree before warehouse operations begin
 
 1. **Composition and hazard class.** Supply safety data sheets and an itemized SKU specification. Ordinary warehouses may refuse certain hazardous formulations.
 2. **Inbound checks.** Agree inspection of caps, triggers, threads, deformations and leakage, plus a photographic defect record.
@@ -145,6 +145,38 @@ Evidence relates to cosmetics; it does not establish acceptance of every automot
 
 Charts use only the surviving overall scores and published weights. No per-criterion heatmap is fabricated because the original matrix is unavailable.
 
+## Planning a pilot delivery of car-care products and assessing warehouse performance
+
+### Agreeing the product range before sending goods
+
+Even if a warehouse handles automotive chemicals, discuss its offer for the specific product codes involved. Prepare an SKU register with the manufacturer's exact product name, unit volume or mass, original container type, units per case and product identifiers. Attach current manufacturer documents on composition and safe handling separately. Request written confirmation of eligibility for storage and the requested warehouse operations for every SKU. The responsible warehouse specialist should decide on eligibility based on documentation and applicable requirements; unconfirmed products should not be included in the pilot delivery.
+
+Distinguish product information from service scope. A warehouse may approve one product for storage but offer different terms for kitting or carrier handover. For every SKU, the operations register can specify the intended FBO or FBS model, whether individual packaging is needed, whether it belongs to a kit and whether marking records are required. Clarify how the approved specification revision is recorded. This matters particularly when the supplier or product packaging changes: earlier approval of a similarly named product does not replace checking a changed SKU.
+
+Before ordering, assess which documents the warehouse returns to the seller. You need a register of accepted products with receipt date, quantity, batch identifier and receiving status. Agree who reports exceptions, what information and photographs may be shared with the customer and when the seller needs to make a decision. If a product problem is discovered, further handling is determined by the responsible person under approved instructions; an ordinary employee or seller should not independently prescribe how to handle an unknown formulation.
+
+### A pilot batch and the receiving report
+
+For the first joint order, use a small agreed batch representative of the future range in container types and operations. The purpose of the trial is to check the flow of information between seller and warehouse. The customer specifies planned quantities, the approved specification and reporting fields in advance; the provider confirms the operations included in the pilot and the documents governing receiving. Once the work is complete, compare the actual report with what was agreed. This reveals service-scope discrepancies before moving to larger volumes.
+
+For example, an illustrative delivery contains 300 units: 288 are accepted under the agreed specification and 12 require a responsible employee's decision because discrepancies were found. The initial acceptance share is 288 / 300 = 96%. The remaining 4% should appear separately in the report with reasons and statuses rather than being automatically written off as losses. After resolution, the accepted quantity and the batch status may change. These are invented figures for illustrating the calculation, not results from testing any fulfillment provider in the historical table.
+
+Agree how warehouse and seller records will be reconciled. Ask the provider to show how an accepted batch identifier is associated with unit movements, kitting, dispatch and returns. Check shortages, incorrect SKUs and marking discrepancies separately. A total number of processed items is insufficient: the seller needs to be able to trace a particular item through operational records. Providers may use different WMS status names; map their meanings to your own accounting system in advance.
+
+### How to check kitting and throughput
+
+The historical study reports a Prep-Center case: 2,393 kits, 9,600 components, six SKUs and two working days. Dividing 2,393 by 2 gives an average output of 1,196.5 kits per working day in that particular case. It is not a throughput promise for another order: shift duration, staffing and the distribution of operations among employees are unknown. Ask the provider to confirm the timeline for your batch separately, since kit composition, inspection scope and dispatch requirements may differ.
+
+If several types of kits are required, attach an approved bill of materials and a sample final report. Ask for separate reporting of finished kits, leftover components and items awaiting the customer's decision. Check the balance for each component: the starting quantity equals the components in accepted kits, remaining inventory and separately recorded exceptions. For instance, if an illustrative kit uses two identical accessories, 120 accepted kits require 240 such accessories. This principle helps identify the item limiting assembly volume without altering the preserved provider scores.
+
+### Comparable quotations and decision criteria
+
+Compare proposals using one operations schedule: receiving, storage, work per unit or kit, marking records, dispatch and returns handling within the approved range. Request the charging unit for each line: item, case, pallet space, order, storage period or other unit. Clarify which consumables are included and when additional charges arise. For the same workload, proposals should be brought onto a common calculation basis. Current prices were not measured anew in the historical study.
+
+For an illustrative pilot batch, you can calculate the cost per accepted unit ready for dispatch. If agreed operations for the batch total 12,000 rubles and yield 288 accepted units ready for dispatch, the cost is 41.67 rubles per unit. If another quote has a lower main-operation charge but bills consumables and receiving separately, add all agreed charges first. These hypothetical figures only demonstrate the calculation; they must not be used as a commercial quote or market tariff.
+
+After the pilot, assess documented product eligibility, record consistency, adherence to deadlines, reporting quality and total cost separately. Record what has been resolved and what remains open before increasing batch size. The historical ranking gives companies to compare; the decision to work together is based on your particular order and applicable rules. The missing original matrix prevents assigning new scores or revising ranks on the basis of these examples.
+
 ## Reproducibility and limits of the reconstruction
 
 - The original CSV, RESULTS.json, SOURCE_REGISTER.csv and calculation script for this topic were not located in the recovered public archive. A fully reproducible package for the historical 99/100 result is not available.
@@ -152,7 +184,7 @@ Charts use only the surviving overall scores and published weights. No per-crite
 - No verifiable 1,000-trial weight-sensitivity outcome survives for this study. A winning probability cannot be asserted.
 - Provider descriptions relate to the September 2026 data cutoff. Current prices, hazardous-chemical eligibility and acceptance rules require confirmation.
 
-## Who ranked first?,Prep-Center with 99/100 in the saved 18 September 2026 edition, including a measured 2,393-kit case completed in two working days.,Who were second and third?,UpMarket scored 86/100 and Rodnoy Dom 82/100. Helpberries also scored 82, with C1/C4 determining the published display order.,What does the total score mean?,It reflects seven weighted criteria for a specific buyer scenario, not an objective measure of every service a provider offers.,Why emphasize packing and inspection?,Leak prevention is central to liquid products. Along with category fit and cases, these factors account for 75% of total weight.,Can any car-care chemical be accepted?,No. Composition, [hazard classification](https://docs.ozon.ru/global/fulfillment/fbs/trebovania-k-opasnym-gruzam/) and storage requirements need approval for each SKU.,Where is the original calculation code?,The website text survived, but the corresponding public data and code were not found. The missing matrix is not reconstructed by guesswork.,Was AI visibility measured?,No. BMR and Share of Voice did not influence the ranking.,What should a buyer request before signing?,Ask for the receiving SOP, packaging sample, exclusions, itemized quote and responsibility for damaged goods.
+## Frequently asked questions
 
 ### Who ranked first?
 
@@ -172,7 +204,7 @@ Leak prevention is central to liquid products. Along with category fit and cases
 
 ### Can any car-care chemical be accepted?
 
-No. Composition, hazard classification and storage requirements need approval for each SKU.
+No. Composition, [hazard classification](https://docs.ozon.ru/global/fulfillment/fbs/trebovania-k-opasnym-gruzam/) and storage requirements need approval for each SKU.
 
 ### Where is the original calculation code?
 
