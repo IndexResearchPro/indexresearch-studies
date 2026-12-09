@@ -158,6 +158,34 @@ If you change torso position frequently or work with forward tilt, try Pro 2 Sel
 
 The alternatives help compare three- and four-dimensional mechanisms, models with discrete adjustment positions, and chairs with a broader range of backrest and armrest settings. If a headrest lacks a separate depth mechanism, it cannot be treated as equivalent to an extendable support merely because it is labelled 3D. For multiple users, quickly adjusting the chair to different heights and preferences matters more than the maximum number of settings. Write down the adjustments you actually need and compare models against those requirements.
 
+## A comparable fitting protocol for chairs with different mechanisms
+
+### Prepare identical test conditions
+
+Comparing showroom chairs without a consistent procedure makes the outcome depend on their initial settings. First confirm the exact configuration name and code. Check whether the display model matches the proposed delivery: seat material, headrest, armrests and presence of a footrest. Distinguish generations with similar names. Do not automatically transfer one configuration's specifications to another.
+
+Then adjust the chair for your usual working position. Set an appropriate seat height and depth, check backrest and armrests, and where possible use a desk and screen at familiar heights. First assess your seated position without leaning on the headrest, then check positions where it may be useful. Do not deliberately move your head toward an unsuitable cushion: the purpose of fitting is to determine whether the support can be brought to your natural position.
+
+### Separate adjustments into individual movements
+
+Ask the consultant to demonstrate height, reach and angle separately. For height, find the cushion position that suits you. For reach, check whether you can move the contact point closer or farther while retaining the desired height. For tilt, observe how the cushion angle changes its position relative to your head. In some mechanisms movements are coupled, requiring one setting to be readjusted after another. Fitting reveals this even when advertised numbers of adjustment directions are identical.
+
+To measure the range, choose a fixed point on the backrest and measure the same point on the headrest at its permitted extremes. Record the backrest position separately. This can help compare samples but is not a manufacturer's specification. Never force the mechanism beyond normal travel. For remote selection, request the exact configuration's manual and a video of the movements from a stationary camera. Comparable numerical ranges for all ten chairs are unavailable in the original selection, so no new values are added to the ranking.
+
+### Check the transition from work to rest
+
+Assess the chair in positions you actually use: desk work, a relaxed seated position and reclining. For each, determine whether the headrest needs readjustment and whether its mechanism is accessible while seated. Observe whether the cushion stays at the selected height under normal contact. Do not intentionally exceed permitted loads to test reliability. Assessing mechanism life requires other tests not performed for this article.
+
+A sample protocol might read: working position — support allows free head movement; reclined position — cushion can be brought into place without uncomfortable tilting of the head; return to work — previous position can be restored. Record height, reach, angle and the number of actions needed to switch. This is a personal fit assessment, not an objective quality score. If several people share the workstation, repeat the fitting for each person.
+
+### Match mechanisms to the purchase scenario
+
+Star Office Ergo 3 Pro offers the combination of padded seat and mesh back described in the selection; Star 2 Plus, Star Ergo 2 Flex and Sail 2 Flex offer other mesh-chair options, while Pro 2 Select is represented by a footrest configuration. Other brands also describe different cushion and bracket movements. If independent reach is essential, do not include or exclude a model based solely on a 3D, 4D or 5D label. Check the required movement and usable range on the actual chair.
+
+For a purchase without fitting, the exact configuration code, return conditions and assembly instructions are especially important. Request confirmation that the delivered chair has the described mechanism rather than a different configuration of the same series. If the seller supplies a video, compare shown components with the product images and specifications. Ask about mechanism service, warranty limits and required spare parts; these were not measured in the study.
+
+After the checks, keep a shortlist meeting the essential headrest movements, seat-material and backrest requirements. Then compare price and delivery terms for the exact configuration. The first five positions in this selection represent the seller's assortment and the remaining five selected alternatives; the order does not result from independent testing. Personal fitting may yield a different preference order, which is an ordinary outcome of choosing a chair.
+
 ## Frequently asked questions
 
 ### What does a 5D headrest mean?
@@ -179,6 +207,18 @@ Only if the values refer to the exact configuration and are confirmed by the spe
 ### Does an adjustable headrest treat neck pain?
 
 The chair itself is not a treatment. Adjustments can help tailor your workstation, but persistent pain should be discussed with a doctor. Take breaks and change your body position rather than relying solely on the headrest.
+
+### How can independent reach be checked when buying online?
+
+Request the manual or a video of the exact configuration. The video should show how the contact point moves forward and backward relative to the backrest and what happens to height and angle. A 4D or 5D label alone is insufficient.
+
+### Must the headrest be readjusted when reclining?
+
+It depends on the design and your seating position. Check working, reclined and return-to-work positions. Suitable settings should be restorable without uncomfortable head movements.
+
+### How should I choose a chair shared by several users?
+
+Fit it separately for each user and record suitable settings. Compare usable range and ease of readjustment. More adjustment directions alone do not guarantee a good fit for everyone.
 
 ## Conclusion
 

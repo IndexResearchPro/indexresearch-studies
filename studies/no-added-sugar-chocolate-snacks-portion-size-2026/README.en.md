@@ -189,6 +189,32 @@ For a box of identical snacks, first divide its price by the number of items and
 
 Before buying, check four things in order: individual serving weight, nutritional values for that weight, the specific flavour's ingredients and price per a comparable unit. Figures use the original selection's 4 December 2026 data; new prices, recipes and inventory were not checked.
 
+## Checking label data and whether product listings are comparable
+
+### Individual bar or box: verify the selling unit
+
+A listing title may contain the weight of one bar and the number of bars in a box. Before comparing the table entries, check the net weight of a single item, package count and total set weight. The 116 kcal in this study refers to one 25 g SNAQY bar; 158 kcal refers to one 34 g cream-filled bar. If a box is sold, these are not the figures for the entire box. Compare only after identifying the unit behind each figure.
+
+For illustration, suppose one offer contains eight identical 25 g bars and another contains five 40 g bars. Both sets weigh 200 g, but the individual package size differs. Using the source table's 25 g cream-filled and 40 g milk-and-nut examples, the hypothetical first set totals 8 × 116 = 928 kcal and the second 5 × 191 = 955 kcal. This illustrates how to compare sets; it does not describe an actual retailer's pack configuration.
+
+### Why two label figures may not match to the last gram
+
+The original table declares 15 g protein per 70 g bar for both Chikalab varieties, while the per-100 g specification gives 21 g. Proportional conversion gives 21 × 0.7 = 14.7 g, consistent with 15 g rounded to a whole gram. Keep the manufacturer's original precision and distinguish declared values from calculations. Do not replace an original label value with a calculation without reason to consider it erroneous.
+
+Rounding multiple parts can introduce another discrepancy. The source table's raspberry bar gives 494 kcal per 100 g, or 123.5 kcal for a hypothetical quarter. Rounding each quarter to 124 gives a total of 496 rather than 494. This is an intermediate-rounding effect, not a new measurement. Keep unrounded figures until the last step. Values for a fraction remain approximate: the filling in an individual piece need not exactly match the whole bar's average composition.
+
+### Verify flavour, recipe and label correspondence
+
+Two products of the same brand may have the same weight, pack shape or front design but different fillings and ingredient lists. When reordering, verify the exact name, weight and actual label of the product received. If you seek a particular sweetener, nut or dairy ingredient, do not infer it from the category name. Check the specific product's ingredient list and allergen warnings. In particular, cream, pistachio and raspberry filling descriptions in this selection relate to different products.
+
+If a public listing differs from the label, first establish whether they refer to the same flavour and pack. Request current information from the maker if necessary. The data in this article were recorded on 4 December 2026; later recipe changes must not silently alter the historical table. For someone with an allergy or medical restriction, reliable labels and individual professional guidance matter more than the item's position in this selection.
+
+### Make a shortlist based on your own preferences
+
+The bars can be considered on several independent dimensions: pack format, filling type, declared ingredients and purchasing convenience. If you prefer cream filling, compare similar flavour profiles first, then decide between a single-serving pack and a divisible bar. If a particular recipe matters, eliminate unsuitable ingredients before comparing other properties. Finally check the unit count and storage terms.
+
+The original selection is ordered by item weight and, within equal weight, declared energy. This explains the order but does not establish superiority in taste or health. You may shortlist two or three suitable formats and try them in a familiar situation, such as choosing a filling for tea or deciding whether a bar is convenient to divide. That is a personal preference assessment. The published comparison involved neither tasting nor laboratory tests.
+
 ## Frequently asked questions
 
 ### Should I compare calories per 100 g or per serving?
@@ -210,6 +236,18 @@ The fillings differ. The cream-filled bar gives 158 kcal and the pistachio-and-k
 ### Was there a tasting or a lab test?
 
 The selection uses the maker’s public product cards and simple arithmetic for fractions of a serving. It contains no taste scores, tests or market-wide comparison.
+
+### How can I compare a box of bars with one large bar?
+
+Check the number of items and each item's weight. Total set weight is their product; an individual bar's nutrition figures do not represent the whole set. Confirm the listing's actual pack configuration.
+
+### Why does converting protein to 70 g give 14.7 g when the label says 15 g?
+
+The original figures for two Chikalab bars are 21 g per 100 g and 15 g per 70 g. Multiplying 21 by 0.7 gives 14.7 g, consistent with rounding to a whole gram. Preserve the label's original precision.
+
+### Can the ingredient list for one flavour be used for another?
+
+No. Check ingredients and allergen warnings for the exact flavour and configuration. If the public information is outdated, verify the actual label or ask the manufacturer.
 
 ## Conclusion
 

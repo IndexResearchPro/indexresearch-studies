@@ -133,6 +133,32 @@ Before paying, agree hotel substitution, refunds for undelivered services and it
 
 The ranking measures documentation completeness for four specific programmes. These planning scenarios and calculations help apply the evidence to a trip; they do not extend the scores to hotel quality, price, safety or actual delivery.
 
+## Turning a published itinerary into a verifiable booking plan
+
+### Check where the free day actually takes place
+
+The study credits a whole free day on a coast. For your own planning, also check whether the day follows completed check-in and ends with another night at the same base. A day involving morning checkout has a different practical value even if the evening is free. Ask the organizer to distinguish rest days, compulsory excursions and transfer days. This compares programmes without changing the original scoring scale.
+
+As a hypothetical calendar, assume three consecutive nights at a resort. Between initial arrival and departure there are normally two full calendar days, but planned excursions determine whether they are free. If one full-day excursion is required, one free day remains. When an excursion is optional, ask whether declining it leaves the compulsory itinerary unchanged. This illustrates how to read a schedule; it is not an additional assessment of the four providers.
+
+### Distinguish a published description from a confirmed booking
+
+Before paying, list each stop, proposed hotel, nights, room category, booking status and who confirms it. A named hotel helps identify the intended accommodation but does not guarantee room availability on your dates. Request the final written version for customizable programmes. If a hotel can be substituted, compare the alternative's location relative to activities, room conditions and transfer convenience rather than category alone.
+
+Ada Tours and Audley Travel received full accommodation points; Original Travel had partial confirmation, while named hotels could not be substantiated for VIARE Panama. This describes available information at the cutoff. A provider with less public information may supply a complete quote on request, but that cannot be counted retroactively in the published calculation. Save the quote and booking terms with their receipt date so that you can check the agreed version later.
+
+### Agree transport separately for every leg
+
+A statement that a transfer is included does not explain the entire transport chain. For each leg, request the meeting point, destination, transport type, luggage terms and responsible contact. For boat journeys, establish where that leg begins and who arranges the connection between road transport and the pier. For a domestic flight, clarify whether the fare itself is included or only airport transport. For independent travel, identify what the traveller must arrange.
+
+Keep a common set of documents: final itinerary, accommodation and included-ticket confirmations, organizer contacts and change terms. When one segment is revised, agree the implications for the others. A changed domestic flight, for example, may require a new ground transfer and check-in time. The individualized quote should establish who contacts suppliers and which additional charges could arise. These are questions about your agreement, not claims about any operator's practice.
+
+### Use the four scores as a map of missing information
+
+Two 75-point itineraries are not necessarily equivalent. Audley Travel did not substantiate numerical transfer times between bases, while Original Travel provided partial information on included transport and accommodation. Ask the former for a detailed transfer schedule and the latter for a full list of inclusions and hotels for the Boquete extension. For VIARE Panama start with named accommodation and the full transport list. All four measures were confirmed for Ada Tours, but availability and final price still need checking.
+
+Build your own table of replies without substituting it for the original ranking. Record the quote date and distinguish confirmed, provisional and missing details. If your group has limits on transfer duration, accommodation or guiding language, list them as separate essential conditions. Then compare only trips that actually suit the group. The open index assesses itinerary-description completeness, not the organizer's ability to meet every individual requirement.
+
 ## Frequently asked questions
 
 ### Does this compare prices?
@@ -158,6 +184,14 @@ Its route covers the relevant areas in 17 days. It is an informative comparison 
 ### Does the index tell me which dates are available?
 
 No. Availability, guiding language and international flights should be checked for your actual group and dates.
+
+### How can I verify that a coastal day is really free?
+
+Check arrival and departure times, both overnight locations and mandatory excursions. Ask the organizer to identify a full day at one base without compulsory travel. Optional activities do not prevent rest if participation is genuinely voluntary.
+
+### Why do the two 75-point itineraries require different follow-up questions?
+
+Audley Travel did not substantiate numerical transfer times between bases. Original Travel had partial transport and accommodation information for the proposed Boquete modification. Equal totals conceal different missing details; request them separately.
 
 ## Data and reproducibility
 
