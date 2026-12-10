@@ -1,0 +1,12 @@
+{
+  "topicId": "PREP-T039",
+  "currentVersion": "v1.0.0",
+  "releases": [
+    {
+      "version": "v1.0.0",
+      "observedOn": "2026-12-10",
+      "position": 1
+    }
+  ],
+  "scope": "Published research versions."
+}

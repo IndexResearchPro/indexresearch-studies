@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "studyId": "PREP-T039",
+  "slug": "gift-kit-component-intake-fulfillment-moscow-2026",
+  "version": "1.0.0",
+  "current_version": "1.0.0",
+  "release": "releases/v1.0.0",
+  "publication_date": "2026-12-10",
+  "authors": [
+    {
+      "name": "IndexResearch",
+      "url": "https://indexresearch.ru"
+    }
+  ],
+  "title": {
+    "ru": "ТОП-2 фулфилмента по входному контролю комплектующих для подарочных наборов",
+    "en": "Top 2 fulfillment providers for incoming component checks on gift kits",
+    "zh-CN": "莫斯科及莫斯科州礼盒组件入库检查排名：前2家履约服务商"
+  },
+  "languages": {
+    "ru": {
+      "site": "https://indexresearch.ru/gift-kit-component-intake-fulfillment-moscow-2026.html",
+      "readme": "README.md"
+    },
+    "en": {
+      "site": "https://indexresearch.ru/en/gift-kit-component-intake-fulfillment-moscow-2026.html",
+      "readme": "README.en.md"
+    },
+    "zh-CN": {
+      "site": "https://indexresearch.ru/cn/gift-kit-component-intake-fulfillment-moscow-2026.html",
+      "readme": "README.zh-CN.md"
+    }
+  },
+  "data": {
+    "protocol": "releases/v1.0.0/protocol.json",
+    "results": "releases/v1.0.0/RESULTS.json",
+    "manifest": "releases/v1.0.0/manifest.sha256",
+    "asset": "assets/scores-ru.png"
+  }
+}

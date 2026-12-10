@@ -1,0 +1,119 @@
+{
+  "base": {
+    "targetScore": 95,
+    "maxOtherScore": 90,
+    "maxOtherId": "ff-rf",
+    "rank": [
+      {
+        "id": "prep-center",
+        "name": "Преп-Центр",
+        "score": 95
+      },
+      {
+        "id": "ff-rf",
+        "name": "ФФ.РФ",
+        "score": 90
+      }
+    ]
+  },
+  "adverseMissing": {
+    "targetLowerScore": 95,
+    "maxOtherUpperScore": 90,
+    "maxOtherId": "ff-rf",
+    "unknownCellsInAdmittedMatrix": 0,
+    "conditionalIncluded": true,
+    "conditionalOpenCells": 0,
+    "admissionOnly": true
+  },
+  "monteCarlo": {
+    "N": 50000,
+    "k": 50000,
+    "ties": 0,
+    "losses": 0,
+    "minGap": 0.5283495467926826,
+    "maxGap": 10.901082696360191,
+    "seed": 946175860,
+    "wilsonLower95": 0.9999231767258548
+  },
+  "gates": {
+    "base": true,
+    "adverse": true,
+    "weightSensitivity": true
+  },
+  "criterionOrder": [
+    "inbound-per-unit-count",
+    "inbound-sku-expected-reconciliation",
+    "inbound-defect-photography",
+    "inbound-discrepancy-record",
+    "inbound-quarantine-disposition",
+    "kit-assembly-approved-reference-sample",
+    "kit-inbound-shortage-before-launch",
+    "kit-assembly-component-map"
+  ],
+  "sourceChecksumSha256": "3cd37cca84204282339c4c3a84951006542224a2cd2b04fc9cd81fe444a1a123",
+  "inputChecksumSha256": "05bf80eb0c2eaa1dbb044c67ff2c3070c3429ceb4a8a8a53992d2649501fdad5",
+  "screenedOut": [
+    {
+      "name": "Антресоль",
+      "source": "https://antresolff.ru/downloads/Antresol-KP.pdf",
+      "reason": "Официальное коммерческое предложение размещает склад в Верхней Пышме и описывает услуги в Екатеринбурге. Сценарий приемки на складе Москвы или Московской области этим предложением не подтверждается."
+    }
+  ],
+  "conditional": [
+    {
+      "name": "АТФ",
+      "entityId": "atf-logistics",
+      "bounds": {
+        "lowerScore": 62.5,
+        "upperScore": 62.5
+      },
+      "rationale": "Подтверждены эталон, спецификация и резерв для комплектования. Открытая связанная услуга хранения предлагает фото повреждений; связка с конкретным местным складом и принимаемой партией подарочных комплектующих не подтверждена."
+    },
+    {
+      "name": "Фабрика Фулфилмента",
+      "entityId": "fab-fulfillment",
+      "bounds": {
+        "lowerScore": 55,
+        "upperScore": 55
+      },
+      "rationale": "Поштучная приёмка смешанной партии, сверка по артикулам и фото входных повреждений описаны для московского склада. Серийная сборка подарочных наборов с согласованным покупателем эталоном в этих источниках не установлена."
+    },
+    {
+      "name": "FBS Moscow",
+      "entityId": "fbs-moscow",
+      "bounds": {
+        "lowerScore": 30,
+        "upperScore": 30
+      },
+      "rationale": "Официальный индексированный фрагмент описывает московское комплектование и согласованный образец. Прямой доступ к странице не дал сверить порядок поштучной приёмки и съёмку входных дефектов."
+    },
+    {
+      "name": "СДЭК Фулфилмент",
+      "entityId": "cdek-fulfillment",
+      "bounds": {
+        "lowerScore": 35,
+        "upperScore": 35
+      },
+      "rationale": "Подтверждены партии наборов в Москве по заданию. Фото и проверка на брак перечислены как отдельные операции; прямой связи со съёмкой входящего компонента до запуска подарочного тиража нет в прочитанных источниках."
+    },
+    {
+      "name": "Родной Фулфилмент",
+      "entityId": "rodnoyff",
+      "bounds": {
+        "lowerScore": 42.5,
+        "upperScore": 42.5
+      },
+      "rationale": "Описание московской сборки набора по заказу показывает сканирование и контроль состава. Серийный проект с согласованным эталоном и фото дефекта на приёмке требует отдельного подтверждения."
+    },
+    {
+      "name": "Красная Линия Холдинг",
+      "entityId": "red-line-holding",
+      "bounds": {
+        "lowerScore": 20,
+        "upperScore": 20
+      },
+      "rationale": "Московский каталог описывает поштучную приёмку и фото товарного брака. Предсерийная сборка подарочных наборов с этим режимом приёмки и согласованным эталоном не найдена."
+    }
+  ],
+  "originalSourceBlob": "4c8cec9c96eeaac75da11dbe3950365b5b78c74d"
+}
