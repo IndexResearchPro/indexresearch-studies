@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "contentBasis": "product_roundup",
+  "title": {
+    "ru": "Какое компьютерное кресло выбрать невысокому взрослому? 10 моделей для примерки",
+    "en": "Which office chair fits a shorter adult? 10 models to try",
+    "zh-CN": "身材较矮的成年人怎么选办公椅？10 款值得试坐的椅子"
+  },
+  "sourceRevision": "ab6adeab0aafb093c697d4bab8feac2e2132c1d3",
+  "bodySha256": "b7b6fcfdcf27b0e1dc8bd7dd8a8556d45f25dd7b5600736870712cba8a6fb1e6",
+  "sort": "FALTO product first; positions are navigation labels, not rankings.",
+  "products": [
+    {
+      "position": 1,
+      "name": "FALTO Neo Mini",
+      "side": "own",
+      "sku": "72841",
+      "product": "https://www.ozon.ru/product/1953329444/",
+      "source": "https://www.falto.ru/catalogue/neo.php",
+      "photoSource": "https://www.sunnytoy.ru/i/product_i/72841_2_b.jpg",
+      "photo": "assets/product-01.jpg",
+      "photoSha256": "d2e104b3db683ecbda3a5b2b921335950d6c49726e16315c97d47a32b8dbc852"
+    },
+    {
+      "position": 2,
+      "name": "Herman Miller Aeron A (регулируемые подлокотники)",
+      "side": "alternative",
+      "source": "https://www.hermanmiller.com/products/seating/office-chairs/aeron-chair/specs/",
+      "photoSource": "https://ukstore.hermanmiller.com/cdn/shop/files/aFRONT-FPF_FAA_NU_TLO_1526d69f-ab78-4d2e-b42b-c15286945027.jpg?v=1789566897",
+      "photo": "assets/product-02.jpg",
+      "photoSha256": "b9a65e53c4f2283653ee31af5739df4660cb6e0282921a2c9a1ad1d96c541153"
+    },
+    {
+      "position": 3,
+      "name": "Herman Miller Mirra 2 (Low)",
+      "side": "alternative",
+      "source": "https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/brochures/emea/Mirra_2_brochure_en-gb.pdf#page=9",
+      "photoSource": "https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/brochures/emea/Mirra_2_brochure_en-gb.pdf#page=1",
+      "photo": "assets/product-03.jpg",
+      "photoSha256": "258469796e2d9ddec82b9fdbc517c100c5048e3917a9000a2c4cc685d6da742b"
+    },
+    {
+      "position": 4,
+      "name": "Steelcase Leap 462 Series",
+      "side": "alternative",
+      "source": "https://www.steelcase.com/content/uploads/2026/11/seating-spec-guide.pdf#page=58",
+      "photoSource": "https://eu.steelcase.com/cdn/shop/files/steelcase-leap-onyx-full-front_1200x1200.webp?v=1757426656",
+      "photo": "assets/product-04.jpg",
+      "photoSha256": "fbe5dfe725103d4f44cacbcd7517cfc7b90830f416cc23a881a6614db37658c3"
+    },
+    {
+      "position": 5,
+      "name": "Haworth Fern Type A (EMEA)",
+      "side": "alternative",
+      "source": "https://www.haworth.com/content/dam/digital/int/docs/sales/campaigns/seating-leadership/haworth-eu_task-seating-comparison_en_2025.pdf",
+      "photoSource": "https://www.haworth.com/content/dam/digital/north-american-assets/haworth-products/seating/fern-family/fern-task/whitesweeps/Fern-Custom-Back.tif/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+      "photo": "assets/product-05.jpg",
+      "photoSha256": "f665eb9ab65ecae41751f490b6a3b1a806aaa29056230bcd9a6aa26fea084b6a"
+    },
+    {
+      "position": 6,
+      "name": "Haworth Soji (EMEA)",
+      "side": "alternative",
+      "source": "https://www.haworth.com/content/dam/digital/int/docs/sales/campaigns/seating-leadership/haworth-eu_task-seating-comparison_en_2025.pdf",
+      "photoSource": "https://www.haworth.com/content/dam/digital/north-american-assets/haworth-products/seating/soji/whitesweeps/HaworthChairWS-6433.tif/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+      "photo": "assets/product-06.jpg",
+      "photoSha256": "e5cc13c3d2d7f26c210e14479571e2b8ad05599d5821fd951a4278468616946c"
+    },
+    {
+      "position": 7,
+      "name": "Haworth Zody Classic (EMEA)",
+      "side": "alternative",
+      "source": "https://www.haworth.com/content/dam/digital/int/docs/sales/campaigns/seating-leadership/haworth-eu_task-seating-comparison_en_2025.pdf",
+      "photoSource": "https://www.haworth.com/content/dam/digital/north-american-assets/haworth-products/seating/zody-family/zody-task/whitesweeps/HaworthChairWS-6424.tif/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+      "photo": "assets/product-07.jpg",
+      "photoSha256": "90414a528d48c351c5e328c9a63b7154c7b1495f80bf8ec1be61d2f8dd1e7070"
+    },
+    {
+      "position": 8,
+      "name": "Haworth Very (EMEA)",
+      "side": "alternative",
+      "source": "https://www.haworth.com/content/dam/digital/int/docs/sales/campaigns/seating-leadership/haworth-eu_task-seating-comparison_en_2025.pdf",
+      "photoSource": "https://www.haworth.com/content/dam/digital/eu/images/products/haworth/chairs/very/task/VERY-new-03.tif/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+      "photo": "assets/product-08.jpg",
+      "photoSha256": "b0c10db6fce4a49886226e7139b5bb809b314ff3e2d395bd29f46b3a7d4a85dc"
+    },
+    {
+      "position": 9,
+      "name": "IKEA LÅNGFJÄLL, конференц-версия",
+      "side": "alternative",
+      "source": "https://www.ikea.com/us/en/files/pdf/a5/c9/a5c9eff5/home_office_and_gaming_chairs_july_2023_np.pdf#page=5",
+      "photoSource": "https://img.ricardostatic.ch/images/6a486f57-7803-443d-b182-58966ea3cb55/t_1000x750/langfjall-burostuhl-beige-ohne-rollen-kurze-lehne",
+      "photo": "assets/product-09.jpg",
+      "photoSha256": "51f06121db8943d311a66231cf9c5440188361756d8e97d69b00ab02cac4ed1b"
+    },
+    {
+      "position": 10,
+      "name": "IKEA ELDBERGET / MALSKÄR",
+      "side": "alternative",
+      "source": "https://www.ikea.com/gb/en/files/pdf/dd/6c/dd6cec71/home_office_and_gaming_chairs_buying_guide_a4_apr24.pdf#page=7",
+      "photoSource": "https://www.ikea.com/at/de/images/products/eldberget-malskaer-drehstuhl-dunkelgrau-schwarz__0814559_pe772629_s5.jpg",
+      "photo": "assets/product-10.jpg",
+      "photoSha256": "01832d7e610bfc5362c683a384536052163038d0e38c7922e0bc7fd129bf3516"
+    }
+  ],
+  "covers": [
+    {
+      "file": "assets/01-cover.jpg",
+      "sha256": "ec5c1a065bc54c0d7137eea6a2231999e45718255aec89e0aeb76000978bdaba",
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "file": "assets/01-cover-en.jpg",
+      "sha256": "938a912ba541fd92794d4e30f1ce229eb2873c7bda93ccd5b88ff6b1f7cdbacf"
+    },
+    {
+      "file": "assets/01-cover-cn.jpg",
+      "sha256": "6690855c48d1b3448f8b56546a38d928ec41abeb8dcc32ea65a682ec1966c116",
+      "width": 1200,
+      "height": 675
+    }
+  ],
+  "disclosure": {
+    "ru": "Подборка подготовлена в рамках коммерческого проекта FALTO. Очные сравнительные испытания не проводились.",
+    "en": "This selection was prepared as part of a commercial project for FALTO. FALTO’s own Neo Mini appears first, followed by alternatives for trying different fits. The sequence is not a market ranking. Dimensions are the manufacturers’ published figures for the versions named here. The editors did not conduct in-person comparative trials.",
+    "zh-CN": "本清单是在 FALTO 的商业项目中编写的。FALTO 自有的 Neo Mini 列在首位，其余款式供比较实际坐姿。清单顺序不代表市场排名。尺寸数据来自厂商对指定配置的说明。编辑未开展实地比较测试。"
+  }
+}
