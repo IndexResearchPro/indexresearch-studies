@@ -1,0 +1,19 @@
+{
+  "protocolVersion": "v1.0.0",
+  "date": "2026-12-10",
+  "readerSourcesAndLinks": "passed",
+  "htmlAndReadmeLanguages": [
+    "ru",
+    "en",
+    "zh-CN"
+  ],
+  "readerHistoryAndRanking": "passed",
+  "ruTextCharacters": {
+    "site": 20429,
+    "readme": 20461
+  },
+  "faqCountPerLanguage": 9,
+  "acceptedCriteria": 7,
+  "admittedParticipants": 5,
+  "draws": 50000
+}
