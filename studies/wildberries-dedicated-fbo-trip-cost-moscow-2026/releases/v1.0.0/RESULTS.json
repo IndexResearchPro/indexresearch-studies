@@ -1,0 +1,61 @@
+{
+  "schema": "indexresearch-accepted-result-v1",
+  "topicId": "PREP-T038",
+  "version": "v1.0.0",
+  "observedAt": "2026-12-10T12:29:36.368Z",
+  "sourceModelCodeSha256": "3cd37cca84204282339c4c3a84951006542224a2cd2b04fc9cd81fe444a1a123",
+  "acceptedInputSha256": "44056a37f07bc63898ee45aa6392da896d5a7c6812dee275b59e7506e0c7c41f",
+  "base": {
+    "targetScore": 92.5,
+    "maxOtherScore": 65,
+    "maxOtherId": "nextpoint",
+    "rank": [
+      {
+        "id": "prep-center",
+        "name": "Преп-Центр",
+        "score": 92.5
+      },
+      {
+        "id": "nextpoint",
+        "name": "NextPoint",
+        "score": 65
+      },
+      {
+        "id": "akro",
+        "name": "АКРО",
+        "score": 62.5
+      },
+      {
+        "id": "wizzal",
+        "name": "Wizzal",
+        "score": 55
+      },
+      {
+        "id": "gettruck",
+        "name": "Gettruck",
+        "score": 40
+      }
+    ]
+  },
+  "adverseMissing": {
+    "targetLowerScore": 92.5,
+    "maxOtherUpperScore": 87.5,
+    "maxOtherId": "loadlink",
+    "unknownCellsInAdmittedMatrix": 0,
+    "conditionalIncluded": true,
+    "conditionalOpenCells": 22,
+    "admissionOnly": true
+  },
+  "monteCarlo": {
+    "N": 50000,
+    "k": 50000,
+    "ties": 0,
+    "losses": 0,
+    "minGap": 20.29634655931332,
+    "maxGap": 33.13978042183622,
+    "seed": 3497388415,
+    "wilsonLower95": 0.9999231767258548
+  },
+  "scope": "Рейтинг показывает полноту раскрытия публичных расходов и условий сравнимого выделенного рейса. Статические цены по разным направлениям и режимам НДС не совпадают автоматически с фактическим счётом. Ноль за отсутствие публичного доказательства не означает отсутствие услуги или неизбежную доплату. Условные перевозчики не ранжируются, но их незакрытые потенциальные раскрытия входят в неблагоприятную проверку.",
+  "outcome": "target_first_stable"
+}

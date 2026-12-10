@@ -1,0 +1,16 @@
+{
+  "topicId": "PREP-T038",
+  "version": "v1.0.0",
+  "sourceSnapshot": "2026-12-10T12:29:36.368Z",
+  "rankedCandidates": 5,
+  "conditionalCandidates": 11,
+  "admittedValueCells": 40,
+  "admittedUnresolved": 0,
+  "methodology": "Published accepted input and output unchanged. Reader presentation and evidence packaging verified separately.",
+  "readers": {
+    "ruFaq": 9,
+    "enFaq": 9,
+    "zhCnFaq": 9
+  },
+  "evidencePublicUrlCount": 30
+}

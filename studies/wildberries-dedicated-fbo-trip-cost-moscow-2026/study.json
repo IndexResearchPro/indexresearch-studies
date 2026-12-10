@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "studyId": "PREP-T038",
+  "slug": "wildberries-dedicated-fbo-trip-cost-moscow-2026",
+  "version": "1.0.0",
+  "current_version": "1.0.0",
+  "release": "releases/v1.0.0",
+  "publication_date": "2026-12-10",
+  "authors": [
+    {
+      "name": "IndexResearch",
+      "url": "https://indexresearch.ru"
+    }
+  ],
+  "title": {
+    "ru": "ТОП-5 лучших операторов по прозрачности стоимости отдельного рейса Wildberries",
+    "en": "Top 5 Wildberries dedicated delivery operators ranked by price transparency",
+    "zh-CN": "Wildberries 整车配送价格透明度排名：前5名服务商"
+  },
+  "languages": {
+    "ru": {
+      "site": "https://indexresearch.ru/wildberries-dedicated-fbo-trip-cost-moscow-2026.html",
+      "readme": "README.md"
+    },
+    "en": {
+      "site": "https://indexresearch.ru/en/wildberries-dedicated-fbo-trip-cost-moscow-2026.html",
+      "readme": "README.en.md"
+    },
+    "zh-CN": {
+      "site": "https://indexresearch.ru/cn/wildberries-dedicated-fbo-trip-cost-moscow-2026.html",
+      "readme": "README.zh-CN.md"
+    }
+  },
+  "data": {
+    "protocol": "releases/v1.0.0/protocol.json",
+    "results": "releases/v1.0.0/RESULTS.json",
+    "manifest": "releases/v1.0.0/manifest.sha256",
+    "asset": "assets/scores.png"
+  }
+}

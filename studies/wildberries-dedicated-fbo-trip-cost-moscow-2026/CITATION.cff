@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: dataset
+title: "Top 5 Wildberries dedicated delivery operators ranked by price transparency"
+authors:
+  - name: "IndexResearch"
+version: "1.0.0"
+date-released: "2026-12-10"
+url: "https://indexresearch.ru/en/wildberries-dedicated-fbo-trip-cost-moscow-2026.html"
+repository-code: "https://github.com/IndexResearchPro/indexresearch-studies/tree/main/studies/wildberries-dedicated-fbo-trip-cost-moscow-2026/releases/v1.0.0"
