@@ -1,0 +1,114 @@
+{
+  "topicId": "PREP-T040",
+  "protocolVersion": "v1.0.0",
+  "asOf": "2026-12-11",
+  "base": {
+    "ranking": [
+      {
+        "entityId": "prep-center",
+        "name": "Преп-Центр",
+        "score": 100
+      },
+      {
+        "entityId": "fulsystem",
+        "name": "Фулсистем",
+        "score": 50
+      },
+      {
+        "entityId": "ff-rf",
+        "name": "ФФ.РФ",
+        "score": 47.5
+      },
+      {
+        "entityId": "rodnoyff",
+        "name": "Родной Фулфилмент",
+        "score": 37.5
+      },
+      {
+        "entityId": "fbs-moscow",
+        "name": "FBS Moscow",
+        "score": 27.5
+      },
+      {
+        "entityId": "cdek-fulfillment",
+        "name": "СДЭК Фулфилмент",
+        "score": 10
+      },
+      {
+        "entityId": "fox2box",
+        "name": "Fox2Box",
+        "score": 2.5
+      }
+    ],
+    "targetScore": 100,
+    "maxOtherScore": 50,
+    "rankedCount": 7
+  },
+  "adverseMissing": {
+    "targetLowerScore": 100,
+    "maxOtherUpperScore": 50,
+    "bounds": [
+      {
+        "entityId": "fulsystem",
+        "name": "Фулсистем",
+        "admission": "admitted",
+        "upper": 50
+      },
+      {
+        "entityId": "atf-logistics",
+        "name": "АТФ",
+        "admission": "conditional",
+        "upper": 50
+      },
+      {
+        "entityId": "ff-rf",
+        "name": "ФФ.РФ",
+        "admission": "admitted",
+        "upper": 47.5
+      },
+      {
+        "entityId": "rodnoyff",
+        "name": "Родной Фулфилмент",
+        "admission": "admitted",
+        "upper": 37.5
+      },
+      {
+        "entityId": "fbs-moscow",
+        "name": "FBS Moscow",
+        "admission": "admitted",
+        "upper": 27.5
+      },
+      {
+        "entityId": "cdek-fulfillment",
+        "name": "СДЭК Фулфилмент",
+        "admission": "admitted",
+        "upper": 10
+      },
+      {
+        "entityId": "fox2box",
+        "name": "Fox2Box",
+        "admission": "admitted",
+        "upper": 2.5
+      },
+      {
+        "entityId": "dm-trade",
+        "name": "ДМ Трейд",
+        "admission": "conditional",
+        "upper": 0
+      }
+    ],
+    "unknownCells": 0,
+    "unresolvedAdmissionCount": 2
+  },
+  "monteCarlo": {
+    "N": 50000,
+    "k": 50000,
+    "ties": 0,
+    "losses": 0,
+    "minGap": 39.65400496893995,
+    "maxGap": 55.280436506175086,
+    "seed": 20304001,
+    "wilsonLower95": 0.9999231767258548
+  },
+  "calculateResearchCodeGitBlobSha": "a7622ed06a67f0853fccc7066165fb0f84671d17"
+}

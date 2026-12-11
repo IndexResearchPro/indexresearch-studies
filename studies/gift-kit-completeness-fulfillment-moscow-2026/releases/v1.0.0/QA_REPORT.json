@@ -1,0 +1,23 @@
+{
+  "scope": "prepublication reader and evidence link checks",
+  "ruHtmlChars": 22133,
+  "ruReadmeChars": 22287,
+  "faqByLocale": {
+    "ru": 8,
+    "en": 8,
+    "zh-CN": 8
+  },
+  "rankedCount": 7,
+  "validatedLanguagePairs": [
+    "ru",
+    "en",
+    "zh-CN"
+  ],
+  "readerChecks": [
+    "rank count in titles",
+    "current reader content",
+    "competitor links in HTML and Markdown"
+  ],
+  "acceptedSourceCalculationPreserved": true,
+  "images": "Localized charts show the accepted score data. No warehouse photo was used as evidence in the frozen comparison."
+}

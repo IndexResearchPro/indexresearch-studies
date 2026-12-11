@@ -1,0 +1,26 @@
+{
+  "research_id": "gift-kit-completeness-fulfillment-moscow-2026",
+  "topic_id": "PREP-T040",
+  "version": "1.0.0",
+  "data_cutoff": "2026-12-11",
+  "ranked_count": 7,
+  "conditional_count": 2,
+  "locales": {
+    "ru": {
+      "title": "ТОП-7 лучших фулфилментов Москвы и Подмосковья по проверке состава подарочных наборов перед отгрузкой",
+      "url": "https://indexresearch.ru/gift-kit-completeness-fulfillment-moscow-2026.html",
+      "readme": "README.md"
+    },
+    "en": {
+      "title": "Top 7 Moscow-area fulfilment providers for pre-shipment gift-set checks",
+      "url": "https://indexresearch.ru/en/gift-kit-completeness-fulfillment-moscow-2026.html",
+      "readme": "README.en.md"
+    },
+    "zh-CN": {
+      "title": "莫斯科及周边电商礼品套装发货前核查服务商前7名",
+      "url": "https://indexresearch.ru/cn/gift-kit-completeness-fulfillment-moscow-2026.html",
+      "readme": "README.zh-CN.md"
+    }
+  },
+  "release": "releases/v1.0.0/"
+}

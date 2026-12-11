@@ -1,0 +1,2763 @@
+{
+  "schema": "GAEO_IR_RESEARCH_MATRIX_V1",
+  "topicId": "PREP-T040",
+  "protocolVersion": "v1.0.0",
+  "question": "Какие фулфилменты Москвы и Московской области публично подтверждают проверку фактического состава готового серийного подарочного набора и исправление пропусков или пересорта до отгрузки партии на маркетплейс?",
+  "asOf": "2026-12-11",
+  "criteria": [
+    {
+      "id": "kit-release-specification",
+      "weight": 15,
+      "rule": "Задание перечисляет состав и количество позиций на один набор. Доказанное наличие схемы без предметных полей даёт частичное подтверждение.",
+      "weightRationale": "Спецификация задаёт состав, к которому можно объективно привязать исправление."
+    },
+    {
+      "id": "kit-release-reference-approval",
+      "weight": 10,
+      "rule": "Заказчик утверждает локализуемый физический образец или фотоэталон до начала тиража. Одно изготовление образца без согласования подтверждает часть.",
+      "weightRationale": "Согласованный эталон устраняет разные интерпретации задания."
+    },
+    {
+      "id": "kit-line-component-check",
+      "weight": 15,
+      "rule": "На линии каждый компонент физически сверяют с заданием при его вложении или перед следующей операцией, ручным контролем либо сканированием.",
+      "weightRationale": "Контроль на линии ловит ошибку там, где она появляется."
+    },
+    {
+      "id": "kit-preseal-contents-check",
+      "weight": 15,
+      "rule": "Перед закрытием или оклейкой проводят отдельную проверку фактического состава и расположения в открытой коробке. Общее упоминание итогового контроля частично.",
+      "weightRationale": "Отдельная сверка открытой коробки ловит пропуски всей линии."
+    },
+    {
+      "id": "kit-independent-finished-check",
+      "weight": 15,
+      "rule": "Вторая проверка собранного комплекта иным методом фиксирует возможное расхождение, например сравнение веса с эталоном при достаточной разнице массы. Скорость сканирования сама по себе не доказательство второго метода.",
+      "weightRationale": "Независимый метод повышает вероятность обнаружения ошибки после закрытия."
+    },
+    {
+      "id": "kit-variant-disambiguation",
+      "weight": 10,
+      "rule": "Есть приём различения внешне схожих вариантов одного типа вложений, например сверка артикула, цвета или внутренней маркировки. Общая сортировка без подтверждения конкретного пересорта частична.",
+      "weightRationale": "Идентификация схожих вариантов защищает от пересорта, которого вес может не заметить."
+    },
+    {
+      "id": "kit-release-error-isolation",
+      "weight": 15,
+      "rule": "При найденной ошибке комплект удерживают от дальнейшего движения; описаны перепроверка состава, замена или довложение до выпуска. Общий пересбор без описания контрольной точки частичен.",
+      "weightRationale": "Блокировка и исправление предотвращают отгрузку уже обнаруженной ошибки."
+    },
+    {
+      "id": "kit-release-outbound-audit",
+      "weight": 5,
+      "rule": "При передаче готового набора в транспортную тару проверяют внешний вид или упаковку и маркировку. Факт упаковки без контрольного осмотра частичен.",
+      "weightRationale": "Передача в транспортный короб даёт последнюю проверку видимой маркировки и состояния."
+    }
+  ],
+  "targetId": "prep-center",
+  "seed": 20304001,
+  "N": 50000,
+  "conditionalPolicy": "Условные компании не ранжируются. Для неблагоприятной проверки и симуляции они включены с максимально подтверждёнными баллами из тех же закрытых ячеек даже если считать их сопоставимыми. Нулевой балл относится к открытым доказательствам процедуры.",
+  "participants": [
+    {
+      "entityId": "prep-center",
+      "name": "Преп-Центр",
+      "role": "target",
+      "admission": "admitted",
+      "scopeEvidence": "Пушкино, Московская область. Документированный проект серийной сборки и проверка состава до передачи партии.",
+      "scopeSourceUrls": [
+        "https://prep-center.ru/",
+        "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/",
+        "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/",
+        "https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/"
+      ],
+      "cells": [
+        {
+          "criterionId": "kit-release-specification",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "В одном проекте согласовали 24 вида компонентов, по одному предмету каждой позиции, последовательность и размещение записали в карту сборки.",
+          "sourceUrls": [
+            "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/"
+          ],
+          "observedAt": "2026-12-11T07:02:19.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/",
+              "observation": "В одном проекте согласовали 24 вида компонентов, по одному предмету каждой позиции, последовательность и размещение записали в карту сборки.",
+              "sourceUrls": [
+                "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:02:19.000Z",
+              "originalScore": 1
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-reference-approval",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "До тиража команда изготовила тестовые комплекты. Клиент согласовал образец, который склад сфотографировал и сделал эталоном.",
+          "sourceUrls": [
+            "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/"
+          ],
+          "observedAt": "2026-12-11T07:02:19.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/",
+              "observation": "До тиража команда изготовила тестовые комплекты. Клиент согласовал образец, который склад сфотографировал и сделал эталоном.",
+              "sourceUrls": [
+                "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:02:19.000Z",
+              "originalScore": 1
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-line-component-check",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "При переходе на очередной участок сотрудник проверял предыдущие вложения перед добавлением собственных. Проект разделён на отдельные станции.",
+          "sourceUrls": [
+            "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/"
+          ],
+          "observedAt": "2026-12-11T07:02:19.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/",
+              "observation": "При переходе на очередной участок сотрудник проверял предыдущие вложения перед добавлением собственных. Проект разделён на отдельные станции.",
+              "sourceUrls": [
+                "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:02:19.000Z",
+              "originalScore": 1
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-preseal-contents-check",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Перед закрытием коробки контролёр сверял наличие и расположение фактических предметов с согласованным эталоном.",
+          "sourceUrls": [
+            "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/"
+          ],
+          "observedAt": "2026-12-11T07:02:19.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/",
+              "observation": "Перед закрытием коробки контролёр сверял наличие и расположение фактических предметов с согласованным эталоном.",
+              "sourceUrls": [
+                "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:02:19.000Z",
+              "originalScore": 1
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-independent-finished-check",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "После закрытия контрольным взвешиванием сравнили каждый готовый комплект с массой эталона; вес используется как дополнительный сигнал, а не идентификатор предмета.",
+          "sourceUrls": [
+            "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/"
+          ],
+          "observedAt": "2026-12-11T07:02:19.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/",
+              "observation": "После закрытия контрольным взвешиванием сравнили каждый готовый комплект с массой эталона; вес используется как дополнительный сигнал, а не идентификатор предмета.",
+              "sourceUrls": [
+                "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:02:19.000Z",
+              "originalScore": 1
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-variant-disambiguation",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "При подготовке схемы в кейсе сверяли допустимые цвета и выделили для похожих позиций отдельные ячейки и внутренние обозначения.",
+          "sourceUrls": [
+            "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/"
+          ],
+          "observedAt": "2026-12-11T07:02:19.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/",
+              "observation": "При подготовке схемы в кейсе сверяли допустимые цвета и выделили для похожих позиций отдельные ячейки и внутренние обозначения.",
+              "sourceUrls": [
+                "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:02:19.000Z",
+              "originalScore": 1
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-error-isolation",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "При обнаружении пропуска набор удерживали на линии до исправления и только затем передавали на следующую операцию.",
+          "sourceUrls": [
+            "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/"
+          ],
+          "observedAt": "2026-12-11T07:02:19.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/",
+              "observation": "При обнаружении пропуска набор удерживали на линии до исправления и только затем передавали на следующую операцию.",
+              "sourceUrls": [
+                "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:02:19.000Z",
+              "originalScore": 1
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-outbound-audit",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Перед укладкой в транспортный короб осматривали состояние готовой подарочной упаковки и маркировку, проверяли загрязнения и повреждения.",
+          "sourceUrls": [
+            "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/"
+          ],
+          "observedAt": "2026-12-11T07:02:19.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/",
+              "observation": "Перед укладкой в транспортный короб осматривали состояние готовой подарочной упаковки и маркировку, проверяли загрязнения и повреждения.",
+              "sourceUrls": [
+                "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:02:19.000Z",
+              "originalScore": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "ff-rf",
+      "name": "ФФ.РФ",
+      "role": "competitor",
+      "admission": "admitted",
+      "scopeEvidence": "Московский склад, сезонная подарочная комплектация и FBO. Источник описывает сканирование каждого вложения и отдельный контроль в смежной категории. Профиль клиентов от 30 тыс. единиц в месяц.",
+      "scopeSourceUrls": [
+        "https://ff-rf.ru/podarki/"
+      ],
+      "cells": [
+        {
+          "criterionId": "kit-release-specification",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "По целевой странице подтверждаются ТЗ и фотоэталон. Смежное предложение по парфюмерии подтверждает отдельный SKU, но не показывает количества вложений в исходном подарочном наборе.",
+          "sourceUrls": [
+            "https://ff-rf.ru/podarki/"
+          ],
+          "observedAt": "2026-12-11T07:18:57.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://ff-rf.ru/podarki/",
+              "observation": "Подготовка по техническому заданию, фотоэталону и связанной карточке WMS подтверждена. Содержание задания с количеством по каждой позиции не показано.",
+              "sourceUrls": [
+                "https://ff-rf.ru/podarki/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": 0.5
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:ff-rf.ru комплектовка подарочных наборов фулфилмент упаковка чек-лист SKU цвет маркировка контроль отгрузки Москва",
+              "observation": "По целевой странице подтверждаются ТЗ и фотоэталон. Смежное предложение по парфюмерии подтверждает отдельный SKU, но не показывает количества вложений в исходном подарочном наборе.",
+              "sourceUrls": [
+                "https://ff-rf.ru/podarki/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:18:57.000Z",
+              "originalScore": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-reference-approval",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Для серийного подарочного набора согласовывают фотоэталон и пошаговую инструкцию, после чего заводят компоненты в WMS.",
+          "sourceUrls": [
+            "https://ff-rf.ru/podarki/"
+          ],
+          "observedAt": "2026-12-11T07:03:26.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://ff-rf.ru/podarki/",
+              "observation": "Для серийного подарочного набора согласовывают фотоэталон и пошаговую инструкцию, после чего заводят компоненты в WMS.",
+              "sourceUrls": [
+                "https://ff-rf.ru/podarki/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": 1
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-line-component-check",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "В разделе подарочных наборов каждый физический компонент при комплектации подтверждается сканированием.",
+          "sourceUrls": [
+            "https://ff-rf.ru/podarki/"
+          ],
+          "observedAt": "2026-12-11T07:03:26.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://ff-rf.ru/podarki/",
+              "observation": "В разделе подарочных наборов каждый физический компонент при комплектации подтверждается сканированием.",
+              "sourceUrls": [
+                "https://ff-rf.ru/podarki/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": 1
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-preseal-contents-check",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "В смежной категории ФФ.РФ собирает подарочные комплекты посуды и проверяет комплектность по чек-листу перед закрытием заказа. Не показан отдельный контроль раскладки открытой подарочной коробки для того же режима серийного комплекта.",
+          "sourceUrls": [
+            "https://ff-rf.ru/podarki/",
+            "https://ff-rf.ru/posuda/"
+          ],
+          "observedAt": "2026-12-11T07:04:56.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://ff-rf.ru/podarki/",
+              "observation": "Сканирование каждого компонента доказано. Отдельная сверка открытой коробки и расположения перед закрытием в описании услуги не выделена.",
+              "sourceUrls": [
+                "https://ff-rf.ru/podarki/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:ff-rf.ru подарочные комплекты контроль комплектности готового набора проверка перед закрытием вес возврат на доработку",
+              "observation": "В смежной категории ФФ.РФ собирает подарочные комплекты посуды и проверяет комплектность по чек-листу перед закрытием заказа. Не показан отдельный контроль раскладки открытой подарочной коробки для того же режима серийного комплекта.",
+              "sourceUrls": [
+                "https://ff-rf.ru/posuda/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:04:56.000Z",
+              "originalScore": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-independent-finished-check",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "В найденном регламенте хрупких товаров есть чек-лист артикулов, состава, упаковки и стикеров. Самостоятельная дополнительная физическая проверка готового серийного подарочного набора не подтверждена.",
+          "sourceUrls": [
+            "https://ff-rf.ru/podarki/",
+            "https://ff-rf.ru/posuda/"
+          ],
+          "observedAt": "2026-12-11T07:04:56.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://ff-rf.ru/podarki/",
+              "observation": "Сверка сканированием в ходе комплектации подтверждена, но независимая послесборочная проверка другим способом в прочитанном разделе не описана.",
+              "sourceUrls": [
+                "https://ff-rf.ru/podarki/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:ff-rf.ru подарочные комплекты контроль комплектности готового набора проверка перед закрытием вес возврат на доработку",
+              "observation": "В найденном регламенте хрупких товаров есть чек-лист артикулов, состава, упаковки и стикеров. Самостоятельная дополнительная физическая проверка готового серийного подарочного набора не подтверждена.",
+              "sourceUrls": [
+                "https://ff-rf.ru/posuda/"
+              ],
+              "status": "not_found",
+              "time": "2026-12-11T07:04:56.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-variant-disambiguation",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "На странице подтверждается сканирование компонентов. Нет опубликованной проверки похожих вариантов одного типа в выбранном процессе. Описание отдельных SKU для парфюмерии не переносится на выбранную услугу.",
+          "sourceUrls": [
+            "https://ff-rf.ru/podarki/"
+          ],
+          "observedAt": "2026-12-11T07:18:57.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://ff-rf.ru/podarki/",
+              "observation": "Упоминаются наборы с перепутанными ароматами; скан каждого компонента помогает отличать позиции. Частный контроль смежных вариантов SKU не описан.",
+              "sourceUrls": [
+                "https://ff-rf.ru/podarki/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": 0.5
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:ff-rf.ru комплектовка подарочных наборов фулфилмент упаковка чек-лист SKU цвет маркировка контроль отгрузки Москва",
+              "observation": "На странице подтверждается сканирование компонентов. Нет опубликованной проверки похожих вариантов одного типа в выбранном процессе. Описание отдельных SKU для парфюмерии не переносится на выбранную услугу.",
+              "sourceUrls": [
+                "https://ff-rf.ru/podarki/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:18:57.000Z",
+              "originalScore": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-error-isolation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "По найденным описаниям контроля перед отправкой и работы с возвратами не установлено правило удержания и исправления нового серийного подарочного комплекта при выявленном пропуске.",
+          "sourceUrls": [
+            "https://ff-rf.ru/podarki/",
+            "https://ff-rf.ru/posuda/"
+          ],
+          "observedAt": "2026-12-11T07:04:56.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://ff-rf.ru/podarki/",
+              "observation": "Описаны акт входного брака и проверка возвратов. Как склад удерживает и исправляет ошибочно собранный новый набор до отправки, из источника не ясно.",
+              "sourceUrls": [
+                "https://ff-rf.ru/podarki/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:ff-rf.ru подарочные комплекты контроль комплектности готового набора проверка перед закрытием вес возврат на доработку",
+              "observation": "По найденным описаниям контроля перед отправкой и работы с возвратами не установлено правило удержания и исправления нового серийного подарочного комплекта при выявленном пропуске.",
+              "sourceUrls": [
+                "https://ff-rf.ru/posuda/"
+              ],
+              "status": "not_found",
+              "time": "2026-12-11T07:04:56.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-outbound-audit",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Перед отправкой описана защитная упаковка. Чек-лист из предложения по стеклу относится к другому процессу и не доказывает осмотр именно выбранной линии подарочной сборки.",
+          "sourceUrls": [
+            "https://ff-rf.ru/podarki/"
+          ],
+          "observedAt": "2026-12-11T07:18:57.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://ff-rf.ru/podarki/",
+              "observation": "В подарочном предложении есть собственный штрихкод и защитная транспортная упаковка. Проверка обоих перед её закрытием не выделена.",
+              "sourceUrls": [
+                "https://ff-rf.ru/podarki/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": 0.5
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:ff-rf.ru комплектовка подарочных наборов фулфилмент упаковка чек-лист SKU цвет маркировка контроль отгрузки Москва",
+              "observation": "Перед отправкой описана защитная упаковка. Чек-лист из предложения по стеклу относится к другому процессу и не доказывает осмотр именно выбранной линии подарочной сборки.",
+              "sourceUrls": [
+                "https://ff-rf.ru/podarki/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:18:57.000Z",
+              "originalScore": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "fulsystem",
+      "name": "Фулсистем",
+      "role": "competitor",
+      "admission": "admitted",
+      "scopeEvidence": "Королёв, Московская область. Письменная спецификация, ручной контроль состава и серийная сборка FBO. Указана работа от 100 единиц.",
+      "scopeSourceUrls": [
+        "https://fulsystem.ru/fulfilment/komplektaciya/"
+      ],
+      "cells": [
+        {
+          "criterionId": "kit-release-specification",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "В письменной спецификации указаны артикул набора, перечень отдельных позиций и требуемое количество каждого вложения.",
+          "sourceUrls": [
+            "https://fulsystem.ru/fulfilment/komplektaciya/"
+          ],
+          "observedAt": "2026-12-11T07:06:03.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://fulsystem.ru/fulfilment/komplektaciya/",
+              "observation": "В письменной спецификации указаны артикул набора, перечень отдельных позиций и требуемое количество каждого вложения.",
+              "sourceUrls": [
+                "https://fulsystem.ru/fulfilment/komplektaciya/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": 1
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-reference-approval",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Услуга закрепляет состав в письменной спецификации и сортировку схожих позиций. Утверждение физического образца перед тиражом в доступном описании не приведено.",
+          "sourceUrls": [
+            "https://fulsystem.ru/fulfilment/komplektaciya/",
+            "https://fulsystem.ru/fulfilment/"
+          ],
+          "observedAt": "2026-12-11T07:06:51.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://fulsystem.ru/fulfilment/komplektaciya/",
+              "observation": "Клиент передает спецификацию. Отдельный физический или фотообразец и его утверждение до серийной сборки в первичном разделе не показаны.",
+              "sourceUrls": [
+                "https://fulsystem.ru/fulfilment/komplektaciya/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fulsystem.ru комплектация подарочных наборов фулфилмент Королёв эталон вес проверка состава удержание перед отгрузкой",
+              "observation": "Услуга закрепляет состав в письменной спецификации и сортировку схожих позиций. Утверждение физического образца перед тиражом в доступном описании не приведено.",
+              "sourceUrls": [
+                "https://fulsystem.ru/fulfilment/"
+              ],
+              "status": "not_found",
+              "time": "2026-12-11T07:06:51.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-line-component-check",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Описание набора указывает, что сотрудник подбирает и проверяет каждую позицию. Точка самостоятельной контрольной операции на линии отдельно от финальной ручной сверки не установлена.",
+          "sourceUrls": [
+            "https://fulsystem.ru/fulfilment/komplektaciya/"
+          ],
+          "observedAt": "2026-12-11T07:06:03.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://fulsystem.ru/fulfilment/komplektaciya/",
+              "observation": "Описание набора указывает, что сотрудник подбирает и проверяет каждую позицию. Точка самостоятельной контрольной операции на линии отдельно от финальной ручной сверки не установлена.",
+              "sourceUrls": [
+                "https://fulsystem.ru/fulfilment/komplektaciya/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": 0.5
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fulsystem.ru комплектация подарочных наборов Королёв контроль позиции сканирование маркировка перед отгрузкой",
+              "observation": "Адресный поиск альтернативы по официальному домену для этой стадии выбранного процесса не вернул относящегося подтверждения. Сохраняется фактическое наблюдение из первой проверки.",
+              "sourceUrls": [],
+              "status": "not_found",
+              "time": "2026-12-11T07:18:57.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-preseal-contents-check",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "На складе в Королёве собранный комплект сверяют вручную по составу до упаковки. Это отдельная проверка физического содержимого перед закрытием.",
+          "sourceUrls": [
+            "https://fulsystem.ru/fulfilment/komplektaciya/"
+          ],
+          "observedAt": "2026-12-11T07:06:03.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://fulsystem.ru/fulfilment/komplektaciya/",
+              "observation": "На складе в Королёве собранный комплект сверяют вручную по составу до упаковки. Это отдельная проверка физического содержимого перед закрытием.",
+              "sourceUrls": [
+                "https://fulsystem.ru/fulfilment/komplektaciya/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": 1
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-independent-finished-check",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Опубликована ручная сверка до закрытия единицы. Вторая самостоятельная проверка физического состава готовой упаковки при выпуске по заданию не описана.",
+          "sourceUrls": [
+            "https://fulsystem.ru/fulfilment/komplektaciya/",
+            "https://fulsystem.ru/fulfilment/"
+          ],
+          "observedAt": "2026-12-11T07:06:51.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://fulsystem.ru/fulfilment/komplektaciya/",
+              "observation": "Указана ручная сверка состава перед закрытием. Независимый дополнительный метод после сборки и проверка готовой упаковки по эталонной массе не подтверждены.",
+              "sourceUrls": [
+                "https://fulsystem.ru/fulfilment/komplektaciya/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fulsystem.ru комплектация подарочных наборов фулфилмент Королёв эталон вес проверка состава удержание перед отгрузкой",
+              "observation": "Опубликована ручная сверка до закрытия единицы. Вторая самостоятельная проверка физического состава готовой упаковки при выпуске по заданию не описана.",
+              "sourceUrls": [
+                "https://fulsystem.ru/fulfilment/"
+              ],
+              "status": "not_found",
+              "time": "2026-12-11T07:06:51.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-variant-disambiguation",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Похожие по цвету, объему или размеру позиции заранее раскладывают по разным местам; в документах сверяют точные артикулы набора и компонентов.",
+          "sourceUrls": [
+            "https://fulsystem.ru/fulfilment/komplektaciya/"
+          ],
+          "observedAt": "2026-12-11T07:06:03.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://fulsystem.ru/fulfilment/komplektaciya/",
+              "observation": "Похожие по цвету, объему или размеру позиции заранее раскладывают по разным местам; в документах сверяют точные артикулы набора и компонентов.",
+              "sourceUrls": [
+                "https://fulsystem.ru/fulfilment/komplektaciya/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": 1
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-error-isolation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Описано предупреждение ошибок и последствия пересорта в уже отправленной FBO-партии. Порядок остановки, ремонта и повторного разрешения до отправки не подтверждён.",
+          "sourceUrls": [
+            "https://fulsystem.ru/fulfilment/komplektaciya/",
+            "https://fulsystem.ru/fulfilment/"
+          ],
+          "observedAt": "2026-12-11T07:06:51.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://fulsystem.ru/fulfilment/komplektaciya/",
+              "observation": "Страница объясняет предупреждение пересорта и ручную сверку перед закрытием, но порядок удержания и исправления конкретной ошибки в уже собранном наборе не описан.",
+              "sourceUrls": [
+                "https://fulsystem.ru/fulfilment/komplektaciya/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fulsystem.ru комплектация подарочных наборов фулфилмент Королёв эталон вес проверка состава удержание перед отгрузкой",
+              "observation": "Описано предупреждение ошибок и последствия пересорта в уже отправленной FBO-партии. Порядок остановки, ремонта и повторного разрешения до отправки не подтверждён.",
+              "sourceUrls": [
+                "https://fulsystem.ru/fulfilment/"
+              ],
+              "status": "not_found",
+              "time": "2026-12-11T07:06:51.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-outbound-audit",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Операция обработки включает упаковку и маркировку. Отдельный визуальный осмотр этикетки и внешней коробки перед укладкой не установлен.",
+          "sourceUrls": [
+            "https://fulsystem.ru/fulfilment/komplektaciya/"
+          ],
+          "observedAt": "2026-12-11T07:06:03.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://fulsystem.ru/fulfilment/komplektaciya/",
+              "observation": "Операция обработки включает упаковку и маркировку. Отдельный визуальный осмотр этикетки и внешней коробки перед укладкой не установлен.",
+              "sourceUrls": [
+                "https://fulsystem.ru/fulfilment/komplektaciya/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": 0.5
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fulsystem.ru комплектация подарочных наборов Королёв контроль позиции сканирование маркировка перед отгрузкой",
+              "observation": "Адресный поиск альтернативы по официальному домену для этой стадии выбранного процесса не вернул относящегося подтверждения. Сохраняется фактическое наблюдение из первой проверки.",
+              "sourceUrls": [],
+              "status": "not_found",
+              "time": "2026-12-11T07:18:57.000Z",
+              "originalScore": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "cdek-fulfillment",
+      "name": "СДЭК Фулфилмент",
+      "role": "competitor",
+      "admission": "admitted",
+      "scopeEvidence": "Московский копакинг подарочных боксов по ТЗ продавца включает комплектование и вложения перед размещением на маркетплейсе. Детали послесборочного контроля часть сравнения.",
+      "scopeSourceUrls": [
+        "https://ff.cdek.ru/uslugi/copaking"
+      ],
+      "cells": [
+        {
+          "criterionId": "kit-release-specification",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Московская услуга копакинга собирает подарочные боксы по ТЗ и вкладывает материалы. Полей задания с количеством по позиции публичная страница не показывает.",
+          "sourceUrls": [
+            "https://ff.cdek.ru/uslugi/copaking"
+          ],
+          "observedAt": "2026-12-11T07:03:26.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://ff.cdek.ru/uslugi/copaking",
+              "observation": "Московская услуга копакинга собирает подарочные боксы по ТЗ и вкладывает материалы. Полей задания с количеством по позиции публичная страница не показывает.",
+              "sourceUrls": [
+                "https://ff.cdek.ru/uslugi/copaking"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": 0.5
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:ff.cdek.ru копакинг подарочные боксы по ТЗ образец артикул контроль комплектация партия Москва",
+              "observation": "Адресный поиск альтернативы по официальному домену для этой стадии выбранного процесса не вернул относящегося подтверждения. Сохраняется фактическое наблюдение из первой проверки.",
+              "sourceUrls": [],
+              "status": "not_found",
+              "time": "2026-12-11T07:18:57.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-reference-approval",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Адресный поиск альтернативы по официальному домену для этой стадии выбранного процесса не вернул относящегося подтверждения. Сохраняется фактическое наблюдение из первой проверки.",
+          "sourceUrls": [
+            "https://ff.cdek.ru/uslugi/copaking"
+          ],
+          "observedAt": "2026-12-11T07:18:57.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://ff.cdek.ru/uslugi/copaking",
+              "observation": "Указана сборка по заданию. Подтверждение утверждения конкретного физического или фотообразца перед тиражом в странице не найдено.",
+              "sourceUrls": [
+                "https://ff.cdek.ru/uslugi/copaking"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:ff.cdek.ru копакинг подарочные боксы по ТЗ образец артикул контроль комплектация партия Москва",
+              "observation": "Адресный поиск альтернативы по официальному домену для этой стадии выбранного процесса не вернул относящегося подтверждения. Сохраняется фактическое наблюдение из первой проверки.",
+              "sourceUrls": [],
+              "status": "not_found",
+              "time": "2026-12-11T07:18:57.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-line-component-check",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Адресный поиск альтернативы по официальному домену для этой стадии выбранного процесса не вернул относящегося подтверждения. Сохраняется фактическое наблюдение из первой проверки.",
+          "sourceUrls": [
+            "https://ff.cdek.ru/uslugi/copaking"
+          ],
+          "observedAt": "2026-12-11T07:18:57.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://ff.cdek.ru/uslugi/copaking",
+              "observation": "Описано объединение товаров и вкладышей. Поштучное контрольное действие в ходе самой сборки набора не раскрыто.",
+              "sourceUrls": [
+                "https://ff.cdek.ru/uslugi/copaking"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:ff.cdek.ru копакинг подарочные боксы по ТЗ образец артикул контроль комплектация партия Москва",
+              "observation": "Адресный поиск альтернативы по официальному домену для этой стадии выбранного процесса не вернул относящегося подтверждения. Сохраняется фактическое наблюдение из первой проверки.",
+              "sourceUrls": [],
+              "status": "not_found",
+              "time": "2026-12-11T07:18:57.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-preseal-contents-check",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Общая услуга предусматривает проверку поставки, упаковку и маркировку. Она не устанавливает отдельную сверку состава открытой подарочной коробки при копакинге.",
+          "sourceUrls": [
+            "https://ff.cdek.ru/uslugi/copaking",
+            "https://ff.cdek.ru/uslugi/podgotovka-tovarov"
+          ],
+          "observedAt": "2026-12-11T07:04:56.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://ff.cdek.ru/uslugi/copaking",
+              "observation": "Открытая карточка услуги не описывает проверку фактического состава открытого набора перед закрытием.",
+              "sourceUrls": [
+                "https://ff.cdek.ru/uslugi/copaking"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:ff.cdek.ru подарочные наборы копакинг контроль комплектности проверка состава перед закрытием вес исправление",
+              "observation": "Общая услуга предусматривает проверку поставки, упаковку и маркировку. Она не устанавливает отдельную сверку состава открытой подарочной коробки при копакинге.",
+              "sourceUrls": [
+                "https://ff.cdek.ru/uslugi/podgotovka-tovarov"
+              ],
+              "status": "not_found",
+              "time": "2026-12-11T07:04:56.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-independent-finished-check",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "В официальных материалах найдена общая проверка товара и комплектности в других категориях, но независимая физическая проверка после сборки подарочного комплекта не описана.",
+          "sourceUrls": [
+            "https://ff.cdek.ru/uslugi/copaking",
+            "https://ff.cdek.ru/uslugi/podgotovka-tovarov"
+          ],
+          "observedAt": "2026-12-11T07:04:56.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://ff.cdek.ru/uslugi/copaking",
+              "observation": "В линейке услуг есть отдельные входные проверки и фотографии товара; отдельного независимого контроля после сборки набора не показано.",
+              "sourceUrls": [
+                "https://ff.cdek.ru/uslugi/copaking"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:ff.cdek.ru подарочные наборы копакинг контроль комплектности проверка состава перед закрытием вес исправление",
+              "observation": "В официальных материалах найдена общая проверка товара и комплектности в других категориях, но независимая физическая проверка после сборки подарочного комплекта не описана.",
+              "sourceUrls": [
+                "https://ff.cdek.ru/uslugi/podgotovka-tovarov"
+              ],
+              "status": "not_found",
+              "time": "2026-12-11T07:04:56.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-variant-disambiguation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Адресный поиск альтернативы по официальному домену для этой стадии выбранного процесса не вернул относящегося подтверждения. Сохраняется фактическое наблюдение из первой проверки.",
+          "sourceUrls": [
+            "https://ff.cdek.ru/uslugi/copaking"
+          ],
+          "observedAt": "2026-12-11T07:18:57.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://ff.cdek.ru/uslugi/copaking",
+              "observation": "Сборка по ТЗ сама по себе не подтверждает различение сходных вариантов с контролем SKU или цвета.",
+              "sourceUrls": [
+                "https://ff.cdek.ru/uslugi/copaking"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:ff.cdek.ru копакинг подарочные боксы по ТЗ образец артикул контроль комплектация партия Москва",
+              "observation": "Адресный поиск альтернативы по официальному домену для этой стадии выбранного процесса не вернул относящегося подтверждения. Сохраняется фактическое наблюдение из первой проверки.",
+              "sourceUrls": [],
+              "status": "not_found",
+              "time": "2026-12-11T07:18:57.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-error-isolation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Общая подготовка приводит товар в товарный вид. Удержание некомплектного подарочного набора до исправления и штатный порядок довложения не подтверждены.",
+          "sourceUrls": [
+            "https://ff.cdek.ru/uslugi/copaking",
+            "https://ff.cdek.ru/uslugi/podgotovka-tovarov"
+          ],
+          "observedAt": "2026-12-11T07:04:56.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://ff.cdek.ru/uslugi/copaking",
+              "observation": "Правило удержания и исправления неполного либо перепутанного набора перед выпуском в описании не приведено.",
+              "sourceUrls": [
+                "https://ff.cdek.ru/uslugi/copaking"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:ff.cdek.ru подарочные наборы копакинг контроль комплектности проверка состава перед закрытием вес исправление",
+              "observation": "Общая подготовка приводит товар в товарный вид. Удержание некомплектного подарочного набора до исправления и штатный порядок довложения не подтверждены.",
+              "sourceUrls": [
+                "https://ff.cdek.ru/uslugi/podgotovka-tovarov"
+              ],
+              "status": "not_found",
+              "time": "2026-12-11T07:04:56.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-outbound-audit",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "На той же странице есть упаковка, нанесение штрихкода и подготовка коробов. Сам контроль упаковки и этикетки готового набора описан лишь косвенно.",
+          "sourceUrls": [
+            "https://ff.cdek.ru/uslugi/copaking"
+          ],
+          "observedAt": "2026-12-11T07:03:26.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://ff.cdek.ru/uslugi/copaking",
+              "observation": "На той же странице есть упаковка, нанесение штрихкода и подготовка коробов. Сам контроль упаковки и этикетки готового набора описан лишь косвенно.",
+              "sourceUrls": [
+                "https://ff.cdek.ru/uslugi/copaking"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": 0.5
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:ff.cdek.ru копакинг подарочные боксы по ТЗ образец артикул контроль комплектация партия Москва",
+              "observation": "Адресный поиск альтернативы по официальному домену для этой стадии выбранного процесса не вернул относящегося подтверждения. Сохраняется фактическое наблюдение из первой проверки.",
+              "sourceUrls": [],
+              "status": "not_found",
+              "time": "2026-12-11T07:18:57.000Z",
+              "originalScore": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "fbs-moscow",
+      "name": "FBS Moscow",
+      "role": "competitor",
+      "admission": "admitted",
+      "scopeEvidence": "Индексированная первичная страница подтверждает партии многокомпонентных промонаборов по согласованному образцу на московском складе. Прямое открытие страницы недоступно, поэтому ограничиваемся конкретными выводами из официального индексированного текста.",
+      "scopeSourceUrls": [
+        "https://www.fbsmoscow.ru/services/kitting/"
+      ],
+      "cells": [
+        {
+          "criterionId": "kit-release-specification",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Индексированная первичная страница описывает комплектацию по спецификации и согласование состава и упаковки. Публичная разбивка точного количества каждого компонента не показана.",
+          "sourceUrls": [
+            "https://www.fbsmoscow.ru/services/kitting/"
+          ],
+          "observedAt": "2026-12-11T07:06:51.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://www.fbsmoscow.ru/services/kitting/",
+              "observation": "Первичная страница услуги FBS Moscow на точном URL недоступна через внешний инструмент. Отсутствие действующей процедуры по этому пределу не установлено.",
+              "sourceUrls": [
+                "https://www.fbsmoscow.ru/services/kitting/"
+              ],
+              "status": "unavailable",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fbsmoscow.ru комплектация наборов китование подарочные наборы склад Москва образец контроль комплектности",
+              "observation": "Индексированная первичная страница описывает комплектацию по спецификации и согласование состава и упаковки. Публичная разбивка точного количества каждого компонента не показана.",
+              "sourceUrls": [
+                "https://www.fbsmoscow.ru/services/kitting/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:51.000Z",
+              "originalScore": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-reference-approval",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "На индексированной официальной странице указан отдельный шаг согласования образца до комплектации и упаковки партии, фиксирующий состав и внешний вид.",
+          "sourceUrls": [
+            "https://www.fbsmoscow.ru/services/kitting/"
+          ],
+          "observedAt": "2026-12-11T07:06:51.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://www.fbsmoscow.ru/services/kitting/",
+              "observation": "Первичная страница услуги FBS Moscow на точном URL недоступна через внешний инструмент. Отсутствие действующей процедуры по этому пределу не установлено.",
+              "sourceUrls": [
+                "https://www.fbsmoscow.ru/services/kitting/"
+              ],
+              "status": "unavailable",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fbsmoscow.ru комплектация наборов китование подарочные наборы склад Москва образец контроль комплектности",
+              "observation": "На индексированной официальной странице указан отдельный шаг согласования образца до комплектации и упаковки партии, фиксирующий состав и внешний вид.",
+              "sourceUrls": [
+                "https://www.fbsmoscow.ru/services/kitting/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:06:51.000Z",
+              "originalScore": 1
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-line-component-check",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Индексированный текст официальной страницы показывает проверку доступного количества компонентов до сборки. Физической сверки каждого вложения на линии для конкретного набора не показывает.",
+          "sourceUrls": [
+            "https://www.fbsmoscow.ru/services/kitting/"
+          ],
+          "observedAt": "2026-12-11T07:18:57.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://www.fbsmoscow.ru/services/kitting/",
+              "observation": "Первичная страница услуги FBS Moscow на точном URL недоступна через внешний инструмент. Отсутствие действующей процедуры по этому пределу не установлено.",
+              "sourceUrls": [
+                "https://www.fbsmoscow.ru/services/kitting/"
+              ],
+              "status": "unavailable",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fbsmoscow.ru комплектация наборов Москва промонаборы контроль взвешивание состав сканирование маркировка упаковка",
+              "observation": "Индексированный текст официальной страницы показывает проверку доступного количества компонентов до сборки. Физической сверки каждого вложения на линии для конкретного набора не показывает.",
+              "sourceUrls": [
+                "https://www.fbsmoscow.ru/services/kitting/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:18:57.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-preseal-contents-check",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "На той же странице прямо обещают проверить состав и затем выполняют упаковку по заданию. Отдельная стадия проверки открытой коробки с подробной процедурой не показана.",
+          "sourceUrls": [
+            "https://www.fbsmoscow.ru/services/kitting/"
+          ],
+          "observedAt": "2026-12-11T07:06:51.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://www.fbsmoscow.ru/services/kitting/",
+              "observation": "Первичная страница услуги FBS Moscow на точном URL недоступна через внешний инструмент. Отсутствие действующей процедуры по этому пределу не установлено.",
+              "sourceUrls": [
+                "https://www.fbsmoscow.ru/services/kitting/"
+              ],
+              "status": "unavailable",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fbsmoscow.ru комплектация наборов китование подарочные наборы склад Москва образец контроль комплектности",
+              "observation": "На той же странице прямо обещают проверить состав и затем выполняют упаковку по заданию. Отдельная стадия проверки открытой коробки с подробной процедурой не показана.",
+              "sourceUrls": [
+                "https://www.fbsmoscow.ru/services/kitting/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:51.000Z",
+              "originalScore": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-independent-finished-check",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "В официальном описании указаны согласование, сверка доступных компонентов, сборка и маркировка. Второй метод проверки собранного комплекта не описан.",
+          "sourceUrls": [
+            "https://www.fbsmoscow.ru/services/kitting/"
+          ],
+          "observedAt": "2026-12-11T07:18:57.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://www.fbsmoscow.ru/services/kitting/",
+              "observation": "Первичная страница услуги FBS Moscow на точном URL недоступна через внешний инструмент. Отсутствие действующей процедуры по этому пределу не установлено.",
+              "sourceUrls": [
+                "https://www.fbsmoscow.ru/services/kitting/"
+              ],
+              "status": "unavailable",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fbsmoscow.ru комплектация наборов Москва промонаборы контроль взвешивание состав сканирование маркировка упаковка",
+              "observation": "В официальном описании указаны согласование, сверка доступных компонентов, сборка и маркировка. Второй метод проверки собранного комплекта не описан.",
+              "sourceUrls": [
+                "https://www.fbsmoscow.ru/services/kitting/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:18:57.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-variant-disambiguation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Официальное описание просит перечислить артикулы в задании. Отдельная физическая проверка схожих вариантов при сборке не раскрыта.",
+          "sourceUrls": [
+            "https://www.fbsmoscow.ru/services/kitting/"
+          ],
+          "observedAt": "2026-12-11T07:18:57.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://www.fbsmoscow.ru/services/kitting/",
+              "observation": "Первичная страница услуги FBS Moscow на точном URL недоступна через внешний инструмент. Отсутствие действующей процедуры по этому пределу не установлено.",
+              "sourceUrls": [
+                "https://www.fbsmoscow.ru/services/kitting/"
+              ],
+              "status": "unavailable",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fbsmoscow.ru комплектация наборов Москва промонаборы контроль взвешивание состав сканирование маркировка упаковка",
+              "observation": "Официальное описание просит перечислить артикулы в задании. Отдельная физическая проверка схожих вариантов при сборке не раскрыта.",
+              "sourceUrls": [
+                "https://www.fbsmoscow.ru/services/kitting/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:18:57.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-error-isolation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "В индексированном полном тексте официальной страницы нет сведений о задержании собранного набора и исправлении обнаруженного пропуска до выпуска.",
+          "sourceUrls": [
+            "https://www.fbsmoscow.ru/services/kitting/"
+          ],
+          "observedAt": "2026-12-11T07:18:57.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://www.fbsmoscow.ru/services/kitting/",
+              "observation": "Первичная страница услуги FBS Moscow на точном URL недоступна через внешний инструмент. Отсутствие действующей процедуры по этому пределу не установлено.",
+              "sourceUrls": [
+                "https://www.fbsmoscow.ru/services/kitting/"
+              ],
+              "status": "unavailable",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fbsmoscow.ru комплектация наборов Москва промонаборы контроль взвешивание состав сканирование маркировка упаковка",
+              "observation": "В индексированном полном тексте официальной страницы нет сведений о задержании собранного набора и исправлении обнаруженного пропуска до выпуска.",
+              "sourceUrls": [
+                "https://www.fbsmoscow.ru/services/kitting/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:18:57.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-outbound-audit",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Индексированный полный текст официальной страницы показывает упаковку и маркировку готового набора. Проверка готового комплекта при переносе в транспортную тару не описана.",
+          "sourceUrls": [
+            "https://www.fbsmoscow.ru/services/kitting/"
+          ],
+          "observedAt": "2026-12-11T07:18:57.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://www.fbsmoscow.ru/services/kitting/",
+              "observation": "Первичная страница услуги FBS Moscow на точном URL недоступна через внешний инструмент. Отсутствие действующей процедуры по этому пределу не установлено.",
+              "sourceUrls": [
+                "https://www.fbsmoscow.ru/services/kitting/"
+              ],
+              "status": "unavailable",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fbsmoscow.ru комплектация наборов Москва промонаборы контроль взвешивание состав сканирование маркировка упаковка",
+              "observation": "Индексированный полный текст официальной страницы показывает упаковку и маркировку готового набора. Проверка готового комплекта при переносе в транспортную тару не описана.",
+              "sourceUrls": [
+                "https://www.fbsmoscow.ru/services/kitting/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:18:57.000Z",
+              "originalScore": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "atf-logistics",
+      "name": "АТФ",
+      "role": "competitor",
+      "admission": "conditional",
+      "scopeEvidence": "Типовая услуга включает серийную сборку подарочных наборов для маркетплейса. Адрес склада для этой услуги в Москве или МО не подтверждён. Упомянутая смежная маркировка локализована во Владивостоке.",
+      "scopeSourceUrls": [
+        "https://atf.llc/services/wh-kitting",
+        "https://atf.llc/services/wh-labeling"
+      ],
+      "cells": [
+        {
+          "criterionId": "kit-release-specification",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "conditional_admission",
+          "finding": "Технологическая страница формирует комплект по спецификации, с перечнем и количеством компонентов; в WMS регистрируется отдельный SKU готового набора.",
+          "sourceUrls": [
+            "https://atf.llc/services/wh-kitting"
+          ],
+          "observedAt": "2026-12-11T07:03:26.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://atf.llc/services/wh-kitting",
+              "observation": "Технологическая страница формирует комплект по спецификации, с перечнем и количеством компонентов; в WMS регистрируется отдельный SKU готового набора.",
+              "sourceUrls": [
+                "https://atf.llc/services/wh-kitting"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": 1
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-reference-approval",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "conditional_admission",
+          "finding": "Организация составляет эталон и согласует упаковку и вложения. Отдельное утверждение клиентом самого физического или фотообразца не указано.",
+          "sourceUrls": [
+            "https://atf.llc/services/wh-kitting"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://atf.llc/services/wh-kitting",
+              "observation": "Склад собирает эталон, согласует упаковку и вложения с заказчиком, использует фото на рабочем месте. Отдельная подпись клиента под образцом не показана.",
+              "sourceUrls": [
+                "https://atf.llc/services/wh-kitting"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": 0.5
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:atf.llc склад Москва Московская область складской комплекс комплектация наборов фасовка адрес кitting маркировка",
+              "observation": "Организация составляет эталон и согласует упаковку и вложения. Отдельное утверждение клиентом самого физического или фотообразца не указано.",
+              "sourceUrls": [
+                "https://atf.llc/services/wh-kitting"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-line-component-check",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "conditional_admission",
+          "finding": "Официальный процесс описывает резерв по спецификации и линию. Послойная физическая проверка каждого вложения перед его передачей не описана.",
+          "sourceUrls": [
+            "https://atf.llc/services/wh-kitting"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://atf.llc/services/wh-kitting",
+              "observation": "Описаны линия по эталону и последующий контроль, но проверка каждой физической единицы непосредственно в момент вложения не сформулирована.",
+              "sourceUrls": [
+                "https://atf.llc/services/wh-kitting"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": 0.5
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:atf.llc склад Москва Московская область складской комплекс комплектация наборов фасовка адрес кitting маркировка",
+              "observation": "Официальный процесс описывает резерв по спецификации и линию. Послойная физическая проверка каждого вложения перед его передачей не описана.",
+              "sourceUrls": [
+                "https://atf.llc/services/wh-kitting"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-preseal-contents-check",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "conditional_admission",
+          "finding": "Связанная страница хранения описывает приемку по акту и учет. Она не подтверждает отдельную проверку открытого собранного подарочного набора перед закрытием.",
+          "sourceUrls": [
+            "https://atf.llc/services/wh-kitting",
+            "https://atf.llc/services/wh-storage"
+          ],
+          "observedAt": "2026-12-11T07:04:56.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://atf.llc/services/wh-kitting",
+              "observation": "Официально описано взвешивание или выборка после сборки. Самостоятельная сверка состава открытой упаковки перед закрытием не установлена.",
+              "sourceUrls": [
+                "https://atf.llc/services/wh-kitting"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:atf.llc китование подарочные наборы склад Москва Московская область контроль брак расхождение контроль комплектности вес",
+              "observation": "Связанная страница хранения описывает приемку по акту и учет. Она не подтверждает отдельную проверку открытого собранного подарочного набора перед закрытием.",
+              "sourceUrls": [
+                "https://atf.llc/services/wh-storage"
+              ],
+              "status": "not_found",
+              "time": "2026-12-11T07:04:56.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-independent-finished-check",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "conditional_admission",
+          "finding": "После сборки выполняют контроль комплектности весом каждого набора либо выборочно, по согласованному виду контроля. Поштучное взвешивание прямо доступно.",
+          "sourceUrls": [
+            "https://atf.llc/services/wh-kitting"
+          ],
+          "observedAt": "2026-12-11T07:03:26.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://atf.llc/services/wh-kitting",
+              "observation": "После сборки выполняют контроль комплектности весом каждого набора либо выборочно, по согласованному виду контроля. Поштучное взвешивание прямо доступно.",
+              "sourceUrls": [
+                "https://atf.llc/services/wh-kitting"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": 1
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-variant-disambiguation",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "conditional_admission",
+          "finding": "Спецификация и отдельный SKU создают основу контроля. Физическое различение похожих вариантов на линии по цвету или иному признаку не показано.",
+          "sourceUrls": [
+            "https://atf.llc/services/wh-kitting"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://atf.llc/services/wh-kitting",
+              "observation": "Учитывают исходные SKU в спецификации и отдельный SKU набора. Пример разведения внешне схожих вариантов в работе не показан.",
+              "sourceUrls": [
+                "https://atf.llc/services/wh-kitting"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": 0.5
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:atf.llc склад Москва Московская область складской комплекс комплектация наборов фасовка адрес кitting маркировка",
+              "observation": "Спецификация и отдельный SKU создают основу контроля. Физическое различение похожих вариантов на линии по цвету или иному признаку не показано.",
+              "sourceUrls": [
+                "https://atf.llc/services/wh-kitting"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-error-isolation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "conditional_admission",
+          "finding": "Складские расхождения описаны на этапе приемки. Удержание и повторная проверка некомплектного готового набора в этом же процессе не подтверждены.",
+          "sourceUrls": [
+            "https://atf.llc/services/wh-kitting",
+            "https://atf.llc/services/wh-storage"
+          ],
+          "observedAt": "2026-12-11T07:04:56.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://atf.llc/services/wh-kitting",
+              "observation": "В акте учитывают брак и списание; конкретный порядок удержания подозрительного набора и исправления до выпуска в странице не назван.",
+              "sourceUrls": [
+                "https://atf.llc/services/wh-kitting"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:atf.llc китование подарочные наборы склад Москва Московская область контроль брак расхождение контроль комплектности вес",
+              "observation": "Складские расхождения описаны на этапе приемки. Удержание и повторная проверка некомплектного готового набора в этом же процессе не подтверждены.",
+              "sourceUrls": [
+                "https://atf.llc/services/wh-storage"
+              ],
+              "status": "not_found",
+              "time": "2026-12-11T07:04:56.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-outbound-audit",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "conditional_admission",
+          "finding": "Процесс включает упаковку и маркировку. Отдельный осмотр готового набора в момент помещения в транспортную тару не описан.",
+          "sourceUrls": [
+            "https://atf.llc/services/wh-kitting"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://atf.llc/services/wh-kitting",
+              "observation": "Наносят штрихкод готового набора, пакуют, затем отгружают. Осмотр маркировки и внешнего вида перед укладкой отдельно не описан.",
+              "sourceUrls": [
+                "https://atf.llc/services/wh-kitting"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": 0.5
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:atf.llc склад Москва Московская область складской комплекс комплектация наборов фасовка адрес кitting маркировка",
+              "observation": "Процесс включает упаковку и маркировку. Отдельный осмотр готового набора в момент помещения в транспортную тару не описан.",
+              "sourceUrls": [
+                "https://atf.llc/services/wh-kitting"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "rodnoyff",
+      "name": "Родной Фулфилмент",
+      "role": "competitor",
+      "admission": "admitted",
+      "scopeEvidence": "Московский склад. Официальное описание отдельно подтверждает сборку подарочных наборов впрок по заявке с отдельной постановкой в остатки. Режим под текущий заказ описан в соседнем разделе и в сравнение не переносится. Правило сканирования по каждому компоненту явно относится к наборам из маркированных товаров.",
+      "scopeSourceUrls": [
+        "https://rodnoyff.ru/instrumenty/nabory/",
+        "https://rodnoyff.ru/"
+      ],
+      "cells": [
+        {
+          "criterionId": "kit-release-specification",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Согласуют состав по позициям, месячное количество и материалы. Полные количества по каждой позиции на один набор в опубликованном примере не перечислены.",
+          "sourceUrls": [
+            "https://rodnoyff.ru/instrumenty/nabory/"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://rodnoyff.ru/instrumenty/nabory/",
+              "observation": "Описанная спецификация применяется к сборке отдельного заказа по мере поручения. Связь со заранее запущенной партией подарочных наборов не показана.",
+              "sourceUrls": [
+                "https://rodnoyff.ru/instrumenty/nabory/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:rodnoyff.ru Москва комплектация подарочных наборов серийная партия FBO склад наборы комплекты техзадание образец тираж",
+              "observation": "Согласуют состав по позициям, месячное количество и материалы. Полные количества по каждой позиции на один набор в опубликованном примере не перечислены.",
+              "sourceUrls": [
+                "https://rodnoyff.ru/instrumenty/nabory/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-reference-approval",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Для серийной заявки есть согласование состава и упаковки. Утверждение физического образца или фотоэталона не описано.",
+          "sourceUrls": [
+            "https://rodnoyff.ru/instrumenty/nabory/"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://rodnoyff.ru/instrumenty/nabory/",
+              "observation": "В опубликованных правилах сборки по одному заказу этап утверждения образца до серийного проекта не подтверждён.",
+              "sourceUrls": [
+                "https://rodnoyff.ru/instrumenty/nabory/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:rodnoyff.ru Москва комплектация подарочных наборов серийная партия FBO склад наборы комплекты техзадание образец тираж",
+              "observation": "Для серийной заявки есть согласование состава и упаковки. Утверждение физического образца или фотоэталона не описано.",
+              "sourceUrls": [
+                "https://rodnoyff.ru/instrumenty/nabory/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-line-component-check",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "rawValue": 1,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Для описанного процесса комплектов из маркированного товара сборщик сканирует код каждого физического вложения, а счётчик проверяет состав до печати кода комплекта. Ограничение относится к маркированным наборам.",
+          "sourceUrls": [
+            "https://rodnoyff.ru/instrumenty/nabory/"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://rodnoyff.ru/instrumenty/nabory/",
+              "observation": "Есть сканирование каждого компонента конкретного заказа, однако доказательство той же процедуры для предварительно согласованного серийного выпуска не найдено.",
+              "sourceUrls": [
+                "https://rodnoyff.ru/instrumenty/nabory/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:rodnoyff.ru Москва комплектация подарочных наборов серийная партия FBO склад наборы комплекты техзадание образец тираж",
+              "observation": "Для описанного процесса комплектов из маркированного товара сборщик сканирует код каждого физического вложения, а счётчик проверяет состав до печати кода комплекта. Ограничение относится к маркированным наборам.",
+              "sourceUrls": [
+                "https://rodnoyff.ru/instrumenty/nabory/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": 1
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-preseal-contents-check",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Сканирование во время вложения подтверждено. Самостоятельная контрольная точка с обзором готового состава перед закрытием не описана.",
+          "sourceUrls": [
+            "https://rodnoyff.ru/instrumenty/nabory/"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://rodnoyff.ru/instrumenty/nabory/",
+              "observation": "Проверка счётчика показана для индивидуального заказа. Проверка открытой коробки серийного набора отдельно перед закрытием не описана.",
+              "sourceUrls": [
+                "https://rodnoyff.ru/instrumenty/nabory/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:rodnoyff.ru Москва комплектация подарочных наборов серийная партия FBO склад наборы комплекты техзадание образец тираж",
+              "observation": "Сканирование во время вложения подтверждено. Самостоятельная контрольная точка с обзором готового состава перед закрытием не описана.",
+              "sourceUrls": [
+                "https://rodnoyff.ru/instrumenty/nabory/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-independent-finished-check",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Независимый дополнительный контроль собранного набора на этой услуге не описан.",
+          "sourceUrls": [
+            "https://rodnoyff.ru/instrumenty/nabory/"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://rodnoyff.ru/instrumenty/nabory/",
+              "observation": "Источник не подтвердил самостоятельный физический контроль готовых коробок заранее согласованной партии.",
+              "sourceUrls": [
+                "https://rodnoyff.ru/instrumenty/nabory/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:rodnoyff.ru Москва комплектация подарочных наборов серийная партия FBO склад наборы комплекты техзадание образец тираж",
+              "observation": "Независимый дополнительный контроль собранного набора на этой услуге не описан.",
+              "sourceUrls": [
+                "https://rodnoyff.ru/instrumenty/nabory/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-variant-disambiguation",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Маркированные элементы сканируются по отдельности. Специальный способ сверки похожих вариантов одного типа публично не показан.",
+          "sourceUrls": [
+            "https://rodnoyff.ru/instrumenty/nabory/"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://rodnoyff.ru/instrumenty/nabory/",
+              "observation": "Осуществляют считывание кодов по индивидуальному заказу; сортировка похожих вариантов при выпуске подарочного тиража не установлена.",
+              "sourceUrls": [
+                "https://rodnoyff.ru/instrumenty/nabory/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:rodnoyff.ru Москва комплектация подарочных наборов серийная партия FBO склад наборы комплекты техзадание образец тираж",
+              "observation": "Маркированные элементы сканируются по отдельности. Специальный способ сверки похожих вариантов одного типа публично не показан.",
+              "sourceUrls": [
+                "https://rodnoyff.ru/instrumenty/nabory/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-error-isolation",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "При несовпадении счётчика код набора не печатается, и комплект не проходит этот рубеж. Точный порядок замены или довложения не опубликован.",
+          "sourceUrls": [
+            "https://rodnoyff.ru/instrumenty/nabory/"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://rodnoyff.ru/instrumenty/nabory/",
+              "observation": "Для индивидуального заказа WMS блокирует печать кода и согласует расхождение. Применимость процедуры к целому тиражу в том же предложении не установлена.",
+              "sourceUrls": [
+                "https://rodnoyff.ru/instrumenty/nabory/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:rodnoyff.ru Москва комплектация подарочных наборов серийная партия FBO склад наборы комплекты техзадание образец тираж",
+              "observation": "При несовпадении счётчика код набора не печатается, и комплект не проходит этот рубеж. Точный порядок замены или довложения не опубликован.",
+              "sourceUrls": [
+                "https://rodnoyff.ru/instrumenty/nabory/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": 0.5
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-outbound-audit",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Состав упаковки согласуют для наборов. Отдельный осмотр маркировки или состояния у транспортной тары не раскрыт.",
+          "sourceUrls": [
+            "https://rodnoyff.ru/instrumenty/nabory/"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://rodnoyff.ru/instrumenty/nabory/",
+              "observation": "Источник касается комплектации заказа из остатка. Осмотр сериализованной партии перед передачей на маркетплейс не раскрыт.",
+              "sourceUrls": [
+                "https://rodnoyff.ru/instrumenty/nabory/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:03:26.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:rodnoyff.ru Москва комплектация подарочных наборов серийная партия FBO склад наборы комплекты техзадание образец тираж",
+              "observation": "Состав упаковки согласуют для наборов. Отдельный осмотр маркировки или состояния у транспортной тары не раскрыт.",
+              "sourceUrls": [
+                "https://rodnoyff.ru/instrumenty/nabory/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "fox2box",
+      "name": "Fox2Box",
+      "role": "competitor",
+      "admission": "admitted",
+      "scopeEvidence": "Московский склад. Компания описывает сборку подарочных наборов из нескольких позиций с отдельным штрихкодом. В регламенте, где подготовка партии к передаче на склад площадки доступна отдельно, сборка наборов прямо названа оплачиваемой ручной операцией на конкретную партию. Случай под отдельный заказ не используется для баллов.",
+      "scopeSourceUrls": [
+        "https://www.fox2box.ru/uslugi/upakovka/",
+        "https://www.fox2box.ru/articles/fulfilment-sostav-uslug/",
+        "https://fox2box.ru/"
+      ],
+      "cells": [
+        {
+          "criterionId": "kit-release-specification",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "В Москве предлагают комплекты из нескольких позиций и подарочные наборы с единым штрихкодом. Точный документ с количеством по позиции для серийной подарочной партии не показан.",
+          "sourceUrls": [
+            "https://fox2box.ru/fulfilment/",
+            "https://fox2box.ru/uslugi/upakovka/"
+          ],
+          "observedAt": "2026-12-11T07:06:51.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://fox2box.ru/fulfilment/",
+              "observation": "Проверка комплектации отдельных товарных категорий заявлена. Спецификация именно серийной подарочной сборки не установлена.",
+              "sourceUrls": [
+                "https://fox2box.ru/fulfilment/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fox2box.ru подарочные наборы на складе серийная сборка подарочных боксов комплектность вложения",
+              "observation": "В Москве предлагают комплекты из нескольких позиций и подарочные наборы с единым штрихкодом. Точный документ с количеством по позиции для серийной подарочной партии не показан.",
+              "sourceUrls": [
+                "https://fox2box.ru/uslugi/upakovka/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:51.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-reference-approval",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "В условиях услуг можно согласовать состав операций. Физический или фотоэталон подарочного набора перед тиражом не описан.",
+          "sourceUrls": [
+            "https://fox2box.ru/fulfilment/",
+            "https://www.fox2box.ru/uslugi/upakovka/"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://fox2box.ru/fulfilment/",
+              "observation": "В общем фулфилменте согласуют требования к приёмке и упаковке. Утверждение образца подарочного тиража здесь не подтверждено.",
+              "sourceUrls": [
+                "https://fox2box.ru/fulfilment/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fox2box.ru Москва подарочные наборы комплектация партия склад FBO проект сборка несколько SKU",
+              "observation": "В условиях услуг можно согласовать состав операций. Физический или фотоэталон подарочного набора перед тиражом не описан.",
+              "sourceUrls": [
+                "https://www.fox2box.ru/uslugi/upakovka/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-line-component-check",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Описание сборки из нескольких позиций и контроля брака по партии не доказывает проверку каждого физического вложения на линии для подарочного набора.",
+          "sourceUrls": [
+            "https://fox2box.ru/fulfilment/",
+            "https://www.fox2box.ru/uslugi/upakovka/"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://fox2box.ru/fulfilment/",
+              "observation": "Показаны операции над единицей товара и сборка заказов. Пооперационная проверка внутри серийного подарочного набора не найдена.",
+              "sourceUrls": [
+                "https://fox2box.ru/fulfilment/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fox2box.ru Москва подарочные наборы комплектация партия склад FBO проект сборка несколько SKU",
+              "observation": "Описание сборки из нескольких позиций и контроля брака по партии не доказывает проверку каждого физического вложения на линии для подарочного набора.",
+              "sourceUrls": [
+                "https://www.fox2box.ru/uslugi/upakovka/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-preseal-contents-check",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Подтвердилась общая сборка подарочных наборов и отдельная проверка качества товаров. Единой операции ручной сверки открытой коробки серийного набора источник не подтвердил.",
+          "sourceUrls": [
+            "https://fox2box.ru/fulfilment/",
+            "https://fox2box.ru/uslugi/upakovka/"
+          ],
+          "observedAt": "2026-12-11T07:06:51.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://fox2box.ru/fulfilment/",
+              "observation": "Описан общий контроль комплектности некоторых категорий, но отдельная сверка состава открытого подарочного комплекта не раскрыта.",
+              "sourceUrls": [
+                "https://fox2box.ru/fulfilment/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fox2box.ru подарочные наборы на складе серийная сборка подарочных боксов комплектность вложения",
+              "observation": "Подтвердилась общая сборка подарочных наборов и отдельная проверка качества товаров. Единой операции ручной сверки открытой коробки серийного набора источник не подтвердил.",
+              "sourceUrls": [
+                "https://fox2box.ru/uslugi/upakovka/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:51.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-independent-finished-check",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Описание комплектации, стикеровки и работ под партию не подтверждает независимую проверку готового подарочного набора.",
+          "sourceUrls": [
+            "https://fox2box.ru/fulfilment/",
+            "https://www.fox2box.ru/uslugi/upakovka/"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://fox2box.ru/fulfilment/",
+              "observation": "Подтверждена проверка товарных единиц на приёмке. Независимый послесборочный способ контроля подарочного набора не установлен.",
+              "sourceUrls": [
+                "https://fox2box.ru/fulfilment/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fox2box.ru Москва подарочные наборы комплектация партия склад FBO проект сборка несколько SKU",
+              "observation": "Описание комплектации, стикеровки и работ под партию не подтверждает независимую проверку готового подарочного набора.",
+              "sourceUrls": [
+                "https://www.fox2box.ru/uslugi/upakovka/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-variant-disambiguation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Штрихкод готового набора подтверждён. Проверка схожих вариантов вложения не описана.",
+          "sourceUrls": [
+            "https://fox2box.ru/fulfilment/",
+            "https://www.fox2box.ru/uslugi/upakovka/"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://fox2box.ru/fulfilment/",
+              "observation": "На сайте описана проверка единиц по документам. Различение похожих вложений серийного подарочного набора не найдено.",
+              "sourceUrls": [
+                "https://fox2box.ru/fulfilment/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fox2box.ru Москва подарочные наборы комплектация партия склад FBO проект сборка несколько SKU",
+              "observation": "Штрихкод готового набора подтверждён. Проверка схожих вариантов вложения не описана.",
+              "sourceUrls": [
+                "https://www.fox2box.ru/uslugi/upakovka/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-error-isolation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "В смежной операции описаны расхождения габаритов и веса грузового места, а не удержание и исправление недовложения в собранном подарочном наборе.",
+          "sourceUrls": [
+            "https://fox2box.ru/fulfilment/",
+            "https://fox2box.ru/uslugi/upakovka/"
+          ],
+          "observedAt": "2026-12-11T07:06:51.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://fox2box.ru/fulfilment/",
+              "observation": "Описаны разбор возвратов и входной брак. Удержание некомплектного подарочного набора до исправления не приведено.",
+              "sourceUrls": [
+                "https://fox2box.ru/fulfilment/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fox2box.ru подарочные наборы на складе серийная сборка подарочных боксов комплектность вложения",
+              "observation": "В смежной операции описаны расхождения габаритов и веса грузового места, а не удержание и исправление недовложения в собранном подарочном наборе.",
+              "sourceUrls": [
+                "https://fox2box.ru/uslugi/upakovka/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:51.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-outbound-audit",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "rawValue": 0.5,
+          "verified": true,
+          "scope": "confirmed_comparable",
+          "finding": "Точная услуга включает упаковку и отдельный штрихкод на собранный подарок. Дополнительный осмотр каждого набора на выходе не раскрыт.",
+          "sourceUrls": [
+            "https://fox2box.ru/fulfilment/",
+            "https://www.fox2box.ru/uslugi/upakovka/"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://fox2box.ru/fulfilment/",
+              "observation": "Приведена общая упаковка с читаемой этикеткой. Контроль серийного подарочного набора при его передаче в транспортную тару не показан.",
+              "sourceUrls": [
+                "https://fox2box.ru/fulfilment/"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:fox2box.ru Москва подарочные наборы комплектация партия склад FBO проект сборка несколько SKU",
+              "observation": "Точная услуга включает упаковку и отдельный штрихкод на собранный подарок. Дополнительный осмотр каждого набора на выходе не раскрыт.",
+              "sourceUrls": [
+                "https://www.fox2box.ru/uslugi/upakovka/"
+              ],
+              "status": "sufficient",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entityId": "dm-trade",
+      "name": "ДМ Трейд",
+      "role": "competitor",
+      "admission": "conditional",
+      "scopeEvidence": "На складе в Кубинке предлагают подготовку партий для маркетплейсов, в тарифах есть сбор комплекта и отдельно вложение подарка. Не удалось привязать услуги к согласованной серийной сборке именно многокомпонентного подарочного набора.",
+      "scopeSourceUrls": [
+        "https://dm-fullfilment.ru/tarify-i-ceny",
+        "https://dm-fullfilment.ru/fulfillment"
+      ],
+      "cells": [
+        {
+          "criterionId": "kit-release-specification",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "conditional_admission",
+          "finding": "Прайс и общее техническое задание охватывают подготовку товара. Публичная спецификация готового подарочного тиража с количеством каждого вложения не найдена.",
+          "sourceUrls": [
+            "https://dm-fullfilment.ru/fulfillment",
+            "https://dm-fullfilment.ru/tarify-i-ceny"
+          ],
+          "observedAt": "2026-12-11T07:06:51.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://dm-fullfilment.ru/fulfillment",
+              "observation": "Публично работает по техническому заданию маркетплейса, но состав и количество позиций на один подарочный набор отдельно не указаны.",
+              "sourceUrls": [
+                "https://dm-fullfilment.ru/fulfillment"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:dm-fullfilment.ru сборка партий подарочных наборов боксов комплектность ТЗ проверка до упаковки",
+              "observation": "Прайс и общее техническое задание охватывают подготовку товара. Публичная спецификация готового подарочного тиража с количеством каждого вложения не найдена.",
+              "sourceUrls": [
+                "https://dm-fullfilment.ru/tarify-i-ceny"
+              ],
+              "status": "not_found",
+              "time": "2026-12-11T07:06:51.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-reference-approval",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "conditional_admission",
+          "finding": "В официальном тарифе есть общая сборка комплектов и отдельное вложение подарка. Публичный источник не связывает эту характеристику с серийной линией подарочных наборов для маркетплейса.",
+          "sourceUrls": [
+            "https://dm-fullfilment.ru/fulfillment",
+            "https://dm-fullfilment.ru/tarify-i-ceny"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://dm-fullfilment.ru/fulfillment",
+              "observation": "Есть общая согласованная подготовка партий. Образец подарочной сборки и его утверждение в источнике не раскрыты.",
+              "sourceUrls": [
+                "https://dm-fullfilment.ru/fulfillment"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:dm-fullfilment.ru Москва подарочные наборы комплектация несколько товаров один SKU партия склад FBO",
+              "observation": "В официальном тарифе есть общая сборка комплектов и отдельное вложение подарка. Публичный источник не связывает эту характеристику с серийной линией подарочных наборов для маркетплейса.",
+              "sourceUrls": [
+                "https://dm-fullfilment.ru/tarify-i-ceny"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-line-component-check",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "conditional_admission",
+          "finding": "В официальном тарифе есть общая сборка комплектов и отдельное вложение подарка. Публичный источник не связывает эту характеристику с серийной линией подарочных наборов для маркетплейса.",
+          "sourceUrls": [
+            "https://dm-fullfilment.ru/fulfillment",
+            "https://dm-fullfilment.ru/tarify-i-ceny"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://dm-fullfilment.ru/fulfillment",
+              "observation": "Поштучный пересчёт заявлен на приёмке. Проверка каждого вложения в серийный подарочный набор во время сборки не установлена.",
+              "sourceUrls": [
+                "https://dm-fullfilment.ru/fulfillment"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:dm-fullfilment.ru Москва подарочные наборы комплектация несколько товаров один SKU партия склад FBO",
+              "observation": "В официальном тарифе есть общая сборка комплектов и отдельное вложение подарка. Публичный источник не связывает эту характеристику с серийной линией подарочных наборов для маркетплейса.",
+              "sourceUrls": [
+                "https://dm-fullfilment.ru/tarify-i-ceny"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-preseal-contents-check",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "conditional_admission",
+          "finding": "Прайс описывает визуальную проверку упаковки и обычный контроль комплектации. Связь со сверкой состава открытого серийного набора не подтверждена.",
+          "sourceUrls": [
+            "https://dm-fullfilment.ru/fulfillment",
+            "https://dm-fullfilment.ru/tarify-i-ceny"
+          ],
+          "observedAt": "2026-12-11T07:06:51.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://dm-fullfilment.ru/fulfillment",
+              "observation": "В общей услуге есть контроль комплектации, без отдельной сверки содержимого открытой коробки серийного набора.",
+              "sourceUrls": [
+                "https://dm-fullfilment.ru/fulfillment"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:dm-fullfilment.ru сборка партий подарочных наборов боксов комплектность ТЗ проверка до упаковки",
+              "observation": "Прайс описывает визуальную проверку упаковки и обычный контроль комплектации. Связь со сверкой состава открытого серийного набора не подтверждена.",
+              "sourceUrls": [
+                "https://dm-fullfilment.ru/tarify-i-ceny"
+              ],
+              "status": "not_found",
+              "time": "2026-12-11T07:06:51.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-independent-finished-check",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "conditional_admission",
+          "finding": "В официальном тарифе есть общая сборка комплектов и отдельное вложение подарка. Публичный источник не связывает эту характеристику с серийной линией подарочных наборов для маркетплейса.",
+          "sourceUrls": [
+            "https://dm-fullfilment.ru/fulfillment",
+            "https://dm-fullfilment.ru/tarify-i-ceny"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://dm-fullfilment.ru/fulfillment",
+              "observation": "Описание услуги не приводит независимый второй метод проверки уже собранной коробки подарочного тиража.",
+              "sourceUrls": [
+                "https://dm-fullfilment.ru/fulfillment"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:dm-fullfilment.ru Москва подарочные наборы комплектация несколько товаров один SKU партия склад FBO",
+              "observation": "В официальном тарифе есть общая сборка комплектов и отдельное вложение подарка. Публичный источник не связывает эту характеристику с серийной линией подарочных наборов для маркетплейса.",
+              "sourceUrls": [
+                "https://dm-fullfilment.ru/tarify-i-ceny"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-variant-disambiguation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "conditional_admission",
+          "finding": "В официальном тарифе есть общая сборка комплектов и отдельное вложение подарка. Публичный источник не связывает эту характеристику с серийной линией подарочных наборов для маркетплейса.",
+          "sourceUrls": [
+            "https://dm-fullfilment.ru/fulfillment",
+            "https://dm-fullfilment.ru/tarify-i-ceny"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://dm-fullfilment.ru/fulfillment",
+              "observation": "Артикулы сверяют на приёмке. Отнесение этого к различению сходных вложений подарочного комплекта не подтверждено.",
+              "sourceUrls": [
+                "https://dm-fullfilment.ru/fulfillment"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:dm-fullfilment.ru Москва подарочные наборы комплектация несколько товаров один SKU партия склад FBO",
+              "observation": "В официальном тарифе есть общая сборка комплектов и отдельное вложение подарка. Публичный источник не связывает эту характеристику с серийной линией подарочных наборов для маркетплейса.",
+              "sourceUrls": [
+                "https://dm-fullfilment.ru/tarify-i-ceny"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-error-isolation",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "conditional_admission",
+          "finding": "Найдены проверка брака и пересборка логистических операций. Применимый к пропуску внутри серийного набора порядок блокировки и исправления отсутствует в прочитанных источниках.",
+          "sourceUrls": [
+            "https://dm-fullfilment.ru/fulfillment",
+            "https://dm-fullfilment.ru/tarify-i-ceny"
+          ],
+          "observedAt": "2026-12-11T07:06:51.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://dm-fullfilment.ru/fulfillment",
+              "observation": "Описана проверка на брак до упаковки обычного товара. Порядок исправления ошибки в подарочном наборе перед выпуском не установлен.",
+              "sourceUrls": [
+                "https://dm-fullfilment.ru/fulfillment"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:dm-fullfilment.ru сборка партий подарочных наборов боксов комплектность ТЗ проверка до упаковки",
+              "observation": "Найдены проверка брака и пересборка логистических операций. Применимый к пропуску внутри серийного набора порядок блокировки и исправления отсутствует в прочитанных источниках.",
+              "sourceUrls": [
+                "https://dm-fullfilment.ru/tarify-i-ceny"
+              ],
+              "status": "not_found",
+              "time": "2026-12-11T07:06:51.000Z",
+              "originalScore": null
+            }
+          ]
+        },
+        {
+          "criterionId": "kit-release-outbound-audit",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "rawValue": null,
+          "verified": true,
+          "scope": "conditional_admission",
+          "finding": "В официальном тарифе есть общая сборка комплектов и отдельное вложение подарка. Публичный источник не связывает эту характеристику с серийной линией подарочных наборов для маркетплейса.",
+          "sourceUrls": [
+            "https://dm-fullfilment.ru/fulfillment",
+            "https://dm-fullfilment.ru/tarify-i-ceny"
+          ],
+          "observedAt": "2026-12-11T07:20:05.000Z",
+          "attempts": [
+            {
+              "readMethod": "addressed URL",
+              "requestedSource": "https://dm-fullfilment.ru/fulfillment",
+              "observation": "Описаны упаковка, бирки и вкладыши. Проверка обеих характеристик именно в сформированном подарочном тираже не раскрыта.",
+              "sourceUrls": [
+                "https://dm-fullfilment.ru/fulfillment"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:06:03.000Z",
+              "originalScore": null
+            },
+            {
+              "readMethod": "targeted search",
+              "requestedSource": "site:dm-fullfilment.ru Москва подарочные наборы комплектация несколько товаров один SKU партия склад FBO",
+              "observation": "В официальном тарифе есть общая сборка комплектов и отдельное вложение подарка. Публичный источник не связывает эту характеристику с серийной линией подарочных наборов для маркетплейса.",
+              "sourceUrls": [
+                "https://dm-fullfilment.ru/tarify-i-ceny"
+              ],
+              "status": "inconclusive",
+              "time": "2026-12-11T07:20:05.000Z",
+              "originalScore": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
