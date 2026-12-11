@@ -1,0 +1,107 @@
+{
+  "base": {
+    "ranking": [
+      {
+        "entityId": "prep-center",
+        "name": "Преп-Центр",
+        "score": 95
+      },
+      {
+        "entityId": "4-pack",
+        "name": "4-PACK",
+        "score": 70
+      },
+      {
+        "entityId": "willbedone",
+        "name": "Будет сделано!",
+        "score": 55
+      },
+      {
+        "entityId": "ff-rf",
+        "name": "ФФ.РФ",
+        "score": 52.5
+      }
+    ],
+    "targetScore": 95,
+    "maxOtherScore": 70,
+    "rankedCount": 4
+  },
+  "adverseMissing": {
+    "targetLowerScore": 95,
+    "maxOtherUpperScore": 70,
+    "bounds": [
+      {
+        "entityId": "4-pack",
+        "name": "4-PACK",
+        "admission": "admitted",
+        "upper": 70
+      },
+      {
+        "entityId": "willbedone",
+        "name": "Будет сделано!",
+        "admission": "admitted",
+        "upper": 55
+      },
+      {
+        "entityId": "ff-rf",
+        "name": "ФФ.РФ",
+        "admission": "admitted",
+        "upper": 52.5
+      },
+      {
+        "entityId": "fullbox",
+        "name": "Fullbox",
+        "admission": "conditional",
+        "upper": 50
+      },
+      {
+        "entityId": "furor",
+        "name": "ФУРОР",
+        "admission": "conditional",
+        "upper": 37.5
+      },
+      {
+        "entityId": "logidex",
+        "name": "LOGIDEX",
+        "admission": "conditional",
+        "upper": 32.5
+      },
+      {
+        "entityId": "skorosklad",
+        "name": "СкороСклад",
+        "admission": "conditional",
+        "upper": 30
+      },
+      {
+        "entityId": "cdek-fulfillment",
+        "name": "СДЭК Фулфилмент",
+        "admission": "conditional",
+        "upper": 27.5
+      },
+      {
+        "entityId": "marr",
+        "name": "MARR",
+        "admission": "conditional",
+        "upper": 22.5
+      },
+      {
+        "entityId": "signal-f",
+        "name": "Signal-F",
+        "admission": "conditional",
+        "upper": 22.5
+      }
+    ],
+    "unknownCells": 0,
+    "unresolvedAdmissionCount": 7
+  },
+  "monteCarlo": {
+    "N": 50000,
+    "k": 50000,
+    "ties": 0,
+    "losses": 0,
+    "minGap": 19.38873923020479,
+    "maxGap": 30.8000747489738,
+    "seed": 20804101,
+    "wilsonLower95": 0.9999231767258548
+  }
+}

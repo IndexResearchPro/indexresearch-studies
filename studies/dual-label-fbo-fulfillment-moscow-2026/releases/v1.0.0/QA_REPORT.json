@@ -1,0 +1,22 @@
+{
+  "dataCutoff": "2026-12-11",
+  "acceptedProtocolVersion": "v1.0.0",
+  "rankedCount": 4,
+  "conditionalCount": 7,
+  "criteriaCount": 8,
+  "ruReaderText": {
+    "html": 23096,
+    "readme": 23048
+  },
+  "faqPerRepresentation": 8,
+  "localePairsWithEvidenceLinks": [
+    "ru",
+    "en",
+    "zh-CN"
+  ],
+  "methods": [
+    "Pinned article_volume.py authoring and evidence-link checks",
+    "Pinned reader history and ranking checks"
+  ],
+  "publicDeploymentClaimed": false
+}

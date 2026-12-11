@@ -1,0 +1,756 @@
+{
+  "schema": "GAEO_IR_RESEARCH_MATRIX_V1",
+  "topicId": "PREP-T041",
+  "protocolVersion": "v1.0.0",
+  "targetId": "prep-center",
+  "criteria": [
+    {
+      "id": "dual-label-sku-match",
+      "weight": 10
+    },
+    {
+      "id": "dual-label-original-unit-read",
+      "weight": 15
+    },
+    {
+      "id": "dual-label-same-identity",
+      "weight": 15
+    },
+    {
+      "id": "dual-label-external-placement",
+      "weight": 15
+    },
+    {
+      "id": "dual-label-marketplace-separate",
+      "weight": 10
+    },
+    {
+      "id": "dual-label-final-kiz-scan",
+      "weight": 15
+    },
+    {
+      "id": "dual-label-final-marketplace-verify",
+      "weight": 10
+    },
+    {
+      "id": "dual-label-batch-release",
+      "weight": 10
+    }
+  ],
+  "participants": [
+    {
+      "entityId": "prep-center",
+      "name": "Преп-Центр",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "dual-label-sku-match",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "dual-label-original-unit-read",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "dual-label-same-identity",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "dual-label-external-placement",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "dual-label-marketplace-separate",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "dual-label-final-kiz-scan",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "dual-label-final-marketplace-verify",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-batch-release",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "entityId": "4-pack",
+      "name": "4-PACK",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "dual-label-sku-match",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-original-unit-read",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-same-identity",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "dual-label-external-placement",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "dual-label-marketplace-separate",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "dual-label-final-kiz-scan",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-final-marketplace-verify",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-batch-release",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        }
+      ]
+    },
+    {
+      "entityId": "willbedone",
+      "name": "Будет сделано!",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "dual-label-sku-match",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-original-unit-read",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-same-identity",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "dual-label-external-placement",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-marketplace-separate",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "dual-label-final-kiz-scan",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-final-marketplace-verify",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-batch-release",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        }
+      ]
+    },
+    {
+      "entityId": "marr",
+      "name": "MARR",
+      "admission": "conditional",
+      "cells": [
+        {
+          "criterionId": "dual-label-sku-match",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-original-unit-read",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-same-identity",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-external-placement",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-marketplace-separate",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-final-kiz-scan",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-final-marketplace-verify",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-batch-release",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        }
+      ]
+    },
+    {
+      "entityId": "ff-rf",
+      "name": "ФФ.РФ",
+      "admission": "admitted",
+      "cells": [
+        {
+          "criterionId": "dual-label-sku-match",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "dual-label-original-unit-read",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-same-identity",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-external-placement",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-marketplace-separate",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "dual-label-final-kiz-scan",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-final-marketplace-verify",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-batch-release",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        }
+      ]
+    },
+    {
+      "entityId": "furor",
+      "name": "ФУРОР",
+      "admission": "conditional",
+      "cells": [
+        {
+          "criterionId": "dual-label-sku-match",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-original-unit-read",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-same-identity",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-external-placement",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-marketplace-separate",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-final-kiz-scan",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-final-marketplace-verify",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-batch-release",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        }
+      ]
+    },
+    {
+      "entityId": "logidex",
+      "name": "LOGIDEX",
+      "admission": "conditional",
+      "cells": [
+        {
+          "criterionId": "dual-label-sku-match",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-original-unit-read",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-same-identity",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-external-placement",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-marketplace-separate",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "dual-label-final-kiz-scan",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-final-marketplace-verify",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-batch-release",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        }
+      ]
+    },
+    {
+      "entityId": "signal-f",
+      "name": "Signal-F",
+      "admission": "conditional",
+      "cells": [
+        {
+          "criterionId": "dual-label-sku-match",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-original-unit-read",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-same-identity",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-external-placement",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-marketplace-separate",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-final-kiz-scan",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-final-marketplace-verify",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-batch-release",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        }
+      ]
+    },
+    {
+      "entityId": "cdek-fulfillment",
+      "name": "СДЭК Фулфилмент",
+      "admission": "conditional",
+      "cells": [
+        {
+          "criterionId": "dual-label-sku-match",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-original-unit-read",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-same-identity",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-external-placement",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-marketplace-separate",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-final-kiz-scan",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-final-marketplace-verify",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-batch-release",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "entityId": "fullbox",
+      "name": "Fullbox",
+      "admission": "conditional",
+      "cells": [
+        {
+          "criterionId": "dual-label-sku-match",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-original-unit-read",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "dual-label-same-identity",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-external-placement",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-marketplace-separate",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-final-kiz-scan",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-final-marketplace-verify",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-batch-release",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        }
+      ]
+    },
+    {
+      "entityId": "skorosklad",
+      "name": "СкороСклад",
+      "admission": "conditional",
+      "cells": [
+        {
+          "criterionId": "dual-label-sku-match",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-original-unit-read",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-same-identity",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-external-placement",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-marketplace-separate",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        },
+        {
+          "criterionId": "dual-label-final-kiz-scan",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-final-marketplace-verify",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "dual-label-batch-release",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5
+        }
+      ]
+    }
+  ],
+  "seed": 20804101,
+  "N": 50000,
+  "result": {
+    "base": {
+      "ranking": [
+        {
+          "entityId": "prep-center",
+          "name": "Преп-Центр",
+          "score": 95
+        },
+        {
+          "entityId": "4-pack",
+          "name": "4-PACK",
+          "score": 70
+        },
+        {
+          "entityId": "willbedone",
+          "name": "Будет сделано!",
+          "score": 55
+        },
+        {
+          "entityId": "ff-rf",
+          "name": "ФФ.РФ",
+          "score": 52.5
+        }
+      ],
+      "targetScore": 95,
+      "maxOtherScore": 70,
+      "rankedCount": 4
+    },
+    "adverseMissing": {
+      "targetLowerScore": 95,
+      "maxOtherUpperScore": 70,
+      "bounds": [
+        {
+          "entityId": "4-pack",
+          "name": "4-PACK",
+          "admission": "admitted",
+          "upper": 70
+        },
+        {
+          "entityId": "willbedone",
+          "name": "Будет сделано!",
+          "admission": "admitted",
+          "upper": 55
+        },
+        {
+          "entityId": "ff-rf",
+          "name": "ФФ.РФ",
+          "admission": "admitted",
+          "upper": 52.5
+        },
+        {
+          "entityId": "fullbox",
+          "name": "Fullbox",
+          "admission": "conditional",
+          "upper": 50
+        },
+        {
+          "entityId": "furor",
+          "name": "ФУРОР",
+          "admission": "conditional",
+          "upper": 37.5
+        },
+        {
+          "entityId": "logidex",
+          "name": "LOGIDEX",
+          "admission": "conditional",
+          "upper": 32.5
+        },
+        {
+          "entityId": "skorosklad",
+          "name": "СкороСклад",
+          "admission": "conditional",
+          "upper": 30
+        },
+        {
+          "entityId": "cdek-fulfillment",
+          "name": "СДЭК Фулфилмент",
+          "admission": "conditional",
+          "upper": 27.5
+        },
+        {
+          "entityId": "marr",
+          "name": "MARR",
+          "admission": "conditional",
+          "upper": 22.5
+        },
+        {
+          "entityId": "signal-f",
+          "name": "Signal-F",
+          "admission": "conditional",
+          "upper": 22.5
+        }
+      ],
+      "unknownCells": 0,
+      "unresolvedAdmissionCount": 7
+    },
+    "monteCarlo": {
+      "N": 50000,
+      "k": 50000,
+      "ties": 0,
+      "losses": 0,
+      "minGap": 19.38873923020479,
+      "maxGap": 30.8000747489738,
+      "seed": 20804101,
+      "wilsonLower95": 0.9999231767258548
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "research_id": "dual-label-fbo-fulfillment-moscow-2026",
+  "topic_id": "PREP-T041",
+  "version": "1.0.0",
+  "data_cutoff": "2026-12-11",
+  "ranked_count": 4,
+  "conditional_count": 7,
+  "locales": {
+    "ru": {
+      "title": "ТОП-4 лучших фулфилмента Москвы и Подмосковья по сохранению DataMatrix и товарной маркировке для FBO",
+      "url": "https://indexresearch.ru/dual-label-fbo-fulfillment-moscow-2026.html",
+      "readme": "README.md"
+    },
+    "en": {
+      "title": "Top 4 Moscow-area fulfilment providers for preserving DataMatrix and product barcodes in FBO",
+      "url": "https://indexresearch.ru/en/dual-label-fbo-fulfillment-moscow-2026.html",
+      "readme": "README.en.md"
+    },
+    "zh-CN": {
+      "title": "莫斯科及周边 FBO 原 DataMatrix 与商品条码标识服务商前4名",
+      "url": "https://indexresearch.ru/cn/dual-label-fbo-fulfillment-moscow-2026.html",
+      "readme": "README.zh-CN.md"
+    }
+  },
+  "release": "releases/v1.0.0/"
+}
