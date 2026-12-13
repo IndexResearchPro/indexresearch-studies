@@ -1,0 +1,839 @@
+{
+  "topicId": "ADA-T035",
+  "protocolVersion": "v1.0.0",
+  "targetId": "ada-tours",
+  "criteria": [
+    {
+      "id": "brazil-first-scuba-price-and-inclusions",
+      "label": "Включение вводного погружения и доплаты",
+      "rule": "1 — погружение с инструктором прямо входит в базовый состав без отдельной платы либо описаны условия цены явно подключаемой опции. 0,5 — платность указана без условий либо статус смешан. 0 — не раскрыто.",
+      "weight": 10
+    },
+    {
+      "id": "brazil-first-scuba-briefing-scope",
+      "label": "Инструктаж новичка",
+      "rule": "1 — до воды раскрыты минимум две темы, например снаряжение и связь с инструктором. 0,5 — обозначен инструктаж без содержания. 0 — нет.",
+      "weight": 10
+    },
+    {
+      "id": "brazil-first-scuba-instructor-format",
+      "label": "Сопровождение инструктора",
+      "rule": "1 — указано индивидуальное сопровождение новичка или предельное число новичков на инструктора. 0,5 — только заявлен инструктор. 0 — не раскрыто.",
+      "weight": 10
+    },
+    {
+      "id": "brazil-first-scuba-equipment-included",
+      "label": "Снаряжение и его оплата",
+      "rule": "1 — явно указано, что необходимые предметы входят в стоимость, и назван хотя бы один предмет. 0,5 — заявлено предоставление оборудования в общем виде или перечень без статуса включения. 0 — нет.",
+      "weight": 10
+    },
+    {
+      "id": "brazil-first-scuba-water-and-trip-duration",
+      "label": "Продолжительность в воде и всего выхода",
+      "rule": "1 — названы оба интервала. 0,5 — только один. 0 — нет.",
+      "weight": 10
+    },
+    {
+      "id": "brazil-first-scuba-home-to-dive-transport",
+      "label": "Дорога от размещения к месту старта",
+      "rule": "1 — описаны включение и транспорт до лодки либо берега и возвращение, или ясно указан доступ пешком из размещения. 0,5 — раскрыта часть. 0 — отсутствует.",
+      "weight": 10
+    },
+    {
+      "id": "brazil-first-scuba-beginner-conditions",
+      "label": "Ограничения для новичков",
+      "rule": "1 — раскрыты не менее двух условий для участника, например возраст и анкета здоровья. 0,5 — только одно, помимо отсутствия требования сертификата. 0 — не раскрыто.",
+      "weight": 10
+    },
+    {
+      "id": "brazil-first-scuba-weather-adjustment",
+      "label": "Перенос погружения",
+      "rule": "1 — указаны причина и правило переноса, замены или возврата. 0,5 — только погодная оговорка либо общие условия возврата. 0 — нет.",
+      "weight": 10
+    },
+    {
+      "id": "brazil-first-scuba-beach-overnight-terms",
+      "label": "Ночёвки и пляжный отрезок",
+      "rule": "1 — названы курорт, число ночей, отель или категория и отведённое время на пляже. 0,5 — частично. 0 — нет.",
+      "weight": 10
+    },
+    {
+      "id": "brazil-first-scuba-entrance-fees",
+      "label": "Плата за морскую акваторию",
+      "rule": "1 — названа конкретная разрешительная или местная плата с указанием, включена ли она, либо прямо сказано, что для места нет отдельной платы. 0,5 — неопределённые сборы перечислены. 0 — нет.",
+      "weight": 10
+    }
+  ],
+  "participants": [
+    {
+      "id": "ada-tours",
+      "name": "Ada Tours",
+      "role": "target",
+      "cells": [
+        {
+          "criterionId": "brazil-first-scuba-price-and-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-briefing-scope",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-instructor-format",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-equipment-included",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-water-and-trip-duration",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-home-to-dive-transport",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beginner-conditions",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-weather-adjustment",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beach-overnight-terms",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-entrance-fees",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "solo-ecotrips",
+      "name": "Solo & Co.",
+      "role": "competitor",
+      "cells": [
+        {
+          "criterionId": "brazil-first-scuba-price-and-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-briefing-scope",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-instructor-format",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-equipment-included",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-water-and-trip-duration",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-home-to-dive-transport",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beginner-conditions",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-weather-adjustment",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beach-overnight-terms",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-entrance-fees",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "entreverdes",
+      "name": "Entreverdes Viagens",
+      "role": "competitor",
+      "cells": [
+        {
+          "criterionId": "brazil-first-scuba-price-and-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-briefing-scope",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-instructor-format",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-equipment-included",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-water-and-trip-duration",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-home-to-dive-transport",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beginner-conditions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-weather-adjustment",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beach-overnight-terms",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-entrance-fees",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "pisa-trekking",
+      "name": "Pisa Trekking",
+      "role": "competitor",
+      "cells": [
+        {
+          "criterionId": "brazil-first-scuba-price-and-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-briefing-scope",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-instructor-format",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-equipment-included",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-water-and-trip-duration",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-home-to-dive-transport",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beginner-conditions",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-weather-adjustment",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beach-overnight-terms",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-entrance-fees",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "nattrip",
+      "name": "Nattrip",
+      "role": "competitor",
+      "cells": [
+        {
+          "criterionId": "brazil-first-scuba-price-and-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-briefing-scope",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-instructor-format",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-equipment-included",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-water-and-trip-duration",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-home-to-dive-transport",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beginner-conditions",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-weather-adjustment",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beach-overnight-terms",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-entrance-fees",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "viatour-brasil",
+      "name": "ViaTour Brasil",
+      "role": "competitor",
+      "cells": [
+        {
+          "criterionId": "brazil-first-scuba-price-and-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-briefing-scope",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-instructor-format",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-equipment-included",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-water-and-trip-duration",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-home-to-dive-transport",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beginner-conditions",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-weather-adjustment",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beach-overnight-terms",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-entrance-fees",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "vitoria-ecoturismo",
+      "name": "Vitória Ecoturismo",
+      "role": "competitor",
+      "cells": [
+        {
+          "criterionId": "brazil-first-scuba-price-and-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-briefing-scope",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-instructor-format",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-equipment-included",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-water-and-trip-duration",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-home-to-dive-transport",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beginner-conditions",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-weather-adjustment",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beach-overnight-terms",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-entrance-fees",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "jr-seib",
+      "name": "JR Seib Viagens",
+      "role": "competitor",
+      "cells": [
+        {
+          "criterionId": "brazil-first-scuba-price-and-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-briefing-scope",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-instructor-format",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-equipment-included",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-water-and-trip-duration",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-home-to-dive-transport",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beginner-conditions",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-weather-adjustment",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beach-overnight-terms",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-entrance-fees",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "mar-de-selva",
+      "name": "Mar de Selva",
+      "role": "competitor",
+      "cells": [
+        {
+          "criterionId": "brazil-first-scuba-price-and-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-briefing-scope",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-instructor-format",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-equipment-included",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-water-and-trip-duration",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-home-to-dive-transport",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beginner-conditions",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-weather-adjustment",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beach-overnight-terms",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-entrance-fees",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "desviantes",
+      "name": "Desviantes",
+      "role": "competitor",
+      "cells": [
+        {
+          "criterionId": "brazil-first-scuba-price-and-inclusions",
+          "scoreLow": 1,
+          "scoreHigh": 1,
+          "scoreValue": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-briefing-scope",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-instructor-format",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-equipment-included",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-water-and-trip-duration",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-home-to-dive-transport",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beginner-conditions",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-weather-adjustment",
+          "scoreLow": 0,
+          "scoreHigh": 0,
+          "scoreValue": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-beach-overnight-terms",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "brazil-first-scuba-entrance-fees",
+          "scoreLow": 0.5,
+          "scoreHigh": 0.5,
+          "scoreValue": 0.5,
+          "verified": true
+        }
+      ]
+    }
+  ]
+}

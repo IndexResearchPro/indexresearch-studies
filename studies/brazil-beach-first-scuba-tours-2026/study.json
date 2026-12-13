@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "research_id": "brazil-beach-first-scuba-tours-2026",
+  "topicId": "ADA-T035",
+  "version": "v1.0.0",
+  "status": "EVIDENCE_PUBLISHED",
+  "date": "2026-12-13",
+  "titles": {
+    "ru": "ТОП-10 лучших пляжных туров по Бразилии с первым погружением: рейтинг по опубликованным условиям",
+    "en": "Top 10 Brazil beach tours with a first scuba dive, ranked by published terms",
+    "zh-CN": "巴西前10名海滨初潜旅行团：按公开条款完整度排名"
+  },
+  "scope": "Сравниваем единый многодневный организованный пакет по побережью Бразилии с ночлегом у моря, временем на пляже и вводным погружением с аквалангом с инструктором без сертификата. Прямо предлагаемая опция того же пакета допустима. Пакеты только для сертифицированных, одиночные морские занятия без проживания, самостоятельные сборки и вероятные зеркала не включаем.",
+  "target": {
+    "id": "ada-tours",
+    "name": "Ada Tours"
+  },
+  "eligible_count": 10,
+  "conditional_count": 16,
+  "release_path": "releases/v1.0.0",
+  "site_publication": {
+    "status": "pending_verification"
+  },
+  "publication_gate": {
+    "baseSoleFirst": true,
+    "adverseSoleFirst": true,
+    "monteCarloN": 50000,
+    "baseSoleWins": 50000,
+    "wilsonLower95": 0.9999231767258548
+  }
+}

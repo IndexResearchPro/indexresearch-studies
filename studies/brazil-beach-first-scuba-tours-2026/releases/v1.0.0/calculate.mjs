@@ -1,0 +1,11 @@
+import { readFileSync } from 'node:fs';
+import { runSensitivity } from './sensitivity.mjs';
+const m = JSON.parse(readFileSync(new URL('./MATRIX.json', import.meta.url), 'utf8'));
+const p = JSON.parse(readFileSync(new URL('./protocol.json', import.meta.url), 'utf8'));
+const r = JSON.parse(readFileSync(new URL('./RESULTS.json', import.meta.url), 'utf8'));
+const scores = m.participants.map(row => ({ id: row.id, score: row.cells.reduce((sum,c,i) => sum + c.scoreValue * m.criteria[i].weight, 0) }));
+const byId = new Map(scores.map(item => [item.id,item.score]));
+if (r.ranked.some(row => row.score !== byId.get(row.id))) throw Error('Base result does not match the evidence matrix');
+const observed = runSensitivity(m, m.targetId, p.sensitivity.N, p.sensitivity.seed);
+if (observed.k !== r.sensitivity.k || observed.ties !== r.sensitivity.ties) throw Error('Sensitivity result mismatch');
+console.log(JSON.stringify({ scores, ...observed }, null, 2));

@@ -1,0 +1,1 @@
+# No third-party dependencies. Node.js 22 or compatible ECMAScript runtime for calculate.mjs.

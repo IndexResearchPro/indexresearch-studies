@@ -1,0 +1,28 @@
+{
+  "status": "source_preflight_passed",
+  "publicationStatus": "site_pending",
+  "fullTexts": [
+    "ru",
+    "en",
+    "zh-CN"
+  ],
+  "translationParity": {
+    "scoredParticipants": 10,
+    "criteria": 10,
+    "faqPerPage": 9
+  },
+  "rustext": {
+    "site": 22148,
+    "readme": 23010
+  },
+  "evidenceLinksVerified": [
+    "ru",
+    "en",
+    "cn"
+  ],
+  "plots": {
+    "score.png": "3a88a83361899bd8acec8dde19ceb4e81637f57f8786b66623bfa9a0bd8d91f7",
+    "matrix.png": "fb252df25e18bd8f0a6a34099a96b475815249333762a46e126faf416f651b6c"
+  },
+  "observationDate": "2026-12-13"
+}
