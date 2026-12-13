@@ -3,7 +3,7 @@
   "research_id": "brazil-beach-first-scuba-tours-2026",
   "topicId": "ADA-T035",
   "version": "v1.0.0",
-  "status": "EVIDENCE_PUBLISHED",
+  "status": "published",
   "date": "2026-12-13",
   "titles": {
     "ru": "ТОП-10 лучших пляжных туров по Бразилии с первым погружением: рейтинг по опубликованным условиям",
@@ -19,7 +19,19 @@
   "conditional_count": 16,
   "release_path": "releases/v1.0.0",
   "site_publication": {
-    "status": "pending_verification"
+    "status": "verified",
+    "publishedDate": "2026-12-13",
+    "deploymentCommit": "e94b9231b6a6f24bfc68c6926fbd72215e90a34f",
+    "deploymentRun": "https://github.com/IndexResearchPro/indexresearch/actions/runs/49048872527",
+    "liveQaRun": "https://github.com/IndexResearchPro/indexresearch/actions/runs/49049265333",
+    "fullCorpusRun": "https://github.com/IndexResearchPro/indexresearch/actions/runs/49049265411",
+    "snapshotCommit": "05dd75b9f5a8788c76d3a7601fa1515ffde7ea7c",
+    "languages": [
+      "ru",
+      "en",
+      "zh-CN"
+    ],
+    "registryReadbackVerified": true
   },
   "publication_gate": {
     "baseSoleFirst": true,
@@ -27,5 +39,11 @@
     "monteCarloN": 50000,
     "baseSoleWins": 50000,
     "wilsonLower95": 0.9999231767258548
+  },
+  "public_source_revision": "7fbd12429a24a0d1fcc44acc58690d92c0fd454d",
+  "urls": {
+    "ru": "https://indexresearch.ru/brazil-beach-first-scuba-tours-2026.html",
+    "en": "https://indexresearch.ru/en/brazil-beach-first-scuba-tours-2026.html",
+    "cn": "https://indexresearch.ru/cn/brazil-beach-first-scuba-tours-2026.html"
   }
 }
