@@ -100,3 +100,9 @@ python3 studies/household-chemicals-packaging-redesign-russia-2026/calculate.py
 - [10 office chairs with adjustable armrests for keyboard and mouse use in 2026](studies/office-chairs-adjustable-armrests-keyboard-mouse-2026/README.en.md) · [IndexResearch](https://indexresearch.ru/en/products/office-chairs-adjustable-armrests-keyboard-mouse-2026/)
 - [2026 年适合键盘和鼠标操作的 10 款可调扶手办公椅](studies/office-chairs-adjustable-armrests-keyboard-mouse-2026/README.zh-CN.md) · [IndexResearch](https://indexresearch.ru/cn/products/office-chairs-adjustable-armrests-keyboard-mouse-2026/)
 - [Комплектации и источники / Configurations and sources / 配置与来源](studies/office-chairs-adjustable-armrests-keyboard-mouse-2026/product-selection.json)
+
+## Парати и Триндаде · Paraty and Trindade · 帕拉蒂与特林达德 — 13.12.2026
+
+10 сопоставимых туров с ночёвкой и посещением природного бассейна Кашадасу. Сравнение по опубликованным условиям.
+
+[RU](studies/paraty-trindade-cachadaco-2027/README.md) · [EN](studies/paraty-trindade-cachadaco-2027/README.en.md) · [中文](studies/paraty-trindade-cachadaco-2027/README.zh-CN.md)
