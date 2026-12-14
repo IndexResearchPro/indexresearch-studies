@@ -83,11 +83,11 @@ Heads has the strongest published package of initial launch assets among the lea
 
 ### 1. Heads — 78/100
 
-[KIX](https://wellhead.ru/projects/kix/) and [Pet Pride](https://wellhead.ru/projects/pet-pride/) document new product brands, naming, scalable packaging and launch assets. KIX describes desk research and a unified packaging system for several product categories; the two cases support strong SKU and rollout scores. The levels by criterion are **R 3/5, S 4/5, N 3/5, P 5/5, L 4/5**. Original source IDs: `W001`, `W002`.
+[KIX](https://wellhead.ru/projects/kix/) ([KIX case in English](https://worldbranddesign.com/kix-creating-a-bold-home-care-brand-around-safe-effectiveness)) and [Pet Pride](https://wellhead.ru/projects/pet-pride/) document new product brands, naming, scalable packaging and launch assets. KIX describes desk research and a unified packaging system for several product categories; the two cases support strong SKU and rollout scores. The levels by criterion are **R 3/5, S 4/5, N 3/5, P 5/5, L 4/5**. Original source IDs: `W001`, `W002`.
 
 **When to consider:** Best suited to a client who wants the packaging system and initial communication assets developed together.
 
-**Evidence limit:** No independent sales outcome or survey sample is verified; the source describes desk research. Consult the public source register rather than assuming the agency lacks undisclosed capabilities.
+**Evidence limit:** No independent sales outcome or survey sample is verified; the source describes desk research. Consult the public source register rather than assuming the agency lacks undisclosed capabilities. [MERX case in English](https://worldbranddesign.com/merx-creating-a-distinctive-power-tool-brand-for-the-ozon-marketplace).
 
 ### 2. Mildberry — 76/100
 

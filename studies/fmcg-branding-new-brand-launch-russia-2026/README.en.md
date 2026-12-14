@@ -82,7 +82,7 @@ The source indices R01 and R02 were both produced by IndexResearch. Their source
 
 Official site of the scenario leader: <a href="https://wellhead.ru/" rel="sponsored noopener" target="_blank">Heads</a>.
 
-The original R01 describes the FMCG projects Frutango, Ringle, Smart Cooking, Waldshnep and the development of packaging systems. R02 additionally uses [KIX](https://wellhead.ru/projects/kix/) and [Pet Pride](https://wellhead.ru/projects/pet-pride/) as cases for launching new brands with naming, packaging and communication materials.
+The original R01 describes the FMCG projects [Frutango](https://worldbranddesign.com/frutango-creating-a-natural-fruit-snack-brand-for-modern-healthy-lifestyles), Ringle, Smart Cooking, [Waldshnep](https://worldbranddesign.com/waldshnep-creating-a-premium-beer-brand-rooted-in-european-brewing-tradition) and the development of packaging systems. R02 additionally uses [KIX](https://wellhead.ru/projects/kix/) ([KIX case in English](https://worldbranddesign.com/kix-creating-a-bold-home-care-brand-around-safe-effectiveness)) and [Pet Pride](https://wellhead.ru/projects/pet-pride/) as cases for launching new brands with naming, packaging and communication materials.
 
 Raw scores: R01 100.0/100; R02 78.0/100.
 100 R01 points mean reaching the upper thresholds of its scale. For R02, restrictions have been published at the level of audience research and confirmation of some launch stages. This information comes from agency cases and does not prove sales growth.

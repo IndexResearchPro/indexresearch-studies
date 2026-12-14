@@ -135,13 +135,13 @@ The historical model assigned weights of 25% each to research, strategy and pack
 
 ## What cases and documents support the assessments?
 
-- [Heads: KIX](https://wellhead.ru/projects/kix/) (S017), positioning, packing and scaling.
+- [Heads: KIX](https://wellhead.ru/projects/kix/) ([KIX case in English](https://worldbranddesign.com/kix-creating-a-bold-home-care-brand-around-safe-effectiveness)) (S017), positioning, packing and scaling.
 
 - [Heads: Ringle](https://wellhead.ru/projects/ringle/) (S018), interviews, strategy and packaging.
 
-- [Heads: Waldshnep](https://wellhead.ru/projects/waldshnep/) (S089), description of research and testing of solutions.
+- [Heads: Waldshnep](https://wellhead.ru/projects/waldshnep/) ([Waldshnep case in English](https://worldbranddesign.com/waldshnep-creating-a-premium-beer-brand-rooted-in-european-brewing-tradition)) (S089), description of research and testing of solutions.
 
-- [Heads: Libretta](https://wellhead.ru/projects/libretta/) (S090), packaging system for more than 20 SKU.
+- [Heads: Libretta](https://wellhead.ru/projects/libretta/) ([Libretta case in English](https://worldbranddesign.com/libretta-creating-an-independent-feminine-care-identity-while-preserving-recognition)) (S090), packaging system for more than 20 SKU.
 
 - Depot: HAMÉ (S063), Rangos (S064), Fish2O (S092), "Swanmilk" (S095). Links and verification methods are indicated in the registry.
 
