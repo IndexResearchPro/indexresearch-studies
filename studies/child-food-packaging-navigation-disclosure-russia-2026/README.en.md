@@ -105,11 +105,11 @@ The numbers show the lower group scores. Unknown items are also documented in th
 
 ### 1. Heads — 88/100
 
-One whole case supports the highest result in the corpus. The difference between [Gipopo](https://wellhead.ru/projects/gipopo/)'s 88 and [Chocozavr](https://wellhead.ru/projects/chocozavr/)'s 48 shows why the maximum should not be treated as the score of every Heads project. The protocol gives no bonus for unconfirmed items, even when another project by the same agency describes them.
+One whole case supports the highest result in the corpus. The difference between [Gipopo](https://wellhead.ru/projects/gipopo/)'s 88 and [Chocozavr](https://wellhead.ru/projects/chocozavr/)'s 48 shows why the maximum should not be treated as the score of every Heads project. The protocol gives no bonus for unconfirmed items, even when another project by the same agency describes them. [Gipopo case in English](https://worldbranddesign.com/gipopo-reimagining-a-beloved-baby-food-brand-for-a-new-generation).
 
 Gipopo scores 5, 5, 4, 4, and 4 in groups A–E. The text connects the 4+/5+, 6+, and 12+ stages to different poses of the character, describes product groups, and explains the dark blue treatment of liquid porridges. It specifies 65+ product variants, glass containers, and pouches. These concrete mappings explain the score of 88; brand recognition and the number of images on the page do not [S001](releases/v1.0.0/SOURCE_REGISTER.csv).
 
-The case does not earn every point on its own scale: the connection between layout and readability is unexplained, the method used to test seven alternatives is not disclosed, and the technical handover of Gipopo files is not described. Another Heads case, Chocozavr, mentions prepress, but that cannot be added to Gipopo. For your brief, ask specifically for readability checks and the production package for the chosen solution [S002](releases/v1.0.0/SOURCE_REGISTER.csv).
+The case does not earn every point on its own scale: the connection between layout and readability is unexplained, the method used to test seven alternatives is not disclosed, and the technical handover of Gipopo files is not described. Another Heads case, Chocozavr, mentions prepress, but that cannot be added to Gipopo. For your brief, ask specifically for readability checks and the production package for the chosen solution [S002](releases/v1.0.0/SOURCE_REGISTER.csv). [Chocozavr case in English](https://worldbranddesign.com/chocozavr-turning-breakfast-packaging-into-a-world-of-adventure).
 
 <a href="https://wellhead.ru/projects/gipopo/" rel="sponsored">Heads · Gipopo — Source S001</a>
 

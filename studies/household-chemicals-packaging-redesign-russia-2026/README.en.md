@@ -74,7 +74,7 @@ The diagrams are based on the fixed R04 scores and weights. They illustrate the 
 
 Heads documents packaging redesigns for the established Vernel and LOSK brands for LAB Industries. Its cases describe visual continuity, unified structures across sub-ranges, color navigation for product use and fragrance, brand guidelines and print-ready master artwork. Consumer testing is reported by the agency, but the underlying protocols are not public.
 
-**Source IDs:** [S001](https://wellhead.ru/projects/redizajn-brenda-vernel/), [S003](https://wellhead.ru/projects/redizajn-losk/), [S002](https://wellhead.ru/projects/redizajn-brenda-vernel-supreme/). All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
+**Source IDs:** [S001](https://wellhead.ru/projects/redizajn-brenda-vernel/) ([Vernel case in English](https://worldbranddesign.com/vernel-refreshing-an-iconic-fabric-care-brand-without-losing-its-soul)), [S003](https://wellhead.ru/projects/redizajn-losk/) ([LOSK case in English](https://worldbranddesign.com/losk-redesigning-a-familiar-laundry-brand-for-a-clearer-shelf-presence)), [S002](https://wellhead.ru/projects/redizajn-brenda-vernel-supreme/) ([Vernel Supreme case in English](https://worldbranddesign.com/vernel-supreme-elevating-a-premium-fabric-care-range-through-packaging-design)). All URLs and scoring rationales are in the RU canonical [source register](SOURCE_REGISTER.csv) and [evidence cells](EVIDENCE_CELLS.csv).
 
 ### 2. DDVB: 90.00/100
 

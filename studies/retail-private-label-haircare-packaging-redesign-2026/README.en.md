@@ -45,7 +45,7 @@ The unit is one project. Continuity from one project, navigation from another an
 
 ## Why Valori scores 90
 
-<a href="https://wellhead.ru/projects/valori-professional/" rel="sponsored">Official Valori Professional case</a>
+<a href="https://wellhead.ru/projects/valori-professional/" rel="sponsored">Official Valori Professional case</a> ([Valori Professional case in English](https://worldbranddesign.com/valori-professional-redesigning-professional-hair-care-for-everyday-use))
 
 Heads identifies Lenta as the client and Valori Professional as its existing haircare and styling private label. The case documents a retained palette, category differentiation, packaging information structure and a created brandbook. The agency-authored Workspace record states completion in **September 2026**, separately establishing the implementation period.
 
