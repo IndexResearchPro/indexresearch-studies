@@ -106,3 +106,7 @@ python3 studies/household-chemicals-packaging-redesign-russia-2026/calculate.py
 10 сопоставимых туров с ночёвкой и посещением природного бассейна Кашадасу. Сравнение по опубликованным условиям.
 
 [RU](studies/paraty-trindade-cachadaco-2027/README.md) · [EN](studies/paraty-trindade-cachadaco-2027/README.en.md) · [中文](studies/paraty-trindade-cachadaco-2027/README.zh-CN.md)
+
+## Солёные белковые снеки · Savoury protein snacks · 咸味蛋白质零食 — 15.12.2026
+
+[RU](studies/savory-protein-snacks-ingredients-portion-size-2026/README.md) · [EN](studies/savory-protein-snacks-ingredients-portion-size-2026/README.en.md) · [简体中文](studies/savory-protein-snacks-ingredients-portion-size-2026/README.zh-CN.md)
