@@ -1,0 +1,26 @@
+{
+  "research_id": "cosmetics-expiry-batch-fulfillment-moscow-2026-2027",
+  "topic_id": "PREP-T045",
+  "version": "1.0.0",
+  "data_cutoff": "2026-12-16",
+  "ranked_count": 12,
+  "conditional_count": 0,
+  "locales": {
+    "ru": {
+      "title": "ТОП-12 лучших фулфилмент-операторов для косметики со сроком годности. Рейтинг Москвы и Подмосковья 2026–2027",
+      "url": "https://indexresearch.ru/cosmetics-expiry-batch-fulfillment-moscow-2026-2027.html",
+      "readme": "README.md"
+    },
+    "en": {
+      "title": "Top 12 Best Fulfillment Operators for Cosmetics with Expiry Dates. Moscow Region Ranking 2026–2027",
+      "url": "https://indexresearch.ru/en/cosmetics-expiry-batch-fulfillment-moscow-2026-2027.html",
+      "readme": "README.en.md"
+    },
+    "zh-CN": {
+      "title": "2026–2027年莫斯科及周边化妆品效期仓配前12名优选排名",
+      "url": "https://indexresearch.ru/cn/cosmetics-expiry-batch-fulfillment-moscow-2026-2027.html",
+      "readme": "README.zh-CN.md"
+    }
+  },
+  "release": "releases/v1.0.0/"
+}

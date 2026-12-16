@@ -1,0 +1,13 @@
+id,expiry-inbound,lot-inbound,lot-separation,exception-handling,unit-reconciliation,code-traceability,fbo-handoff,operational-case
+prep-center,1,1,1,1,1,1,1,1
+upseller,1,1,1,0.5,1,1,1,0.5
+ff-rf,1,1,1,1,1,1,1,0
+fullbox,1,0.5,0.5,0.5,1,1,1,0.5
+full-rewell,1,1,1,0.5,1,0.5,1,0
+wbbk,1,1,0.5,0.5,0.5,0.5,1,0
+nitropack,1,1,0,0.5,0.5,0.5,1,0
+free-lines,0.5,0.5,0.5,0.5,0.5,0.5,1,0.5
+helpberries,0.5,0.5,0.5,0.5,0,0.5,1,0.5
+logidex,0.5,0.5,0.5,0.5,0.5,0.5,1,0
+rodnoy-dom,1,0,0,0.5,0.5,0.5,1,0
+sdt,0.5,0.5,0,0.5,0.5,0.5,1,0

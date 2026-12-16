@@ -1,0 +1,1409 @@
+{
+  "topicId": "PREP-T045",
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "id": "expiry-inbound",
+      "rule": "Сверка даты годности на приёмке с данными о товаре; при отсутствии описания этапа только частичное подтверждение.",
+      "weight": 12.5,
+      "scale": {
+        "confirmed": 1,
+        "partial": 0.5,
+        "notConfirmed": 0
+      }
+    },
+    {
+      "id": "lot-inbound",
+      "rule": "Фиксация или сверка номера партии на приёмке; сортировка только по SKU этого не подтверждает.",
+      "weight": 12.5,
+      "scale": {
+        "confirmed": 1,
+        "partial": 0.5,
+        "notConfirmed": 0
+      }
+    },
+    {
+      "id": "lot-separation",
+      "rule": "Физическая либо адресная раздельная обработка партий с разной датой/номером; общий совет о FIFO/FEFO без описания разделения — частичный.",
+      "weight": 12.5,
+      "scale": {
+        "confirmed": 1,
+        "partial": 0.5,
+        "notConfirmed": 0
+      }
+    },
+    {
+      "id": "exception-handling",
+      "rule": "Изоляция непринятого или повреждённого товара и описанный порядок решения, эскалации или возврата; одна проверка без исхода — частичная.",
+      "weight": 12.5,
+      "scale": {
+        "confirmed": 1,
+        "partial": 0.5,
+        "notConfirmed": 0
+      }
+    },
+    {
+      "id": "unit-reconciliation",
+      "rule": "Поштучная приёмка с пересчётом и сверкой по SKU/варианту; только коробочная приёмка не даёт полного балла.",
+      "weight": 12.5,
+      "scale": {
+        "confirmed": 1,
+        "partial": 0.5,
+        "notConfirmed": 0
+      }
+    },
+    {
+      "id": "code-traceability",
+      "rule": "Сверка маркировки на уровне конкретной товарной единицы при подготовке косметики и контроль её считываемости, включая внешний дубль при закрывающем защитном слое.",
+      "weight": 12.5,
+      "scale": {
+        "confirmed": 1,
+        "partial": 0.5,
+        "notConfirmed": 0
+      }
+    },
+    {
+      "id": "fbo-handoff",
+      "rule": "Формирование раздельных FBO-поставок на Wildberries и Ozon с описанием комплектования грузовых мест, маркировки или документов.",
+      "weight": 12.5,
+      "scale": {
+        "confirmed": 1,
+        "partial": 0.5,
+        "notConfirmed": 0
+      }
+    },
+    {
+      "id": "operational-case",
+      "rule": "Публичный кейс обработки реальной партии косметики с датой или периодом, количеством и явными результатами операций приёмки/отгрузки; пример без идентифицируемой партии — частичный.",
+      "weight": 12.5,
+      "scale": {
+        "confirmed": 1,
+        "partial": 0.5,
+        "notConfirmed": 0
+      }
+    }
+  ],
+  "participants": [
+    {
+      "id": "prep-center",
+      "cells": [
+        {
+          "criterionId": "expiry-inbound",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "lot-inbound",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "lot-separation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "exception-handling",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "unit-reconciliation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "code-traceability",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "fbo-handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "operational-case",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        }
+      ],
+      "name": "Преп-Центр (Prep Center)"
+    },
+    {
+      "id": "upseller",
+      "cells": [
+        {
+          "criterionId": "expiry-inbound",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "lot-inbound",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "lot-separation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "exception-handling",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "unit-reconciliation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "code-traceability",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "fbo-handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "operational-case",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "name": "UpSeller"
+    },
+    {
+      "id": "ff-rf",
+      "cells": [
+        {
+          "criterionId": "expiry-inbound",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "lot-inbound",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "lot-separation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "exception-handling",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "unit-reconciliation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "code-traceability",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "fbo-handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "operational-case",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "status": "exhausted_public_confirmation",
+          "rawValue": null,
+          "adverseBounds": [
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "ФФ.РФ"
+    },
+    {
+      "id": "helpberries",
+      "cells": [
+        {
+          "criterionId": "expiry-inbound",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "lot-inbound",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "lot-separation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "exception-handling",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "unit-reconciliation",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "status": "exhausted_public_confirmation",
+          "rawValue": null,
+          "adverseBounds": [
+            0,
+            0
+          ]
+        },
+        {
+          "criterionId": "code-traceability",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "fbo-handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "operational-case",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "name": "Helpberries"
+    },
+    {
+      "id": "nitropack",
+      "cells": [
+        {
+          "criterionId": "expiry-inbound",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "lot-inbound",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "lot-separation",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "status": "exhausted_public_confirmation",
+          "rawValue": null,
+          "adverseBounds": [
+            0,
+            0
+          ]
+        },
+        {
+          "criterionId": "exception-handling",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "unit-reconciliation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "code-traceability",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "fbo-handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "operational-case",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "status": "exhausted_public_confirmation",
+          "rawValue": null,
+          "adverseBounds": [
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "Нитропак"
+    },
+    {
+      "id": "wbbk",
+      "cells": [
+        {
+          "criterionId": "expiry-inbound",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "lot-inbound",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "lot-separation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "exception-handling",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "unit-reconciliation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "code-traceability",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "fbo-handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "operational-case",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "status": "exhausted_public_confirmation",
+          "rawValue": null,
+          "adverseBounds": [
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "WBBK"
+    },
+    {
+      "id": "fullbox",
+      "cells": [
+        {
+          "criterionId": "expiry-inbound",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "lot-inbound",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "lot-separation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "exception-handling",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "unit-reconciliation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "code-traceability",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "fbo-handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "operational-case",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "name": "ФуллБокс"
+    },
+    {
+      "id": "rodnoy-dom",
+      "cells": [
+        {
+          "criterionId": "expiry-inbound",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "lot-inbound",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "status": "exhausted_public_confirmation",
+          "rawValue": null,
+          "adverseBounds": [
+            0,
+            0
+          ]
+        },
+        {
+          "criterionId": "lot-separation",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "status": "exhausted_public_confirmation",
+          "rawValue": null,
+          "adverseBounds": [
+            0,
+            0
+          ]
+        },
+        {
+          "criterionId": "exception-handling",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "unit-reconciliation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "code-traceability",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "fbo-handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "operational-case",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "status": "exhausted_public_confirmation",
+          "rawValue": null,
+          "adverseBounds": [
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "Родной Дом"
+    },
+    {
+      "id": "free-lines",
+      "cells": [
+        {
+          "criterionId": "expiry-inbound",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "lot-inbound",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "lot-separation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "exception-handling",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "unit-reconciliation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "code-traceability",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "fbo-handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "operational-case",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "name": "Free Lines"
+    },
+    {
+      "id": "full-rewell",
+      "cells": [
+        {
+          "criterionId": "expiry-inbound",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "lot-inbound",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "lot-separation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "exception-handling",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "unit-reconciliation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "code-traceability",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "fbo-handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "operational-case",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "status": "exhausted_public_confirmation",
+          "rawValue": null,
+          "adverseBounds": [
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "Full Rewell"
+    },
+    {
+      "id": "logidex",
+      "cells": [
+        {
+          "criterionId": "expiry-inbound",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "lot-inbound",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "lot-separation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "exception-handling",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "unit-reconciliation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "code-traceability",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "fbo-handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "operational-case",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "status": "exhausted_public_confirmation",
+          "rawValue": null,
+          "adverseBounds": [
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "LOGIDEX"
+    },
+    {
+      "id": "sdt",
+      "cells": [
+        {
+          "criterionId": "expiry-inbound",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "lot-inbound",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "lot-separation",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "status": "exhausted_public_confirmation",
+          "rawValue": null,
+          "adverseBounds": [
+            0,
+            0
+          ]
+        },
+        {
+          "criterionId": "exception-handling",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "unit-reconciliation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "code-traceability",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "status": "partial_evidence_after_two_checks",
+          "rawValue": 0.5,
+          "adverseBounds": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "criterionId": "fbo-handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "status": "sufficient",
+          "rawValue": 1,
+          "adverseBounds": [
+            1,
+            1
+          ]
+        },
+        {
+          "criterionId": "operational-case",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "status": "exhausted_public_confirmation",
+          "rawValue": null,
+          "adverseBounds": [
+            0,
+            0
+          ]
+        }
+      ],
+      "name": "СДТ"
+    }
+  ],
+  "targetId": "prep-center"
+}

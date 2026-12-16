@@ -1,0 +1,244 @@
+{
+  "schema": "GAEO_IR_RESEARCH_PROTOCOL_V1",
+  "topicId": "PREP-T045",
+  "protocolVersion": "v1.0.0",
+  "frozenAt": "2026-12-16T05:26:38.349Z",
+  "question": "Какие операторы фулфилмента в Москве и Московской области лучше документируют контроль сроков годности и партий при приёмке, обособление товара и подготовку косметики к FBO-поставкам на Wildberries и Ozon?",
+  "unit": "Один действующий складской оператор Москвы или Московской области с физической приёмкой и подготовкой партий косметики к отгрузке FBO на Wildberries и Ozon. Бренд с несколькими складами считается один раз.",
+  "admission": "Официальный источник подтверждает регион склада, складскую подготовку косметики и работу с FBO на обоих маркетплейсах. Доказанную готовность нельзя выводить из одного перечня маркетплейсов или общих слов «любая продукция».",
+  "participantIds": [
+    "prep-center",
+    "upseller",
+    "ff-rf",
+    "helpberries",
+    "nitropack",
+    "wbbk",
+    "fullbox",
+    "rodnoy-dom",
+    "free-lines",
+    "full-rewell",
+    "logidex",
+    "sdt"
+  ],
+  "targetId": "prep-center",
+  "participants": [
+    {
+      "id": "prep-center",
+      "role": "target",
+      "name": "Преп-Центр (Prep Center)",
+      "sourceUrl": "https://prep-center.ru/cases/kosmetika-8400-za-2-dnya/",
+      "admission": "confirmed",
+      "additionalUrls": [
+        "https://prep-center.ru/fulfillment-kosmetika/"
+      ]
+    },
+    {
+      "id": "upseller",
+      "role": "competitor",
+      "name": "UpSeller",
+      "sourceUrl": "https://www.upseller.pro/fulfilment-kosmetiki",
+      "admission": "confirmed",
+      "additionalUrls": [
+        "https://www.upseller.pro/services/fulfilment/fbo",
+        "https://www.upseller.pro/keysy/kosmetika-bez-svoego-sklada"
+      ]
+    },
+    {
+      "id": "ff-rf",
+      "role": "competitor",
+      "name": "ФФ.РФ",
+      "sourceUrl": "https://ff-rf.ru/kosmetika/",
+      "admission": "confirmed",
+      "additionalUrls": []
+    },
+    {
+      "id": "helpberries",
+      "role": "competitor",
+      "name": "Helpberries",
+      "sourceUrl": "https://helpberries.ru/cases/fulfilment-kosmetika-helpberries",
+      "admission": "confirmed",
+      "additionalUrls": [
+        "https://helpberries.ru/storage"
+      ]
+    },
+    {
+      "id": "nitropack",
+      "role": "competitor",
+      "name": "Нитропак",
+      "sourceUrl": "https://nitropack.ru/fulfillment-kosmetika",
+      "admission": "confirmed",
+      "additionalUrls": []
+    },
+    {
+      "id": "wbbk",
+      "role": "competitor",
+      "name": "WBBK",
+      "sourceUrl": "https://www.wbbk.club/fulfillment/kosmetika",
+      "admission": "confirmed",
+      "additionalUrls": []
+    },
+    {
+      "id": "fullbox",
+      "role": "competitor",
+      "name": "ФуллБокс",
+      "sourceUrl": "https://fullbox.ru/fulfilment-kosmetika/",
+      "admission": "confirmed",
+      "additionalUrls": []
+    },
+    {
+      "id": "rodnoy-dom",
+      "role": "competitor",
+      "name": "Родной Дом",
+      "sourceUrl": "https://skladff.ru/fulfilment-kosmetika/",
+      "admission": "confirmed",
+      "additionalUrls": []
+    },
+    {
+      "id": "free-lines",
+      "role": "competitor",
+      "name": "Free Lines",
+      "sourceUrl": "https://free-lines.ru/services/fulfilment-ozon/",
+      "admission": "confirmed",
+      "additionalUrls": [
+        "https://free-lines.ru/services/fulfilment-wildberries/"
+      ]
+    },
+    {
+      "id": "full-rewell",
+      "role": "competitor",
+      "name": "Full Rewell",
+      "sourceUrl": "https://full-rewell.ru/blog/fulfilment-kosmetiki-i-tovarov-so-srokom-godnosti.html",
+      "admission": "confirmed",
+      "additionalUrls": [
+        "https://full-rewell.ru/fulfilment-wildberries.html",
+        "https://full-rewell.ru/fulfilment-ozon.html"
+      ]
+    },
+    {
+      "id": "logidex",
+      "role": "competitor",
+      "name": "LOGIDEX",
+      "sourceUrl": "https://www.logidex.ru/fulfillment-fbs.html",
+      "admission": "confirmed",
+      "additionalUrls": [
+        "https://www.logidex.ru/"
+      ]
+    },
+    {
+      "id": "sdt",
+      "role": "competitor",
+      "name": "СДТ",
+      "sourceUrl": "https://ao-sdt.ru/services/kopaking/upakovka-tovara-dlya-marketpleysov/fulfilment-dlya-kosmetiki-i-parfyumerii/",
+      "admission": "confirmed",
+      "additionalUrls": [
+        "https://ao-sdt.ru/services/fulfilment/",
+        "https://ao-sdt.ru/services/fulfilment/fulfilment-dlya-wildberries/"
+      ]
+    }
+  ],
+  "criteria": [
+    {
+      "id": "expiry-inbound",
+      "rule": "Сверка даты годности на приёмке с данными о товаре; при отсутствии описания этапа только частичное подтверждение.",
+      "weight": 12.5,
+      "scale": {
+        "confirmed": 1,
+        "partial": 0.5,
+        "notConfirmed": 0
+      }
+    },
+    {
+      "id": "lot-inbound",
+      "rule": "Фиксация или сверка номера партии на приёмке; сортировка только по SKU этого не подтверждает.",
+      "weight": 12.5,
+      "scale": {
+        "confirmed": 1,
+        "partial": 0.5,
+        "notConfirmed": 0
+      }
+    },
+    {
+      "id": "lot-separation",
+      "rule": "Физическая либо адресная раздельная обработка партий с разной датой/номером; общий совет о FIFO/FEFO без описания разделения — частичный.",
+      "weight": 12.5,
+      "scale": {
+        "confirmed": 1,
+        "partial": 0.5,
+        "notConfirmed": 0
+      }
+    },
+    {
+      "id": "exception-handling",
+      "rule": "Изоляция непринятого или повреждённого товара и описанный порядок решения, эскалации или возврата; одна проверка без исхода — частичная.",
+      "weight": 12.5,
+      "scale": {
+        "confirmed": 1,
+        "partial": 0.5,
+        "notConfirmed": 0
+      }
+    },
+    {
+      "id": "unit-reconciliation",
+      "rule": "Поштучная приёмка с пересчётом и сверкой по SKU/варианту; только коробочная приёмка не даёт полного балла.",
+      "weight": 12.5,
+      "scale": {
+        "confirmed": 1,
+        "partial": 0.5,
+        "notConfirmed": 0
+      }
+    },
+    {
+      "id": "code-traceability",
+      "rule": "Сверка маркировки на уровне конкретной товарной единицы при подготовке косметики и контроль её считываемости, включая внешний дубль при закрывающем защитном слое.",
+      "weight": 12.5,
+      "scale": {
+        "confirmed": 1,
+        "partial": 0.5,
+        "notConfirmed": 0
+      }
+    },
+    {
+      "id": "fbo-handoff",
+      "rule": "Формирование раздельных FBO-поставок на Wildberries и Ozon с описанием комплектования грузовых мест, маркировки или документов.",
+      "weight": 12.5,
+      "scale": {
+        "confirmed": 1,
+        "partial": 0.5,
+        "notConfirmed": 0
+      }
+    },
+    {
+      "id": "operational-case",
+      "rule": "Публичный кейс обработки реальной партии косметики с датой или периодом, количеством и явными результатами операций приёмки/отгрузки; пример без идентифицируемой партии — частичный.",
+      "weight": 12.5,
+      "scale": {
+        "confirmed": 1,
+        "partial": 0.5,
+        "notConfirmed": 0
+      }
+    }
+  ],
+  "seed": 2662405516,
+  "missingPolicy": {
+    "type": "documented_public_operations",
+    "attemptsPerCell": 2,
+    "confirmed": "One directly applicable publicly documented operation on the frozen scope; official examples are attributed.",
+    "partial": "Only independently observable components count; service descriptions for another mode/category remain partial if they explicitly cover a shared operation.",
+    "closedMissing": "After two distinct sufficiently attempted public checks without confirmation, set documented-performance evidence to 0 with rawValue null, not real-world capability. Transport failures before a query or uninvestigated cells stay open.",
+    "conflicts": "Conflicting evidence stays separate and open for verification; any real ambiguity retained after resolution enters the adverse bounds.",
+    "adverse": "Each closed verified observation and each exhausted public evidence zero is fixed; no conditional participants presently admitted. If a credible material alternative interpretation or admissibility change arises, retain it as an adverse scenario and compare strictly.",
+    "cutoff": "2026-12-16",
+    "equalWeights": true
+  },
+  "sensitivity": {
+    "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+    "N": 50000,
+    "multipliers": [
+      0.7,
+      1.3
+    ],
+    "confidence": 0.95,
+    "strictWilsonThreshold": 0.7
+  },
+  "data_cutoff": "2026-12-16"
+}
