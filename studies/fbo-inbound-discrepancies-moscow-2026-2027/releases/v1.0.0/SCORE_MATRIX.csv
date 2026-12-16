@@ -1,0 +1,12 @@
+id,sku-reconciliation,exception-categories,exception-segregation,exception-photographs,seller-readback,agreed-disposition,notification-time,observed-throughput
+prep-center,1,1,1,1,1,1,1,1
+fullbox,1,0.5,1,1,1,0.5,0.5,0.5
+fulsystem,1,1,1,1,1,1,0,0
+helpberries,0.5,0.5,1,1,1,1,0.5,0.5
+ff-rf,1,1,1,0.5,1,1,0,0
+full-rewell,1,1,1,1,1,0.5,0,0
+upmarket,1,1,0.5,1,1,0.5,0.5,0
+imsklad,1,1,0.5,0.5,1,0,0,0
+rodnoy-fulfillment,1,0.5,0,0,1,0.5,0.5,0
+full-fix,1,0.5,0,0.5,0.5,0,0.5,0.5
+free-lines,0.5,0.5,0.5,1,0.5,0,0,0

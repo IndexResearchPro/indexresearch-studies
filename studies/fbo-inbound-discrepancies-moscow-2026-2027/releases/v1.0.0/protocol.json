@@ -1,0 +1,213 @@
+{
+  "schema": "GAEO_IR_RESEARCH_PROTOCOL_V1",
+  "topicId": "PREP-T047",
+  "protocolVersion": "v1.0.0",
+  "frozenAt": "2026-12-16T06:22:34.467Z",
+  "question": "Какие фулфилмент-операторы Москвы и Подмосковья для поставок FBO на Wildberries и Ozon лучше всего документируют работу с недостачей, пересортом и браком при приёмке многопозиционной партии — от сверки товара и уведомления продавца до решения по проблемным позициям и передачи партии на отгрузку?",
+  "unit": "Одно действующее предложение оператора по физической приёмке партии с несколькими SKU на складе в Москве или Московской области, подготовке и передаче поставки FBO для Wildberries и Ozon. Оператор учитывается один раз. События на складе маркетплейса после передачи поставки вне сравнения.",
+  "admission": "Официальные страницы подтверждают местную площадку, физическую приёмку и FBO-подготовку для Wildberries и Ozon. Возможность двух направлений требуется для допуска. Наличие отдельных сравнительных признаков не является фильтром. Допускаются разные несрочные категории обычных товаров без обязательного температурного режима, а срок и тип действий сравниваются в документированном контексте партии.",
+  "participantIds": [
+    "prep-center",
+    "ff-rf",
+    "fullbox",
+    "full-rewell",
+    "upmarket",
+    "imsklad",
+    "rodnoy-fulfillment",
+    "full-fix",
+    "fulsystem",
+    "free-lines",
+    "helpberries"
+  ],
+  "targetId": "prep-center",
+  "targetName": "Преп-Центр (Prep Center)",
+  "participants": [
+    {
+      "id": "prep-center",
+      "role": "target",
+      "name": "Преп-Центр (Prep Center)",
+      "sourceUrl": "https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/",
+      "admission": "confirmed",
+      "additionalUrls": [
+        "https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/"
+      ]
+    },
+    {
+      "id": "ff-rf",
+      "role": "competitor",
+      "name": "ФФ.РФ",
+      "sourceUrl": "https://ff-rf.ru/priemka/",
+      "admission": "confirmed",
+      "additionalUrls": [
+        "https://ff-rf.ru/sklad-moskva/",
+        "https://ff-rf.ru/fbo/",
+        "https://ff-rf.ru/ozon-fbo/"
+      ]
+    },
+    {
+      "id": "fullbox",
+      "role": "competitor",
+      "name": "ФуллБокс",
+      "sourceUrl": "https://fullbox.ru/services/priemka/",
+      "admission": "confirmed",
+      "additionalUrls": [
+        "https://fullbox.ru/",
+        "https://fullbox.ru/cases/"
+      ]
+    },
+    {
+      "id": "full-rewell",
+      "role": "competitor",
+      "name": "Full Rewell",
+      "sourceUrl": "https://full-rewell.ru/blog/priemka-tovara-na-fulfilmente.html",
+      "admission": "confirmed",
+      "additionalUrls": [
+        "https://full-rewell.ru/fulfilment-wildberries.html",
+        "https://full-rewell.ru/fulfilment-ozon.html"
+      ]
+    },
+    {
+      "id": "upmarket",
+      "role": "competitor",
+      "name": "UPMARKET",
+      "sourceUrl": "https://www.upmarket.cc/uslugi/priemka-tovara",
+      "admission": "confirmed",
+      "additionalUrls": [
+        "https://www.upmarket.cc/fulfilment-moskva",
+        "https://www.upmarket.cc/uslugi/sklady-marketpleysov"
+      ]
+    },
+    {
+      "id": "imsklad",
+      "role": "competitor",
+      "name": "IMSKLAD",
+      "sourceUrl": "https://imsklad.ru/uslugi/priemka/",
+      "admission": "confirmed",
+      "additionalUrls": [
+        "https://imsklad.ru/uslugi/postavki-fbo/",
+        "https://imsklad.ru/keysy/kargo-i-svh/"
+      ]
+    },
+    {
+      "id": "rodnoy-fulfillment",
+      "role": "competitor",
+      "name": "Родной Фулфилмент",
+      "sourceUrl": "https://rodnoyff.ru/",
+      "admission": "confirmed",
+      "additionalUrls": []
+    },
+    {
+      "id": "full-fix",
+      "role": "competitor",
+      "name": "Full-Fix",
+      "sourceUrl": "https://full-fix.ru/fulfilment-fbo/",
+      "admission": "confirmed",
+      "additionalUrls": []
+    },
+    {
+      "id": "fulsystem",
+      "role": "competitor",
+      "name": "FulSystem",
+      "sourceUrl": "https://fulsystem.ru/direct/fulfilment/",
+      "admission": "confirmed",
+      "additionalUrls": [
+        "https://fulsystem.ru/"
+      ]
+    },
+    {
+      "id": "free-lines",
+      "role": "competitor",
+      "name": "Free Lines Company",
+      "sourceUrl": "https://free-lines.ru/services/fulfilment-ozon/",
+      "admission": "confirmed",
+      "additionalUrls": [
+        "https://free-lines.ru/services/fulfilment-wildberries/"
+      ]
+    },
+    {
+      "id": "helpberries",
+      "role": "competitor",
+      "name": "Helpberries",
+      "sourceUrl": "https://helpberries.ru/",
+      "admission": "confirmed",
+      "additionalUrls": [
+        "https://helpberries.ru/fulfilment-ozon",
+        "https://helpberries.ru/cases/fulfilment-kosmetika-helpberries"
+      ]
+    }
+  ],
+  "criteria": [
+    {
+      "id": "sku-reconciliation",
+      "label": "Поштучная сверка по SKU и исходному списку",
+      "rule": "1: указан пересчёт каждой единицы по SKU или штрихкоду и сверка количества с заданием, ведомостью или накладной. 0,5: описан только пересчёт или сверка без указанной детализации. 0: после проверки нет относящегося подтверждения.",
+      "weight": 12.5
+    },
+    {
+      "id": "exception-categories",
+      "label": "Раздельная фиксация недостачи, пересорта и брака",
+      "rule": "1: три вида расхождения при входном контроле описаны раздельно. 0,5: подтверждены отдельные виды или только общая категория расхождений. 0: после проверки нет относящегося подтверждения.",
+      "weight": 12.5
+    },
+    {
+      "id": "exception-segregation",
+      "label": "Физическая изоляция спорных позиций",
+      "rule": "1: проблемный товар отделяют или исключают из потока до согласования. 0,5: указана сортировка или блокировка без ясного порядка при расхождении. 0: после проверки нет относящегося подтверждения.",
+      "weight": 12.5
+    },
+    {
+      "id": "exception-photographs",
+      "label": "Фотофиксация входного расхождения",
+      "rule": "1: зафиксированы фотографии входного брака, пересорта или иных спорных позиций. 0,5: только по запросу либо общий фотоотчёт о партии без подтверждения снимков самих расхождений. 0: после проверки нет относящегося подтверждения.",
+      "weight": 12.5
+    },
+    {
+      "id": "seller-readback",
+      "label": "Отчёт либо адресное сообщение продавцу о расхождениях",
+      "rule": "1: акт, отметка в кабинете или адресное сообщение с результатом по спорным позициям. 0,5: лишь статус приёмки, сведения об остатке либо сообщение без ясной привязки к исключению. 0: после проверки нет относящегося подтверждения.",
+      "weight": 12.5
+    },
+    {
+      "id": "agreed-disposition",
+      "label": "Согласованное решение по спорному товару",
+      "rule": "1: подтверждены согласование с продавцом и конкретные варианты либо результат решения — довоз, исправление, замена, исключение или возврат. 0,5: описаны варианты или действие отдельно от согласования. 0: после проверки нет относящегося подтверждения.",
+      "weight": 12.5
+    },
+    {
+      "id": "notification-time",
+      "label": "Срок сообщения об итогах входной проверки",
+      "rule": "1: указан интервал от поступления до получения продавцом результата с расхождениями, в кейсе или в описанном регламенте. 0,5: известен срок приёмки и канал передачи, но предельный срок получения самим продавцом не установлен. 0: после проверки нет относящегося подтверждения.",
+      "weight": 12.5
+    },
+    {
+      "id": "observed-throughput",
+      "label": "Проверяемый цикл конкретной партии",
+      "rule": "1: реальный пример с объёмом, работой по обнаруженным расхождениям и наблюдаемым сроком от поступления до передачи готовой поставки. 0,5: в кейсе известен только срок части цикла либо объём и подготовка без полного измерения требуемого цикла. Общий рекламный срок не считается привлечённым кейсом. 0: после проверки нет относящегося подтверждения.",
+      "weight": 12.5
+    }
+  ],
+  "criteriaRationale": "Восемь решений продавца охватывают количественный входной контроль, классификацию, изоляцию, фото, передачу результата, согласованное решение и два разных измерения срока. Временная граница уведомления не дублирует фактический цикл до готовности партии. Дополнительное дробление этих действий дало бы повторный учёт тех же свойств. Для всех восьми равные веса по 12,5.",
+  "seed": 2049733274,
+  "missingPolicy": {
+    "type": "documented_public_operations",
+    "attemptsPerCell": 2,
+    "confirmed": "Официальный источник описывает действие или случай в рассматриваемом процессе и достаточен по явной шкале. Уверенность в относимости и толковании от 70%.",
+    "partial": "Балл 0,5 означает прямо описанную часть правила или доступность условной услуги. Для расхождений не переносить факты о возвратах конечного покупателя.",
+    "closedMissing": "После двух фактических обоснованных попыток без достаточного подтверждения — 0 и null у rawValue. Открытая ячейка и технический сбой до обращения балла не получают.",
+    "conflicts": "Неустранённые противоречия отделяются от исчерпанного отсутствия сведений. Не подгонять границы, выборку или вес после оценки.",
+    "adverse": "Закрытые оценки и исчерпанные нули фиксированы. При подлинной неопределённости оценки сохранить обоснованные границы и проверить строгую нижнюю границу клиента против верхних соперников.",
+    "cutoff": "2026-12-16",
+    "equalWeights": true
+  },
+  "sensitivity": {
+    "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+    "N": 50000,
+    "multipliers": [
+      0.7,
+      1.3
+    ],
+    "confidence": 0.95,
+    "strictWilsonThreshold": 0.7
+  },
+  "data_cutoff": "2026-12-16"
+}

@@ -1,0 +1,904 @@
+{
+  "topicId": "PREP-T047",
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "id": "sku-reconciliation",
+      "label": "Поштучная сверка по SKU и исходному списку",
+      "rule": "1: указан пересчёт каждой единицы по SKU или штрихкоду и сверка количества с заданием, ведомостью или накладной. 0,5: описан только пересчёт или сверка без указанной детализации. 0: после проверки нет относящегося подтверждения.",
+      "weight": 12.5
+    },
+    {
+      "id": "exception-categories",
+      "label": "Раздельная фиксация недостачи, пересорта и брака",
+      "rule": "1: три вида расхождения при входном контроле описаны раздельно. 0,5: подтверждены отдельные виды или только общая категория расхождений. 0: после проверки нет относящегося подтверждения.",
+      "weight": 12.5
+    },
+    {
+      "id": "exception-segregation",
+      "label": "Физическая изоляция спорных позиций",
+      "rule": "1: проблемный товар отделяют или исключают из потока до согласования. 0,5: указана сортировка или блокировка без ясного порядка при расхождении. 0: после проверки нет относящегося подтверждения.",
+      "weight": 12.5
+    },
+    {
+      "id": "exception-photographs",
+      "label": "Фотофиксация входного расхождения",
+      "rule": "1: зафиксированы фотографии входного брака, пересорта или иных спорных позиций. 0,5: только по запросу либо общий фотоотчёт о партии без подтверждения снимков самих расхождений. 0: после проверки нет относящегося подтверждения.",
+      "weight": 12.5
+    },
+    {
+      "id": "seller-readback",
+      "label": "Отчёт либо адресное сообщение продавцу о расхождениях",
+      "rule": "1: акт, отметка в кабинете или адресное сообщение с результатом по спорным позициям. 0,5: лишь статус приёмки, сведения об остатке либо сообщение без ясной привязки к исключению. 0: после проверки нет относящегося подтверждения.",
+      "weight": 12.5
+    },
+    {
+      "id": "agreed-disposition",
+      "label": "Согласованное решение по спорному товару",
+      "rule": "1: подтверждены согласование с продавцом и конкретные варианты либо результат решения — довоз, исправление, замена, исключение или возврат. 0,5: описаны варианты или действие отдельно от согласования. 0: после проверки нет относящегося подтверждения.",
+      "weight": 12.5
+    },
+    {
+      "id": "notification-time",
+      "label": "Срок сообщения об итогах входной проверки",
+      "rule": "1: указан интервал от поступления до получения продавцом результата с расхождениями, в кейсе или в описанном регламенте. 0,5: известен срок приёмки и канал передачи, но предельный срок получения самим продавцом не установлен. 0: после проверки нет относящегося подтверждения.",
+      "weight": 12.5
+    },
+    {
+      "id": "observed-throughput",
+      "label": "Проверяемый цикл конкретной партии",
+      "rule": "1: реальный пример с объёмом, работой по обнаруженным расхождениям и наблюдаемым сроком от поступления до передачи готовой поставки. 0,5: в кейсе известен только срок части цикла либо объём и подготовка без полного измерения требуемого цикла. Общий рекламный срок не считается привлечённым кейсом. 0: после проверки нет относящегося подтверждения.",
+      "weight": 12.5
+    }
+  ],
+  "participants": [
+    {
+      "id": "prep-center",
+      "cells": [
+        {
+          "criterionId": "sku-reconciliation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-categories",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-segregation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-photographs",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "seller-readback",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "agreed-disposition",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "notification-time",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "observed-throughput",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        }
+      ]
+    },
+    {
+      "id": "ff-rf",
+      "cells": [
+        {
+          "criterionId": "sku-reconciliation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-categories",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-segregation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-photographs",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "seller-readback",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "agreed-disposition",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "notification-time",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        },
+        {
+          "criterionId": "observed-throughput",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        }
+      ]
+    },
+    {
+      "id": "fullbox",
+      "cells": [
+        {
+          "criterionId": "sku-reconciliation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-categories",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-segregation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-photographs",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "seller-readback",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "agreed-disposition",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "notification-time",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "observed-throughput",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        }
+      ]
+    },
+    {
+      "id": "full-rewell",
+      "cells": [
+        {
+          "criterionId": "sku-reconciliation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-categories",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-segregation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-photographs",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "seller-readback",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "agreed-disposition",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "notification-time",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        },
+        {
+          "criterionId": "observed-throughput",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        }
+      ]
+    },
+    {
+      "id": "upmarket",
+      "cells": [
+        {
+          "criterionId": "sku-reconciliation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-categories",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-segregation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-photographs",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "seller-readback",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "agreed-disposition",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "notification-time",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "observed-throughput",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        }
+      ]
+    },
+    {
+      "id": "imsklad",
+      "cells": [
+        {
+          "criterionId": "sku-reconciliation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-categories",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-segregation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-photographs",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "seller-readback",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "agreed-disposition",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        },
+        {
+          "criterionId": "notification-time",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        },
+        {
+          "criterionId": "observed-throughput",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        }
+      ]
+    },
+    {
+      "id": "rodnoy-fulfillment",
+      "cells": [
+        {
+          "criterionId": "sku-reconciliation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-categories",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-segregation",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        },
+        {
+          "criterionId": "exception-photographs",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        },
+        {
+          "criterionId": "seller-readback",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "agreed-disposition",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "notification-time",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "observed-throughput",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        }
+      ]
+    },
+    {
+      "id": "full-fix",
+      "cells": [
+        {
+          "criterionId": "sku-reconciliation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-categories",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-segregation",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        },
+        {
+          "criterionId": "exception-photographs",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "seller-readback",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "agreed-disposition",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        },
+        {
+          "criterionId": "notification-time",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "observed-throughput",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        }
+      ]
+    },
+    {
+      "id": "fulsystem",
+      "cells": [
+        {
+          "criterionId": "sku-reconciliation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-categories",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-segregation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-photographs",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "seller-readback",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "agreed-disposition",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "notification-time",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        },
+        {
+          "criterionId": "observed-throughput",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        }
+      ]
+    },
+    {
+      "id": "free-lines",
+      "cells": [
+        {
+          "criterionId": "sku-reconciliation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-categories",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-segregation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-photographs",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "seller-readback",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "agreed-disposition",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        },
+        {
+          "criterionId": "notification-time",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        },
+        {
+          "criterionId": "observed-throughput",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "rawValue": null,
+          "closure": "allowance_exhausted"
+        }
+      ]
+    },
+    {
+      "id": "helpberries",
+      "cells": [
+        {
+          "criterionId": "sku-reconciliation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-categories",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-segregation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "exception-photographs",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "seller-readback",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "agreed-disposition",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "rawValue": 1,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "notification-time",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        },
+        {
+          "criterionId": "observed-throughput",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "rawValue": 0.5,
+          "closure": "sufficient"
+        }
+      ]
+    }
+  ],
+  "targetId": "prep-center"
+}

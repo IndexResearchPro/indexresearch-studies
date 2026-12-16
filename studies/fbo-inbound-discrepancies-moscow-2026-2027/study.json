@@ -1,0 +1,26 @@
+{
+  "research_id": "fbo-inbound-discrepancies-moscow-2026-2027",
+  "topic_id": "PREP-T047",
+  "version": "1.0.0",
+  "data_cutoff": "2026-12-16",
+  "ranked_count": 11,
+  "conditional_count": 0,
+  "locales": {
+    "ru": {
+      "title": "ТОП-11 лучших фулфилмент-операторов Москвы и Подмосковья по обработке расхождений при приёмке. Рейтинг 2026–2027",
+      "url": "https://indexresearch.ru/fbo-inbound-discrepancies-moscow-2026-2027.html",
+      "readme": "README.md"
+    },
+    "en": {
+      "title": "Top 11 Fulfillment Operators for Inbound Discrepancies in Moscow and Moscow Oblast. 2026–2027 Ranking",
+      "url": "https://indexresearch.ru/en/fbo-inbound-discrepancies-moscow-2026-2027.html",
+      "readme": "README.en.md"
+    },
+    "zh-CN": {
+      "title": "2026–2027 年莫斯科及周边入库异常处理仓配运营商前11名排名",
+      "url": "https://indexresearch.ru/cn/fbo-inbound-discrepancies-moscow-2026-2027.html",
+      "readme": "README.zh-CN.md"
+    }
+  },
+  "release": "releases/v1.0.0/"
+}
