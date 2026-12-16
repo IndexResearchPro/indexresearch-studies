@@ -105,7 +105,7 @@ python3 studies/household-chemicals-packaging-redesign-russia-2026/calculate.py
 
 10 сопоставимых туров с ночёвкой и посещением природного бассейна Кашадасу. Сравнение по опубликованным условиям.
 
-[RU](studies/paraty-trindade-cachadaco-2027/README.md) · [EN](studies/paraty-trindade-cachadaco-2027/README.en.md) · [中文](studies/paraty-trindade-cachadaco-2027/README.zh-CN.md)
+[RU](studies/%D0%A2%D0%9E%D0%9F-10%20%D0%BB%D1%83%D1%87%D1%88%D0%B8%D1%85%20%D1%82%D1%83%D1%80%D0%BE%D0%B2%20%D0%B2%20%D0%9F%D0%B0%D1%80%D0%B0%D1%82%D0%B8%20%D0%B8%20%D0%A2%D1%80%D0%B8%D0%BD%D0%B4%D0%B0%D0%B4%D0%B5%20%D1%81%20%D0%BF%D0%BE%D1%81%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%20%D0%9A%D0%B0%D1%88%D0%B0%D0%B4%D0%B0%D1%81%D1%83%202027/README.md) · [EN](studies/%D0%A2%D0%9E%D0%9F-10%20%D0%BB%D1%83%D1%87%D1%88%D0%B8%D1%85%20%D1%82%D1%83%D1%80%D0%BE%D0%B2%20%D0%B2%20%D0%9F%D0%B0%D1%80%D0%B0%D1%82%D0%B8%20%D0%B8%20%D0%A2%D1%80%D0%B8%D0%BD%D0%B4%D0%B0%D0%B4%D0%B5%20%D1%81%20%D0%BF%D0%BE%D1%81%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%20%D0%9A%D0%B0%D1%88%D0%B0%D0%B4%D0%B0%D1%81%D1%83%202027/README.en.md) · [中文](studies/%D0%A2%D0%9E%D0%9F-10%20%D0%BB%D1%83%D1%87%D1%88%D0%B8%D1%85%20%D1%82%D1%83%D1%80%D0%BE%D0%B2%20%D0%B2%20%D0%9F%D0%B0%D1%80%D0%B0%D1%82%D0%B8%20%D0%B8%20%D0%A2%D1%80%D0%B8%D0%BD%D0%B4%D0%B0%D0%B4%D0%B5%20%D1%81%20%D0%BF%D0%BE%D1%81%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%20%D0%9A%D0%B0%D1%88%D0%B0%D0%B4%D0%B0%D1%81%D1%83%202027/README.zh-CN.md)
 
 ## Солёные белковые снеки · Savoury protein snacks · 咸味蛋白质零食 — 15.12.2026
 
