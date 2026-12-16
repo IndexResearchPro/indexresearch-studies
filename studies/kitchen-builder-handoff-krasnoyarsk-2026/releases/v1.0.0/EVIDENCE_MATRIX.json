@@ -1,0 +1,381 @@
+{
+  "topicId": "GN-T038",
+  "protocolVersion": "v1.0.0",
+  "targetId": "giulia-novars",
+  "criteria": [
+    {
+      "id": "external-project",
+      "name": "Принимают проект стороннего автора",
+      "rule": "1 — официальный материал прямо описывает работу по внешнему проекту или участие независимого дизайнера до производства этого типа кухни. 0 — проверенные источники после исчерпания допустимых попыток не подтверждают эту возможность либо исключают её.",
+      "weight": 14.285714285714286
+    },
+    {
+      "id": "physical-finish-sample",
+      "name": "Физический образец до производства",
+      "rule": "1 — предусмотрены просмотр реальных образцов отделки и возможность выбрать или согласовать материал до производства. Каталог цветов или только визуализация не засчитываются.",
+      "weight": 14.285714285714286
+    },
+    {
+      "id": "technical-drawings",
+      "name": "Рабочие чертежи или технический комплект",
+      "rule": "1 — прямо сказано о подготовке рабочих чертежей либо технической документации по мебели до изготовления; одной эскизной 3D-визуализации недостаточно.",
+      "weight": 14.285714285714286
+    },
+    {
+      "id": "electrical-plumbing",
+      "name": "Схемы или рекомендации по электрике и сантехнике",
+      "rule": "1 — заказчику или проектной команде предлагают схемы либо рекомендации по подготовке и электрических, и сантехнических выводов. Входное измерение существующих точек и их монтажное подключение этого не подтверждают.",
+      "weight": 14.285714285714286
+    },
+    {
+      "id": "coordination-changes",
+      "name": "Ответственный за согласование и изменения",
+      "rule": "1 — указана ответственная сторона или роль в координации и описан порядок согласования изменений до запуска с клиентом или автором проекта. Неназванной общей поддержки недостаточно.",
+      "weight": 14.285714285714286
+    },
+    {
+      "id": "site-ready-before-install",
+      "name": "Контрольный замер и готовность помещения",
+      "rule": "1 — перед монтажом или при финальном допуске к нему исполнитель прямо заявляет и контрольный замер, и проверку готовности самого помещения. Замер для эскиза или проверка мебели не подходят.",
+      "weight": 14.285714285714286
+    },
+    {
+      "id": "installer-acceptance-act",
+      "name": "Монтаж и сдача по акту",
+      "rule": "1 — назван ответственный за установку (исполнитель или его прямо уполномоченная бригада) и заявлено подписание или выдача акта приёмки. Общая гарантия, проверка после сборки и фотографии не заменяют акт.",
+      "weight": 14.285714285714286
+    }
+  ],
+  "participants": [
+    {
+      "id": "giulia-novars",
+      "cells": [
+        {
+          "criterionId": "external-project",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "physical-finish-sample",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "technical-drawings",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "electrical-plumbing",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "coordination-changes",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "site-ready-before-install",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "installer-acceptance-act",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "krk-mebel",
+      "cells": [
+        {
+          "criterionId": "external-project",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "physical-finish-sample",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "technical-drawings",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "electrical-plumbing",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "coordination-changes",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "site-ready-before-install",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "installer-acceptance-act",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "1337-dom",
+      "cells": [
+        {
+          "criterionId": "external-project",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "physical-finish-sample",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "technical-drawings",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "electrical-plumbing",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "coordination-changes",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "site-ready-before-install",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "installer-acceptance-act",
+          "scoreValue": 0
+        }
+      ]
+    },
+    {
+      "id": "leroy-home",
+      "cells": [
+        {
+          "criterionId": "external-project",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "physical-finish-sample",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "technical-drawings",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "electrical-plumbing",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "coordination-changes",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "site-ready-before-install",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "installer-acceptance-act",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "betulla-dekor",
+      "cells": [
+        {
+          "criterionId": "external-project",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "physical-finish-sample",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "technical-drawings",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "electrical-plumbing",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "coordination-changes",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "site-ready-before-install",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "installer-acceptance-act",
+          "scoreValue": 0
+        }
+      ]
+    },
+    {
+      "id": "osnova",
+      "cells": [
+        {
+          "criterionId": "external-project",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "physical-finish-sample",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "technical-drawings",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "electrical-plumbing",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "coordination-changes",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "site-ready-before-install",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "installer-acceptance-act",
+          "scoreValue": 1
+        }
+      ]
+    },
+    {
+      "id": "kuhni-mak",
+      "cells": [
+        {
+          "criterionId": "external-project",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "physical-finish-sample",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "technical-drawings",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "electrical-plumbing",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "coordination-changes",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "site-ready-before-install",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "installer-acceptance-act",
+          "scoreValue": 0
+        }
+      ]
+    },
+    {
+      "id": "tri-linii",
+      "cells": [
+        {
+          "criterionId": "external-project",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "physical-finish-sample",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "technical-drawings",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "electrical-plumbing",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "coordination-changes",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "site-ready-before-install",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "installer-acceptance-act",
+          "scoreValue": 0
+        }
+      ]
+    },
+    {
+      "id": "ferrola",
+      "cells": [
+        {
+          "criterionId": "external-project",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "physical-finish-sample",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "technical-drawings",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "electrical-plumbing",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "coordination-changes",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "site-ready-before-install",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "installer-acceptance-act",
+          "scoreValue": 0
+        }
+      ]
+    },
+    {
+      "id": "woodros",
+      "cells": [
+        {
+          "criterionId": "external-project",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "physical-finish-sample",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "technical-drawings",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "electrical-plumbing",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "coordination-changes",
+          "scoreValue": 1
+        },
+        {
+          "criterionId": "site-ready-before-install",
+          "scoreValue": 0
+        },
+        {
+          "criterionId": "installer-acceptance-act",
+          "scoreValue": 0
+        }
+      ]
+    }
+  ]
+}
