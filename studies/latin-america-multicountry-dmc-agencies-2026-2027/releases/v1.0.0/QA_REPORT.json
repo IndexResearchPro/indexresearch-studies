@@ -1,0 +1,12 @@
+{
+  "topicId": "ADA-T046",
+  "protocolVersion": "v1.0.0",
+  "researchSourceRevision": "550b69c9c4156f5b582c4a815bd3ad10d8b3f9fa",
+  "cells": 96,
+  "participants": 12,
+  "reproductionMatched": true,
+  "prepublicationThreeLinkPairChecksPassed": true,
+  "sharedShellTestsPassed": true,
+  "readerContentsPassed": true,
+  "faqPerLocale": 8
+}

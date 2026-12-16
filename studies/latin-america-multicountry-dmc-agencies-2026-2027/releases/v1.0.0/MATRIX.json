@@ -1,0 +1,809 @@
+{
+  "topicId": "ADA-T046",
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "id": "route",
+      "weight": 12.5,
+      "rule": "1 — по дням раскрыта программа с посещениями или услугами в обеих странах; 0,5 — последовательность стран и конкретные остановки подтверждены без разбивки по дням. 0 — подтверждено отсутствие признака или его публичное подтверждение не найдено после двух адресных попыток; отсутствие сведений указывается отдельно."
+    },
+    {
+      "id": "coordination",
+      "weight": 12.5,
+      "rule": "1 — сказано, кто координирует приём и услуги в обеих странах через одну команду, профиль или запрос; 0,5 — указаны региональная сеть и координация без ясного общего процесса по одному запросу. 0 — подтверждено отсутствие признака или его публичное подтверждение не найдено после двух адресных попыток; отсутствие сведений указывается отдельно."
+    },
+    {
+      "id": "handoff",
+      "weight": 12.5,
+      "rule": "1 — на конкретном примере одновременно описаны межстрановой переход или рейс и связанный трансфер, приём либо следующая услуга; 0,5 — подтверждены только межстрановой транспорт или обещание общей логистики. 0 — подтверждено отсутствие признака или его публичное подтверждение не найдено после двух адресных попыток; отсутствие сведений указывается отдельно."
+    },
+    {
+      "id": "agency",
+      "weight": 12.5,
+      "rule": "1 — прямо закреплено, что продажа, клиентская связь или бренд остаются у агентства, а принимающая сторона ведёт оперативное обслуживание; 0,5 — есть агентский формат, white label или партнёрский кабинет, но роли не разделены явно. 0 — подтверждено отсутствие признака или его публичное подтверждение не найдено после двух адресных попыток; отсутствие сведений указывается отдельно."
+    },
+    {
+      "id": "quote",
+      "weight": 12.5,
+      "rule": "1 — показаны состав услуг, исключения и условие цены или тарифа в одном документе либо в связанной процедуре расчёта; 0,5 — есть опубликованные тарифы, смета или часть списка услуг, но без полной структуры. 0 — подтверждено отсутствие признака или его публичное подтверждение не найдено после двух адресных попыток; отсутствие сведений указывается отдельно."
+    },
+    {
+      "id": "confirm",
+      "weight": 12.5,
+      "rule": "1 — есть письменное подтверждение после проверки наличия либо агентский процесс, где различимы предложенный и подтверждённый статусы; 0,5 — заявлены бронирование или кабинет агентства без ясного различия статусов и правил подтверждения. 0 — подтверждено отсутствие признака или его публичное подтверждение не найдено после двух адресных попыток; отсутствие сведений указывается отдельно."
+    },
+    {
+      "id": "realized",
+      "weight": 12.5,
+      "rule": "1 — описана выполненная поездка по двум странам с деталями операций; 0,5 — подтверждено, что поездка по двум странам состоялась, но операционных подробностей недостаточно. 0 — подтверждено отсутствие признака или его публичное подтверждение не найдено после двух адресных попыток; отсутствие сведений указывается отдельно."
+    },
+    {
+      "id": "support",
+      "weight": 12.5,
+      "rule": "1 — указан понятный контакт команды в поездке и порядок изменения услуг либо круглосуточное оперативное обращение; 0,5 — раскрыт только контакт или только общий режим поддержки, без второго элемента. 0 — подтверждено отсутствие признака или его публичное подтверждение не найдено после двух адресных попыток; отсутствие сведений указывается отдельно."
+    }
+  ],
+  "participants": [
+    {
+      "id": "ada-tours",
+      "cells": [
+        {
+          "criterionId": "route",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "coordination",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "agency",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "quote",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "confirm",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "realized",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "support",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "quimbaya-latin-america",
+      "cells": [
+        {
+          "criterionId": "route",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "coordination",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "agency",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "quote",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "confirm",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "realized",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "support",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "gaston-sacaze",
+      "cells": [
+        {
+          "criterionId": "route",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "coordination",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "agency",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "quote",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "confirm",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "realized",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "support",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "metropolitan-touring",
+      "cells": [
+        {
+          "criterionId": "route",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "coordination",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "agency",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "quote",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "confirm",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "realized",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "support",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "trips-southamerica",
+      "cells": [
+        {
+          "criterionId": "route",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "coordination",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "agency",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "quote",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "confirm",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "realized",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "support",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "latin-trails",
+      "cells": [
+        {
+          "criterionId": "route",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "coordination",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "agency",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "quote",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "confirm",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "realized",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "support",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "south-american-tours",
+      "cells": [
+        {
+          "criterionId": "route",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "coordination",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "agency",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "quote",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "confirm",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "realized",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "support",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "south-andes-travel",
+      "cells": [
+        {
+          "criterionId": "route",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "coordination",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "agency",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "quote",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "confirm",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "realized",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "support",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "logistur-dmc",
+      "cells": [
+        {
+          "criterionId": "route",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "coordination",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "agency",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "quote",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "confirm",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "realized",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "support",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "latventure",
+      "cells": [
+        {
+          "criterionId": "route",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "coordination",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "agency",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "quote",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "confirm",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "realized",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "support",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "pure-travel-group",
+      "cells": [
+        {
+          "criterionId": "route",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "coordination",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "agency",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "quote",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "confirm",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "realized",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "support",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "condor-travel",
+      "cells": [
+        {
+          "criterionId": "route",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "coordination",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "handoff",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "agency",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "quote",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "confirm",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "realized",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "support",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "targetId": "ada-tours",
+  "participantIds": [
+    "ada-tours",
+    "quimbaya-latin-america",
+    "gaston-sacaze",
+    "metropolitan-touring",
+    "trips-southamerica",
+    "latin-trails",
+    "south-american-tours",
+    "south-andes-travel",
+    "logistur-dmc",
+    "latventure",
+    "pure-travel-group",
+    "condor-travel"
+  ],
+  "order": [
+    "ada-tours",
+    "quimbaya-latin-america",
+    "gaston-sacaze",
+    "metropolitan-touring",
+    "trips-southamerica",
+    "latin-trails",
+    "south-american-tours",
+    "south-andes-travel",
+    "logistur-dmc",
+    "latventure",
+    "pure-travel-group",
+    "condor-travel"
+  ]
+}

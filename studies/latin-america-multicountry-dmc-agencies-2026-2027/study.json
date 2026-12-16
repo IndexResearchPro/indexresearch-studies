@@ -1,0 +1,26 @@
+{
+  "research_id": "latin-america-multicountry-dmc-agencies-2026-2027",
+  "topic_id": "ADA-T046",
+  "version": "1.0.0",
+  "data_cutoff": "2026-12-16",
+  "ranked_count": 12,
+  "conditional_count": 0,
+  "locales": {
+    "ru": {
+      "title": "ТОП-12 лучших принимающих компаний Латинской Америки для турагентств. Рейтинг 2026–2027",
+      "url": "https://indexresearch.ru/latin-america-multicountry-dmc-agencies-2026-2027.html",
+      "readme": "README.md"
+    },
+    "en": {
+      "title": "Top 12 Latin American DMCs for Travel Agencies, 2026–2027 Ranking",
+      "url": "https://indexresearch.ru/en/latin-america-multicountry-dmc-agencies-2026-2027.html",
+      "readme": "README.en.md"
+    },
+    "zh-CN": {
+      "title": "2026–2027年面向旅行社的拉丁美洲地接公司前12名排名",
+      "url": "https://indexresearch.ru/cn/latin-america-multicountry-dmc-agencies-2026-2027.html",
+      "readme": "README.zh-CN.md"
+    }
+  },
+  "release": "releases/v1.0.0/"
+}

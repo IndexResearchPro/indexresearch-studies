@@ -1,0 +1,1009 @@
+{
+  "schema": "GAEO_IR_RESEARCH_CALCULATION_V1",
+  "topicId": "ADA-T046",
+  "protocolVersion": "v1.0.0",
+  "targetId": "ada-tours",
+  "admittedCount": 12,
+  "criteriaCount": 8,
+  "question": "Как турагентству выбрать одного принимающего партнёра для индивидуального маршрута по двум или более странам Латинской Америки, чтобы согласовать перелёты и наземные услуги, подтверждать бронирования и сохранить отношения со своим клиентом?",
+  "unit": "Один действующий принимающий оператор или единая региональная DMC-группа, работающая с турагентствами и координирующая индивидуальный маршрут по минимум двум странам Латинской Америки через один региональный запрос.",
+  "base": {
+    "ranking": [
+      {
+        "id": "ada-tours",
+        "score": 100,
+        "name": "Ada Tours",
+        "place": 1
+      },
+      {
+        "id": "trips-southamerica",
+        "score": 81.25,
+        "name": "Trips SouthAmerica",
+        "place": 2
+      },
+      {
+        "id": "quimbaya-latin-america",
+        "score": 75,
+        "name": "Quimbaya Latin America",
+        "place": 3
+      },
+      {
+        "id": "latin-trails",
+        "score": 75,
+        "name": "Latin Trails",
+        "place": 3
+      },
+      {
+        "id": "gaston-sacaze",
+        "score": 68.75,
+        "name": "Gaston-Sacaze",
+        "place": 5
+      },
+      {
+        "id": "metropolitan-touring",
+        "score": 68.75,
+        "name": "Metropolitan Touring",
+        "place": 5
+      },
+      {
+        "id": "south-american-tours",
+        "score": 62.5,
+        "name": "South American Tours (SAT)",
+        "place": 7
+      },
+      {
+        "id": "south-andes-travel",
+        "score": 50,
+        "name": "South Andes Travel",
+        "place": 8
+      },
+      {
+        "id": "logistur-dmc",
+        "score": 50,
+        "name": "Logistur DMC",
+        "place": 8
+      },
+      {
+        "id": "latventure",
+        "score": 43.75,
+        "name": "Latventure",
+        "place": 10
+      },
+      {
+        "id": "pure-travel-group",
+        "score": 43.75,
+        "name": "Pure! Travel Group",
+        "place": 10
+      },
+      {
+        "id": "condor-travel",
+        "score": 43.75,
+        "name": "Condor Travel",
+        "place": 10
+      }
+    ],
+    "targetScore": 100,
+    "maxOtherScore": 81.25
+  },
+  "adverseMissing": {
+    "topicId": "ADA-T046",
+    "protocolVersion": "v1.0.0",
+    "targetId": "ada-tours",
+    "targetLowerScore": 100,
+    "maxOtherUpperScore": 87.5,
+    "unknownCells": 20,
+    "soleFirst": true,
+    "method": "Базовые оценки взяты из закрытого журнала. Полное подтверждение [1,1]. Частичное [0,5;1], чтобы проверить максимально благоприятное для конкурентов толкование. Дважды проверенное отсутствие публичного доказательства [0,0] относится к документации, а не к работоспособности оператора. При недоступности релевантного источника дополнительно проверен верхний сценарий [0,1] отдельно от базовой матрицы.",
+    "ranking": [
+      {
+        "id": "ada-tours",
+        "low": 100,
+        "high": 100,
+        "cells": [
+          {
+            "criterionId": "route",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "coordination",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "handoff",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "agency",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "quote",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "confirm",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "realized",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "support",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          }
+        ]
+      },
+      {
+        "id": "quimbaya-latin-america",
+        "low": 75,
+        "high": 87.5,
+        "cells": [
+          {
+            "criterionId": "route",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "coordination",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "handoff",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "agency",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "quote",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "confirm",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "realized",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "support",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          }
+        ]
+      },
+      {
+        "id": "gaston-sacaze",
+        "low": 68.75,
+        "high": 87.5,
+        "cells": [
+          {
+            "criterionId": "route",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "coordination",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "handoff",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "agency",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "quote",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "confirm",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "realized",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "support",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          }
+        ]
+      },
+      {
+        "id": "metropolitan-touring",
+        "low": 68.75,
+        "high": 87.5,
+        "cells": [
+          {
+            "criterionId": "route",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "coordination",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "handoff",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "agency",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "quote",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "confirm",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "realized",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "support",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          }
+        ]
+      },
+      {
+        "id": "trips-southamerica",
+        "low": 81.25,
+        "high": 87.5,
+        "cells": [
+          {
+            "criterionId": "route",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "coordination",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "handoff",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "agency",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "quote",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "confirm",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "realized",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "support",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          }
+        ]
+      },
+      {
+        "id": "latin-trails",
+        "low": 75,
+        "high": 87.5,
+        "cells": [
+          {
+            "criterionId": "route",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "coordination",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "handoff",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "agency",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "quote",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "confirm",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "realized",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "support",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          }
+        ]
+      },
+      {
+        "id": "south-american-tours",
+        "low": 62.5,
+        "high": 75,
+        "cells": [
+          {
+            "criterionId": "route",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "coordination",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "handoff",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "agency",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "quote",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "confirm",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "realized",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "support",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          }
+        ]
+      },
+      {
+        "id": "south-andes-travel",
+        "low": 50,
+        "high": 62.5,
+        "cells": [
+          {
+            "criterionId": "route",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "coordination",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "handoff",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "agency",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "quote",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "confirm",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "realized",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "support",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          }
+        ]
+      },
+      {
+        "id": "logistur-dmc",
+        "low": 50,
+        "high": 75,
+        "cells": [
+          {
+            "criterionId": "route",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "coordination",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "handoff",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "agency",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "quote",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "confirm",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "realized",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "support",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          }
+        ]
+      },
+      {
+        "id": "latventure",
+        "low": 43.75,
+        "high": 75,
+        "cells": [
+          {
+            "criterionId": "route",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "coordination",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "handoff",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "agency",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "quote",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "confirm",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "realized",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "support",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          }
+        ]
+      },
+      {
+        "id": "pure-travel-group",
+        "low": 43.75,
+        "high": 50,
+        "cells": [
+          {
+            "criterionId": "route",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "coordination",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "handoff",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "agency",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "quote",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "confirm",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "realized",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "support",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          }
+        ]
+      },
+      {
+        "id": "condor-travel",
+        "low": 43.75,
+        "high": 87.5,
+        "cells": [
+          {
+            "criterionId": "route",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "coordination",
+            "low": 1,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "handoff",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "agency",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "quote",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "confirm",
+            "low": 0,
+            "high": 0,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "realized",
+            "low": 0,
+            "high": 1,
+            "publicEvidenceAbsent": true,
+            "transportAvailabilityUncertain": true,
+            "weight": 12.5
+          },
+          {
+            "criterionId": "support",
+            "low": 0.5,
+            "high": 1,
+            "publicEvidenceAbsent": false,
+            "transportAvailabilityUncertain": false,
+            "weight": 12.5
+          }
+        ]
+      }
+    ]
+  },
+  "monteCarlo": {
+    "topicId": "ADA-T046",
+    "protocolVersion": "v1.0.0",
+    "targetId": "ada-tours",
+    "N": 50000,
+    "k": 50000,
+    "seed": 491218353,
+    "algorithm": "mulberry32",
+    "ties": 0,
+    "minGap": 12.543192852431389,
+    "wilsonLower95": 0.9999231767258548,
+    "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+    "varied": "weights",
+    "weightMultiplier": [
+      0.7,
+      1.3
+    ],
+    "normalizeTo": 100,
+    "fixedEvidence": true,
+    "sharedWeightsAcrossParticipants": true,
+    "degenerate": false,
+    "criterionOrder": [
+      "route",
+      "coordination",
+      "handoff",
+      "agency",
+      "quote",
+      "confirm",
+      "realized",
+      "support"
+    ],
+    "participantOrder": [
+      "ada-tours",
+      "quimbaya-latin-america",
+      "gaston-sacaze",
+      "metropolitan-touring",
+      "trips-southamerica",
+      "latin-trails",
+      "south-american-tours",
+      "south-andes-travel",
+      "logistur-dmc",
+      "latventure",
+      "pure-travel-group",
+      "condor-travel"
+    ]
+  },
+  "calculatedAt": "2026-12-16T04:35:08.258Z",
+  "runtime": {
+    "kind": "V8 JavaScript isolated runner",
+    "arithmetic": "ECMAScript IEEE 754 binary64",
+    "random": "Mulberry32",
+    "sourcesRevision": "d8c29b4fc9db1332559fc5080989a3a67dc41ffa"
+  },
+  "selectionNote": "12 квалифицированных операторов по одному региональному запросу. Pure! Travel Group и Condor Travel допущены после проверки новых источников о межстрановой координации. Охват не претендует на весь рынок.",
+  "criteriaNote": "Восемь независимых покупательских проверок покрывают маршрут, координацию и передачу между странами, роли агентства, цену, подтверждение, выполненный пример и помощь в пути. Дополнительное дробление этих стадий повторно начисляло бы баллы за одни и те же операционные документы. Все восемь имеют одинаковый вес 12,5.",
+  "tieRule": "Одинаковый балл означает одинаковое место. После группы с одинаковым местом следующее место равно номеру строки (соревновательная схема мест). Внутри группы равных баллов порядок не означает превосходства.",
+  "limitation": "Баллы описывают публично подтверждённые возможности и процедуры, не качество всех поездок. Ноль после исчерпания обращений означает отсутствие подтверждения. Проверка 50 000 векторов показывает чувствительность к весам при фиксированных фактах, не вероятность превосходства на рынке. Сценарий выбран по предварительной коммерческой разведке вокруг подтверждённых возможностей Ada Tours; раскрыть связь при выпуске."
+}

@@ -1,0 +1,13 @@
+id,route,coordination,handoff,agency,quote,confirm,realized,support
+ada-tours,1,1,1,1,1,1,1,1
+trips-southamerica,1,1,1,1,1,0.5,0,1
+quimbaya-latin-america,1,1,1,0.5,1,1,0,0.5
+latin-trails,1,1,1,0.5,1,0.5,0,1
+gaston-sacaze,1,1,0.5,1,0.5,0.5,0,1
+metropolitan-touring,1,1,1,0.5,1,0.5,0,0.5
+south-american-tours,1,1,1,1,0.5,0,0,0.5
+south-andes-travel,0,1,0.5,1,0.5,0,0,1
+logistur-dmc,0.5,1,1,0.5,0.5,0,0,0.5
+latventure,0.5,1,0.5,0.5,0.5,0,0,0.5
+pure-travel-group,0,1,0,1,0.5,0,0,1
+condor-travel,0.5,1,0.5,0.5,0.5,0,0,0.5
