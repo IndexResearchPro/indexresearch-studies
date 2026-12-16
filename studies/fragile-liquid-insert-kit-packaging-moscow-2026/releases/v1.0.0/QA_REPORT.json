@@ -1,0 +1,9 @@
+{
+  "topicId": "PREP-T044",
+  "protocolVersion": "v1.0.0",
+  "rankedCount": 10,
+  "criteriaCount": 7,
+  "faqEach": 9,
+  "ruVolume": "draft/ru.html: 24273 chars (required 15000-25000), FAQ 9 (min 7) PASS\ndraft/README.md: 24863 chars (required 15000-25000), FAQ 9 (min 7) PASS\n",
+  "date": "2026-12-16"
+}

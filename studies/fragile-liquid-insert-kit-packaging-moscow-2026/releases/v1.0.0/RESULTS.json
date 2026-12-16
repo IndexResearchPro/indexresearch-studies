@@ -1,0 +1,96 @@
+{
+  "targetId": "prep-center",
+  "base": {
+    "ranking": [
+      {
+        "id": "prep-center",
+        "score": 92.85714285714288,
+        "place": 1,
+        "name": "Преп-Центр"
+      },
+      {
+        "id": "helpberries",
+        "score": 64.28571428571429,
+        "place": 2,
+        "name": "Helpberries"
+      },
+      {
+        "id": "upmarket",
+        "score": 39.285714285714285,
+        "place": 3,
+        "name": "UPMARKET"
+      },
+      {
+        "id": "rodnoy-dom",
+        "score": 35.714285714285715,
+        "place": 4,
+        "name": "Родной Дом"
+      },
+      {
+        "id": "ff-rf",
+        "score": 35.714285714285715,
+        "place": 4,
+        "name": "ФФ.РФ"
+      },
+      {
+        "id": "fullbox",
+        "score": 35.714285714285715,
+        "place": 4,
+        "name": "ФуллБокс"
+      },
+      {
+        "id": "wbbk",
+        "score": 32.142857142857146,
+        "place": 7,
+        "name": "WBBK"
+      },
+      {
+        "id": "ilff",
+        "score": 32.142857142857146,
+        "place": 7,
+        "name": "ILFF"
+      },
+      {
+        "id": "skorosklad",
+        "score": 32.142857142857146,
+        "place": 7,
+        "name": "Скоросклад"
+      },
+      {
+        "id": "nitropack",
+        "score": 32.142857142857146,
+        "place": 7,
+        "name": "Нитропак"
+      }
+    ],
+    "targetScore": 92.85714285714288,
+    "maxOtherScore": 64.28571428571429
+  },
+  "adverseMissing": {
+    "targetLowerScore": 89.28571428571429,
+    "maxOtherUpperScore": 85.71428571428572,
+    "highestRivalId": "helpberries"
+  },
+  "monteCarlo": {
+    "N": 50000,
+    "k": 50000,
+    "seed": 158181402,
+    "algorithm": "mulberry32",
+    "ties": 0,
+    "minGap": 20.5845118931054,
+    "wilsonLower95": 0.9999231767258548,
+    "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+    "varied": "weights",
+    "weightMultiplier": [
+      0.7,
+      1.3
+    ],
+    "normalizeTo": 100,
+    "fixedEvidence": true,
+    "sharedWeightsAcrossParticipants": true,
+    "degenerate": false,
+    "winnerIndicatorConstant": true,
+    "marginVaries": true,
+    "componentwiseDominance": true
+  }
+}

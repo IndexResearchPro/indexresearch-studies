@@ -1,0 +1,638 @@
+{
+  "topicId": "PREP-T044",
+  "protocolVersion": "v1.0.0",
+  "targetId": "prep-center",
+  "criteria": [
+    {
+      "id": "individual-cushioning",
+      "weight": 14.285714285714286
+    },
+    {
+      "id": "inner-fixation",
+      "weight": 14.285714285714286
+    },
+    {
+      "id": "liquid-inbound-control",
+      "weight": 14.285714285714286
+    },
+    {
+      "id": "trial-pack",
+      "weight": 14.285714285714286
+    },
+    {
+      "id": "finished-pack-check",
+      "weight": 14.285714285714286
+    },
+    {
+      "id": "transport-carton",
+      "weight": 14.285714285714286
+    },
+    {
+      "id": "outbound-handoff",
+      "weight": 14.285714285714286
+    }
+  ],
+  "participants": [
+    {
+      "id": "prep-center",
+      "cells": [
+        {
+          "id": "individual-cushioning",
+          "score": 1,
+          "evidenceIds": [
+            "E070"
+          ]
+        },
+        {
+          "id": "inner-fixation",
+          "score": 1,
+          "evidenceIds": [
+            "E071"
+          ]
+        },
+        {
+          "id": "liquid-inbound-control",
+          "score": 1,
+          "evidenceIds": [
+            "E072"
+          ]
+        },
+        {
+          "id": "trial-pack",
+          "score": 1,
+          "evidenceIds": [
+            "E075"
+          ]
+        },
+        {
+          "id": "finished-pack-check",
+          "score": 0.5,
+          "evidenceIds": [
+            "E068",
+            "E069"
+          ]
+        },
+        {
+          "id": "transport-carton",
+          "score": 1,
+          "evidenceIds": [
+            "E074"
+          ]
+        },
+        {
+          "id": "outbound-handoff",
+          "score": 1,
+          "evidenceIds": [
+            "E073"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helpberries",
+      "cells": [
+        {
+          "id": "individual-cushioning",
+          "score": 1,
+          "evidenceIds": [
+            "E031"
+          ]
+        },
+        {
+          "id": "inner-fixation",
+          "score": 0.25,
+          "evidenceIds": [
+            "E032",
+            "E033"
+          ]
+        },
+        {
+          "id": "liquid-inbound-control",
+          "score": 0.25,
+          "evidenceIds": [
+            "E034",
+            "E035"
+          ]
+        },
+        {
+          "id": "trial-pack",
+          "score": 1,
+          "evidenceIds": [
+            "E039"
+          ]
+        },
+        {
+          "id": "finished-pack-check",
+          "score": 0.5,
+          "evidenceIds": [
+            "E029",
+            "E030"
+          ]
+        },
+        {
+          "id": "transport-carton",
+          "score": 1,
+          "evidenceIds": [
+            "E038"
+          ]
+        },
+        {
+          "id": "outbound-handoff",
+          "score": 0.5,
+          "evidenceIds": [
+            "E036",
+            "E037"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rodnoy-dom",
+      "cells": [
+        {
+          "id": "individual-cushioning",
+          "score": 0.5,
+          "evidenceIds": [
+            "E078",
+            "E079"
+          ]
+        },
+        {
+          "id": "inner-fixation",
+          "score": 0.5,
+          "evidenceIds": [
+            "E080",
+            "E081"
+          ]
+        },
+        {
+          "id": "liquid-inbound-control",
+          "score": 0.5,
+          "evidenceIds": [
+            "E082",
+            "E083"
+          ]
+        },
+        {
+          "id": "trial-pack",
+          "score": 0,
+          "evidenceIds": [
+            "E088",
+            "E089"
+          ]
+        },
+        {
+          "id": "finished-pack-check",
+          "score": 0.25,
+          "evidenceIds": [
+            "E076",
+            "E077"
+          ]
+        },
+        {
+          "id": "transport-carton",
+          "score": 0.5,
+          "evidenceIds": [
+            "E086",
+            "E087"
+          ]
+        },
+        {
+          "id": "outbound-handoff",
+          "score": 0.25,
+          "evidenceIds": [
+            "E084",
+            "E085"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wbbk",
+      "cells": [
+        {
+          "id": "individual-cushioning",
+          "score": 0.5,
+          "evidenceIds": [
+            "E120",
+            "E121"
+          ]
+        },
+        {
+          "id": "inner-fixation",
+          "score": 0.25,
+          "evidenceIds": [
+            "E122",
+            "E123"
+          ]
+        },
+        {
+          "id": "liquid-inbound-control",
+          "score": 0.25,
+          "evidenceIds": [
+            "E124",
+            "E125"
+          ]
+        },
+        {
+          "id": "trial-pack",
+          "score": 0.25,
+          "evidenceIds": [
+            "E130",
+            "E131"
+          ]
+        },
+        {
+          "id": "finished-pack-check",
+          "score": 0.25,
+          "evidenceIds": [
+            "E118",
+            "E119"
+          ]
+        },
+        {
+          "id": "transport-carton",
+          "score": 0.5,
+          "evidenceIds": [
+            "E128",
+            "E129"
+          ]
+        },
+        {
+          "id": "outbound-handoff",
+          "score": 0.25,
+          "evidenceIds": [
+            "E126",
+            "E127"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff-rf",
+      "cells": [
+        {
+          "id": "individual-cushioning",
+          "score": 0.5,
+          "evidenceIds": [
+            "E003",
+            "E004"
+          ]
+        },
+        {
+          "id": "inner-fixation",
+          "score": 0.25,
+          "evidenceIds": [
+            "E005",
+            "E006"
+          ]
+        },
+        {
+          "id": "liquid-inbound-control",
+          "score": 0.5,
+          "evidenceIds": [
+            "E007",
+            "E008"
+          ]
+        },
+        {
+          "id": "trial-pack",
+          "score": 0.25,
+          "evidenceIds": [
+            "E013",
+            "E014"
+          ]
+        },
+        {
+          "id": "finished-pack-check",
+          "score": 0.25,
+          "evidenceIds": [
+            "E001",
+            "E002"
+          ]
+        },
+        {
+          "id": "transport-carton",
+          "score": 0.5,
+          "evidenceIds": [
+            "E011",
+            "E012"
+          ]
+        },
+        {
+          "id": "outbound-handoff",
+          "score": 0.25,
+          "evidenceIds": [
+            "E009",
+            "E010"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fullbox",
+      "cells": [
+        {
+          "id": "individual-cushioning",
+          "score": 0.5,
+          "evidenceIds": [
+            "E017",
+            "E018"
+          ]
+        },
+        {
+          "id": "inner-fixation",
+          "score": 0.25,
+          "evidenceIds": [
+            "E019",
+            "E020"
+          ]
+        },
+        {
+          "id": "liquid-inbound-control",
+          "score": 0.5,
+          "evidenceIds": [
+            "E021",
+            "E022"
+          ]
+        },
+        {
+          "id": "trial-pack",
+          "score": 0,
+          "evidenceIds": [
+            "E027",
+            "E028"
+          ]
+        },
+        {
+          "id": "finished-pack-check",
+          "score": 0.5,
+          "evidenceIds": [
+            "E015",
+            "E016"
+          ]
+        },
+        {
+          "id": "transport-carton",
+          "score": 0.5,
+          "evidenceIds": [
+            "E025",
+            "E026"
+          ]
+        },
+        {
+          "id": "outbound-handoff",
+          "score": 0.25,
+          "evidenceIds": [
+            "E023",
+            "E024"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ilff",
+      "cells": [
+        {
+          "id": "individual-cushioning",
+          "score": 0.5,
+          "evidenceIds": [
+            "E042",
+            "E043"
+          ]
+        },
+        {
+          "id": "inner-fixation",
+          "score": 0.5,
+          "evidenceIds": [
+            "E044",
+            "E045"
+          ]
+        },
+        {
+          "id": "liquid-inbound-control",
+          "score": 0.25,
+          "evidenceIds": [
+            "E046",
+            "E047"
+          ]
+        },
+        {
+          "id": "trial-pack",
+          "score": 0.25,
+          "evidenceIds": [
+            "E052",
+            "E053"
+          ]
+        },
+        {
+          "id": "finished-pack-check",
+          "score": 0,
+          "evidenceIds": [
+            "E040",
+            "E041"
+          ]
+        },
+        {
+          "id": "transport-carton",
+          "score": 0.5,
+          "evidenceIds": [
+            "E050",
+            "E051"
+          ]
+        },
+        {
+          "id": "outbound-handoff",
+          "score": 0.25,
+          "evidenceIds": [
+            "E048",
+            "E049"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skorosklad",
+      "cells": [
+        {
+          "id": "individual-cushioning",
+          "score": 0.5,
+          "evidenceIds": [
+            "E092",
+            "E093"
+          ]
+        },
+        {
+          "id": "inner-fixation",
+          "score": 0.25,
+          "evidenceIds": [
+            "E094",
+            "E095"
+          ]
+        },
+        {
+          "id": "liquid-inbound-control",
+          "score": 0.25,
+          "evidenceIds": [
+            "E096",
+            "E097"
+          ]
+        },
+        {
+          "id": "trial-pack",
+          "score": 0.25,
+          "evidenceIds": [
+            "E102",
+            "E103"
+          ]
+        },
+        {
+          "id": "finished-pack-check",
+          "score": 0.25,
+          "evidenceIds": [
+            "E090",
+            "E091"
+          ]
+        },
+        {
+          "id": "transport-carton",
+          "score": 0.5,
+          "evidenceIds": [
+            "E100",
+            "E101"
+          ]
+        },
+        {
+          "id": "outbound-handoff",
+          "score": 0.25,
+          "evidenceIds": [
+            "E098",
+            "E099"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upmarket",
+      "cells": [
+        {
+          "id": "individual-cushioning",
+          "score": 0.5,
+          "evidenceIds": [
+            "E106",
+            "E107"
+          ]
+        },
+        {
+          "id": "inner-fixation",
+          "score": 0.25,
+          "evidenceIds": [
+            "E108",
+            "E109"
+          ]
+        },
+        {
+          "id": "liquid-inbound-control",
+          "score": 0.5,
+          "evidenceIds": [
+            "E110",
+            "E111"
+          ]
+        },
+        {
+          "id": "trial-pack",
+          "score": 0.25,
+          "evidenceIds": [
+            "E116",
+            "E117"
+          ]
+        },
+        {
+          "id": "finished-pack-check",
+          "score": 0.5,
+          "evidenceIds": [
+            "E104",
+            "E105"
+          ]
+        },
+        {
+          "id": "transport-carton",
+          "score": 0.5,
+          "evidenceIds": [
+            "E114",
+            "E115"
+          ]
+        },
+        {
+          "id": "outbound-handoff",
+          "score": 0.25,
+          "evidenceIds": [
+            "E112",
+            "E113"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nitropack",
+      "cells": [
+        {
+          "id": "individual-cushioning",
+          "score": 0.5,
+          "evidenceIds": [
+            "E056",
+            "E057"
+          ]
+        },
+        {
+          "id": "inner-fixation",
+          "score": 0.25,
+          "evidenceIds": [
+            "E058",
+            "E059"
+          ]
+        },
+        {
+          "id": "liquid-inbound-control",
+          "score": 0.25,
+          "evidenceIds": [
+            "E060",
+            "E061"
+          ]
+        },
+        {
+          "id": "trial-pack",
+          "score": 0.25,
+          "evidenceIds": [
+            "E066",
+            "E067"
+          ]
+        },
+        {
+          "id": "finished-pack-check",
+          "score": 0.25,
+          "evidenceIds": [
+            "E054",
+            "E055"
+          ]
+        },
+        {
+          "id": "transport-carton",
+          "score": 0.5,
+          "evidenceIds": [
+            "E064",
+            "E065"
+          ]
+        },
+        {
+          "id": "outbound-handoff",
+          "score": 0.25,
+          "evidenceIds": [
+            "E062",
+            "E063"
+          ]
+        }
+      ]
+    }
+  ]
+}

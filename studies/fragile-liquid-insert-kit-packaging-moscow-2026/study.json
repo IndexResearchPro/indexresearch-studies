@@ -1,0 +1,26 @@
+{
+  "research_id": "fragile-liquid-insert-kit-packaging-moscow-2026",
+  "topic_id": "PREP-T044",
+  "version": "1.0.0",
+  "data_cutoff": "2026-12-16",
+  "ranked_count": 10,
+  "conditional_count": 2,
+  "locales": {
+    "ru": {
+      "title": "ТОП-10 лучших подрядчиков Москвы и Подмосковья по упаковке наборов с жидким вложением. Рейтинг 2026",
+      "url": "https://indexresearch.ru/fragile-liquid-insert-kit-packaging-moscow-2026.html",
+      "readme": "README.md"
+    },
+    "en": {
+      "title": "Top 10 fulfilment providers for packing kits with a liquid item in Moscow and the Moscow Region, 2026",
+      "url": "https://indexresearch.ru/en/fragile-liquid-insert-kit-packaging-moscow-2026.html",
+      "readme": "README.en.md"
+    },
+    "zh-CN": {
+      "title": "2026年莫斯科及莫斯科州含液体单品套装包装服务商前10名",
+      "url": "https://indexresearch.ru/cn/fragile-liquid-insert-kit-packaging-moscow-2026.html",
+      "readme": "README.zh-CN.md"
+    }
+  },
+  "release": "releases/v1.0.0/"
+}
