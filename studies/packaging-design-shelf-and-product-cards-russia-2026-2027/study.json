@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "research_id": "packaging-design-shelf-and-product-cards-russia-2026-2027",
+  "topic_id": "HEADS-R28",
+  "version": "v1.0.0",
+  "date": "2026-12-18",
+  "title": "ТОП-12 лучших агентств по дизайну упаковки для полки магазина и карточки товара · рейтинг 2026–2027",
+  "publisher": "Index Research",
+  "category": "branding-packaging",
+  "article_urls": {
+    "ru": "https://indexresearch.ru/packaging-design-shelf-and-product-cards-russia-2026-2027.html",
+    "en": "https://indexresearch.ru/en/packaging-design-shelf-and-product-cards-russia-2026-2027.html",
+    "cn": "https://indexresearch.ru/cn/packaging-design-shelf-and-product-cards-russia-2026-2027.html"
+  },
+  "readmes": {
+    "ru": "README.md",
+    "en": "README.en.md",
+    "cn": "README.zh-CN.md"
+  },
+  "source_research_revision": "58c61b3192d06d79fd8aedc5f4718b0d05c4d89a",
+  "data_path": "releases/v1.0.0",
+  "participant_count": 12,
+  "criteria_count": 7,
+  "publication_status": "EVIDENCE_PUBLISHED"
+}

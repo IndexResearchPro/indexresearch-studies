@@ -1,0 +1,714 @@
+{
+  "topicId": "HEADS-R28",
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "id": "authored_cards",
+      "weight": 22,
+      "rule": "A. Повторяемость работы самого агентства над графикой карточек, включая главное изображение или расширенное содержание. Считай случаи разработки артефактов по общей шкале, концепция 0,5. Одна карточка продавца или рекламный баннер без атрибуции не подтверждает работу.",
+      "why": "Заказчику важно получить готовые материалы и понимать, нужна ли отдельная команда для карточек. Несколько заказов показывают повторяемость услуги."
+    },
+    {
+      "id": "linked_live",
+      "weight": 14,
+      "rule": "B. Подтверждённое совместное внедрение узнаваемых элементов упаковки и графики действующей карточки конкретной позиции при явной атрибуции вклада агентства. Считай связанные независимые заказы. Верстка из портфолио и наличие товара в интернете сами по себе внедрение не подтверждают.",
+      "why": "Покупатель сталкивается с реально опубликованным оформлением, а заказчику важно увидеть, как система работает после передачи макетов."
+    },
+    {
+      "id": "pack_navigation",
+      "weight": 18,
+      "rule": "C. Повторяемость решений по различению вариантов на лицевой стороне физической упаковки: явно названы вариант и механизм маркировки (цвет, графика, подпись, код или указатель свойства). Считай независимые заказы. Не начисляй за общий логотип или голое число SKU.",
+      "why": "Помогает покупателю найти именно нужный вкус, объём, формат или назначение."
+    },
+    {
+      "id": "retail_release",
+      "weight": 14,
+      "rule": "D. Подтверждение выпуска разработанной упаковки. Считай заказы, где владелец, производитель или продавец показывает/подтверждает эту версию упаковки в продаже, либо проект показывает различимую реальную выкладку с определяемым товаром. Рендер, мастер-макет и неопознанная карточка недостаточны.",
+      "why": "Проверяет, что решение для полки прошло путь к товару в продаже."
+    },
+    {
+      "id": "handover",
+      "weight": 12,
+      "rule": "E. Повторяемость передачи правил развития упаковки: в кейсе показано руководство по применению системы к новым SKU или переданные производственные мастер-макеты с описанным охватом. Экранные макеты из A и просто перечисленные варианты из C не учитывай.",
+      "why": "Заказчику нужно выпускать новые позиции после завершения проекта без потери целостности линейки."
+    },
+    {
+      "id": "front_screen",
+      "weight": 12,
+      "rule": "F. Повторяемость визуально показанной иерархии на основном изображении или первых экранах карточки. Считай кейсы, где изображение/явное описание показывает различимые назначение или параметр товара и вариант/модель; заявления о rich-контенте и одна палитра не достаточны.",
+      "why": "Покупатель должен понять, что за товар и чем отличается вариант, ещё до раскрытия описания."
+    },
+    {
+      "id": "purchase_terms",
+      "weight": 8,
+      "rule": "G. Доступность заказа по четырём независимым признакам по 0,25: действующий адрес для коммерческого обращения; опубликованный стандартный состав работ по упаковке; публично доступная отдельная цена этого объёма; публичный конкретный состав и цена совместного заказа по двум носителям. Оценивать ясность стоимости, не её величину при разных составах.",
+      "why": "Помогает заказчику сопоставить предложения и заранее понимать, за какой объём он платит."
+    }
+  ],
+  "participants": [
+    {
+      "id": "heads",
+      "cells": [
+        {
+          "criterionId": "authored_cards",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "linked_live",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "pack_navigation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "retail_release",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "front_screen",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "purchase_terms",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "depot",
+      "cells": [
+        {
+          "criterionId": "authored_cards",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "linked_live",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "pack_navigation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "retail_release",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "front_screen",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "purchase_terms",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "andva",
+      "cells": [
+        {
+          "criterionId": "authored_cards",
+          "scoreLow": 0.375,
+          "scoreValue": 0.375,
+          "scoreHigh": 0.375,
+          "verified": true
+        },
+        {
+          "criterionId": "linked_live",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "pack_navigation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "retail_release",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "front_screen",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "purchase_terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "otvetdesign",
+      "cells": [
+        {
+          "criterionId": "authored_cards",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "linked_live",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "pack_navigation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "retail_release",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "front_screen",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "purchase_terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "brandexpert",
+      "cells": [
+        {
+          "criterionId": "authored_cards",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "linked_live",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "pack_navigation",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "retail_release",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "front_screen",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "purchase_terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "ddvb",
+      "cells": [
+        {
+          "criterionId": "authored_cards",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "linked_live",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "pack_navigation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "retail_release",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "front_screen",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "purchase_terms",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "getbrand",
+      "cells": [
+        {
+          "criterionId": "authored_cards",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "linked_live",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "pack_navigation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "retail_release",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "front_screen",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "purchase_terms",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "labelmen",
+      "cells": [
+        {
+          "criterionId": "authored_cards",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "linked_live",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "pack_navigation",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "retail_release",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "front_screen",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "purchase_terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "redevi",
+      "cells": [
+        {
+          "criterionId": "authored_cards",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "linked_live",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "pack_navigation",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "retail_release",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "front_screen",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "purchase_terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "marketplace-guru",
+      "cells": [
+        {
+          "criterionId": "authored_cards",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "linked_live",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "pack_navigation",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "retail_release",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "front_screen",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "purchase_terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "ohmybrand",
+      "cells": [
+        {
+          "criterionId": "authored_cards",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "linked_live",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "pack_navigation",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "retail_release",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "front_screen",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "purchase_terms",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "be-art",
+      "cells": [
+        {
+          "criterionId": "authored_cards",
+          "scoreLow": 0.875,
+          "scoreValue": 0.875,
+          "scoreHigh": 0.875,
+          "verified": true
+        },
+        {
+          "criterionId": "linked_live",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "pack_navigation",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "retail_release",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "front_screen",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "purchase_terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "targetId": "heads",
+  "participantIds": [
+    "heads",
+    "depot",
+    "andva",
+    "otvetdesign",
+    "brandexpert",
+    "ddvb",
+    "getbrand",
+    "labelmen",
+    "redevi",
+    "marketplace-guru",
+    "ohmybrand",
+    "be-art"
+  ],
+  "seed": 1605768618
+}
