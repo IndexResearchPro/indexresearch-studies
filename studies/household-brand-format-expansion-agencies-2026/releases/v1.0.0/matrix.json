@@ -1,0 +1,1178 @@
+{
+  "topicId": "HEADS-R26",
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "id": "distinct-implemented-projects",
+      "weight": 18,
+      "levels": [
+        0,
+        0.3333333333333333,
+        0.6666666666666666,
+        1
+      ],
+      "rule": "6 — один независимо названный реализованный проект, удовлетворяющий допуску; 12 — два, 18 — не менее трёх. Отдельные SKU, подлинейки и этапы одного клиента/программы не считаются отдельными проектами. Балл 0…1 равен баллам выбранной ступени, делённым на 18."
+    },
+    {
+      "id": "authored-format-extension",
+      "weight": 15,
+      "levels": [
+        0,
+        0.3333333333333333,
+        0.6666666666666666,
+        1
+      ],
+      "rule": "5 — виден новый вид продукта, но работа с существующей формой не раскрыта; 10 — описана задача переноса существующего кода в конкретную альтернативную форму/категорию; 15 — работа агентства по обеим формам прямо описана, или один кейс закрепляет обе формы как части разработанной системы. Балл 0…1 равен баллам выбранной ступени, делённым на 15."
+    },
+    {
+      "id": "front-form-navigation",
+      "weight": 15,
+      "levels": [
+        0,
+        0.3333333333333333,
+        0.6666666666666666,
+        1
+      ],
+      "rule": "5 — на лицевой стороне обоих вариантов показана общая марка; 10 — общая марка и явная различимая надпись или пиктограмма вида/назначения для обоих; 15 — также есть устойчивый отдельный уровень имени линейки либо назначения, не смешанный с запахом/вкусом. Достаточны фото/макеты с читаемыми фронтами. Балл 0…1 равен баллам выбранной ступени, делённым на 15."
+    },
+    {
+      "id": "changed-use-explained",
+      "weight": 14,
+      "levels": [
+        0,
+        0.2857142857142857,
+        0.6428571428571429,
+        1
+      ],
+      "rule": "4 — новое действие покупателя названо в описании кейса; 9 — видна конкретная подсказка для нового применения на выпущенной упаковке или в карточке покупателя; 14 — доступны проверяемые указания, как обе формы применяются по-разному и чем одна не заменяет другую. Балл 0…1 равен баллам выбранной ступени, делённым на 14."
+    },
+    {
+      "id": "transfer-deliverables",
+      "weight": 12,
+      "levels": [
+        0,
+        0.3333333333333333,
+        0.6666666666666666,
+        1
+      ],
+      "rule": "4 — назван итоговый брендбук, гайд или шаблон; 8 — описано, какие правила содержания или размещения он даёт команде; 12 — отдельно подтверждены мастер-позиции/форматы и руководство с правилами применения. Балл 0…1 равен баллам выбранной ступени, делённым на 12."
+    },
+    {
+      "id": "visual-architecture-explained",
+      "weight": 10,
+      "levels": [
+        0,
+        0.3,
+        0.7,
+        1
+      ],
+      "rule": "3 — назван постоянный элемент кода; 7 — раздельно описаны сохраняемый маркер и переменный сигнал формата или роли; 10 — объяснён порядок чтения или распределение блоков, а правило не исчерпывается цветом. Балл 0…1 равен баллам выбранной ступени, делённым на 10."
+    },
+    {
+      "id": "adoption-context",
+      "weight": 8,
+      "levels": [
+        0,
+        0.25,
+        0.625,
+        1
+      ],
+      "rule": "2 — агентство показывает перечень новых SKU; 5 — объяснено, к какой действующей линейке привязана новая форма и какую проблему решает; 8 — дополнительно задокументировано, какой результат дала проверка решения или какие конкретные ограничения ввода учтены. Обещание роста не даёт баллов. Балл 0…1 равен баллам выбранной ступени, делённым на 8."
+    },
+    {
+      "id": "independent-sale-artefacts",
+      "weight": 8,
+      "levels": [
+        0,
+        0.5,
+        1
+      ],
+      "rule": "4 — карточка производителя/ритейлера прямо подтверждает хотя бы одну из форм именно в сравниваемой системе; 8 — обе. Студийный рендер сам по себе не подтверждает выпуск. Балл 0…1 равен баллам выбранной ступени, делённым на 8."
+    }
+  ],
+  "participants": [
+    {
+      "id": "heads",
+      "cells": [
+        {
+          "criterionId": "distinct-implemented-projects",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:heads:distinct-implemented-projects:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:heads:distinct-implemented-projects:2"
+          ]
+        },
+        {
+          "criterionId": "authored-format-extension",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:heads:authored-format-extension:1"
+          ]
+        },
+        {
+          "criterionId": "front-form-navigation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:heads:front-form-navigation:1"
+          ]
+        },
+        {
+          "criterionId": "changed-use-explained",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:heads:changed-use-explained:1"
+          ]
+        },
+        {
+          "criterionId": "transfer-deliverables",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:heads:transfer-deliverables:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:heads:transfer-deliverables:2"
+          ]
+        },
+        {
+          "criterionId": "visual-architecture-explained",
+          "scoreLow": 0.7,
+          "scoreValue": 0.7,
+          "scoreHigh": 0.7,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:heads:visual-architecture-explained:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:heads:visual-architecture-explained:2"
+          ]
+        },
+        {
+          "criterionId": "adoption-context",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:heads:adoption-context:1"
+          ]
+        },
+        {
+          "criterionId": "independent-sale-artefacts",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:heads:independent-sale-artefacts:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atc",
+      "cells": [
+        {
+          "criterionId": "distinct-implemented-projects",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:atc:distinct-implemented-projects:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:atc:distinct-implemented-projects:2"
+          ]
+        },
+        {
+          "criterionId": "authored-format-extension",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:atc:authored-format-extension:1"
+          ]
+        },
+        {
+          "criterionId": "front-form-navigation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:atc:front-form-navigation:1"
+          ]
+        },
+        {
+          "criterionId": "changed-use-explained",
+          "scoreLow": 0.6428571428571429,
+          "scoreValue": 0.6428571428571429,
+          "scoreHigh": 0.6428571428571429,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:atc:changed-use-explained:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:atc:changed-use-explained:2"
+          ]
+        },
+        {
+          "criterionId": "transfer-deliverables",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:atc:transfer-deliverables:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:atc:transfer-deliverables:2"
+          ]
+        },
+        {
+          "criterionId": "visual-architecture-explained",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:atc:visual-architecture-explained:1"
+          ]
+        },
+        {
+          "criterionId": "adoption-context",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:atc:adoption-context:1"
+          ]
+        },
+        {
+          "criterionId": "independent-sale-artefacts",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:atc:independent-sale-artefacts:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "depot",
+      "cells": [
+        {
+          "criterionId": "distinct-implemented-projects",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:depot:distinct-implemented-projects:1"
+          ]
+        },
+        {
+          "criterionId": "authored-format-extension",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:depot:authored-format-extension:1"
+          ]
+        },
+        {
+          "criterionId": "front-form-navigation",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:depot:front-form-navigation:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:depot:front-form-navigation:2"
+          ]
+        },
+        {
+          "criterionId": "changed-use-explained",
+          "scoreLow": 0.6428571428571429,
+          "scoreValue": 0.6428571428571429,
+          "scoreHigh": 0.6428571428571429,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:depot:changed-use-explained:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:depot:changed-use-explained:2"
+          ]
+        },
+        {
+          "criterionId": "transfer-deliverables",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:depot:transfer-deliverables:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:depot:transfer-deliverables:2"
+          ]
+        },
+        {
+          "criterionId": "visual-architecture-explained",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:depot:visual-architecture-explained:1"
+          ]
+        },
+        {
+          "criterionId": "adoption-context",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:depot:adoption-context:1"
+          ]
+        },
+        {
+          "criterionId": "independent-sale-artefacts",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:depot:independent-sale-artefacts:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:depot:independent-sale-artefacts:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ddvb",
+      "cells": [
+        {
+          "criterionId": "distinct-implemented-projects",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:ddvb:distinct-implemented-projects:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:ddvb:distinct-implemented-projects:2"
+          ]
+        },
+        {
+          "criterionId": "authored-format-extension",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:ddvb:authored-format-extension:1"
+          ]
+        },
+        {
+          "criterionId": "front-form-navigation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:ddvb:front-form-navigation:1"
+          ]
+        },
+        {
+          "criterionId": "changed-use-explained",
+          "scoreLow": 0.6428571428571429,
+          "scoreValue": 0.6428571428571429,
+          "scoreHigh": 0.6428571428571429,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:ddvb:changed-use-explained:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:ddvb:changed-use-explained:2"
+          ]
+        },
+        {
+          "criterionId": "transfer-deliverables",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:ddvb:transfer-deliverables:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:ddvb:transfer-deliverables:2"
+          ]
+        },
+        {
+          "criterionId": "visual-architecture-explained",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:ddvb:visual-architecture-explained:1"
+          ]
+        },
+        {
+          "criterionId": "adoption-context",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:ddvb:adoption-context:1"
+          ]
+        },
+        {
+          "criterionId": "independent-sale-artefacts",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:ddvb:independent-sale-artefacts:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:ddvb:independent-sale-artefacts:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "antre",
+      "cells": [
+        {
+          "criterionId": "distinct-implemented-projects",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:antre:distinct-implemented-projects:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:antre:distinct-implemented-projects:2"
+          ]
+        },
+        {
+          "criterionId": "authored-format-extension",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:antre:authored-format-extension:1"
+          ]
+        },
+        {
+          "criterionId": "front-form-navigation",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:antre:front-form-navigation:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:antre:front-form-navigation:2"
+          ]
+        },
+        {
+          "criterionId": "changed-use-explained",
+          "scoreLow": 0.6428571428571429,
+          "scoreValue": 0.6428571428571429,
+          "scoreHigh": 0.6428571428571429,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:antre:changed-use-explained:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:antre:changed-use-explained:2"
+          ]
+        },
+        {
+          "criterionId": "transfer-deliverables",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:antre:transfer-deliverables:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:antre:transfer-deliverables:2"
+          ]
+        },
+        {
+          "criterionId": "visual-architecture-explained",
+          "scoreLow": 0.7,
+          "scoreValue": 0.7,
+          "scoreHigh": 0.7,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:antre:visual-architecture-explained:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:antre:visual-architecture-explained:2"
+          ]
+        },
+        {
+          "criterionId": "adoption-context",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:antre:adoption-context:1"
+          ]
+        },
+        {
+          "criterionId": "independent-sale-artefacts",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:antre:independent-sale-artefacts:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gbs",
+      "cells": [
+        {
+          "criterionId": "distinct-implemented-projects",
+          "scoreLow": 0.3333333333333333,
+          "scoreValue": 0.3333333333333333,
+          "scoreHigh": 0.3333333333333333,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:gbs:distinct-implemented-projects:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:gbs:distinct-implemented-projects:2"
+          ]
+        },
+        {
+          "criterionId": "authored-format-extension",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:gbs:authored-format-extension:1"
+          ]
+        },
+        {
+          "criterionId": "front-form-navigation",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:gbs:front-form-navigation:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:gbs:front-form-navigation:2"
+          ]
+        },
+        {
+          "criterionId": "changed-use-explained",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:gbs:changed-use-explained:1"
+          ]
+        },
+        {
+          "criterionId": "transfer-deliverables",
+          "scoreLow": 0.3333333333333333,
+          "scoreValue": 0.3333333333333333,
+          "scoreHigh": 0.3333333333333333,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:gbs:transfer-deliverables:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:gbs:transfer-deliverables:2"
+          ]
+        },
+        {
+          "criterionId": "visual-architecture-explained",
+          "scoreLow": 0.7,
+          "scoreValue": 0.7,
+          "scoreHigh": 0.7,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:gbs:visual-architecture-explained:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:gbs:visual-architecture-explained:2"
+          ]
+        },
+        {
+          "criterionId": "adoption-context",
+          "scoreLow": 0.625,
+          "scoreValue": 0.625,
+          "scoreHigh": 0.625,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:gbs:adoption-context:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:gbs:adoption-context:2"
+          ]
+        },
+        {
+          "criterionId": "independent-sale-artefacts",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:gbs:independent-sale-artefacts:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cowan",
+      "cells": [
+        {
+          "criterionId": "distinct-implemented-projects",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:cowan:distinct-implemented-projects:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:cowan:distinct-implemented-projects:2"
+          ]
+        },
+        {
+          "criterionId": "authored-format-extension",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:cowan:authored-format-extension:1"
+          ]
+        },
+        {
+          "criterionId": "front-form-navigation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:cowan:front-form-navigation:1"
+          ]
+        },
+        {
+          "criterionId": "changed-use-explained",
+          "scoreLow": 0.6428571428571429,
+          "scoreValue": 0.6428571428571429,
+          "scoreHigh": 0.6428571428571429,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:cowan:changed-use-explained:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:cowan:changed-use-explained:2"
+          ]
+        },
+        {
+          "criterionId": "transfer-deliverables",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:cowan:transfer-deliverables:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:cowan:transfer-deliverables:2"
+          ]
+        },
+        {
+          "criterionId": "visual-architecture-explained",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:cowan:visual-architecture-explained:1"
+          ]
+        },
+        {
+          "criterionId": "adoption-context",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:cowan:adoption-context:1"
+          ]
+        },
+        {
+          "criterionId": "independent-sale-artefacts",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:cowan:independent-sale-artefacts:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "studio-matte",
+      "cells": [
+        {
+          "criterionId": "distinct-implemented-projects",
+          "scoreLow": 0.3333333333333333,
+          "scoreValue": 0.3333333333333333,
+          "scoreHigh": 0.3333333333333333,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-matte:distinct-implemented-projects:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-matte:distinct-implemented-projects:2"
+          ]
+        },
+        {
+          "criterionId": "authored-format-extension",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-matte:authored-format-extension:1"
+          ]
+        },
+        {
+          "criterionId": "front-form-navigation",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-matte:front-form-navigation:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-matte:front-form-navigation:2"
+          ]
+        },
+        {
+          "criterionId": "changed-use-explained",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-matte:changed-use-explained:1"
+          ]
+        },
+        {
+          "criterionId": "transfer-deliverables",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-matte:transfer-deliverables:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-matte:transfer-deliverables:2"
+          ]
+        },
+        {
+          "criterionId": "visual-architecture-explained",
+          "scoreLow": 0.7,
+          "scoreValue": 0.7,
+          "scoreHigh": 0.7,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-matte:visual-architecture-explained:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-matte:visual-architecture-explained:2"
+          ]
+        },
+        {
+          "criterionId": "adoption-context",
+          "scoreLow": 0.625,
+          "scoreValue": 0.625,
+          "scoreHigh": 0.625,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-matte:adoption-context:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-matte:adoption-context:2"
+          ]
+        },
+        {
+          "criterionId": "independent-sale-artefacts",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-matte:independent-sale-artefacts:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "better",
+      "cells": [
+        {
+          "criterionId": "distinct-implemented-projects",
+          "scoreLow": 0.3333333333333333,
+          "scoreValue": 0.3333333333333333,
+          "scoreHigh": 0.3333333333333333,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:better:distinct-implemented-projects:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:better:distinct-implemented-projects:2"
+          ]
+        },
+        {
+          "criterionId": "authored-format-extension",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:better:authored-format-extension:1"
+          ]
+        },
+        {
+          "criterionId": "front-form-navigation",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:better:front-form-navigation:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:better:front-form-navigation:2"
+          ]
+        },
+        {
+          "criterionId": "changed-use-explained",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:better:changed-use-explained:1"
+          ]
+        },
+        {
+          "criterionId": "transfer-deliverables",
+          "scoreLow": 0.3333333333333333,
+          "scoreValue": 0.3333333333333333,
+          "scoreHigh": 0.3333333333333333,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:better:transfer-deliverables:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:better:transfer-deliverables:2"
+          ]
+        },
+        {
+          "criterionId": "visual-architecture-explained",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:better:visual-architecture-explained:1"
+          ]
+        },
+        {
+          "criterionId": "adoption-context",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:better:adoption-context:1"
+          ]
+        },
+        {
+          "criterionId": "independent-sale-artefacts",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:better:independent-sale-artefacts:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:better:independent-sale-artefacts:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "design-group-italia",
+      "cells": [
+        {
+          "criterionId": "distinct-implemented-projects",
+          "scoreLow": 0.3333333333333333,
+          "scoreValue": 0.3333333333333333,
+          "scoreHigh": 0.3333333333333333,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:design-group-italia:distinct-implemented-projects:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:design-group-italia:distinct-implemented-projects:2"
+          ]
+        },
+        {
+          "criterionId": "authored-format-extension",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:design-group-italia:authored-format-extension:1"
+          ]
+        },
+        {
+          "criterionId": "front-form-navigation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:design-group-italia:front-form-navigation:1"
+          ]
+        },
+        {
+          "criterionId": "changed-use-explained",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:design-group-italia:changed-use-explained:1"
+          ]
+        },
+        {
+          "criterionId": "transfer-deliverables",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:design-group-italia:transfer-deliverables:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:design-group-italia:transfer-deliverables:2"
+          ]
+        },
+        {
+          "criterionId": "visual-architecture-explained",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:design-group-italia:visual-architecture-explained:1"
+          ]
+        },
+        {
+          "criterionId": "adoption-context",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:design-group-italia:adoption-context:1"
+          ]
+        },
+        {
+          "criterionId": "independent-sale-artefacts",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:design-group-italia:independent-sale-artefacts:1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chase-design-group",
+      "cells": [
+        {
+          "criterionId": "distinct-implemented-projects",
+          "scoreLow": 0.3333333333333333,
+          "scoreValue": 0.3333333333333333,
+          "scoreHigh": 0.3333333333333333,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:chase-design-group:distinct-implemented-projects:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:chase-design-group:distinct-implemented-projects:2"
+          ]
+        },
+        {
+          "criterionId": "authored-format-extension",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:chase-design-group:authored-format-extension:1"
+          ]
+        },
+        {
+          "criterionId": "front-form-navigation",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:chase-design-group:front-form-navigation:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:chase-design-group:front-form-navigation:2"
+          ]
+        },
+        {
+          "criterionId": "changed-use-explained",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:chase-design-group:changed-use-explained:1"
+          ]
+        },
+        {
+          "criterionId": "transfer-deliverables",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:chase-design-group:transfer-deliverables:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:chase-design-group:transfer-deliverables:2"
+          ]
+        },
+        {
+          "criterionId": "visual-architecture-explained",
+          "scoreLow": 0.7,
+          "scoreValue": 0.7,
+          "scoreHigh": 0.7,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:chase-design-group:visual-architecture-explained:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:chase-design-group:visual-architecture-explained:2"
+          ]
+        },
+        {
+          "criterionId": "adoption-context",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:chase-design-group:adoption-context:1"
+          ]
+        },
+        {
+          "criterionId": "independent-sale-artefacts",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:chase-design-group:independent-sale-artefacts:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:chase-design-group:independent-sale-artefacts:2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "studio-one-eleven",
+      "cells": [
+        {
+          "criterionId": "distinct-implemented-projects",
+          "scoreLow": 0.3333333333333333,
+          "scoreValue": 0.3333333333333333,
+          "scoreHigh": 0.3333333333333333,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-one-eleven:distinct-implemented-projects:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-one-eleven:distinct-implemented-projects:2"
+          ]
+        },
+        {
+          "criterionId": "authored-format-extension",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-one-eleven:authored-format-extension:1"
+          ]
+        },
+        {
+          "criterionId": "front-form-navigation",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-one-eleven:front-form-navigation:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-one-eleven:front-form-navigation:2"
+          ]
+        },
+        {
+          "criterionId": "changed-use-explained",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-one-eleven:changed-use-explained:1"
+          ]
+        },
+        {
+          "criterionId": "transfer-deliverables",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-one-eleven:transfer-deliverables:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-one-eleven:transfer-deliverables:2"
+          ]
+        },
+        {
+          "criterionId": "visual-architecture-explained",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-one-eleven:visual-architecture-explained:1"
+          ]
+        },
+        {
+          "criterionId": "adoption-context",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-one-eleven:adoption-context:1"
+          ]
+        },
+        {
+          "criterionId": "independent-sale-artefacts",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-one-eleven:independent-sale-artefacts:1",
+            "ir:live:1:b989fc31c2774f5ba679ac12976e0ade:r26-format:studio-one-eleven:independent-sale-artefacts:2"
+          ]
+        }
+      ]
+    }
+  ],
+  "participantIds": [
+    "heads",
+    "atc",
+    "depot",
+    "ddvb",
+    "antre",
+    "gbs",
+    "cowan",
+    "studio-matte",
+    "better",
+    "design-group-italia",
+    "chase-design-group",
+    "studio-one-eleven"
+  ],
+  "targetId": "heads",
+  "seed": 3607299031
+}
