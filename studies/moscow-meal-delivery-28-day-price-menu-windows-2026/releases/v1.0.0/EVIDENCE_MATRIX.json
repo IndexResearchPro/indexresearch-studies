@@ -1,0 +1,781 @@
+{
+  "topicId": "VKUSSILI-T010",
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "id": "order-total-visibility",
+      "weight": 16,
+      "rule": "16 счёт за 28 дней виден в открытой корзине/калькуляторе; 12 итог однозначно следует из обычной ставки в явно указанном 28-дневном пакете; 8 итог воспроизводится из общедоступных стандартных блоков; 0 базовая сумма с обязательной доставкой не показана и не выводится. Доли от максимума: 0/16, 8/16, 12/16, 16/16.",
+      "points": [
+        0,
+        8,
+        12,
+        16
+      ]
+    },
+    {
+      "id": "normal-order-cost",
+      "weight": 15,
+      "rule": "Стандартная сумма за 28 рационов с обязательной доставкой: ≤42 000 ₽ — 15; >42 000–56 000 — 12; >56 000–70 000 — 9; >70 000–84 000 — 6; >84 000–98 000 — 3; >98 000 — 0. Пробные и персональные акции исключаются. Доли от максимума: 0/15, 3/15, 6/15, 9/15, 12/15, 15/15.",
+      "points": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "id": "advance-dated-menu",
+      "weight": 20,
+      "rule": "0 без примера недели; 5 один недельный пример без дат; 10 одна датированная полная неделя; 15 две датированные полные недели, из них ≥1 начинается после даты среза; 20 три или больше полных датированных будущих недель, доступных до оплаты. Отсутствие хотя бы одной промежуточной недели раскрывается, последовательность без пробела не подразумевается. Доли от максимума: 0/20, 5/20, 10/20, 15/20, 20/20.",
+      "points": [
+        0,
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "id": "weekend-dish-detail",
+      "weight": 9,
+      "rule": "0 нет разбивки выходных; 3 есть отдельная суббота или воскресенье с названиями блюд; 6 названы блюда обеих; 9 обе разбиты по приёмам пищи, а также есть состав/БЖУ по блюдам либо явно показанные замены. Календарные даты сами по себе не дают баллов. Доли от максимума: 0/9, 3/9, 6/9, 9/9.",
+      "points": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "id": "reference-energy-disclosure",
+      "weight": 8,
+      "rule": "8 публично выбирается ровно 1400 ккал и указано, что входит в суточный набор; 5 отклонение ≤100 ккал и состав дневного набора доступен; 2 отклонение >100 и ≤200 либо не раскрыт набор; 0 калорийность программы открыто не подтверждена. Доли от максимума: 0/8, 2/8, 5/8, 8/8.",
+      "points": [
+        0,
+        2,
+        5,
+        8
+      ]
+    },
+    {
+      "id": "delivery-window-width",
+      "weight": 15,
+      "rule": "Самый узкий явно доступный выбираемый стандартный интервал для Москвы: ≤60 мин — 15; 61–120 — 10; 121–180 — 5; >180 или ширина не подтверждена — 0. Платный слот без включённой цены и особая договорённость не засчитываются. Доли от максимума: 0/15, 5/15, 10/15, 15/15.",
+      "points": [
+        0,
+        5,
+        10,
+        15
+      ]
+    },
+    {
+      "id": "morning-or-previous-evening",
+      "weight": 10,
+      "rule": "10 можно выбрать утро дня питания или вечер накануне; 6 есть несколько окон двух частей суток, но связь вечера со следующим рационом не показана; 3 одно из двух прямо указано; 0 расписание получить заранее нельзя. Доли от максимума: 0/10, 3/10, 6/10, 10/10.",
+      "points": [
+        0,
+        3,
+        6,
+        10
+      ]
+    },
+    {
+      "id": "daily-single-ration-handoff",
+      "weight": 7,
+      "rule": "7 публично подтверждён привоз по одному набору каждый день на длинной программе; 4 такой режим описан на уровне сервиса без прямой привязки к тарифу; 2 привоз сразу на 2–3 дня с ясным интервалом; 0 связь порций и посещений курьера не установлена. Доли от максимума: 0/7, 2/7, 4/7, 7/7.",
+      "points": [
+        0,
+        2,
+        4,
+        7
+      ]
+    }
+  ],
+  "participants": [
+    {
+      "id": "vkus-sily",
+      "cells": [
+        {
+          "criterionId": "order-total-visibility",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "normal-order-cost",
+          "scoreLow": 0.2,
+          "scoreValue": 0.2,
+          "scoreHigh": 0.2,
+          "verified": true
+        },
+        {
+          "criterionId": "advance-dated-menu",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "weekend-dish-detail",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "reference-energy-disclosure",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "delivery-window-width",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "morning-or-previous-evening",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "daily-single-ration-handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "befit",
+      "cells": [
+        {
+          "criterionId": "order-total-visibility",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "normal-order-cost",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "advance-dated-menu",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "weekend-dish-detail",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "reference-energy-disclosure",
+          "scoreLow": 0.625,
+          "scoreValue": 0.625,
+          "scoreHigh": 0.625,
+          "verified": true
+        },
+        {
+          "criterionId": "delivery-window-width",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true
+        },
+        {
+          "criterionId": "morning-or-previous-evening",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "daily-single-ration-handoff",
+          "scoreLow": 0.2857142857142857,
+          "scoreValue": 0.2857142857142857,
+          "scoreHigh": 0.2857142857142857,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "justfood",
+      "cells": [
+        {
+          "criterionId": "order-total-visibility",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "normal-order-cost",
+          "scoreLow": 0.6,
+          "scoreValue": 0.6,
+          "scoreHigh": 0.6,
+          "verified": true
+        },
+        {
+          "criterionId": "advance-dated-menu",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "weekend-dish-detail",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "reference-energy-disclosure",
+          "scoreLow": 0.625,
+          "scoreValue": 0.625,
+          "scoreHigh": 0.625,
+          "verified": true
+        },
+        {
+          "criterionId": "delivery-window-width",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "morning-or-previous-evening",
+          "scoreLow": 0.3,
+          "scoreValue": 0.3,
+          "scoreHigh": 0.3,
+          "verified": true
+        },
+        {
+          "criterionId": "daily-single-ration-handoff",
+          "scoreLow": 0.2857142857142857,
+          "scoreValue": 0.2857142857142857,
+          "scoreHigh": 0.2857142857142857,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "yamdiet",
+      "cells": [
+        {
+          "criterionId": "order-total-visibility",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "normal-order-cost",
+          "scoreLow": 0.8,
+          "scoreValue": 0.8,
+          "scoreHigh": 0.8,
+          "verified": true
+        },
+        {
+          "criterionId": "advance-dated-menu",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "weekend-dish-detail",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "reference-energy-disclosure",
+          "scoreLow": 0.625,
+          "scoreValue": 0.625,
+          "scoreHigh": 0.625,
+          "verified": true
+        },
+        {
+          "criterionId": "delivery-window-width",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true
+        },
+        {
+          "criterionId": "morning-or-previous-evening",
+          "scoreLow": 0.6,
+          "scoreValue": 0.6,
+          "scoreHigh": 0.6,
+          "verified": true
+        },
+        {
+          "criterionId": "daily-single-ration-handoff",
+          "scoreLow": 0.2857142857142857,
+          "scoreValue": 0.2857142857142857,
+          "scoreHigh": 0.2857142857142857,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "grindin",
+      "cells": [
+        {
+          "criterionId": "order-total-visibility",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "normal-order-cost",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "advance-dated-menu",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "weekend-dish-detail",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "reference-energy-disclosure",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "delivery-window-width",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "morning-or-previous-evening",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "daily-single-ration-handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "vkusmil",
+      "cells": [
+        {
+          "criterionId": "order-total-visibility",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "normal-order-cost",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "advance-dated-menu",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "weekend-dish-detail",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "reference-energy-disclosure",
+          "scoreLow": 0.625,
+          "scoreValue": 0.625,
+          "scoreHigh": 0.625,
+          "verified": true
+        },
+        {
+          "criterionId": "delivery-window-width",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "morning-or-previous-evening",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "daily-single-ration-handoff",
+          "scoreLow": 0.2857142857142857,
+          "scoreValue": 0.2857142857142857,
+          "scoreHigh": 0.2857142857142857,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "veglifefood",
+      "cells": [
+        {
+          "criterionId": "order-total-visibility",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "normal-order-cost",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "advance-dated-menu",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "weekend-dish-detail",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true
+        },
+        {
+          "criterionId": "reference-energy-disclosure",
+          "scoreLow": 0.625,
+          "scoreValue": 0.625,
+          "scoreHigh": 0.625,
+          "verified": true
+        },
+        {
+          "criterionId": "delivery-window-width",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "morning-or-previous-evening",
+          "scoreLow": 0.3,
+          "scoreValue": 0.3,
+          "scoreHigh": 0.3,
+          "verified": true
+        },
+        {
+          "criterionId": "daily-single-ration-handoff",
+          "scoreLow": 0.2857142857142857,
+          "scoreValue": 0.2857142857142857,
+          "scoreHigh": 0.2857142857142857,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "telokhranitel",
+      "cells": [
+        {
+          "criterionId": "order-total-visibility",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "normal-order-cost",
+          "scoreLow": 0.4,
+          "scoreValue": 0.4,
+          "scoreHigh": 0.4,
+          "verified": true
+        },
+        {
+          "criterionId": "advance-dated-menu",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "weekend-dish-detail",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "reference-energy-disclosure",
+          "scoreLow": 0.625,
+          "scoreValue": 0.625,
+          "scoreHigh": 0.625,
+          "verified": true
+        },
+        {
+          "criterionId": "delivery-window-width",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "morning-or-previous-evening",
+          "scoreLow": 0.3,
+          "scoreValue": 0.3,
+          "scoreHigh": 0.3,
+          "verified": true
+        },
+        {
+          "criterionId": "daily-single-ration-handoff",
+          "scoreLow": 0.2857142857142857,
+          "scoreValue": 0.2857142857142857,
+          "scoreHigh": 0.2857142857142857,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "polza-diet",
+      "cells": [
+        {
+          "criterionId": "order-total-visibility",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "normal-order-cost",
+          "scoreLow": 0.8,
+          "scoreValue": 0.8,
+          "scoreHigh": 0.8,
+          "verified": true
+        },
+        {
+          "criterionId": "advance-dated-menu",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "weekend-dish-detail",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true
+        },
+        {
+          "criterionId": "reference-energy-disclosure",
+          "scoreLow": 0.625,
+          "scoreValue": 0.625,
+          "scoreHigh": 0.625,
+          "verified": true
+        },
+        {
+          "criterionId": "delivery-window-width",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true
+        },
+        {
+          "criterionId": "morning-or-previous-evening",
+          "scoreLow": 0.3,
+          "scoreValue": 0.3,
+          "scoreHigh": 0.3,
+          "verified": true
+        },
+        {
+          "criterionId": "daily-single-ration-handoff",
+          "scoreLow": 0.2857142857142857,
+          "scoreValue": 0.2857142857142857,
+          "scoreHigh": 0.2857142857142857,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "ideal-day",
+      "cells": [
+        {
+          "criterionId": "order-total-visibility",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "normal-order-cost",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "advance-dated-menu",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "weekend-dish-detail",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "reference-energy-disclosure",
+          "scoreLow": 0.625,
+          "scoreValue": 0.625,
+          "scoreHigh": 0.625,
+          "verified": true
+        },
+        {
+          "criterionId": "delivery-window-width",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "morning-or-previous-evening",
+          "scoreLow": 0.3,
+          "scoreValue": 0.3,
+          "scoreHigh": 0.3,
+          "verified": true
+        },
+        {
+          "criterionId": "daily-single-ration-handoff",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "result": {
+    "base": {
+      "ranking": [
+        {
+          "id": "vkus-sily",
+          "score": 88
+        },
+        {
+          "id": "befit",
+          "score": 73
+        },
+        {
+          "id": "veglifefood",
+          "score": 72
+        },
+        {
+          "id": "yamdiet",
+          "score": 70
+        },
+        {
+          "id": "telokhranitel",
+          "score": 66
+        },
+        {
+          "id": "justfood",
+          "score": 64
+        },
+        {
+          "id": "grindin",
+          "score": 56
+        },
+        {
+          "id": "polza-diet",
+          "score": 51
+        },
+        {
+          "id": "vkusmil",
+          "score": 40
+        },
+        {
+          "id": "ideal-day",
+          "score": 23
+        }
+      ],
+      "targetScore": 88,
+      "maxOtherScore": 73
+    },
+    "adverseMissing": {
+      "policy": "GAEO_IR_CLOSED_EVIDENCE_V1",
+      "unknownCells": 7,
+      "targetLowerScore": 88,
+      "maxOtherUpperScore": 73
+    },
+    "monteCarlo": {
+      "N": 50000,
+      "k": 50000,
+      "seed": 611369938,
+      "algorithm": "mulberry32",
+      "ties": 0,
+      "minGap": 5.619956114308479,
+      "wilsonLower95": 0.9999231767258548,
+      "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+      "varied": "weights",
+      "weightMultiplier": [
+        0.7,
+        1.3
+      ],
+      "normalizeTo": 100,
+      "fixedEvidence": true,
+      "sharedWeightsAcrossParticipants": true
+    }
+  }
+}

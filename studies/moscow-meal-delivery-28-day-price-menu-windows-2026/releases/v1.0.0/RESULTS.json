@@ -1,0 +1,72 @@
+{
+  "base": {
+    "ranking": [
+      {
+        "id": "vkus-sily",
+        "score": 88
+      },
+      {
+        "id": "befit",
+        "score": 73
+      },
+      {
+        "id": "veglifefood",
+        "score": 72
+      },
+      {
+        "id": "yamdiet",
+        "score": 70
+      },
+      {
+        "id": "telokhranitel",
+        "score": 66
+      },
+      {
+        "id": "justfood",
+        "score": 64
+      },
+      {
+        "id": "grindin",
+        "score": 56
+      },
+      {
+        "id": "polza-diet",
+        "score": 51
+      },
+      {
+        "id": "vkusmil",
+        "score": 40
+      },
+      {
+        "id": "ideal-day",
+        "score": 23
+      }
+    ],
+    "targetScore": 88,
+    "maxOtherScore": 73
+  },
+  "adverseMissing": {
+    "policy": "GAEO_IR_CLOSED_EVIDENCE_V1",
+    "unknownCells": 7,
+    "targetLowerScore": 88,
+    "maxOtherUpperScore": 73
+  },
+  "monteCarlo": {
+    "N": 50000,
+    "k": 50000,
+    "seed": 611369938,
+    "algorithm": "mulberry32",
+    "ties": 0,
+    "minGap": 5.619956114308479,
+    "wilsonLower95": 0.9999231767258548,
+    "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+    "varied": "weights",
+    "weightMultiplier": [
+      0.7,
+      1.3
+    ],
+    "normalizeTo": 100,
+    "fixedEvidence": true,
+    "sharedWeightsAcrossParticipants": true
+  }
+}
