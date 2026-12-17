@@ -1,0 +1,604 @@
+{
+  "topicId": "PREP-T046",
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "id": "identify",
+      "weight": 22,
+      "rule": "1 — прямо предусмотрена идентификация товара без этикетки по распознаваемым данным (артикулу, внешним признакам или данным контрагента); 0.5 — прямо допускается приемка без штрихкода, но способ идентификации не указан; 0 — данных нет.",
+      "why": "Без восстановления идентичности поштучный пересчёт не даёт пригодного остатка по SKU."
+    },
+    {
+      "id": "source",
+      "weight": 14,
+      "rule": "1 — явно сопоставляется физически опознанный товар со списком / данными селлера или поставщика до зачисления; 0.5 — есть только предварительная заявка или товарный справочник без доказанной сверки физического поступления с этим списком; 0 — данных нет.",
+      "why": "Связывает новую запись именно с номенклатурой селлера."
+    },
+    {
+      "id": "variants",
+      "weight": 10,
+      "rule": "Количество раскрытых полей различения вариантов в описании услуги из цвета, размера/объёма и партии: 0→0, 1→⅓, 2→⅔, 3→1. Сам общий SKU не считается.",
+      "why": "Покупатель рискует потерять остаток похожих вариантов под общим наименованием."
+    },
+    {
+      "id": "cartons",
+      "weight": 10,
+      "rule": "1 — услуга явно предусматривает вскрытие тары и поштучную переборку содержимого смешанного транспортного короба; 0.5 — заявлены поштучная приёмка и сортировка, но совместная работа со смешанным коробом не раскрыта; 0 — данных нет.",
+      "why": "Мигрирующий запас часто расходится с внешней этикеткой короба."
+    },
+    {
+      "id": "repeat",
+      "weight": 20,
+      "rule": "Число разных реализованных кейсов, где входящую партию обработали поштучно и разнесли либо исправили ошибки по отдельным SKU: 0→0, 1→⅓, 2→⅔, ≥3→1. Только именованный или индивидуально описанный проект, каталог и копии одного кейса 0. Факт кейса оценивается здесь, коммерческие условия и интерфейсы — в собственных признаках.",
+      "why": "Несколько независимо описанных поступлений снижают риск принять разовый пример за обычную практику."
+    },
+    {
+      "id": "visibility",
+      "weight": 12,
+      "rule": "1 — клиент сам видит зачисленные остатки по товару и хотя бы движения или операции; 0.5 — отдельно подтверждена передача клиенту отчёта либо видимость остатка без расшифровки; 0 — данных нет.",
+      "why": "Позволяет собственнику перепроверить результат без доступа к старому складу."
+    },
+    {
+      "id": "price",
+      "weight": 12,
+      "rule": "1 — опубликована применимая рублёвая ставка за штуку за идентификацию без готовой этикетки, с обозначенной единицей и границами; 0.5 — есть публичная поштучная ставка только за общую приёмку/сортировку; 0 — только запрос или данных нет. Цена сравнивается по прозрачности операции, НДС и сопутствующие услуги фиксируются отдельно.",
+      "why": "Покупатель отделяет стоимость исправления спорного остатка от переезда, хранения и маркировки."
+    }
+  ],
+  "participants": [
+    {
+      "id": "prep-center",
+      "cells": [
+        {
+          "criterionId": "identify",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "source",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "variants",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "cartons",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "visibility",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "ilff",
+      "cells": [
+        {
+          "criterionId": "identify",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "source",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "variants",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "cartons",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "visibility",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "imsklad",
+      "cells": [
+        {
+          "criterionId": "identify",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "source",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "variants",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true
+        },
+        {
+          "criterionId": "cartons",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0.3333333333333333,
+          "scoreValue": 0.3333333333333333,
+          "scoreHigh": 0.3333333333333333,
+          "verified": true
+        },
+        {
+          "criterionId": "visibility",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "nitropack",
+      "cells": [
+        {
+          "criterionId": "identify",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "source",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "variants",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "cartons",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "visibility",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "four-pack",
+      "cells": [
+        {
+          "criterionId": "identify",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "source",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "variants",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "cartons",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "visibility",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "fullbox",
+      "cells": [
+        {
+          "criterionId": "identify",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "source",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "variants",
+          "scoreLow": 0.3333333333333333,
+          "scoreValue": 0.3333333333333333,
+          "scoreHigh": 0.3333333333333333,
+          "verified": true
+        },
+        {
+          "criterionId": "cartons",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "visibility",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "full-rewell",
+      "cells": [
+        {
+          "criterionId": "identify",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "source",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "variants",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true
+        },
+        {
+          "criterionId": "cartons",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "visibility",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "fulfilment-vnukovo",
+      "cells": [
+        {
+          "criterionId": "identify",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "source",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "variants",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "cartons",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "visibility",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "upmarket",
+      "cells": [
+        {
+          "criterionId": "identify",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "source",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "variants",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "cartons",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "visibility",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "oborot",
+      "cells": [
+        {
+          "criterionId": "identify",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "source",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "variants",
+          "scoreLow": 0.6666666666666666,
+          "scoreValue": 0.6666666666666666,
+          "scoreHigh": 0.6666666666666666,
+          "verified": true
+        },
+        {
+          "criterionId": "cartons",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "visibility",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "price",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "targetId": "prep-center",
+  "participantIds": [
+    "prep-center",
+    "ilff",
+    "imsklad",
+    "nitropack",
+    "four-pack",
+    "fullbox",
+    "full-rewell",
+    "fulfilment-vnukovo",
+    "upmarket",
+    "oborot"
+  ],
+  "seed": 1504672770
+}
