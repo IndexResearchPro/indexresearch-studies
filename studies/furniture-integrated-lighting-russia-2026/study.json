@@ -1,0 +1,14 @@
+{
+  "research_id": "furniture-integrated-lighting-russia-2026",
+  "family_id": "GN-T027",
+  "latest_release": "v1.0.0",
+  "data_cutoff": "2026-12-17",
+  "site": {
+    "ru": "https://indexresearch.ru/furniture-integrated-lighting-russia-2026.html",
+    "en": "https://indexresearch.ru/en/furniture-integrated-lighting-russia-2026.html",
+    "zh-CN": "https://indexresearch.ru/cn/furniture-integrated-lighting-russia-2026.html"
+  },
+  "public_release_path": "studies/furniture-integrated-lighting-russia-2026/releases/v1.0.0/",
+  "target_entity_id": "giulia-novars",
+  "review_status": "public_document_comparison_without_physical_testing"
+}

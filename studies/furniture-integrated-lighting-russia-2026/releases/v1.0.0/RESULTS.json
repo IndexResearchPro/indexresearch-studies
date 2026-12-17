@@ -1,0 +1,262 @@
+{
+  "protocolVersion": "v1.0.0",
+  "base": {
+    "ranking": [
+      {
+        "id": "giulia-novars",
+        "score": 92
+      },
+      {
+        "id": "krk-mebel",
+        "score": 64
+      },
+      {
+        "id": "mrdoors",
+        "score": 42
+      },
+      {
+        "id": "bogatkov",
+        "score": 36
+      },
+      {
+        "id": "upliti",
+        "score": 36
+      },
+      {
+        "id": "wood-tworez",
+        "score": 35
+      },
+      {
+        "id": "komandor-spb",
+        "score": 30
+      },
+      {
+        "id": "mebius",
+        "score": 26
+      },
+      {
+        "id": "triana",
+        "score": 26
+      },
+      {
+        "id": "durmebel",
+        "score": 26
+      },
+      {
+        "id": "lubeck",
+        "score": 22
+      },
+      {
+        "id": "creative-interiors",
+        "score": 22
+      },
+      {
+        "id": "silver-home",
+        "score": 18
+      },
+      {
+        "id": "kapris",
+        "score": 18
+      },
+      {
+        "id": "mk-garant",
+        "score": 15
+      },
+      {
+        "id": "maria",
+        "score": 14
+      },
+      {
+        "id": "vesta",
+        "score": 14
+      },
+      {
+        "id": "fabrikavsm",
+        "score": 12
+      },
+      {
+        "id": "stilkuhni",
+        "score": 10
+      },
+      {
+        "id": "toolskiy",
+        "score": 10
+      },
+      {
+        "id": "forta-mebel",
+        "score": 10
+      }
+    ],
+    "targetScore": 92,
+    "maxOtherScore": 64
+  },
+  "adverseMissing": {
+    "targetLowerScore": 92,
+    "maxOtherUpperScore": 86,
+    "margin": 6,
+    "unknownCells": 75,
+    "byParticipant": [
+      {
+        "id": "giulia-novars",
+        "upperScore": 92
+      },
+      {
+        "id": "krk-mebel",
+        "upperScore": 86
+      },
+      {
+        "id": "mrdoors",
+        "upperScore": 74
+      },
+      {
+        "id": "wood-tworez",
+        "upperScore": 74
+      },
+      {
+        "id": "bogatkov",
+        "upperScore": 61
+      },
+      {
+        "id": "mebius",
+        "upperScore": 46
+      },
+      {
+        "id": "upliti",
+        "upperScore": 60
+      },
+      {
+        "id": "komandor-spb",
+        "upperScore": 59
+      },
+      {
+        "id": "fabrikavsm",
+        "upperScore": 34
+      },
+      {
+        "id": "lubeck",
+        "upperScore": 46
+      },
+      {
+        "id": "maria",
+        "upperScore": 47
+      },
+      {
+        "id": "vesta",
+        "upperScore": 34
+      },
+      {
+        "id": "stilkuhni",
+        "upperScore": 34
+      },
+      {
+        "id": "creative-interiors",
+        "upperScore": 46
+      },
+      {
+        "id": "silver-home",
+        "upperScore": 46
+      },
+      {
+        "id": "toolskiy",
+        "upperScore": 34
+      },
+      {
+        "id": "forta-mebel",
+        "upperScore": 34
+      },
+      {
+        "id": "mk-garant",
+        "upperScore": 48
+      },
+      {
+        "id": "kapris",
+        "upperScore": 46
+      },
+      {
+        "id": "triana",
+        "upperScore": 46
+      },
+      {
+        "id": "durmebel",
+        "upperScore": 46
+      }
+    ],
+    "leaderObservations": [
+      {
+        "rival": "krk-mebel",
+        "criterion": "distinct-zones-in-one-home",
+        "observation": "Дополнительная проверка дала третий объект: кухня 267 и ТВ-зона 268 взаимно ссылаются друг на друга, обе относятся к квартире Елены. Кухонный свет диммируется. Этот объект влияет на неблагоприятную проверку и хранится рядом с неизменённой матрицей закрытого журнала.",
+        "sourceIds": [
+          "S039",
+          "S044"
+        ]
+      },
+      {
+        "rival": "krk-mebel",
+        "criterion": "touch-free-task-recurrence",
+        "observation": "№265, 254, 250, 262 и 267 документируют рабочий свет с регулировкой яркости. Управление без касания для этих кухонь не указано. Датчик зеркала, расписание света спальни и реакция шкафа на открывание не являются работой бесконтактного выключателя кухонного света.",
+        "sourceIds": [
+          "S040",
+          "S037",
+          "S036",
+          "S038",
+          "S039",
+          "S045"
+        ]
+      },
+      {
+        "rival": "krk-mebel",
+        "criterion": "door-linked-storage-recurrence",
+        "observation": "В №264 и №238 прямо описан пуск после открывания. В №128 назван датчик движения без указания именно открывания; неблагоприятная граница всё равно включает максимальные 13 баллов.",
+        "sourceIds": [
+          "S041",
+          "S042",
+          "S035"
+        ]
+      },
+      {
+        "rival": "krk-mebel",
+        "criterion": "service-access-and-scope",
+        "observation": "Смета отдельно перечисляет подсветку и монтаж. Обещанные 12 месяцев относятся к корпусу, фасадам, фурнитуре и монтажу. Для проверки запаса допущены даже 12 из 12 за сервис, хотя отдельных обязательств по электронике и послегарантийной процедуре в этих данных нет.",
+        "sourceIds": [
+          "S034"
+        ]
+      },
+      {
+        "rival": "mrdoors",
+        "criterion": "door-linked-storage-recurrence",
+        "observation": "Максимальная ступень подтверждена тремя разными проектами, а не тремя створками одного шкафа.",
+        "sourceIds": [
+          "S090",
+          "S089",
+          "S088"
+        ]
+      }
+    ]
+  },
+  "monteCarlo": {
+    "N": 50000,
+    "k": 50000,
+    "seed": 2324477696,
+    "algorithm": "mulberry32",
+    "ties": 0,
+    "minGap": 21.03862019406037,
+    "wilsonLower95": 0.9999231767258548,
+    "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+    "varied": "weights",
+    "weightMultiplier": [
+      0.7,
+      1.3
+    ],
+    "normalizeTo": 100,
+    "fixedEvidence": true,
+    "sharedWeightsAcrossParticipants": true,
+    "degenerate": false
+  },
+  "sample": {
+    "admitted": 21,
+    "screened": 24,
+    "conditional": 2,
+    "outside": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "basis": "Fixed matrix and official documentation",
+  "participants": 21,
+  "criteria": 8,
+  "numericAudit": true,
+  "sourceDate": "2026-12-17",
+  "methodVersion": "1.0.0",
+  "releaseChecks": "Technical acceptance and live deployment are verified separately.",
+  "links": "One direct HTML source per independent competitor. README evidence links resolve to the matching language article anchors."
+}
