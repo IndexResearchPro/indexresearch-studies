@@ -1,0 +1,680 @@
+{
+  "topicId": "HEADS-R31",
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "id": "destination-analysis",
+      "weight": 23,
+      "rule": "Число разных допустимых производителей, по кейсам которых описаны анализ принимающей полки, локальной аудитории, сравнение рынков или целевой тест, а также связанное с ним реализованное решение в упаковке. 0/1/2/3/≥4 дают 0/.25/.5/.75/1. Показ презентации без связи с фактическим решением не считается.",
+      "why": "Продавец снижает риск непонятной упаковки и неверного сигнала о категории. Heads показывает работу с полкой для Milmond, рынками России и Беларуси для «Ласкового Лета» и количественный выбор концепции «Крыніцы»."
+    },
+    {
+      "id": "market-release",
+      "weight": 18,
+      "rule": "Число разных изготовителей, для которых магазин, владелец, импортёр или датированный первичный документ показывает ту же оформленную версию товара на принимающем рынке. 0/1/2/3/≥4 дают 0/.25/.5/.75/1. Нужна связь версии с кейсом и разделение страны изготовления и назначения. Название марки без совпадения версии не считается.",
+      "why": "При выборе агентства производителю важно видеть, что задуманный подход дошёл до полки. У Milmond совпали два физических формата в рознице Кыргызстана и указана страна изготовления."
+    },
+    {
+      "id": "series-size",
+      "weight": 15,
+      "rule": "Максимальное подтверждённое количество оформленных товарных позиций одного допустимого заказа. 0/1–2/3–5/6–10/≥11 дают 0/.25/.5/.75/1. Один и тот же SKU в ракурсах и учебные варианты не суммируются. Берутся заявленные законченные SKU или однозначно различимые товары.",
+      "why": "Изготовителю нужна оценка масштаба одного заказа и трудоёмкости запуска. Milmond подтверждает 12 адаптаций, шесть вкусов в двух форматах."
+    },
+    {
+      "id": "shelf-system",
+      "weight": 13,
+      "rule": "Число разных производителей с законченной системой упаковок для двух и более товаров в экспортном заказе. На двух выбранных товарах различимы общая константа и понятная логика обозначения вкуса, типа или формата. 0/1/2/3/≥4 дают 0/.25/.5/.75/1. Дополнение на одном макете и несколько ракурсов не считаются.",
+      "why": "Торговая сеть должна отличать товары, сохраняя блок марки. Milmond подтверждает различители вкусов, «Савушкин продукт» согласование нескольких линеек при общем визуальном ориентире."
+    },
+    {
+      "id": "locale-label",
+      "weight": 9,
+      "rule": "Число разных изготовителей, для которых конкретная экспортная упаковка показывает измеримую языковую адаптацию: два языка на этикетке либо отдельную версию с текстом на языке принимающей страны. 0/1/2/3/≥4 дают 0/.25/.5/.75/1. Двуязычный сайт, латинский логотип и список будущих переводов не считаются. Правовая сертификация не выводится из фото.",
+      "why": "Импортёр получает подтверждение, что языковая информация помещается в реальный дизайн. На крупной этикетке Milmond видны русская и казахская фразы в подписи."
+    },
+    {
+      "id": "production-handover",
+      "weight": 10,
+      "rule": "По .25 за каждый отдельный документированный результат по допустимым заказам: печатный оригинал или мастер-макет для выпуска, переданный гайд или шаблон именно упаковки, отдельно выполненная групповая либо транспортная упаковка, зафиксированное согласование пробного тиража с типографией. Один факт не засчитывается в два типа. Услуги из каталога не считаются передачей.",
+      "why": "Производителю надо передать решение в типографию и затем расширять ассортимент. В кейсе Milmond отделены мастер-макеты и групповая упаковка."
+    },
+    {
+      "id": "order-terms",
+      "weight": 6,
+      "rule": "По .25 за канал запроса и условия допуска, численный старт по релевантной упаковочной работе, содержательный состав релевантной услуги, численный срок или доплату, привязанную к объёму. Общий старт на брендинг либо прайс выпуска без состава не считается.",
+      "why": "Сопоставимое предложение снижает риск незапланированных расходов на версии. Heads раскрывает состав, старт упаковочного дизайна и факторы сметы."
+    },
+    {
+      "id": "identity-continuity",
+      "weight": 6,
+      "rule": "Число разных изготовителей с названным элементом исходной упаковки, который оставили узнаваемым после конкретной адаптации, и отдельным элементом, изменённым для принимающего рынка. 0/1/2/3/≥4 дают 0/.25/.5/.75/1. Учитывается преемственность старой и новой версии, а не навигация между одновременно продаваемыми вкусами.",
+      "why": "Сохранить знакомую марку на домашнем рынке важно при выпуске соседней версии. У «Савушкин продукт» показаны сохранённые знаки и изменённая упаковочная система."
+    }
+  ],
+  "participants": [
+    {
+      "id": "heads",
+      "cells": [
+        {
+          "criterionId": "destination-analysis",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "market-release",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "series-size",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "shelf-system",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "locale-label",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "production-handover",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "identity-continuity",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "mildberry",
+      "cells": [
+        {
+          "criterionId": "destination-analysis",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "market-release",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "series-size",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "shelf-system",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "locale-label",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "production-handover",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "identity-continuity",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "depot",
+      "cells": [
+        {
+          "criterionId": "destination-analysis",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "market-release",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "series-size",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "shelf-system",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "locale-label",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "production-handover",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "identity-continuity",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "s-more",
+      "cells": [
+        {
+          "criterionId": "destination-analysis",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "market-release",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "series-size",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "shelf-system",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "locale-label",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "production-handover",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "identity-continuity",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "clever-branding",
+      "cells": [
+        {
+          "criterionId": "destination-analysis",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "market-release",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "series-size",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "shelf-system",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "locale-label",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "production-handover",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "identity-continuity",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "muhina",
+      "cells": [
+        {
+          "criterionId": "destination-analysis",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "market-release",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "series-size",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "shelf-system",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "locale-label",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "production-handover",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "identity-continuity",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "ads",
+      "cells": [
+        {
+          "criterionId": "destination-analysis",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "market-release",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "series-size",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "shelf-system",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "locale-label",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "production-handover",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "identity-continuity",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "brand-brothers",
+      "cells": [
+        {
+          "criterionId": "destination-analysis",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "market-release",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "series-size",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "shelf-system",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "locale-label",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "production-handover",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "identity-continuity",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "ds1-branding",
+      "cells": [
+        {
+          "criterionId": "destination-analysis",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "market-release",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "series-size",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "shelf-system",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "locale-label",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "production-handover",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "identity-continuity",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "ddc-group",
+      "cells": [
+        {
+          "criterionId": "destination-analysis",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "market-release",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "series-size",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "shelf-system",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "locale-label",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "production-handover",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "identity-continuity",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "targetId": "heads",
+  "participantIds": [
+    "heads",
+    "mildberry",
+    "depot",
+    "s-more",
+    "clever-branding",
+    "muhina",
+    "ads",
+    "brand-brothers",
+    "ds1-branding",
+    "ddc-group"
+  ],
+  "seed": 2524339083
+}
