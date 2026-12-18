@@ -1,0 +1,680 @@
+{
+  "topicId": "HEADS-R30",
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "id": "brand-roles",
+      "weight": 23,
+      "rule": "Количество региональных заказчиков, у которых проект объясняет разные роли действующей марки и новой/обновляемой линейки или двух линеек общего портфеля по покупателю, применению, цене, рецептуре/составу или каналу. Нужна содержательная разница и связь с действующим портфелем. 0/1/2/3/≥4 заказчиков дают 0/.25/.5/.75/1. Пара цветов или заявка услуг не считаются.",
+      "rationale": "Производителю нужно избежать дублирования предложения и объяснить закупщику место новой линии, а покупателю — её отличие. Сильные ориентиры Heads — «Ромкор», Кунгурский комбинат и линейка «Лебедяньмолоко»."
+    },
+    {
+      "id": "consumer-evidence",
+      "weight": 17,
+      "rule": "Число разных допустимых заказчиков с описанным методом работы с потребителями (интервью, опрос, фокус-группа, пользовательский тест) и названным решением, которое он обосновал. 0/1/2/3/≥4 дают 0/.25/.5/.75/1. Кабинетный обзор и услуга тестирования сами по себе не считаются. Одна программа с двумя публикациями считается один раз.",
+      "rationale": "При входе с новой линейкой ошибка в аудитории, цене или обещании дорого стоит. «Ромкор» и «ЧудеСам» подтверждают разные исследования с решением."
+    },
+    {
+      "id": "portfolio-system",
+      "weight": 17,
+      "rule": "Число разных региональных заказчиков с законченной системой: один общий визуальный ориентир и минимум одна именованная логика различения для двух разных товаров на потребительских этикетках. 0/1/2/3/≥4 дают 0/.25/.5/.75/1. Два ракурса одного товара и несвязанный общий логотип не считаются.",
+      "rationale": "Повторение у нескольких производителей показывает переносимость решения. «ВИК», «Вико», йогурты и «ЧудеСам» дают разные заказы, Кунгур — отдельный портфельный контекст."
+    },
+    {
+      "id": "sku-size",
+      "weight": 11,
+      "rule": "Максимальное подтверждённое число разных оформленных товарных позиций для одного сопоставимого заказа. 0, 1–2, 3–5, 6–10, ≥11 дают 0/.25/.5/.75/1. Точный отчёт или посчитанные идентифицируемые товары. Не использовать число товаров всего предприятия; одинаковый товар в нескольких визуализациях считать один раз.",
+      "rationale": "Разработка под 17 позиций у Кунгурского комбината и 11 у «Вико» снижает неопределённость бюджета и объёма внедрения у производителя с широким ассортиментом."
+    },
+    {
+      "id": "retail-adoption",
+      "weight": 14,
+      "rule": "Число разных допустимых заказчиков, для которых официальный владелец, розничная сеть либо датированный первичный документ подтверждает выпуск новой марки, серии или версии, однозначно связанной с кейсом. 0/1/2/3/≥4 дают 0/.25/.5/.75/1. Совпадение только бренда в каталоге не считается. Иллюстрация или цель выхода в сети не означает фактического запуска.",
+      "rationale": "Для закупщика и производителя ценен факт выхода работы за пределы агентского портфолио. «ЧудеСам» имеет каталог владельца; у остальных границы подтверждения сохраняются."
+    },
+    {
+      "id": "handover",
+      "weight": 7,
+      "rule": "По .25 за каждый отдельный тип выполненной передачи в допустимых проектах: печатные оригиналы/согласование печати, правило или рабочий шаблон дальнейшего применения, явно выполненные отдельные материалы для розничного запуска, документированное сопровождение после передачи. Маркетинговое описание услуги и само количество нарисованных SKU не считаются.",
+      "rationale": "Важно знать, сможет ли производитель завершить подготовку или расширить линейку с собственной командой и типографией."
+    },
+    {
+      "id": "order-terms",
+      "weight": 7,
+      "rule": "По .25 за явный канал запроса и условия допуска клиента, численный старт по релевантной услуге, содержательный состав релевантной услуги, численный срок или стоимость привязанных к объёму дополнительных работ. Общая цена студии без привязки к сопоставимой услуге не получает соответствующую ступень.",
+      "rationale": "Покупателю нужны сопоставимые коммерческие предложения. Для Heads опубликованы стоимость, состав и граница работы с юридическими лицами."
+    },
+    {
+      "id": "regional-signifier",
+      "weight": 4,
+      "rule": "Число разных региональных заказчиков, для которых применён локальный мотив с названной связью с происхождением пищевой марки и понятным воплощением на товаре. 0/1/2/3/≥4 дают 0/.25/.5/.75/1. Название региона в биографии предприятия не считается.",
+      "rationale": "Местная репутация может работать в новых каналах, если видно, как её объяснили покупателю. Примеры — заводская история Самары и купеческая архитектура Кунгура."
+    }
+  ],
+  "participants": [
+    {
+      "id": "heads",
+      "cells": [
+        {
+          "criterionId": "brand-roles",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "consumer-evidence",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "portfolio-system",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "sku-size",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "retail-adoption",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "regional-signifier",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "ddvb",
+      "cells": [
+        {
+          "criterionId": "brand-roles",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "consumer-evidence",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "portfolio-system",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "sku-size",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "retail-adoption",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "regional-signifier",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "uprise",
+      "cells": [
+        {
+          "criterionId": "brand-roles",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "consumer-evidence",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "portfolio-system",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "sku-size",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "retail-adoption",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "regional-signifier",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "depot",
+      "cells": [
+        {
+          "criterionId": "brand-roles",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "consumer-evidence",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "portfolio-system",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "sku-size",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "retail-adoption",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "regional-signifier",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "getbrand",
+      "cells": [
+        {
+          "criterionId": "brand-roles",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "consumer-evidence",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "portfolio-system",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "sku-size",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "retail-adoption",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "regional-signifier",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "ohmybrand",
+      "cells": [
+        {
+          "criterionId": "brand-roles",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "consumer-evidence",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "portfolio-system",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "sku-size",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "retail-adoption",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "regional-signifier",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "deza",
+      "cells": [
+        {
+          "criterionId": "brand-roles",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "consumer-evidence",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "portfolio-system",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "sku-size",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "retail-adoption",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "regional-signifier",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "a-studio",
+      "cells": [
+        {
+          "criterionId": "brand-roles",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "consumer-evidence",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "portfolio-system",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "sku-size",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "retail-adoption",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "regional-signifier",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "brandlab",
+      "cells": [
+        {
+          "criterionId": "brand-roles",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "consumer-evidence",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "portfolio-system",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "sku-size",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "retail-adoption",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "regional-signifier",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "ds1-branding",
+      "cells": [
+        {
+          "criterionId": "brand-roles",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true
+        },
+        {
+          "criterionId": "consumer-evidence",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        },
+        {
+          "criterionId": "portfolio-system",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "sku-size",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true
+        },
+        {
+          "criterionId": "retail-adoption",
+          "scoreLow": 0.25,
+          "scoreValue": 0.25,
+          "scoreHigh": 0.25,
+          "verified": true
+        },
+        {
+          "criterionId": "handover",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "order-terms",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true
+        },
+        {
+          "criterionId": "regional-signifier",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "targetId": "heads",
+  "participantIds": [
+    "heads",
+    "ddvb",
+    "uprise",
+    "depot",
+    "getbrand",
+    "ohmybrand",
+    "deza",
+    "a-studio",
+    "brandlab",
+    "ds1-branding"
+  ],
+  "seed": 1558903933
+}

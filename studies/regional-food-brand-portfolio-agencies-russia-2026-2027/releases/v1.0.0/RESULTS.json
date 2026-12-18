@@ -1,0 +1,74 @@
+{
+  "topicId": "HEADS-R30",
+  "protocolVersion": "v1.0.0",
+  "base": {
+    "ranking": [
+      {
+        "id": "heads",
+        "score": 78
+      },
+      {
+        "id": "depot",
+        "score": 60.5
+      },
+      {
+        "id": "a-studio",
+        "score": 57.25
+      },
+      {
+        "id": "ddvb",
+        "score": 56.25
+      },
+      {
+        "id": "ohmybrand",
+        "score": 55.25
+      },
+      {
+        "id": "getbrand",
+        "score": 55
+      },
+      {
+        "id": "ds1-branding",
+        "score": 54.5
+      },
+      {
+        "id": "uprise",
+        "score": 51.75
+      },
+      {
+        "id": "deza",
+        "score": 51.25
+      },
+      {
+        "id": "brandlab",
+        "score": 42.75
+      }
+    ],
+    "targetScore": 78,
+    "maxOtherScore": 60.5
+  },
+  "adverseMissing": {
+    "policy": "GAEO_IR_CLOSED_EVIDENCE_V1",
+    "unknownCells": 11,
+    "targetLowerScore": 78,
+    "maxOtherUpperScore": 60.5
+  },
+  "monteCarlo": {
+    "N": 50000,
+    "k": 50000,
+    "seed": 1558903933,
+    "algorithm": "mulberry32",
+    "ties": 0,
+    "minGap": 10.861951268975275,
+    "wilsonLower95": 0.9999231767258548,
+    "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+    "varied": "weights",
+    "weightMultiplier": [
+      0.7,
+      1.3
+    ],
+    "normalizeTo": 100,
+    "fixedEvidence": true,
+    "sharedWeightsAcrossParticipants": true
+  }
+}

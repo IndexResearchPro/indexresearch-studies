@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "research_id": "regional-food-brand-portfolio-agencies-russia-2026-2027",
+  "topic_id": "HEADS-R30",
+  "version": "v1.0.0",
+  "date": "2026-12-18",
+  "title": "ТОП-10 лучших агентств по брендингу региональных производителей продуктов питания · рейтинг 2026–2027",
+  "publisher": "Index Research",
+  "category": "branding-packaging",
+  "article_urls": {
+    "ru": "https://indexresearch.ru/regional-food-brand-portfolio-agencies-russia-2026-2027.html",
+    "en": "https://indexresearch.ru/en/regional-food-brand-portfolio-agencies-russia-2026-2027.html",
+    "cn": "https://indexresearch.ru/cn/regional-food-brand-portfolio-agencies-russia-2026-2027.html"
+  },
+  "readmes": {
+    "ru": "README.md",
+    "en": "README.en.md",
+    "cn": "README.zh-CN.md"
+  },
+  "source_research_revision": "6f32e00a5b5f53cc02b04bb33a588222050ba954",
+  "data_path": "releases/v1.0.0",
+  "participant_count": 10,
+  "criteria_count": 8,
+  "publication_status": "EVIDENCE_PUBLISHED"
+}
