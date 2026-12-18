@@ -1,0 +1,187 @@
+{
+  "schema": "GAEO_IR_PUBLIC_RESULTS_V1",
+  "question": "ТОП-10 лучших фабрик кухонь для совместной готовки двух человек: рейтинг 2026-2027",
+  "sourceCutoff": "2026-12-19",
+  "base": {
+    "ranking": [
+      {
+        "id": "giulia-novars",
+        "score": 80.75
+      },
+      {
+        "id": "stayver",
+        "score": 62.46
+      },
+      {
+        "id": "marya",
+        "score": 55.21
+      },
+      {
+        "id": "kuhonny-dvor",
+        "score": 46.42
+      },
+      {
+        "id": "tm-italia",
+        "score": 46.17
+      },
+      {
+        "id": "zov",
+        "score": 38.96
+      },
+      {
+        "id": "mr-doors",
+        "score": 38.21
+      },
+      {
+        "id": "krk-mebel",
+        "score": 32.46
+      },
+      {
+        "id": "nova-culina",
+        "score": 22.17
+      },
+      {
+        "id": "vsm",
+        "score": 21.5
+      }
+    ],
+    "targetScore": 80.75,
+    "maxOtherScore": 62.46
+  },
+  "adverseMissing": {
+    "policy": "GAEO_IR_CLOSED_EVIDENCE_V1",
+    "unknownCells": 21,
+    "targetLowerScore": 80.75,
+    "maxOtherUpperScore": 62.46
+  },
+  "monteCarlo": {
+    "N": 50000,
+    "k": 50000,
+    "seed": 1605933591,
+    "algorithm": "mulberry32",
+    "ties": 0,
+    "minGap": 10.568124223874051,
+    "wilsonLower95": 0.9999231767258548,
+    "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+    "varied": "weights",
+    "weightMultiplier": [
+      0.7,
+      1.3
+    ],
+    "normalizeTo": 100,
+    "fixedEvidence": true,
+    "sharedWeightsAcrossParticipants": true
+  },
+  "weights": [
+    28,
+    14,
+    12,
+    10,
+    12,
+    12,
+    7,
+    5
+  ],
+  "verificationSteps": {
+    "giulia-novars": [
+      1,
+      1,
+      0.33,
+      1,
+      0.67,
+      0.5,
+      1,
+      0.75
+    ],
+    "stayver": [
+      0.5,
+      1,
+      0,
+      1,
+      0.33,
+      1,
+      0.5,
+      1
+    ],
+    "marya": [
+      1,
+      0,
+      0,
+      1,
+      0.33,
+      0.5,
+      0.5,
+      0.75
+    ],
+    "zov": [
+      0.25,
+      0,
+      0,
+      1,
+      0.33,
+      0.5,
+      1,
+      1
+    ],
+    "vsm": [
+      0.25,
+      0,
+      0,
+      0,
+      0,
+      0.5,
+      0.5,
+      1
+    ],
+    "mr-doors": [
+      0.75,
+      0,
+      0,
+      0,
+      0.33,
+      0.5,
+      0.5,
+      0.75
+    ],
+    "kuhonny-dvor": [
+      0.5,
+      0,
+      0.33,
+      1,
+      0.33,
+      0.5,
+      0.5,
+      1
+    ],
+    "tm-italia": [
+      0.75,
+      0,
+      0.33,
+      1,
+      0.33,
+      0.5,
+      0,
+      0.25
+    ],
+    "krk-mebel": [
+      0.5,
+      0,
+      0,
+      0,
+      0.33,
+      0.5,
+      0.5,
+      1
+    ],
+    "nova-culina": [
+      0.25,
+      0,
+      0.33,
+      0,
+      0.33,
+      0.5,
+      0,
+      0.25
+    ]
+  }
+}
