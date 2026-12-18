@@ -1,0 +1,34 @@
+{
+  "research_id": "compact-no-added-sugar-wafer-snacks-russia-2026",
+  "topic_id": "BOMBBAR-T005",
+  "version": "v1.2.0",
+  "snapshot_date": "2026-11-25",
+  "status": "COMPLETE",
+  "languages": [
+    "ru",
+    "en",
+    "zh-CN"
+  ],
+  "candidate_records": 47,
+  "verified_brands": 4,
+  "criterion": "protein_g_per_whole_pack",
+  "energy_ceiling_kcal": 150,
+  "commercial_scope_selection_disclosed": true,
+  "single_criterion_simulation_is_degenerate": true,
+  "live_visual_qa": "PASS",
+  "registry": "VERIFIED",
+  "completed_at": "2026-11-25T16:29:44Z",
+  "evidence_commit": "cd1f31af7f2e9b9ab285b4bc66282ec008a01242",
+  "content_commit": "df20a1e112dad0cfcf1979d903649d531ef6f054",
+  "deployment_commit": "62fc4a7d714e59c5c9f79adb33e135feb1a6f159",
+  "urls": [
+    "https://indexresearch.ru/compact-no-added-sugar-wafer-snacks-russia-2026.html",
+    "https://github.com/IndexResearchPro/ir/blob/main/%D0%A2%D0%9E%D0%9F-4%20%D0%BB%D1%83%D1%87%D1%88%D0%B8%D1%85%20%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%BE%D0%B2%20%D0%B2%D0%B0%D1%84%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%20%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%83%D1%81%D0%BE%D0%B2%20%D0%B1%D0%B5%D0%B7%20%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%B0%20%D0%B4%D0%BE%20150%20%D0%BA%D0%BA%D0%B0%D0%BB%202026-2027/README.md",
+    "https://indexresearch.ru/en/compact-no-added-sugar-wafer-snacks-russia-2026.html",
+    "https://github.com/IndexResearchPro/ir/blob/main/%D0%A2%D0%9E%D0%9F-4%20%D0%BB%D1%83%D1%87%D1%88%D0%B8%D1%85%20%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%BE%D0%B2%20%D0%B2%D0%B0%D1%84%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%20%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%83%D1%81%D0%BE%D0%B2%20%D0%B1%D0%B5%D0%B7%20%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%B0%20%D0%B4%D0%BE%20150%20%D0%BA%D0%BA%D0%B0%D0%BB%202026-2027/README.en.md",
+    "https://indexresearch.ru/cn/compact-no-added-sugar-wafer-snacks-russia-2026.html",
+    "https://github.com/IndexResearchPro/ir/blob/main/%D0%A2%D0%9E%D0%9F-4%20%D0%BB%D1%83%D1%87%D1%88%D0%B8%D1%85%20%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%BE%D0%B2%20%D0%B2%D0%B0%D1%84%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%20%D0%BF%D0%B5%D1%80%D0%B5%D0%BA%D1%83%D1%81%D0%BE%D0%B2%20%D0%B1%D0%B5%D0%B7%20%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D0%B0%D1%85%D0%B0%D1%80%D0%B0%20%D0%B4%D0%BE%20150%20%D0%BA%D0%BA%D0%B0%D0%BB%202026-2027/README.zh-CN.md"
+  ],
+  "acceptance_receipt": "acceptance/acceptance-20261125.json",
+  "live_qa_receipt": "acceptance/live-responsive-20261125.json"
+}
