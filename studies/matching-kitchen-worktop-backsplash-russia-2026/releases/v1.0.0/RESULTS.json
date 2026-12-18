@@ -1,0 +1,84 @@
+{
+  "version": "v1.0.0",
+  "ranking": [
+    {
+      "place": 1,
+      "name": "Giulia Novars",
+      "id": "giulia-novars",
+      "score": 81
+    },
+    {
+      "place": 2,
+      "name": "TM Italia",
+      "id": "tm-italia",
+      "score": 79
+    },
+    {
+      "place": 3,
+      "name": "Мария",
+      "id": "marya",
+      "score": 53.5
+    },
+    {
+      "place": 4,
+      "name": "Петро-Мебель",
+      "id": "petro-mebel",
+      "score": 50.75
+    },
+    {
+      "place": 5,
+      "name": "КРК Мебель",
+      "id": "krk-mebel",
+      "score": 48.5
+    },
+    {
+      "place": 6,
+      "name": "МК Гарант",
+      "id": "mk-garant",
+      "score": 45.75
+    },
+    {
+      "place": 7,
+      "name": "2FURN",
+      "id": "2furn",
+      "score": 27.35
+    },
+    {
+      "place": 8,
+      "name": "Proporzia",
+      "id": "proporzia",
+      "score": 26.05
+    },
+    {
+      "place": 9,
+      "name": "Mr.DOORS",
+      "id": "mr-doors",
+      "score": 23.55
+    },
+    {
+      "place": 10,
+      "name": "Arclinea",
+      "id": "arclinea",
+      "score": 23.05
+    }
+  ],
+  "tieRule": "Equal total scores share a place; ties for first do not count as sole wins",
+  "adverseMissing": {
+    "unknownCells": 11,
+    "targetLowerScore": 81,
+    "maxOtherUpperScore": 79
+  },
+  "monteCarlo": {
+    "N": 50000,
+    "k": 49994,
+    "seed": 3968893413,
+    "algorithm": "mulberry32",
+    "ties": 0,
+    "minGap": -0.02928360166512789,
+    "wilsonLower95": 0.9997381933633732,
+    "weightMultiplier": [
+      0.7,
+      1.3
+    ]
+  }
+}
