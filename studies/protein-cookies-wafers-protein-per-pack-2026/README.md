@@ -1,5 +1,5 @@
 <!-- product_roundup -->
-# Протеиновое печенье и вафли Bombbar и Chikalab для перекуса
+# ТОП-10 лучших вариантов протеинового печенья и вафель Bombbar и Chikalab для перекуса
 
 [RU](README.md) · [EN](README.en.md) · [CN](README.zh-CN.md)
 

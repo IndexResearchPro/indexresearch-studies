@@ -1,4 +1,4 @@
-# 如何选择记忆海绵坐垫办公椅：2026年4款FALTO型号选购指南
+# 2026年FALTO的4款最佳记忆海绵坐垫办公椅
 
 <a href="https://indexresearch.ru/cn/products/office-chairs-memory-foam-seat-2026/"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

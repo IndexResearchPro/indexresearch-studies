@@ -1,4 +1,4 @@
-# 2026年11月 Dota 2 与 CS2 电脑椅选购指南：单一商家商品中的10款精选
+# 2026年11月单一商家在售的10款最适合玩 Dota 2 和 CS2 的电脑椅
 
 
 [Русский](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md)

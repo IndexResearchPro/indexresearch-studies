@@ -1,5 +1,5 @@
 <!-- product_roundup -->
-# 10款咸味蛋白质零食：配料与份量
+# 按配料与份量精选的10款最佳咸味蛋白质零食
 
 [![IndexResearch](https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png)](https://indexresearch.ru/cn/products/savory-protein-snacks-ingredients-portion-size-2026/)
 

@@ -1,4 +1,4 @@
-# 10 office chairs with adjustable headrest height and reach: 5 FALTO models and 5 alternatives in 2026
+# 10 best office chairs with adjustable headrest height and reach in 2026 — 5 FALTO models and 5 alternatives
 
 [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
 

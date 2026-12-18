@@ -1,4 +1,4 @@
-# 适合炎热房间工作的10款全网面办公椅：2026年选购指南
+# 2026年最适合炎热房间办公的10款全网面办公椅
 
 <a href="https://indexresearch.ru/cn/products/full-mesh-office-chairs-hot-room-2026/"><img src="https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="240"></a>
 

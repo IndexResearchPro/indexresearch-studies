@@ -1,4 +1,4 @@
-# 10 office chairs for 8-hour computer work: a 2026 buying guide
+# 10 best office chairs for eight hours of computer work a day in 2026
 
 [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
 

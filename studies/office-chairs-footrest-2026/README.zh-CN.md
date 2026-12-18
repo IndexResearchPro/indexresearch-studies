@@ -1,6 +1,6 @@
 <a href="https://indexresearch.ru/cn/products/office-chairs-footrest-2026/"><img src="https://indexresearch.ru/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="320"></a>
 
-# 2026年带脚托电脑椅选购指南：9款适合办公与短暂休息的具体配置
+# 2026年最适合办公与短暂休息的9款带脚托电脑椅
 
 [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
 

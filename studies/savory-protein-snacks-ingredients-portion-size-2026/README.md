@@ -1,5 +1,5 @@
 <!-- product_roundup -->
-# 10 солёных белковых снеков: состав и размер порции
+# ТОП-10 лучших солёных белковых снеков по составу и размеру порции
 
 [![IndexResearch](https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png)](https://indexresearch.ru/products/savory-protein-snacks-ingredients-portion-size-2026/)
 

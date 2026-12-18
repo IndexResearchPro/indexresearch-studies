@@ -1,5 +1,5 @@
 <!-- product_roundup -->
-# Bombbar and Chikalab protein cookies and wafers for a snack
+# 10 best protein cookies and wafers from Bombbar and Chikalab for snacking
 
 [RU](README.md) · [EN](README.en.md) · [CN](README.zh-CN.md)
 

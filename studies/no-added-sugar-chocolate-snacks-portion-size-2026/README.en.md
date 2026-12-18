@@ -1,4 +1,4 @@
-# 10 chocolate snacks with no added sugar: what’s in servings from 25 to 100 g
+# 10 best chocolate snacks with no added sugar in 25 to 100 g portions
 
 [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
 
