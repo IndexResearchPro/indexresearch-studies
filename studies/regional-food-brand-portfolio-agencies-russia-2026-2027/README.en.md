@@ -55,7 +55,7 @@ Online focus groups and a quantitative test supported the ChudeSam positioning a
 
 VIKO shows how a wide range can be organised into distinct offers. The 14 flavours in VIKO Solo put this project in the highest documented size band, and the concept was chosen with the help of consumer testing. Different pack sizes of the same flavour were unnecessary to reach that band. The owner's current listings may show a later version, so they did not add credit for retail rollout of this historical design. [Evidence from Depot](https://indexresearch.ru/en/regional-food-brand-portfolio-agencies-russia-2026-2027.html#ir-source-depot)
 
-For Dubua, the portfolio documents a separate packaging guide. For Milgrad, pack supplier Elopak records the production use of the blue cat packaging. The VanSlad manufacturer catalogue supports the documented confectionery range. Depot gives an example of RUB 1 million and 20 working days for design work covering two SKUs, with finalisation priced separately. This provides a basis for a like-for-like quote at that scope rather than a price for a large series at a different plant. [Elopak on Milgrad](https://www.elopak.com/app/uploads/2021/02/Elotalk_2021_01_WEB.pdf#page=6)
+For Dubua, the portfolio documents a separate packaging guide. For Milgrad, pack supplier Elopak records the production use of the blue cat packaging. The VanSlad manufacturer catalogue supports the documented confectionery range. Depot gives an example of RUB 1 million and 20 working days for design work covering two SKUs, with finalisation priced separately. This provides a basis for a like-for-like quote at that scope rather than a price for a large series at a different plant. [Bryansk Dairy Plant on Milgrad](https://www.milgrad.ru/novosti/luchshii-produkt-na-vistavke-prodekspo-2021/)
 
 ### 3. A.STUDIO · 57.25/100
 
@@ -67,7 +67,7 @@ The Barnaul manufacturer dates the Lakt update and lists the range. Dia Vesta's 
 
 DDVB's portfolio demonstrates brand roles in different food categories. Sady Pridonya and its Nemoloko offering cover a separate oat-based proposition. The Nikolaevskie Syrovarni Selection range is differentiated by ageing, while the Ramensky Delikates case documents positioning tasks within a shared portfolio. These are three manufacturers, regardless of the number of published pages or flavours. [Evidence from DDVB](https://indexresearch.ru/en/regional-food-brand-portfolio-agencies-russia-2026-2027.html#ir-source-ddvb)
 
-A cheese buyer needs to distinguish variety and ageing on a consistent dark pack. A retailer and a primary trade-event document confirm Selection. For Luzinskaya Krynochka, consumer surveys supported keeping the familiar jug and cat. That is a link from research to a decision, which an agency service menu alone does not establish. [Selection primary record](https://www.prod-expo.ru/ru/media/news/index.php?id4=17153) [Sady Pridonya company](https://pridonie.ru/about/)
+A cheese buyer needs to distinguish variety and ageing on a consistent dark pack. A retailer and a primary trade-event document confirm Selection. For Luzinskaya Krynochka, consumer surveys supported keeping the familiar jug and cat. That is a link from research to a decision, which an agency service menu alone does not establish. [Selection retailer listing](https://agrokomplexshop.ru/catalog/moloko_i_syry/syry/tverdye_polutverdye/syr_gruyere_original_selection_45_nikolaevskie_syrovarni/) [Sady Pridonya company](https://pridonie.ru/about/)
 
 ### 5. Ohmybrand · 55.25/100
 

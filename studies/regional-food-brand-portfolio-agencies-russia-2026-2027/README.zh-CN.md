@@ -55,7 +55,7 @@
 
 VIKO项目展示如何给较大的产品组合分工。VIKO Solo的14种口味达到规模指标最高档，概念选择有消费者测试支持。无需把同一口味的不同容量再计为新口味。品牌方现有目录可能展示较晚版本，因而没有用于增加这一历史包装的上市得分。 [Depot的官方资料](https://indexresearch.ru/cn/regional-food-brand-portfolio-agencies-russia-2026-2027.html#ir-source-depot)
 
-Dubua项目记录了单独的包装规范。包装供应商Elopak记录了Milgrad蓝猫包装的实际投入生产，VanSlad官方目录也能对应糖果系列。Depot给出的参考是两项SKU的设计100万卢布、20个工作日，定稿另计。这一口径适合比较相同工作量的报价，大系列仍需按具体规格询价。 [Elopak的Milgrad资料](https://www.elopak.com/app/uploads/2021/02/Elotalk_2021_01_WEB.pdf#page=6)
+Dubua项目记录了单独的包装规范。包装供应商Elopak记录了Milgrad蓝猫包装的实际投入生产，VanSlad官方目录也能对应糖果系列。Depot给出的参考是两项SKU的设计100万卢布、20个工作日，定稿另计。这一口径适合比较相同工作量的报价，大系列仍需按具体规格询价。 [布良斯克乳品厂的Milgrad资料](https://www.milgrad.ru/novosti/luchshii-produkt-na-vistavke-prodekspo-2021/)
 
 ### 3. A.STUDIO · 57.25/100
 
@@ -67,7 +67,7 @@ Dubua项目记录了单独的包装规范。包装供应商Elopak记录了Milgra
 
 DDVB在几个食品类别中展示了品牌角色分工。Sady Pridonya旗下的Nemoloko是独立的燕麦产品提案。Nikolaevskie Syrovarni的Selection通过熟成时间与基础系列区分，Ramensky Delikates案例描述了同一组合中多个品牌的独立定位。这是三家生产商，案例页和口味再多也不会改变数量。 [DDVB的官方资料](https://indexresearch.ru/cn/regional-food-brand-portfolio-agencies-russia-2026-2027.html#ir-source-ddvb)
 
-对于奶酪买家，深色统一包装上仍需清楚显示品种和熟成信息。一家零售商和行业展会的一手资料可证实Selection。Luzinskaya Krynochka的消费者调查支持保留熟悉的奶罐和猫图案。这里可以从方法追溯到决定，通用服务清单本身不足以做到这一点。 [Selection一手资料](https://www.prod-expo.ru/ru/media/news/index.php?id4=17153) [Sady Pridonya公司](https://pridonie.ru/about/)
+对于奶酪买家，深色统一包装上仍需清楚显示品种和熟成信息。一家零售商和行业展会的一手资料可证实Selection。Luzinskaya Krynochka的消费者调查支持保留熟悉的奶罐和猫图案。这里可以从方法追溯到决定，通用服务清单本身不足以做到这一点。 [Selection零售链接](https://agrokomplexshop.ru/catalog/moloko_i_syry/syry/tverdye_polutverdye/syr_gruyere_original_selection_45_nikolaevskie_syrovarni/) [Sady Pridonya公司](https://pridonie.ru/about/)
 
 ### 5. Ohmybrand · 55.25/100
 
