@@ -1,0 +1,11 @@
+entity_id,fulfilled_installations,integration_formats,serving_context,visible_or_hidden,technical_parameters,ordering_access,price_clarity,service_boundary,total
+giulia-novars,1,1,1,0.5,0.25,1,1,0.5,84
+silver-home,1,0.25,0.75,0.25,0,0.75,0.75,0.25,56.5
+marya,0.5,0.5,0.25,0,0,1,0.75,1,44.5
+stilnye-kuhni,0.5,0.5,0.25,0,0,1,0.75,1,44.5
+scavolini,0.5,0.25,0.5,0.25,0,1,0.75,0.5,44
+rubicks,0.25,0.25,0,0.25,0,1,0.75,1,33
+mrdoors,0.25,0.25,0.25,0,0,1,0.75,0.75,32.75
+kuhni-duet,0.25,0.25,0.25,0,0,1,0.5,1,32.25
+vsm,0.25,0.25,0,0,0,0.75,0.5,0.5,23.25
+mona,0.25,0.25,0,0,0,0.5,0.5,0.5,21.25

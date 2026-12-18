@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "research_id": "built-in-wine-cabinet-kitchen-makers-russia-2026-2027",
+  "topic_id": "GN-T028",
+  "version": "v1.0.0",
+  "date": "2026-12-18",
+  "title": "ТОП-10 лучших производителей кухонь с встраиваемым винным шкафом: рейтинг 2026–2027",
+  "publisher": "Index Research",
+  "category": "furniture-interiors",
+  "article_urls": {
+    "ru": "https://indexresearch.ru/built-in-wine-cabinet-kitchen-makers-russia-2026-2027.html",
+    "en": "https://indexresearch.ru/en/built-in-wine-cabinet-kitchen-makers-russia-2026-2027.html",
+    "cn": "https://indexresearch.ru/cn/built-in-wine-cabinet-kitchen-makers-russia-2026-2027.html"
+  },
+  "readmes": {
+    "ru": "README.md",
+    "en": "README.en.md",
+    "cn": "README.zh-CN.md"
+  },
+  "source_research_revision": "a5e919602bb0d41c078867d0254f73614d630f8b",
+  "data_path": "releases/v1.0.0",
+  "participant_count": 10,
+  "criteria_count": 8,
+  "publication_status": "EVIDENCE_PUBLISHED"
+}

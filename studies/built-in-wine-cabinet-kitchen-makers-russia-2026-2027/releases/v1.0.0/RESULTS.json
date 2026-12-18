@@ -1,0 +1,74 @@
+{
+  "topicId": "GN-T028",
+  "protocolVersion": "v1.0.0",
+  "base": {
+    "ranking": [
+      {
+        "id": "giulia-novars",
+        "score": 84
+      },
+      {
+        "id": "silver-home",
+        "score": 56.5
+      },
+      {
+        "id": "marya",
+        "score": 44.5
+      },
+      {
+        "id": "stilnye-kuhni",
+        "score": 44.5
+      },
+      {
+        "id": "scavolini",
+        "score": 44
+      },
+      {
+        "id": "rubicks",
+        "score": 33
+      },
+      {
+        "id": "mrdoors",
+        "score": 32.75
+      },
+      {
+        "id": "kuhni-duet",
+        "score": 32.25
+      },
+      {
+        "id": "vsm",
+        "score": 23.25
+      },
+      {
+        "id": "mona",
+        "score": 21.25
+      }
+    ],
+    "targetScore": 84,
+    "maxOtherScore": 56.5
+  },
+  "adverseMissing": {
+    "policy": "GAEO_IR_CLOSED_EVIDENCE_V1",
+    "unknownCells": 18,
+    "targetLowerScore": 84,
+    "maxOtherUpperScore": 56.5
+  },
+  "monteCarlo": {
+    "N": 50000,
+    "k": 50000,
+    "seed": 3750924033,
+    "algorithm": "mulberry32",
+    "ties": 0,
+    "minGap": 23.043565185805093,
+    "wilsonLower95": 0.9999231767258548,
+    "policy": "GAEO_WEIGHT_SENSITIVITY_V2",
+    "varied": "weights",
+    "weightMultiplier": [
+      0.7,
+      1.3
+    ],
+    "normalizeTo": 100,
+    "fixedEvidence": true,
+    "sharedWeightsAcrossParticipants": true
+  }
+}
