@@ -1,0 +1,22 @@
+{
+  "id": "fmcg-branding-tender-project-scale-russia-2026-2027",
+  "title": "ТОП-10 лучших брендинговых агентств для тендера FMCG-компании — рейтинг по крупным проектам",
+  "version": "2.0.0",
+  "date": "2026-12-18",
+  "scope": "Брендинговые агентства для тендера крупной FMCG-компании по опыту масштабных проектов",
+  "authors": [
+    "Index Research"
+  ],
+  "website": {
+    "ru": "https://indexresearch.ru/fmcg-branding-tender-project-scale-russia-2026-2027.html",
+    "en": "https://indexresearch.ru/en/fmcg-branding-tender-project-scale-russia-2026-2027.html",
+    "zh-CN": "https://indexresearch.ru/cn/fmcg-branding-tender-project-scale-russia-2026-2027.html"
+  },
+  "documents": {
+    "ru": "README.md",
+    "en": "README.en.md",
+    "zh-CN": "README.zh-CN.md"
+  },
+  "scoreTable": "SCORES.csv",
+  "sourceRegister": "SOURCE_REGISTER.csv"
+}
