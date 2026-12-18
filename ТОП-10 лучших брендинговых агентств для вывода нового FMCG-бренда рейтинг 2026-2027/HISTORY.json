@@ -1,0 +1,17 @@
+{
+  "topic": "HEADS-R25",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "outcome": "NO_COMPARABLE_RANKING",
+      "registeredCases": 10,
+      "confirmedCases": 9,
+      "reason": "The earlier protocol required a documented retail buyer demonstration. Frozella retail listings were confirmed; a completed demonstration to buyers was not established."
+    },
+    {
+      "version": "2.0.0",
+      "outcome": "published_ranking",
+      "reason": "The new question measures evidence-informed decisions before retail launch and repeatability across different clients."
+    }
+  ]
+}

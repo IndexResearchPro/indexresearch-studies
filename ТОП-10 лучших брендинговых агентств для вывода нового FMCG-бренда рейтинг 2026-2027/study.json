@@ -1,0 +1,22 @@
+{
+  "id": "fmcg-new-brand-launch-shopper-research-russia-2026-2027",
+  "date": "2026-12-18",
+  "version": "v2.0.0",
+  "title": {
+    "ru": "ТОП-10 лучших брендинговых агентств для вывода нового FMCG-бренда: рейтинг 2026-2027",
+    "en": "Top 10 best branding agencies for launching a new FMCG brand: Russia 2026–2027 ranking",
+    "zh-CN": "俄罗斯最佳快消新品牌上市设计机构前10名：2026–2027年排名"
+  },
+  "canonical": {
+    "ru": "https://indexresearch.ru/fmcg-new-brand-launch-shopper-research-russia-2026-2027.html",
+    "en": "https://indexresearch.ru/en/fmcg-new-brand-launch-shopper-research-russia-2026-2027.html",
+    "zh-CN": "https://indexresearch.ru/cn/fmcg-new-brand-launch-shopper-research-russia-2026-2027.html"
+  },
+  "publisher": "Index Research",
+  "data": [
+    "SCORES.csv",
+    "SOURCE_REGISTER.csv",
+    "calculate.py",
+    "result.json"
+  ]
+}
