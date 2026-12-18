@@ -1,0 +1,362 @@
+{
+  "topic": "GN-T022",
+  "release": "v1.0.0",
+  "calendarTitle": "ТОП-10 лучших производителей ТВ-зон на заказ с продуманной вентиляцией и хранением: рейтинг 2026-2027",
+  "questionsEvaluated": [
+    {
+      "question": "ТВ-зоны с продуманной вентиляцией и хранением",
+      "decision": "not_viable",
+      "basis": "Обязательное условие вентиляции выбранной аппаратуры не подтверждено на публичных материалах для достаточного числа сопоставимых заказных предложений. Показанные кабельные ниши не доказывают отвод тепла."
+    },
+    {
+      "question": "Согласование ТВ-зоны с кухней в общей гостиной",
+      "decision": "not_selected",
+      "basis": "Предварительная проверка по исходной шкале поставила КРК Мебель выше Giulia Novars. Взвешенные ориентиры 96 и 86 соответственно. Эти прогнозы не относятся к выпущенной матрице."
+    },
+    {
+      "question": "Как производители ТВ-зон на заказ согласуют встроенное хранение с отделкой стены гостиной?",
+      "decision": "viable",
+      "admitted": 11,
+      "ranked": 10,
+      "forecast": {
+        "status": "comparable",
+        "measurement": "Документированная способность согласовать заказную ТВ-мебель с отделкой стены и соседними архитектурными элементами жилой комнаты, 0–100; предварительный прогноз по середине доказуемых интервалов.",
+        "unit": "Портфель российского изготовителя заказной ТВ-мебели. До четырёх независимых завершённых объектов с ТВ-мебелью и хранением; не более одной записи на объект.",
+        "admission": "Производитель предлагает ТВ-мебель на заказ и показывает реализованную жилую ТВ-зону с местом хранения. Облицовка, встроенные двери, свет, подвес, сочетание функций и открытая планировка оцениваются после допуска.",
+        "coverage": "Официальный каталог и поиск по домену/названию объекта; до четырёх независимых подходящих проектов у каждого, без учёта образцов в портфельной повторяемости. Каталог технологических решений учитывается только в критерии данных для заказа. Отсутствие публичного подтверждения после двух проверок даёт 0. Неясная ступень с конкретным наблюдением может ограничить верх прогноза.",
+        "criteria": [
+          {
+            "id": "panel-projects",
+            "weight": 30,
+            "rule": "0/0,25/0,5/0,75/1 за 0/1/2/3/4 реализованных жилых проекта, где ТВ-хранение и изготовленные панели в одной мебели или одной жилой комнате согласованы материалом, формой либо компоновкой. Простое наличие панелей в другой комнате не считается.",
+            "buyerReason": "По повторению в разных комнатах видно, насколько предсказуемо один изготовитель согласует ТВ-мебель с отделкой стен."
+          },
+          {
+            "id": "interfaces",
+            "weight": 24,
+            "rule": "0/0,33/0,67/1 за 0/1/2/3 разных классов решённых примыканий в изученных проектах: встроенная дверь; встроенная секция/витрина/ящик, сходящийся с облицовкой в одной композиции; панель со встроенной технической функцией (свет, проход для кабеля, ниша под аппаратуру). Консоль, установленная рядом без связи, не добавляет класс.",
+            "buyerReason": "На этих стыках ошибки замера или спецификации требуют переделки уже после отделки."
+          },
+          {
+            "id": "visual-integration",
+            "weight": 20,
+            "rule": "0/0,25/0,5/0,75/1 за 0/1/2/3/4 типа наблюдаемого согласования в жилых проектах: названная общая отделка; непрерывный рисунок или повтор рельефа панелей и элемента мебели; отступ/вставка, задающие переход между поверхностями; окантовка/рамка или осмысленный контраст соседних фасадов и панели. Засчитывается конкретно описанный стык, без вывода по названию стиля.",
+            "buyerReason": "Покупатель может согласовать видимую линию стены заранее и выбрать бесшовность либо явно оформленный переход."
+          },
+          {
+            "id": "construction-disclosure",
+            "weight": 18,
+            "rule": "0/0,25/0,5/0,75/1 за 0/1/2/3/4 опубликованных элемента данных для заказа: численный параметр панели/стыка; минимум два варианта отделки; минимум два варианта соединения; инструкция либо опубликованная возможность совместного монтажа/подбора рисунка. Каталог и образец не считаются дополнительным установленным объектом.",
+            "buyerReason": "Численный параметр, способы стыковки и материал нужны для согласования с отделочником и оценки глубины, швов и сметы."
+          },
+          {
+            "id": "order-terms",
+            "weight": 8,
+            "rule": "По 0,25 за условия для заказа: город/территория, связь для замера/сметы, условие монтажа, цена сопоставимого заказного объекта либо формула для комплекта. Цена витринного образца исключается.",
+            "buyerReason": "Помогает оценить возможность заказать работы у одного исполнителя и сравнить бюджет."
+          }
+        ],
+        "rows": [
+          {
+            "role": "target",
+            "entity": "Giulia Novars",
+            "admission": "admitted",
+            "low": 77.58,
+            "high": 90.08,
+            "boundsByCriterion": [
+              [
+                22.5,
+                30
+              ],
+              [
+                16.08,
+                16.08
+              ],
+              [
+                15,
+                20
+              ],
+              [
+                18,
+                18
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "boundsBasis": "В нижней границе три прямые связи ТВ-хранения с облицовкой. Выше — №163 при подтверждении точки примыкания и переноса рисунка; техническое оснащение выставочного образца не засчитывается в критерий реализованных примыканий. Адрес, запрос расчёта и бригада подтверждены, заказная цена целого комплекта не опубликована.",
+            "sourceUrls": [
+              "https://spb.giulianovars.ru/realizedprojects/proekt_119/",
+              "https://spb.giulianovars.ru/realizedprojects/proekt_202/",
+              "https://giulianovars.ru/realizedprojects/proekt_309/",
+              "https://spb.giulianovars.ru/realizedprojects/proekt_163/",
+              "https://spb.giulianovars.ru/news/dekorativnye-stenovye-paneli-giulia-novars/",
+              "https://giulianovars.ru/special/action/gostinaya_pod_tv_s_peterburg/",
+              "https://giulianovars.style/"
+            ]
+          },
+          {
+            "role": "competitor",
+            "entity": "ENAKI",
+            "admission": "admitted",
+            "low": 68.58,
+            "high": 93.5,
+            "boundsByCriterion": [
+              [
+                22.5,
+                30
+              ],
+              [
+                16.08,
+                24
+              ],
+              [
+                15,
+                20
+              ],
+              [
+                9,
+                13.5
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "boundsBasis": "Два вида примыканий подтверждены; интеграцию технической функции именно в панели надо отделить от подсветки витрины. В опубликованных спецификациях есть несколько отделок и изготовление с подбором рисунка; численный размер и две альтернативы конструкций стыка остаются частично доступными через чертежи. Включён сильнейший новый соперник.",
+            "sourceUrls": [
+              "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-zhk-alye-parusa/",
+              "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-kp-uspenskij-les/",
+              "https://enaki.ru/projects/kvartira-v-zhk-siti-park/",
+              "https://enaki.ru/projects/proekt-mebeli-na-zakaz-loftek/"
+            ]
+          },
+          {
+            "role": "competitor",
+            "entity": "BOGATKOV",
+            "admission": "admitted",
+            "low": 61.58,
+            "high": 88.5,
+            "boundsByCriterion": [
+              [
+                22.5,
+                30
+              ],
+              [
+                16.08,
+                24
+              ],
+              [
+                10,
+                15
+              ],
+              [
+                9,
+                13.5
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            "boundsBasis": "Три установленных композиции, две функции стыка доказаны. Отделка и изготовление под образец документированы. Единая цена заказа и толщины панелей для названных объектов не подтверждены.",
+            "sourceUrls": [
+              "https://bogatkov.com/portfolio/kaskad/",
+              "https://bogatkov.com/portfolio/mebel-dom-na-naberezhnoy/",
+              "https://bogatkov.com/portfolio/proviantskaja/",
+              "https://bogatkov.com/portfolio/dom_na_minina/"
+            ]
+          },
+          {
+            "role": "competitor",
+            "entity": "КРК Мебель",
+            "admission": "admitted",
+            "low": 49.92,
+            "high": 75.08,
+            "boundsByCriterion": [
+              [
+                15,
+                22.5
+              ],
+              [
+                7.92,
+                16.08
+              ],
+              [
+                10,
+                15
+              ],
+              [
+                9,
+                13.5
+              ],
+              [
+                8,
+                8
+              ]
+            ],
+            "sourceUrls": [
+              "https://krk-mebel.ru/proekty/tv-zona-223/",
+              "https://krk-mebel.ru/proekty/tv-zona-216/",
+              "https://krk-mebel.ru/proekty/tv-zona-255/",
+              "https://krk-mebel.ru/proekty/tv-tumba-134/"
+            ]
+          },
+          {
+            "role": "competitor",
+            "entity": "Mr.Doors",
+            "admission": "admitted",
+            "low": 47.92,
+            "high": 75.08,
+            "boundsByCriterion": [
+              [
+                15,
+                22.5
+              ],
+              [
+                7.92,
+                16.08
+              ],
+              [
+                10,
+                15
+              ],
+              [
+                9,
+                13.5
+              ],
+              [
+                6,
+                8
+              ]
+            ],
+            "sourceUrls": [
+              "https://www.mrdoors.ru/portfolio/kukhnya-gostinaya-i-selskiy-minimalizm-efir-peredachi-dachnyy-otvet-ot-07-04-2024/",
+              "https://www.mrdoors.ru/portfolio/ekostil-i-nemnogo-futbola-efir-peredachi-dachnyy-otvet-ot-03-12-2023/",
+              "https://www.mrdoors.ru/portfolio/proekt-lyubov-i-golubi-kukhnya-gostinaya-efir-peredachi-dachnyy-otvet-ot-26-06-2022/"
+            ]
+          },
+          {
+            "role": "competitor",
+            "entity": "Silver HOME",
+            "admission": "admitted",
+            "low": 61.08,
+            "high": 78.08,
+            "boundsByCriterion": [
+              [
+                15,
+                22.5
+              ],
+              [
+                16.08,
+                16.08
+              ],
+              [
+                15,
+                20
+              ],
+              [
+                9,
+                13.5
+              ],
+              [
+                6,
+                6
+              ]
+            ],
+            "sourceUrls": [
+              "https://silverhome.design/portfolio/tv-zona/",
+              "https://silverhome.design/portfolio/neoklassika-s-elementami-kastomizatsii/",
+              "https://silverhome.design/portfolio/proekt-kukhni-s-perekhodom-v-zal-v-ispolnenii-silver-home/",
+              "https://silverhome.design/contacts/"
+            ]
+          },
+          {
+            "role": "competitor",
+            "entity": "Cozy Space",
+            "admission": "admitted",
+            "low": 35.92,
+            "high": 61.08,
+            "sourceUrls": [
+              "https://cozy-space.ru/",
+              "https://cozy-space.ru/services"
+            ]
+          },
+          {
+            "role": "competitor",
+            "entity": "ААА Классика",
+            "admission": "admitted",
+            "low": 45.92,
+            "high": 73.08,
+            "sourceUrls": [
+              "https://aaaclass.ru/portfolio/belyi-kyxonnyi-garnityr-po-individyalnym-razmeram/",
+              "https://aaaclass.ru/portfolio/tv-zona-v-gostinoj/"
+            ]
+          },
+          {
+            "role": "competitor",
+            "entity": "Jim Wood",
+            "admission": "admitted",
+            "low": 40.42,
+            "high": 67.58,
+            "sourceUrls": [
+              "https://www.jim-wood.ru/furniture/tv-zony/ogromnaya-tv-zona-iz-stenovoy-paneli-i-steklyannoy-vitriny/",
+              "https://www.jim-wood.ru/furniture/tv-zony/stilnaya-tv-zona-s-integrirovannoy-podsvetkoy/"
+            ]
+          },
+          {
+            "role": "competitor",
+            "entity": "Эльтория",
+            "admission": "admitted",
+            "low": 28.92,
+            "high": 47.92,
+            "sourceUrls": [
+              "https://eltoria.ru/works/mebel-kvartiry-prioritet-basmanny/",
+              "https://eltoria.ru/contacts/"
+            ]
+          },
+          {
+            "role": "competitor",
+            "entity": "Разумный интерьер",
+            "admission": "admitted",
+            "low": 30.92,
+            "high": 56.08,
+            "sourceUrls": [
+              "https://razinterior.ru/proekty/kvartira-na-tselinnoy/",
+              "https://razinterior.ru/kuhni/moskva-neo/"
+            ]
+          },
+          {
+            "role": "competitor",
+            "entity": "CONCEPT",
+            "admission": "conditional",
+            "reason": "Условный допуск: подтвердить изготовление для реального жилого объекта напрямую, карточки с вариантами оформления и фото пока не идентифицируют монтаж.",
+            "sourceUrls": [
+              "https://concept-mb.ru/projects/classic-tv-unit/",
+              "https://concept-mb.ru/projects/living-panel-light/"
+            ]
+          }
+        ],
+        "screened": [
+          {
+            "entity": "Stereotomy",
+            "url": "https://stereotomy.ru/page145993836.html",
+            "reason": "Подтверждена услуга и проектное решение, принадлежность к отдельному реализованному жилому заказу не установлена по карточке и разделу портфеля."
+          },
+          {
+            "entity": "DWHITE24",
+            "url": "https://dwhite24-mebel.ru/mebel-i-stenovye-paneli/",
+            "reason": "Подтверждено предложение комплексной отделки и мебели; на выбранных страницах не подтверждён конкретный объект с установленной ТВ-композицией."
+          },
+          {
+            "entity": "House Status",
+            "url": "https://house-status.ru/portfolio/tv-zona-so-shkafami-i-panelami/",
+            "reason": "Источник прямо обозначает пример как расчётный. Он помогает понять условия, но сам по себе не подтверждает реализованный заказ."
+          }
+        ]
+      }
+    }
+  ],
+  "selection": "Ровно 10: первые десять допущенных из заранее принятого порядка, сохраняющего самых сильных рассмотренных изготовителей. «Разумный интерьер» — первый запасной из 11; его предварительная запись сохранена. CONCEPT остаётся условным: его карточки и адресный поиск по сайту не связывают показанные варианты с подтверждённым завершённым жилым заказом. Место участника в итоговом рейтинге не используется для отбора."
+}

@@ -1,0 +1,2134 @@
+[
+  {
+    "participantId": "aaa-classica",
+    "criterionId": "construction-coordination",
+    "attempt": 1,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Карточка глянцевой гостиной прямо раскрывает подбор направления древесных волокон при стыковке панели и соседних элементов ТВ-композиции.",
+    "sourceUrls": [
+      "https://aaaclass.ru/portfolio/glyantsevaya-gostinaya/"
+    ]
+  },
+  {
+    "participantId": "aaa-classica",
+    "criterionId": "construction-dimensions",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://aaaclass.ru/portfolio/kuhnya-gostinaya-na-zakaz/",
+      "https://aaaclass.ru/portfolio/izgotovlenie-mebeli-v-gostinuyu-zagorodnogo-doma-na-zakaz/",
+      "https://aaaclass.ru/portfolio/klassicheskaya-stenka-v-gostinuyu/",
+      "https://aaaclass.ru/portfolio/izgotovlenie-tv-tumby-v-gostinuyu-na-zakaz/",
+      "https://aaaclass.ru/portfolio/myagkie-stenovye-paneli-i-puf/"
+    ]
+  },
+  {
+    "participantId": "aaa-classica",
+    "criterionId": "construction-dimensions",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "По двум проверкам проверены примеры чертежей и коммерческие страницы. Индивидуально проектируемые габариты указаны без пригодного численного параметра именно установленной панели или стыка.",
+    "sourceUrls": [
+      "https://aaaclass.ru/portfolio/kuhnya-gostinaya-na-zakaz/",
+      "https://aaaclass.ru/portfolio/belyi-kyxonnyi-garnityr-po-individyalnym-razmeram/",
+      "https://aaaclass.ru/portfolio/primer-dizajn-proekta/"
+    ]
+  },
+  {
+    "participantId": "aaa-classica",
+    "criterionId": "construction-finishes",
+    "attempt": 1,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Мануфактура независимо показывает шпонированное и мягкое текстильное исполнения стеновых панелей.",
+    "sourceUrls": [
+      "https://aaaclass.ru/portfolio/glyantsevaya-gostinaya/",
+      "https://aaaclass.ru/portfolio/myagkie-stenovye-paneli-i-puf/"
+    ]
+  },
+  {
+    "participantId": "aaa-classica",
+    "criterionId": "construction-joints",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://aaaclass.ru/portfolio/kuhnya-gostinaya-na-zakaz/",
+      "https://aaaclass.ru/portfolio/izgotovlenie-mebeli-v-gostinuyu-zagorodnogo-doma-na-zakaz/",
+      "https://aaaclass.ru/portfolio/klassicheskaya-stenka-v-gostinuyu/",
+      "https://aaaclass.ru/portfolio/izgotovlenie-tv-tumby-v-gostinuyu-na-zakaz/",
+      "https://aaaclass.ru/portfolio/myagkie-stenovye-paneli-i-puf/"
+    ]
+  },
+  {
+    "participantId": "aaa-classica",
+    "criterionId": "construction-joints",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "Показана подгонка элементов в монолит, но два конкретных технических способа стыковки стеновых панелей отдельно не опубликованы.",
+    "sourceUrls": [
+      "https://aaaclass.ru/portfolio/kuhnya-gostinaya-na-zakaz/",
+      "https://aaaclass.ru/portfolio/glyantsevaya-gostinaya/",
+      "https://aaaclass.ru/portfolio/primer-dizajn-proekta/"
+    ]
+  },
+  {
+    "participantId": "aaa-classica",
+    "criterionId": "interfaces",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://aaaclass.ru/portfolio/kuhnya-gostinaya-na-zakaz/",
+      "https://aaaclass.ru/portfolio/izgotovlenie-mebeli-v-gostinuyu-zagorodnogo-doma-na-zakaz/",
+      "https://aaaclass.ru/portfolio/klassicheskaya-stenka-v-gostinuyu/",
+      "https://aaaclass.ru/portfolio/izgotovlenie-tv-tumby-v-gostinuyu-na-zakaz/",
+      "https://aaaclass.ru/portfolio/myagkie-stenovye-paneli-i-puf/"
+    ]
+  },
+  {
+    "participantId": "aaa-classica",
+    "criterionId": "interfaces",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.33,
+    "observation": "Установленная обрамлённая ТВ-композиция даёт встроенное хранение. Страница загородной резиденции показывает проектную проработку портальной двери, поэтому она не увеличивает число доказанных классов выполненных стыков.",
+    "sourceUrls": [
+      "https://aaaclass.ru/portfolio/kuhnya-gostinaya-na-zakaz/",
+      "https://aaaclass.ru/portfolio/belyi-kyxonnyi-garnityr-po-individyalnym-razmeram/",
+      "https://aaaclass.ru/portfolio/izgotovlenie-mebeli-v-gostinuyu-zagorodnogo-doma-na-zakaz/",
+      "https://aaaclass.ru/portfolio/tv-zona-v-gostinoj/"
+    ]
+  },
+  {
+    "participantId": "aaa-classica",
+    "criterionId": "order-terms",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://aaaclass.ru/portfolio/kuhnya-gostinaya-na-zakaz/",
+      "https://aaaclass.ru/portfolio/izgotovlenie-mebeli-v-gostinuyu-zagorodnogo-doma-na-zakaz/",
+      "https://aaaclass.ru/portfolio/klassicheskaya-stenka-v-gostinuyu/",
+      "https://aaaclass.ru/portfolio/izgotovlenie-tv-tumby-v-gostinuyu-na-zakaz/",
+      "https://aaaclass.ru/portfolio/myagkie-stenovye-paneli-i-puf/"
+    ]
+  },
+  {
+    "participantId": "aaa-classica",
+    "criterionId": "order-terms",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.75,
+    "observation": "Москва и доставка по России, обращение к эксперту для замера, профессиональный монтаж включён в пакет. Сумма зависит от утверждённого проекта, количественного тарифа комплекта не указано.",
+    "sourceUrls": [
+      "https://aaaclass.ru/portfolio/kuhnya-gostinaya-na-zakaz/",
+      "https://aaaclass.ru/portfolio/izgotovlenie-mebeli-v-gostinuyu-zagorodnogo-doma-na-zakaz/",
+      "https://aaaclass.ru/portfolio/tv-zona-v-gostinoj/"
+    ]
+  },
+  {
+    "participantId": "aaa-classica",
+    "criterionId": "panel-projects",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://aaaclass.ru/portfolio/kuhnya-gostinaya-na-zakaz/",
+      "https://aaaclass.ru/portfolio/izgotovlenie-mebeli-v-gostinuyu-zagorodnogo-doma-na-zakaz/",
+      "https://aaaclass.ru/portfolio/klassicheskaya-stenka-v-gostinuyu/",
+      "https://aaaclass.ru/portfolio/izgotovlenie-tv-tumby-v-gostinuyu-na-zakaz/",
+      "https://aaaclass.ru/portfolio/myagkie-stenovye-paneli-i-puf/"
+    ]
+  },
+  {
+    "participantId": "aaa-classica",
+    "criterionId": "panel-projects",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.5,
+    "observation": "Два объекта: в кухне-гостиной из ореха изготовлены ТВ-облицовка и элемент рядом с хранением; в комплексно меблированном интерьере с белым гарнитуром показана цельная рама ТВ-панели. Для предложений Maastricht и глянцевой гостиной независимые законченные объекты по каталожным страницам не установлены.",
+    "sourceUrls": [
+      "https://aaaclass.ru/portfolio/kuhnya-gostinaya-na-zakaz/",
+      "https://aaaclass.ru/portfolio/belyi-kyxonnyi-garnityr-po-individyalnym-razmeram/",
+      "https://aaaclass.ru/portfolio/glyantsevaya-gostinaya/",
+      "https://aaaclass.ru/portfolio/tv-zona-v-gostinoj/"
+    ]
+  },
+  {
+    "participantId": "aaa-classica",
+    "criterionId": "visual-integration",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://aaaclass.ru/portfolio/kuhnya-gostinaya-na-zakaz/",
+      "https://aaaclass.ru/portfolio/izgotovlenie-mebeli-v-gostinuyu-zagorodnogo-doma-na-zakaz/",
+      "https://aaaclass.ru/portfolio/klassicheskaya-stenka-v-gostinuyu/",
+      "https://aaaclass.ru/portfolio/izgotovlenie-tv-tumby-v-gostinuyu-na-zakaz/",
+      "https://aaaclass.ru/portfolio/myagkie-stenovye-paneli-i-puf/"
+    ]
+  },
+  {
+    "participantId": "aaa-classica",
+    "criterionId": "visual-integration",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.5,
+    "observation": "Два видимых типа: повтор американского ореха в связанных мебели и облицовке, цельная оформленная рама ТВ-панели другого интерьера. Независимые документы не отделяют повтор рельефа или вставку как дополнительный класс.",
+    "sourceUrls": [
+      "https://aaaclass.ru/portfolio/kuhnya-gostinaya-na-zakaz/",
+      "https://aaaclass.ru/portfolio/belyi-kyxonnyi-garnityr-po-individyalnym-razmeram/"
+    ]
+  },
+  {
+    "participantId": "bogatkov",
+    "criterionId": "construction-coordination",
+    "attempt": 1,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Фабрика документирует подбор тона шпона по образцу и встроенное сопряжение раскладки панели с потолком и стенами в другом проекте.",
+    "sourceUrls": [
+      "https://bogatkov.com/portfolio/kaskad/",
+      "https://bogatkov.com/portfolio/mebel-dom-na-naberezhnoy/"
+    ]
+  },
+  {
+    "participantId": "bogatkov",
+    "criterionId": "construction-dimensions",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://bogatkov.com/portfolio/mebel-dom-na-naberezhnoy/",
+      "https://bogatkov.com/portfolio/kaskad/",
+      "https://bogatkov.com/contacts/",
+      "https://bogatkov.com/portfolio/proviantskaja/",
+      "https://bogatkov.com/portfolio/dom_na_minina/"
+    ]
+  },
+  {
+    "participantId": "bogatkov",
+    "criterionId": "construction-dimensions",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "На двух проверках указанные параметры шкафов, фурнитуры и источников света отделены от размеров самой панели, шва или узла; числового значения именно для панели или её стыка не найдено.",
+    "sourceUrls": [
+      "https://bogatkov.com/portfolio/kaskad/",
+      "https://bogatkov.com/portfolio/mebel-dom-na-naberezhnoy/",
+      "https://bogatkov.com/news/paneli/"
+    ]
+  },
+  {
+    "participantId": "bogatkov",
+    "criterionId": "construction-finishes",
+    "attempt": 1,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Реализованы стеновые панели ТВ-зоны из древесного ЛДСП и шпон с подобранным тоном. Это две разные подтверждённые панели в портфеле.",
+    "sourceUrls": [
+      "https://bogatkov.com/portfolio/kaskad/",
+      "https://bogatkov.com/portfolio/mebel-dom-na-naberezhnoy/"
+    ]
+  },
+  {
+    "participantId": "bogatkov",
+    "criterionId": "construction-joints",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://bogatkov.com/portfolio/mebel-dom-na-naberezhnoy/",
+      "https://bogatkov.com/portfolio/kaskad/",
+      "https://bogatkov.com/contacts/",
+      "https://bogatkov.com/portfolio/proviantskaja/",
+      "https://bogatkov.com/portfolio/dom_na_minina/"
+    ]
+  },
+  {
+    "participantId": "bogatkov",
+    "criterionId": "construction-joints",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "Описаны варианты размещения света и подгонка к потолку, но не два воспроизводимых способа механического соединения панелей между собой.",
+    "sourceUrls": [
+      "https://bogatkov.com/portfolio/kaskad/",
+      "https://bogatkov.com/news/paneli/"
+    ]
+  },
+  {
+    "participantId": "bogatkov",
+    "criterionId": "interfaces",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://bogatkov.com/portfolio/mebel-dom-na-naberezhnoy/",
+      "https://bogatkov.com/portfolio/kaskad/",
+      "https://bogatkov.com/contacts/",
+      "https://bogatkov.com/portfolio/proviantskaja/",
+      "https://bogatkov.com/portfolio/dom_na_minina/"
+    ]
+  },
+  {
+    "participantId": "bogatkov",
+    "criterionId": "interfaces",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.67,
+    "observation": "Два класса: встроенные секции в одной стене в проекте «На Провиантской», ниша с розетками в «Каскаде» и свет внутри облицовки в «Доме на Набережной» подтверждают один технический класс. Скрытую дверь в той же ТВ-композиции публикации не устанавливают.",
+    "sourceUrls": [
+      "https://bogatkov.com/portfolio/kaskad/",
+      "https://bogatkov.com/portfolio/mebel-dom-na-naberezhnoy/",
+      "https://bogatkov.com/portfolio/proviantskaja/",
+      "https://bogatkov.com/portfolio/dom_na_barminskoi/"
+    ]
+  },
+  {
+    "participantId": "bogatkov",
+    "criterionId": "order-terms",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://bogatkov.com/portfolio/mebel-dom-na-naberezhnoy/",
+      "https://bogatkov.com/portfolio/kaskad/",
+      "https://bogatkov.com/contacts/",
+      "https://bogatkov.com/portfolio/proviantskaja/",
+      "https://bogatkov.com/portfolio/dom_na_minina/"
+    ]
+  },
+  {
+    "participantId": "bogatkov",
+    "criterionId": "order-terms",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.75,
+    "observation": "Нижний Новгород и Москва, замеры, расчёт и монтаж описаны фабрикой. Этапы платежа не дают цены сравнимого изготовленного комплекта.",
+    "sourceUrls": [
+      "https://bogatkov.com/portfolio/kaskad/",
+      "https://bogatkov.com/news/paneli/",
+      "https://bogatkov.com/news/etapy-rabot-nad-proektom/"
+    ]
+  },
+  {
+    "participantId": "bogatkov",
+    "criterionId": "panel-projects",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://bogatkov.com/portfolio/mebel-dom-na-naberezhnoy/",
+      "https://bogatkov.com/portfolio/kaskad/",
+      "https://bogatkov.com/contacts/",
+      "https://bogatkov.com/portfolio/proviantskaja/",
+      "https://bogatkov.com/portfolio/dom_na_minina/"
+    ]
+  },
+  {
+    "participantId": "bogatkov",
+    "criterionId": "panel-projects",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.75,
+    "observation": "«Каскад», «Дом на Набережной» и «На Провиантской» показывают три подтверждённых отдельно смонтированных ТВ-стены с хранением. На Барминской есть подвесная ТВ-тумба в гостиной, но изготовленная BOGATKOV перегородка с телевизором описана в прихожей, а рядом с ТВ гостиной указан керамогранит без подтверждения, что сама компания изготовила облицовку той стены.",
+    "sourceUrls": [
+      "https://bogatkov.com/portfolio/kaskad/",
+      "https://bogatkov.com/portfolio/mebel-dom-na-naberezhnoy/",
+      "https://bogatkov.com/portfolio/proviantskaja/",
+      "https://bogatkov.com/portfolio/dom_na_barminskoi/",
+      "https://bogatkov.com/portfolio/residence-prime/"
+    ]
+  },
+  {
+    "participantId": "bogatkov",
+    "criterionId": "visual-integration",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://bogatkov.com/portfolio/mebel-dom-na-naberezhnoy/",
+      "https://bogatkov.com/portfolio/kaskad/",
+      "https://bogatkov.com/contacts/",
+      "https://bogatkov.com/portfolio/proviantskaja/",
+      "https://bogatkov.com/portfolio/dom_na_minina/"
+    ]
+  },
+  {
+    "participantId": "bogatkov",
+    "criterionId": "visual-integration",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.5,
+    "observation": "Два вида: названное общее ведение облицовки и секций в дубовом шпоне на Провиантской и контраст тёмных акцентов с древесной плоскостью «Каскада». Панель в тон по образцу не доказывает непрерывный рисунок на соседнем фасаде. Упоминание точного примыкания к потолку без отдельного отступа или вставки не даёт дополнительного декоративного типа.",
+    "sourceUrls": [
+      "https://bogatkov.com/portfolio/kaskad/",
+      "https://bogatkov.com/portfolio/mebel-dom-na-naberezhnoy/",
+      "https://bogatkov.com/portfolio/proviantskaja/",
+      "https://bogatkov.com/news/paneli/"
+    ]
+  },
+  {
+    "participantId": "cozy-space",
+    "criterionId": "construction-coordination",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://cozy-space.ru/hide",
+      "https://cozy-space.ru/",
+      "https://cozy-space.ru/services",
+      "https://cozy-space.ru/cooperation",
+      "https://cozy-space.ru/portfolio"
+    ]
+  },
+  {
+    "participantId": "cozy-space",
+    "criterionId": "construction-coordination",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "В опубликованном проекте производитель продолжил линии облицовки через скрытую дверную створку. Это документированное совместное исполнение двух элементов.",
+    "sourceUrls": [
+      "https://cozy-space.ru/hide"
+    ]
+  },
+  {
+    "participantId": "cozy-space",
+    "criterionId": "construction-dimensions",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://cozy-space.ru/hide",
+      "https://cozy-space.ru/",
+      "https://cozy-space.ru/services",
+      "https://cozy-space.ru/cooperation",
+      "https://cozy-space.ru/portfolio"
+    ]
+  },
+  {
+    "participantId": "cozy-space",
+    "criterionId": "construction-dimensions",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "Выражение о подгонке «до миллиметра» описывает качество подгонки, а не опубликованный размер панели или стыкового узла.",
+    "sourceUrls": [
+      "https://cozy-space.ru/hide",
+      "https://cozy-space.ru/services"
+    ]
+  },
+  {
+    "participantId": "cozy-space",
+    "criterionId": "construction-finishes",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://cozy-space.ru/hide",
+      "https://cozy-space.ru/",
+      "https://cozy-space.ru/services",
+      "https://cozy-space.ru/cooperation",
+      "https://cozy-space.ru/portfolio"
+    ]
+  },
+  {
+    "participantId": "cozy-space",
+    "criterionId": "construction-finishes",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "Для панелей именно ТВ-зоны документирована облицовка шпоном ясеня. Другие материалы корпуса и столика не раскрывают второй подтверждённый тип стеновой панели.",
+    "sourceUrls": [
+      "https://cozy-space.ru/hide",
+      "https://cozy-space.ru/portfolio"
+    ]
+  },
+  {
+    "participantId": "cozy-space",
+    "criterionId": "construction-joints",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://cozy-space.ru/hide",
+      "https://cozy-space.ru/",
+      "https://cozy-space.ru/services",
+      "https://cozy-space.ru/cooperation",
+      "https://cozy-space.ru/portfolio"
+    ]
+  },
+  {
+    "participantId": "cozy-space",
+    "criterionId": "construction-joints",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "В ЖК Hide описано продолжение одной плоскости и скрытая дверь. Два самостоятельных технических способа соединения стеновых панелей не специфицированы.",
+    "sourceUrls": [
+      "https://cozy-space.ru/hide",
+      "https://cozy-space.ru/services"
+    ]
+  },
+  {
+    "participantId": "cozy-space",
+    "criterionId": "interfaces",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://cozy-space.ru/hide",
+      "https://cozy-space.ru/",
+      "https://cozy-space.ru/services",
+      "https://cozy-space.ru/cooperation",
+      "https://cozy-space.ru/portfolio"
+    ]
+  },
+  {
+    "participantId": "cozy-space",
+    "criterionId": "interfaces",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.33,
+    "observation": "Скрытая дверь в ТВ-панели подтверждена. Свет в проекте описан у кухонного фартука, полок и карнизов, без привязки светового решения к панели ТВ-стены. Тумба рядом показана как самостоятельный элемент.",
+    "sourceUrls": [
+      "https://cozy-space.ru/hide",
+      "https://cozy-space.ru/portfolio"
+    ]
+  },
+  {
+    "participantId": "cozy-space",
+    "criterionId": "order-terms",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://cozy-space.ru/hide",
+      "https://cozy-space.ru/",
+      "https://cozy-space.ru/services",
+      "https://cozy-space.ru/cooperation",
+      "https://cozy-space.ru/portfolio"
+    ]
+  },
+  {
+    "participantId": "cozy-space",
+    "criterionId": "order-terms",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.75,
+    "observation": "В услугах и контактах подтверждены регион, выездной замер и установка. Публичная цена сопоставимой ТВ-зоны или формула расчёта заказного комплекта не найдена.",
+    "sourceUrls": [
+      "https://cozy-space.ru/services",
+      "https://cozy-space.ru/",
+      "https://cozy-space.ru/hide"
+    ]
+  },
+  {
+    "participantId": "cozy-space",
+    "criterionId": "panel-projects",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://cozy-space.ru/hide",
+      "https://cozy-space.ru/",
+      "https://cozy-space.ru/services",
+      "https://cozy-space.ru/cooperation",
+      "https://cozy-space.ru/portfolio"
+    ]
+  },
+  {
+    "participantId": "cozy-space",
+    "criterionId": "panel-projects",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.25,
+    "observation": "Одна установленная композиция с хранением — ЖК Hide, ТВ-панели, скрытая дверь и тумба. В официальных списках проектов и услуг другие названия не подтверждают ещё одну связанную ТВ-стену.",
+    "sourceUrls": [
+      "https://cozy-space.ru/hide",
+      "https://cozy-space.ru/portfolio"
+    ]
+  },
+  {
+    "participantId": "cozy-space",
+    "criterionId": "visual-integration",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://cozy-space.ru/hide",
+      "https://cozy-space.ru/",
+      "https://cozy-space.ru/services",
+      "https://cozy-space.ru/cooperation",
+      "https://cozy-space.ru/portfolio"
+    ]
+  },
+  {
+    "participantId": "cozy-space",
+    "criterionId": "visual-integration",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.5,
+    "observation": "Два типа: общая облицовка шпоном ясеня, продолжение рисунка и линий через скрытое дверное полотно ТВ-зоны. Отдельный переход через вставку и рамочный контраст тумбы с панелью не подтверждены.",
+    "sourceUrls": [
+      "https://cozy-space.ru/hide"
+    ]
+  },
+  {
+    "participantId": "eltoria",
+    "criterionId": "construction-coordination",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://eltoria.ru/works/mebel-kvartiry-fonvizinskaya/",
+      "https://eltoria.ru/",
+      "https://eltoria.ru/catalog/wardrobes/",
+      "https://eltoria.ru/about/",
+      "https://eltoria.ru/catalog/hallways/"
+    ]
+  },
+  {
+    "participantId": "eltoria",
+    "criterionId": "construction-coordination",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "Общие рабочие условия монтажа подтверждены. Совместное исполнение панели со скрытой дверью или инструкция по переподбору непрерывного рисунка не найдены.",
+    "sourceUrls": [
+      "https://eltoria.ru/works/mebel-kvartiry-fonvizinskaya/",
+      "https://eltoria.ru/works/mebel-kvartiry-prioritet-basmanny/",
+      "https://eltoria.ru/payment-and-delivery/"
+    ]
+  },
+  {
+    "participantId": "eltoria",
+    "criterionId": "construction-dimensions",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://eltoria.ru/works/mebel-kvartiry-fonvizinskaya/",
+      "https://eltoria.ru/",
+      "https://eltoria.ru/catalog/wardrobes/",
+      "https://eltoria.ru/about/",
+      "https://eltoria.ru/catalog/hallways/"
+    ]
+  },
+  {
+    "participantId": "eltoria",
+    "criterionId": "construction-dimensions",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "Проверены проект и открытые материалы по производству. Размеры тумб не сопровождаются опубликованным числовым размером панели или стыка стены.",
+    "sourceUrls": [
+      "https://eltoria.ru/works/mebel-kvartiry-fonvizinskaya/",
+      "https://eltoria.ru/works/mebel-kvartiry-prioritet-basmanny/",
+      "https://eltoria.ru/"
+    ]
+  },
+  {
+    "participantId": "eltoria",
+    "criterionId": "construction-finishes",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://eltoria.ru/works/mebel-kvartiry-fonvizinskaya/",
+      "https://eltoria.ru/",
+      "https://eltoria.ru/catalog/wardrobes/",
+      "https://eltoria.ru/about/",
+      "https://eltoria.ru/catalog/hallways/"
+    ]
+  },
+  {
+    "participantId": "eltoria",
+    "criterionId": "construction-finishes",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "Подтверждена облицовка под камень в проекте на Фонвизинской; второй вариант отделки именно панели, а не мебели, не идентифицирован.",
+    "sourceUrls": [
+      "https://eltoria.ru/works/mebel-kvartiry-fonvizinskaya/",
+      "https://eltoria.ru/works/mebel-kvartiry-prioritet-basmanny/",
+      "https://eltoria.ru/"
+    ]
+  },
+  {
+    "participantId": "eltoria",
+    "criterionId": "construction-joints",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://eltoria.ru/works/mebel-kvartiry-fonvizinskaya/",
+      "https://eltoria.ru/",
+      "https://eltoria.ru/catalog/wardrobes/",
+      "https://eltoria.ru/about/",
+      "https://eltoria.ru/catalog/hallways/"
+    ]
+  },
+  {
+    "participantId": "eltoria",
+    "criterionId": "construction-joints",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "Описано согласование размеров и примыканий до производства, но открытой пары способов соединения стеновых панелей нет.",
+    "sourceUrls": [
+      "https://eltoria.ru/works/mebel-kvartiry-fonvizinskaya/",
+      "https://eltoria.ru/works/mebel-kvartiry-prioritet-basmanny/"
+    ]
+  },
+  {
+    "participantId": "eltoria",
+    "criterionId": "interfaces",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://eltoria.ru/works/mebel-kvartiry-fonvizinskaya/",
+      "https://eltoria.ru/",
+      "https://eltoria.ru/catalog/wardrobes/",
+      "https://eltoria.ru/about/",
+      "https://eltoria.ru/catalog/hallways/"
+    ]
+  },
+  {
+    "participantId": "eltoria",
+    "criterionId": "interfaces",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.33,
+    "observation": "Связка стеновой отделки со встроенными секциями и стеллажом показана в проекте на Фонвизинской. Встроенный в панель свет, аппаратура или скрытая дверь не подтверждены.",
+    "sourceUrls": [
+      "https://eltoria.ru/works/mebel-kvartiry-fonvizinskaya/",
+      "https://eltoria.ru/works/mebel-kvartiry-prioritet-basmanny/"
+    ]
+  },
+  {
+    "participantId": "eltoria",
+    "criterionId": "order-terms",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://eltoria.ru/works/mebel-kvartiry-fonvizinskaya/",
+      "https://eltoria.ru/",
+      "https://eltoria.ru/catalog/wardrobes/",
+      "https://eltoria.ru/about/",
+      "https://eltoria.ru/catalog/hallways/"
+    ]
+  },
+  {
+    "participantId": "eltoria",
+    "criterionId": "order-terms",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.75,
+    "observation": "Химки и Москва, индивидуальная смета, согласование монтажа и доступа до доставки. Публичной цены или количественного тарифа сопоставимого заказного комплекта нет.",
+    "sourceUrls": [
+      "https://eltoria.ru/works/mebel-kvartiry-fonvizinskaya/",
+      "https://eltoria.ru/payment-and-delivery/",
+      "https://eltoria.ru/"
+    ]
+  },
+  {
+    "participantId": "eltoria",
+    "criterionId": "panel-projects",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://eltoria.ru/works/mebel-kvartiry-fonvizinskaya/",
+      "https://eltoria.ru/",
+      "https://eltoria.ru/catalog/wardrobes/",
+      "https://eltoria.ru/about/",
+      "https://eltoria.ru/catalog/hallways/"
+    ]
+  },
+  {
+    "participantId": "eltoria",
+    "criterionId": "panel-projects",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.25,
+    "observation": "Одна изготовленная ТВ-композиция: Фонвизинская, низкие тумбы и стеллажи вокруг облицованной стены. «Приоритет Басманный» подтверждает другие встроенные предметы, но не вторую ТВ-стену.",
+    "sourceUrls": [
+      "https://eltoria.ru/works/mebel-kvartiry-fonvizinskaya/",
+      "https://eltoria.ru/works/mebel-kvartiry-prioritet-basmanny/",
+      "https://eltoria.ru/"
+    ]
+  },
+  {
+    "participantId": "eltoria",
+    "criterionId": "visual-integration",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://eltoria.ru/works/mebel-kvartiry-fonvizinskaya/",
+      "https://eltoria.ru/",
+      "https://eltoria.ru/catalog/wardrobes/",
+      "https://eltoria.ru/about/",
+      "https://eltoria.ru/catalog/hallways/"
+    ]
+  },
+  {
+    "participantId": "eltoria",
+    "criterionId": "visual-integration",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.25,
+    "observation": "Каменная выделенная плоскость в контрасте с мебельным контуром ТВ-стены документирована в галерее. Повтор рисунка и конкретный промежуточный профиль не описаны.",
+    "sourceUrls": [
+      "https://eltoria.ru/works/mebel-kvartiry-fonvizinskaya/"
+    ]
+  },
+  {
+    "participantId": "enaki",
+    "criterionId": "construction-coordination",
+    "attempt": 1,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Публично описано изготовление стеновой композиции со скрытым дверным блоком и монтаж на месте. В другом объекте фабрика прямо описывает подбор рисунка шпона.",
+    "sourceUrls": [
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-zhk-alye-parusa/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-loftek/"
+    ]
+  },
+  {
+    "participantId": "enaki",
+    "criterionId": "construction-dimensions",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-zhk-alye-parusa/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-loftek/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-kp-uspenskij-les/",
+      "https://enaki.ru/faq-otvety-na-voprosy-klientov-ot-specialistov-enaki/",
+      "https://enaki.ru/contacts/"
+    ]
+  },
+  {
+    "participantId": "enaki",
+    "criterionId": "construction-dimensions",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Техническая страница раскрывает ширину до 1 200 мм, высоту 3 000 мм и более и толщину 2–25 мм для заказных шпонированных панелей.",
+    "sourceUrls": [
+      "https://enaki.ru/stenovye-paneli/"
+    ]
+  },
+  {
+    "participantId": "enaki",
+    "criterionId": "construction-finishes",
+    "attempt": 1,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Предложение фабрики включает стеновые панели с различными видами шпона. В реализованных объектах показаны также панели в эмали и панели с декоративным металлом.",
+    "sourceUrls": [
+      "https://enaki.ru/stenovye-paneli/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-zhk-alye-parusa/"
+    ]
+  },
+  {
+    "participantId": "enaki",
+    "criterionId": "construction-joints",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-zhk-alye-parusa/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-loftek/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-kp-uspenskij-les/",
+      "https://enaki.ru/faq-otvety-na-voprosy-klientov-ot-specialistov-enaki/",
+      "https://enaki.ru/contacts/"
+    ]
+  },
+  {
+    "participantId": "enaki",
+    "criterionId": "construction-joints",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Изготовитель раскрывает способы стыковки: встык, через шпонку и профиль, а также угловые варианты 45° и 90°.",
+    "sourceUrls": [
+      "https://enaki.ru/stenovye-paneli/",
+      "https://enaki.ru/stenovye-paneli-dlja-vnutrennej-otdelki-shpon/"
+    ]
+  },
+  {
+    "participantId": "enaki",
+    "criterionId": "interfaces",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-zhk-alye-parusa/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-loftek/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-kp-uspenskij-les/",
+      "https://enaki.ru/faq-otvety-na-voprosy-klientov-ot-specialistov-enaki/",
+      "https://enaki.ru/contacts/"
+    ]
+  },
+  {
+    "participantId": "enaki",
+    "criterionId": "interfaces",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.67,
+    "observation": "В «Алых Парусах» подтверждены скрытая дверь в панельном углу и интеграция встроенных шкафов. Свет отдельно относится к витрине и шкафам. Панельный технический канал, ниша под аппаратуру либо свет в самой панели для выбранной комнаты отдельно не подтверждены.",
+    "sourceUrls": [
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-zhk-alye-parusa/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-kp-uspenskij-les/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-loftek/"
+    ]
+  },
+  {
+    "participantId": "enaki",
+    "criterionId": "order-terms",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-zhk-alye-parusa/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-loftek/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-kp-uspenskij-les/",
+      "https://enaki.ru/faq-otvety-na-voprosy-klientov-ot-specialistov-enaki/",
+      "https://enaki.ru/contacts/"
+    ]
+  },
+  {
+    "participantId": "enaki",
+    "criterionId": "order-terms",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.75,
+    "observation": "Подтверждены замеры по Москве и области, путь расчёта и собственная служба монтажа. Аванс 70% — условие оплаты, а не цена готовой ТВ-композиции; публичный количественный тариф на полный сопоставимый заказ не найден.",
+    "sourceUrls": [
+      "https://enaki.ru/stenovye-paneli/",
+      "https://enaki.ru/faq-otvety-na-voprosy-klientov-ot-specialistov-enaki/",
+      "https://enaki.ru/contacts/"
+    ]
+  },
+  {
+    "participantId": "enaki",
+    "criterionId": "panel-projects",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-zhk-alye-parusa/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-loftek/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-kp-uspenskij-les/",
+      "https://enaki.ru/faq-otvety-na-voprosy-klientov-ot-specialistov-enaki/",
+      "https://enaki.ru/contacts/"
+    ]
+  },
+  {
+    "participantId": "enaki",
+    "criterionId": "panel-projects",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.5,
+    "observation": "Два несомненных объекта с ТВ-хранением и изготовленной облицовкой в одной комнате: «Алые Паруса» и «Успенский лес». В «Сити Парке» у тумбы и панелей указан общий орех, но для панелей место в гостиной не указано. В «Лофтеке» у обрамления проёмов в комнате дуб, а ТВ-тумба из американского ореха. Эти два объекта не доказали дополнительной связки, как и для любого участника при разнесении элементов по спецификации.",
+    "sourceUrls": [
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-zhk-alye-parusa/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-kp-uspenskij-les/",
+      "https://enaki.ru/projects/kvartira-v-zhk-siti-park/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-loftek/"
+    ]
+  },
+  {
+    "participantId": "enaki",
+    "criterionId": "visual-integration",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-zhk-alye-parusa/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-loftek/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-kp-uspenskij-les/",
+      "https://enaki.ru/faq-otvety-na-voprosy-klientov-ot-specialistov-enaki/",
+      "https://enaki.ru/contacts/"
+    ]
+  },
+  {
+    "participantId": "enaki",
+    "criterionId": "visual-integration",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.75,
+    "observation": "Три вида: названное общее оформление ТВ-зоны с согласованным дубовым элементом и примыкающим хранением в «Успенском лесе», металлические линии и вставки в гостиной «Алых Парусов», контраст бронзового стекла со шпоном и светлыми элементами. Отдельная связь панельного рельефа с фасадом в ТВ-композиции не установлена. Общий шпон ореха в «Сити Парке» отмечен как менее локализованный факт.",
+    "sourceUrls": [
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-zhk-alye-parusa/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-v-kp-uspenskij-les/",
+      "https://enaki.ru/projects/kvartira-v-zhk-siti-park/",
+      "https://enaki.ru/projects/proekt-mebeli-na-zakaz-loftek/"
+    ]
+  },
+  {
+    "participantId": "giulia-novars",
+    "criterionId": "construction-coordination",
+    "attempt": 1,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Изготовитель предусматривает совместную облицовку со скрытыми дверями, а для шпона описывает подбор рисунка с переходом между деталями.",
+    "sourceUrls": [
+      "https://giulianovars.ru/catalog/product/dver_mezhkomnatnaya/",
+      "https://spb.giulianovars.ru/news/dekorativnye-stenovye-paneli-giulia-novars/"
+    ]
+  },
+  {
+    "participantId": "giulia-novars",
+    "criterionId": "construction-dimensions",
+    "attempt": 1,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Техническая спецификация образца называет панель 60 мм; фабричное описание стыковки указывает вставку при 30 мм. Образец не учитывается как жилой объект.",
+    "sourceUrls": [
+      "https://giulianovars.ru/special/action/gostinaya_pod_tv_s_peterburg/",
+      "https://spb.giulianovars.ru/news/dekorativnye-stenovye-paneli-giulia-novars/"
+    ]
+  },
+  {
+    "participantId": "giulia-novars",
+    "criterionId": "construction-finishes",
+    "attempt": 1,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Для декоративных стеновых панелей фабрика предлагает натуральный шпон, окраску эмалью и пластик.",
+    "sourceUrls": [
+      "https://spb.giulianovars.ru/news/dekorativnye-stenovye-paneli-giulia-novars/"
+    ]
+  },
+  {
+    "participantId": "giulia-novars",
+    "criterionId": "construction-joints",
+    "attempt": 1,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Публикация фабрики перечисляет варианты соединения панелей, в том числе вариант с промежутком 30 мм и со вставкой из шпона либо эмали.",
+    "sourceUrls": [
+      "https://spb.giulianovars.ru/news/dekorativnye-stenovye-paneli-giulia-novars/"
+    ]
+  },
+  {
+    "participantId": "giulia-novars",
+    "criterionId": "interfaces",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://giulianovars.ru/realizedprojects/proekt_309/",
+      "https://giulianovars.ru/mebel-dlya-vsey-kvartiry-i-doma/",
+      "https://giulianovars.ru/special/action/gostinaya_pod_tv_s_peterburg/",
+      "https://giulianovars.ru/catalog/product/dver_mezhkomnatnaya/",
+      "https://spb.giulianovars.ru/realizedprojects/proekt_163/"
+    ]
+  },
+  {
+    "participantId": "giulia-novars",
+    "criterionId": "interfaces",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.67,
+    "observation": "Два класса: в №163 дверь встроена в отделанную панелями архитектуру общего пространства, в №202 витрина и ящики объединены с облицовкой в одной ТВ-композиции. В выставочном комплекте есть свет, но это не жилое внедрение. Скрытые розетки №181 находятся в тумбе, а не в панели. Третий класс не добавлен.",
+    "sourceUrls": [
+      "https://spb.giulianovars.ru/realizedprojects/proekt_163/",
+      "https://spb.giulianovars.ru/realizedprojects/proekt_202/",
+      "https://giulianovars.ru/special/action/gostinaya_pod_tv_s_peterburg/",
+      "https://spb.giulianovars.ru/realizedprojects/proekt_181/"
+    ]
+  },
+  {
+    "participantId": "giulia-novars",
+    "criterionId": "order-terms",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://giulianovars.ru/realizedprojects/proekt_309/",
+      "https://giulianovars.ru/mebel-dlya-vsey-kvartiry-i-doma/",
+      "https://giulianovars.ru/special/action/gostinaya_pod_tv_s_peterburg/",
+      "https://giulianovars.ru/catalog/product/dver_mezhkomnatnaya/",
+      "https://spb.giulianovars.ru/realizedprojects/proekt_163/"
+    ]
+  },
+  {
+    "participantId": "giulia-novars",
+    "criterionId": "order-terms",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.75,
+    "observation": "Подтверждены город/салоны, связь для расчёта и собственные монтажные бригады салона. Цена 270 000 ₽ относится к выставочному комплекту, а опубликованные ориентиры для кухни — к другой категории товара. Заказная цена аналогичного комплекта ТВ-стены с монтажом не подтверждена.",
+    "sourceUrls": [
+      "https://giulianovars.style/",
+      "https://giulianovars.ru/faq/",
+      "https://giulianovars.ru/contacts/",
+      "https://giulianovars.ru/special/action/gostinaya_pod_tv_s_peterburg/"
+    ]
+  },
+  {
+    "participantId": "giulia-novars",
+    "criterionId": "panel-projects",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://giulianovars.ru/realizedprojects/proekt_309/",
+      "https://giulianovars.ru/mebel-dlya-vsey-kvartiry-i-doma/",
+      "https://giulianovars.ru/special/action/gostinaya_pod_tv_s_peterburg/",
+      "https://giulianovars.ru/catalog/product/dver_mezhkomnatnaya/",
+      "https://spb.giulianovars.ru/realizedprojects/proekt_163/"
+    ]
+  },
+  {
+    "participantId": "giulia-novars",
+    "criterionId": "panel-projects",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.75,
+    "observation": "Три объекта. №119 прямо объединяет ТВ-мебель, двери и панели общим шпоном. №202 описывает ТВ-композицию с панелью, ящиками и витриной. №309 связывает латунно-шпонированную облицовку и подвесные ящики. В №163 панель и дверь продолжают кухонный гарнитур, но у самой ТВ-тумбы отдельная отделка Антрацит/Attico Grey. В №191 панели относятся к входу. Ни №163, ни №191 не добавлены как четвёртая доказанная интеграция ТВ-хранения с облицовкой.",
+    "sourceUrls": [
+      "https://spb.giulianovars.ru/realizedprojects/proekt_119/",
+      "https://spb.giulianovars.ru/realizedprojects/proekt_202/",
+      "https://giulianovars.ru/realizedprojects/proekt_309/",
+      "https://spb.giulianovars.ru/realizedprojects/proekt_163/",
+      "https://spb.giulianovars.ru/realizedprojects/proekt_191/"
+    ]
+  },
+  {
+    "participantId": "giulia-novars",
+    "criterionId": "visual-integration",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://giulianovars.ru/realizedprojects/proekt_309/",
+      "https://giulianovars.ru/mebel-dlya-vsey-kvartiry-i-doma/",
+      "https://giulianovars.ru/special/action/gostinaya_pod_tv_s_peterburg/",
+      "https://giulianovars.ru/catalog/product/dver_mezhkomnatnaya/",
+      "https://spb.giulianovars.ru/realizedprojects/proekt_163/"
+    ]
+  },
+  {
+    "participantId": "giulia-novars",
+    "criterionId": "visual-integration",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.75,
+    "observation": "Три вида: названная общая отделка американским орехом №119, латунная вставка в облицовке №309, контраст матовой эмали и выделенных панелей №309. Переход рисунка на двери №202 описан для прихожей, а не для ТВ-стены, поэтому рельефно-графическая непрерывность ТВ-мебели здесь не добавлена.",
+    "sourceUrls": [
+      "https://spb.giulianovars.ru/realizedprojects/proekt_119/",
+      "https://spb.giulianovars.ru/realizedprojects/proekt_202/",
+      "https://giulianovars.ru/realizedprojects/proekt_309/"
+    ]
+  },
+  {
+    "participantId": "jim-wood",
+    "criterionId": "construction-coordination",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://www.jim-wood.ru/furniture/kitchen/kukhnya-gostinaya-v-moskva-siti/",
+      "https://www.jim-wood.ru/furniture/tv-zony/ogromnaya-tv-zona-iz-stenovoy-paneli-i-steklyannoy-vitriny/",
+      "https://www.jim-wood.ru/furniture/tv-zony/",
+      "https://jim-wood.ru/furniture/tv-zony/tv-zona-sostoyaschaya-iz-navesnoy-tumby-i-stenovoy-paneli/",
+      "https://www.jim-wood.ru/furniture/kastomnye/tv-zona-v-gostinoy-perekhodyaschaya-v-shkaf-v-prikhozhey/"
+    ]
+  },
+  {
+    "participantId": "jim-wood",
+    "criterionId": "construction-coordination",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "В каталоге описан индивидуальный подбор панелей в цвет дверей и согласование видимых частей по цвету фасадов в проектируемой единой композиции.",
+    "sourceUrls": [
+      "https://www.jim-wood.ru/furniture/kastomnye/tv-zona-v-gostinoy-perekhodyaschaya-v-shkaf-v-prikhozhey/",
+      "https://jim-wood.ru/furniture/stenovye-paneli/stenovye-paneli-v-klassicheskom-stile-pod-tsvet-dverey/",
+      "https://jim-wood.ru/about/"
+    ]
+  },
+  {
+    "participantId": "jim-wood",
+    "criterionId": "construction-dimensions",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://www.jim-wood.ru/furniture/kitchen/kukhnya-gostinaya-v-moskva-siti/",
+      "https://www.jim-wood.ru/furniture/tv-zony/ogromnaya-tv-zona-iz-stenovoy-paneli-i-steklyannoy-vitriny/",
+      "https://www.jim-wood.ru/furniture/tv-zony/",
+      "https://jim-wood.ru/furniture/tv-zony/tv-zona-sostoyaschaya-iz-navesnoy-tumby-i-stenovoy-paneli/",
+      "https://www.jim-wood.ru/furniture/kastomnye/tv-zona-v-gostinoy-perekhodyaschaya-v-shkaf-v-prikhozhey/"
+    ]
+  },
+  {
+    "participantId": "jim-wood",
+    "criterionId": "construction-dimensions",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "В карточках заказных ТВ-зон названы габариты изделий и отделка, но числовая толщина, зазор или аналогичный размер панели/стыка не идентифицированы.",
+    "sourceUrls": [
+      "https://www.jim-wood.ru/furniture/kitchen/kukhnya-gostinaya-v-moskva-siti/",
+      "https://www.jim-wood.ru/furniture/tv-zony/ogromnaya-tv-zona-iz-stenovoy-paneli-i-steklyannoy-vitriny/",
+      "https://www.jim-wood.ru/furniture/stenovye-paneli/"
+    ]
+  },
+  {
+    "participantId": "jim-wood",
+    "criterionId": "construction-finishes",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://www.jim-wood.ru/furniture/kitchen/kukhnya-gostinaya-v-moskva-siti/",
+      "https://www.jim-wood.ru/furniture/tv-zony/ogromnaya-tv-zona-iz-stenovoy-paneli-i-steklyannoy-vitriny/",
+      "https://www.jim-wood.ru/furniture/tv-zony/",
+      "https://jim-wood.ru/furniture/tv-zony/tv-zona-sostoyaschaya-iz-navesnoy-tumby-i-stenovoy-paneli/",
+      "https://www.jim-wood.ru/furniture/kastomnye/tv-zona-v-gostinoy-perekhodyaschaya-v-shkaf-v-prikhozhey/"
+    ]
+  },
+  {
+    "participantId": "jim-wood",
+    "criterionId": "construction-finishes",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Каталог и спецификации предлагают разные исполнения стеновых панелей: шпонированный дуб, пластиковая поверхность под бетон, крашеный МДФ.",
+    "sourceUrls": [
+      "https://www.jim-wood.ru/furniture/tv-zony/ogromnaya-tv-zona-iz-stenovoy-paneli-i-steklyannoy-vitriny/",
+      "https://www.jim-wood.ru/furniture/stenovye-paneli/",
+      "https://www.jim-wood.ru/furniture/tv-zony/tv-zona-v-dukhe-sovremennoy-arkhitekturnoy-sderzhannosti/"
+    ]
+  },
+  {
+    "participantId": "jim-wood",
+    "criterionId": "construction-joints",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://www.jim-wood.ru/furniture/kitchen/kukhnya-gostinaya-v-moskva-siti/",
+      "https://www.jim-wood.ru/furniture/tv-zony/ogromnaya-tv-zona-iz-stenovoy-paneli-i-steklyannoy-vitriny/",
+      "https://www.jim-wood.ru/furniture/tv-zony/",
+      "https://jim-wood.ru/furniture/tv-zony/tv-zona-sostoyaschaya-iz-navesnoy-tumby-i-stenovoy-paneli/",
+      "https://www.jim-wood.ru/furniture/kastomnye/tv-zona-v-gostinoy-perekhodyaschaya-v-shkaf-v-prikhozhey/"
+    ]
+  },
+  {
+    "participantId": "jim-wood",
+    "criterionId": "construction-joints",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "Названы угловой переход и варианты оформления, а также технология сборки мебели. Две документированные системы именно панельного стыка не подтверждены.",
+    "sourceUrls": [
+      "https://www.jim-wood.ru/furniture/kastomnye/tv-zona-v-gostinoy-perekhodyaschaya-v-shkaf-v-prikhozhey/",
+      "https://www.jim-wood.ru/furniture/stenovye-paneli/",
+      "https://jim-wood.ru/about/"
+    ]
+  },
+  {
+    "participantId": "jim-wood",
+    "criterionId": "interfaces",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://www.jim-wood.ru/furniture/kitchen/kukhnya-gostinaya-v-moskva-siti/",
+      "https://www.jim-wood.ru/furniture/tv-zony/ogromnaya-tv-zona-iz-stenovoy-paneli-i-steklyannoy-vitriny/",
+      "https://www.jim-wood.ru/furniture/tv-zony/",
+      "https://jim-wood.ru/furniture/tv-zony/tv-zona-sostoyaschaya-iz-navesnoy-tumby-i-stenovoy-paneli/",
+      "https://www.jim-wood.ru/furniture/kastomnye/tv-zona-v-gostinoy-perekhodyaschaya-v-shkaf-v-prikhozhey/"
+    ]
+  },
+  {
+    "participantId": "jim-wood",
+    "criterionId": "interfaces",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.33,
+    "observation": "Секция закрытого хранения в связанной стеновой композиции подтверждена в Москва-Сити. Невидимый кабельный канал и подсветку других каталоговых решений не перенесено в оценку установленного объекта.",
+    "sourceUrls": [
+      "https://www.jim-wood.ru/furniture/kitchen/kukhnya-gostinaya-v-moskva-siti/",
+      "https://www.jim-wood.ru/furniture/tv-zony/ogromnaya-tv-zona-iz-stenovoy-paneli-i-steklyannoy-vitriny/",
+      "https://www.jim-wood.ru/furniture/kastomnye/tv-zona-v-gostinoy-perekhodyaschaya-v-shkaf-v-prikhozhey/",
+      "https://www.jim-wood.ru/furniture/tv-zony/stilnaya-tv-zona-s-integrirovannoy-podsvetkoy/"
+    ]
+  },
+  {
+    "participantId": "jim-wood",
+    "criterionId": "order-terms",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://www.jim-wood.ru/furniture/kitchen/kukhnya-gostinaya-v-moskva-siti/",
+      "https://www.jim-wood.ru/furniture/tv-zony/ogromnaya-tv-zona-iz-stenovoy-paneli-i-steklyannoy-vitriny/",
+      "https://www.jim-wood.ru/furniture/tv-zony/",
+      "https://jim-wood.ru/furniture/tv-zony/tv-zona-sostoyaschaya-iz-navesnoy-tumby-i-stenovoy-paneli/",
+      "https://www.jim-wood.ru/furniture/kastomnye/tv-zona-v-gostinoy-perekhodyaschaya-v-shkaf-v-prikhozhey/"
+    ]
+  },
+  {
+    "participantId": "jim-wood",
+    "criterionId": "order-terms",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Москва, заявка на расчёт, собственный монтаж за 2–7 дней в зависимости от объёма и опубликованный ориентир 800 тыс. ₽ для базовой комплектации ТВ-панели с витриной. Это ориентир комплектации, а не действующий счёт заказчику.",
+    "sourceUrls": [
+      "https://www.jim-wood.ru/furniture/tv-zony/ogromnaya-tv-zona-iz-stenovoy-paneli-i-steklyannoy-vitriny/",
+      "https://jim-wood.ru/about/",
+      "https://www.jim-wood.ru/furniture/kitchen/kukhnya-gostinaya-v-moskva-siti/"
+    ]
+  },
+  {
+    "participantId": "jim-wood",
+    "criterionId": "panel-projects",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://www.jim-wood.ru/furniture/kitchen/kukhnya-gostinaya-v-moskva-siti/",
+      "https://www.jim-wood.ru/furniture/tv-zony/ogromnaya-tv-zona-iz-stenovoy-paneli-i-steklyannoy-vitriny/",
+      "https://www.jim-wood.ru/furniture/tv-zony/",
+      "https://jim-wood.ru/furniture/tv-zony/tv-zona-sostoyaschaya-iz-navesnoy-tumby-i-stenovoy-paneli/",
+      "https://www.jim-wood.ru/furniture/kastomnye/tv-zona-v-gostinoy-perekhodyaschaya-v-shkaf-v-prikhozhey/"
+    ]
+  },
+  {
+    "participantId": "jim-wood",
+    "criterionId": "panel-projects",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.25,
+    "observation": "Одна идентифицированная установка — Москва-Сити, где изготовлены ТВ-тумба с хранением и её стеновая панель. Каталожные примеры большой ТВ-зоны и мебели вокруг наружного угла раскрывают предложение, но в этих карточках нет идентификации независимых жилых монтажей.",
+    "sourceUrls": [
+      "https://www.jim-wood.ru/furniture/kitchen/kukhnya-gostinaya-v-moskva-siti/",
+      "https://www.jim-wood.ru/furniture/tv-zony/ogromnaya-tv-zona-iz-stenovoy-paneli-i-steklyannoy-vitriny/",
+      "https://www.jim-wood.ru/furniture/kastomnye/tv-zona-v-gostinoy-perekhodyaschaya-v-shkaf-v-prikhozhey/",
+      "https://www.jim-wood.ru/furniture/tv-zony/stilnaya-tv-zona-s-integrirovannoy-podsvetkoy/"
+    ]
+  },
+  {
+    "participantId": "jim-wood",
+    "criterionId": "visual-integration",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://www.jim-wood.ru/furniture/kitchen/kukhnya-gostinaya-v-moskva-siti/",
+      "https://www.jim-wood.ru/furniture/tv-zony/ogromnaya-tv-zona-iz-stenovoy-paneli-i-steklyannoy-vitriny/",
+      "https://www.jim-wood.ru/furniture/tv-zony/",
+      "https://jim-wood.ru/furniture/tv-zony/tv-zona-sostoyaschaya-iz-navesnoy-tumby-i-stenovoy-paneli/",
+      "https://www.jim-wood.ru/furniture/kastomnye/tv-zona-v-gostinoy-perekhodyaschaya-v-shkaf-v-prikhozhey/"
+    ]
+  },
+  {
+    "participantId": "jim-wood",
+    "criterionId": "visual-integration",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.25,
+    "observation": "Подтверждена оформленная общая композиция с панелью и навесной тумбой в Москва-Сити. Общую линию фрезеровки из карточки без подтверждённого монтажа нельзя прибавить как реализованный тип.",
+    "sourceUrls": [
+      "https://www.jim-wood.ru/furniture/kitchen/kukhnya-gostinaya-v-moskva-siti/",
+      "https://www.jim-wood.ru/furniture/tv-zony/ogromnaya-tv-zona-iz-stenovoy-paneli-i-steklyannoy-vitriny/",
+      "https://www.jim-wood.ru/furniture/kastomnye/tv-zona-v-gostinoy-perekhodyaschaya-v-shkaf-v-prikhozhey/"
+    ]
+  },
+  {
+    "participantId": "krk-mebel",
+    "criterionId": "construction-coordination",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://krk-mebel.ru/proekty/tv-zona-223/",
+      "https://krk-mebel.ru/proekty/tv-zona-216/",
+      "https://krk-mebel.ru/proekty/tv-zona-255/",
+      "https://krk-mebel.ru/proekty/mebel-dlya-spalnoy-komnaty-214/",
+      "https://krk-mebel.ru/tv-zony/"
+    ]
+  },
+  {
+    "participantId": "krk-mebel",
+    "criterionId": "construction-coordination",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "Описаны замер и кронштейн, но опубликованного способа подбора рисунка панели к фасаду или совместного монтажа со скрытой дверью у этих проектов не обнаружено.",
+    "sourceUrls": [
+      "https://krk-mebel.ru/proekty/tv-zona-223/",
+      "https://krk-mebel.ru/tv-zony/"
+    ]
+  },
+  {
+    "participantId": "krk-mebel",
+    "criterionId": "construction-dimensions",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://krk-mebel.ru/proekty/tv-zona-223/",
+      "https://krk-mebel.ru/proekty/tv-zona-216/",
+      "https://krk-mebel.ru/proekty/tv-zona-255/",
+      "https://krk-mebel.ru/proekty/mebel-dlya-spalnoy-komnaty-214/",
+      "https://krk-mebel.ru/tv-zony/"
+    ]
+  },
+  {
+    "participantId": "krk-mebel",
+    "criterionId": "construction-dimensions",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "В опубликованной спецификации проекта №223 указана облицовочная плита ЛДСП Egger толщиной 16 мм.",
+    "sourceUrls": [
+      "https://krk-mebel.ru/proekty/tv-zona-223/"
+    ]
+  },
+  {
+    "participantId": "krk-mebel",
+    "criterionId": "construction-finishes",
+    "attempt": 1,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Показаны варианты декоративных панелей ТВ-зоны в МДФ с плёнкой и облицовкой в стыке с керамогранитом; в отдельном проекте присутствуют крашеные мебельные панели. Отделка криволинейных несущих конструкций отдельно не оценивается.",
+    "sourceUrls": [
+      "https://krk-mebel.ru/proekty/tv-zona-223/",
+      "https://krk-mebel.ru/proekty/tv-zona-216/",
+      "https://krk-mebel.ru/proekty/mebel-dlya-spalnoy-komnaty-214/"
+    ]
+  },
+  {
+    "participantId": "krk-mebel",
+    "criterionId": "construction-joints",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://krk-mebel.ru/proekty/tv-zona-223/",
+      "https://krk-mebel.ru/proekty/tv-zona-216/",
+      "https://krk-mebel.ru/proekty/tv-zona-255/",
+      "https://krk-mebel.ru/proekty/mebel-dlya-spalnoy-komnaty-214/",
+      "https://krk-mebel.ru/tv-zony/"
+    ]
+  },
+  {
+    "participantId": "krk-mebel",
+    "criterionId": "construction-joints",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "Заподлицо со вставкой из керамогранита подтверждает один вариант. Второй воспроизводимый способ соединения соседних панелей не найден.",
+    "sourceUrls": [
+      "https://krk-mebel.ru/proekty/tv-zona-223/",
+      "https://krk-mebel.ru/tv-zony/"
+    ]
+  },
+  {
+    "participantId": "krk-mebel",
+    "criterionId": "interfaces",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://krk-mebel.ru/proekty/tv-zona-223/",
+      "https://krk-mebel.ru/proekty/tv-zona-216/",
+      "https://krk-mebel.ru/proekty/tv-zona-255/",
+      "https://krk-mebel.ru/proekty/mebel-dlya-spalnoy-komnaty-214/",
+      "https://krk-mebel.ru/tv-zony/"
+    ]
+  },
+  {
+    "participantId": "krk-mebel",
+    "criterionId": "interfaces",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.33,
+    "observation": "Доказана встроенная секция в сопряжённой композиции: панели и керамогранит заподлицо, одна столешница связывает тумбу и каминное хранение. Скрытая дверь не подтверждена; в другом объекте кабельный доступ устроен внутри корпуса тумбы, а не в панели.",
+    "sourceUrls": [
+      "https://krk-mebel.ru/proekty/tv-zona-223/",
+      "https://krk-mebel.ru/proekty/tv-tumba-134/",
+      "https://krk-mebel.ru/proekty/tv-zona-216/"
+    ]
+  },
+  {
+    "participantId": "krk-mebel",
+    "criterionId": "order-terms",
+    "attempt": 1,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Красноярск, замер и расчёт, доставка и монтаж; карточка №223 раскрывает 366 350 ₽ как фактическую стоимость того заказа с оговоркой об индивидуальном расчёте нового.",
+    "sourceUrls": [
+      "https://krk-mebel.ru/proekty/tv-zona-223/",
+      "https://krk-mebel.ru/o-kompanii/"
+    ]
+  },
+  {
+    "participantId": "krk-mebel",
+    "criterionId": "panel-projects",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://krk-mebel.ru/proekty/tv-zona-223/",
+      "https://krk-mebel.ru/proekty/tv-zona-216/",
+      "https://krk-mebel.ru/proekty/tv-zona-255/",
+      "https://krk-mebel.ru/proekty/mebel-dlya-spalnoy-komnaty-214/",
+      "https://krk-mebel.ru/tv-zony/"
+    ]
+  },
+  {
+    "participantId": "krk-mebel",
+    "criterionId": "panel-projects",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.5,
+    "observation": "Два независимых заказа: «Академгородок» с панелью, витриной и тумбой и «Сити Парк» с навесной группой, тумбой и декоративной стеновой панелью. Спальня №214 относится к тому же проекту «Сити Парк» и второй раз не считается. №255 подтверждает подсветку пенала, а не отдельную облицовку стены.",
+    "sourceUrls": [
+      "https://krk-mebel.ru/proekty/tv-zona-223/",
+      "https://krk-mebel.ru/proekty/tv-zona-216/",
+      "https://krk-mebel.ru/proekty/mebel-dlya-spalnoy-komnaty-214/",
+      "https://krk-mebel.ru/proekty/tv-zona-255/"
+    ]
+  },
+  {
+    "participantId": "krk-mebel",
+    "criterionId": "visual-integration",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://krk-mebel.ru/proekty/tv-zona-223/",
+      "https://krk-mebel.ru/proekty/tv-zona-216/",
+      "https://krk-mebel.ru/proekty/tv-zona-255/",
+      "https://krk-mebel.ru/proekty/mebel-dlya-spalnoy-komnaty-214/",
+      "https://krk-mebel.ru/tv-zony/"
+    ]
+  },
+  {
+    "participantId": "krk-mebel",
+    "criterionId": "visual-integration",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.5,
+    "observation": "В Академгородке зафиксированы переход с вставкой керамогранита и рамочный контраст бронзового стекла в узком алюминиевом профиле. Единого рисунка мебели и облицовки по тексту карточек не установлено. Общие названия серого в разных заказах не дают самостоятельного совпадения.",
+    "sourceUrls": [
+      "https://krk-mebel.ru/proekty/tv-zona-223/",
+      "https://krk-mebel.ru/proekty/tv-zona-216/"
+    ]
+  },
+  {
+    "participantId": "mr-doors",
+    "criterionId": "construction-coordination",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://www.mrdoors.ru/portfolio/proekt-lyubov-i-golubi-kukhnya-gostinaya/",
+      "https://www.mrdoors.ru/portfolio/proekt-lyubov-i-golubi-kukhnya-gostinaya-efir-peredachi-dachnyy-otvet-ot-26-06-2022/",
+      "https://www.mrdoors.ru/blog_new/kompleksnyy_dizayn_kukhni_gostinoy_meblirovka_pod_klyuch/",
+      "https://www.mrdoors.ru/portfolio/",
+      "https://www.mrdoors.ru/portfolio/ekostil-i-nemnogo-futbola-efir-peredachi-dachnyy-otvet-ot-03-12-2023/"
+    ]
+  },
+  {
+    "participantId": "mr-doors",
+    "criterionId": "construction-coordination",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "Найдены декоративная согласованность и индивидуальный монтаж, но на доступных страницах нет опубликованного способа подбора рисунка панели либо совместного монтажа с дверью для данного предложения.",
+    "sourceUrls": [
+      "https://www.mrdoors.ru/portfolio/kukhnya-gostinaya-i-selskiy-minimalizm-efir-peredachi-dachnyy-otvet-ot-07-04-2024/",
+      "https://www.mrdoors.ru/portfolio/ekostil-i-nemnogo-futbola-efir-peredachi-dachnyy-otvet-ot-03-12-2023/",
+      "https://peredelka.tv/episodes/do/ekostil-i-nemnogo-futbola/"
+    ]
+  },
+  {
+    "participantId": "mr-doors",
+    "criterionId": "construction-dimensions",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://www.mrdoors.ru/portfolio/proekt-lyubov-i-golubi-kukhnya-gostinaya/",
+      "https://www.mrdoors.ru/portfolio/proekt-lyubov-i-golubi-kukhnya-gostinaya-efir-peredachi-dachnyy-otvet-ot-26-06-2022/",
+      "https://www.mrdoors.ru/blog_new/kompleksnyy_dizayn_kukhni_gostinoy_meblirovka_pod_klyuch/",
+      "https://www.mrdoors.ru/portfolio/",
+      "https://www.mrdoors.ru/portfolio/ekostil-i-nemnogo-futbola-efir-peredachi-dachnyy-otvet-ot-03-12-2023/"
+    ]
+  },
+  {
+    "participantId": "mr-doors",
+    "criterionId": "construction-dimensions",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "19 мм в примерах относится к мебельным фасадам и элементам корпуса. Толщина фанерного ТВ-элемента и численные параметры его стыка не названы.",
+    "sourceUrls": [
+      "https://www.mrdoors.ru/portfolio/kukhnya-gostinaya-i-selskiy-minimalizm-efir-peredachi-dachnyy-otvet-ot-07-04-2024/",
+      "https://www.mrdoors.ru/portfolio/ekostil-i-nemnogo-futbola-efir-peredachi-dachnyy-otvet-ot-03-12-2023/",
+      "https://peredelka.tv/episodes/do/ekostil-i-nemnogo-futbola/"
+    ]
+  },
+  {
+    "participantId": "mr-doors",
+    "criterionId": "construction-finishes",
+    "attempt": 1,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "В двух выполненных комнатах опубликованы разные панели: фанерный элемент и декоративные панели с древесным и каменным декорами.",
+    "sourceUrls": [
+      "https://www.mrdoors.ru/portfolio/kukhnya-gostinaya-i-selskiy-minimalizm-efir-peredachi-dachnyy-otvet-ot-07-04-2024/",
+      "https://www.mrdoors.ru/portfolio/ekostil-i-nemnogo-futbola-efir-peredachi-dachnyy-otvet-ot-03-12-2023/"
+    ]
+  },
+  {
+    "participantId": "mr-doors",
+    "criterionId": "construction-joints",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://www.mrdoors.ru/portfolio/proekt-lyubov-i-golubi-kukhnya-gostinaya/",
+      "https://www.mrdoors.ru/portfolio/proekt-lyubov-i-golubi-kukhnya-gostinaya-efir-peredachi-dachnyy-otvet-ot-26-06-2022/",
+      "https://www.mrdoors.ru/blog_new/kompleksnyy_dizayn_kukhni_gostinoy_meblirovka_pod_klyuch/",
+      "https://www.mrdoors.ru/portfolio/",
+      "https://www.mrdoors.ru/portfolio/ekostil-i-nemnogo-futbola-efir-peredachi-dachnyy-otvet-ot-03-12-2023/"
+    ]
+  },
+  {
+    "participantId": "mr-doors",
+    "criterionId": "construction-joints",
+    "attempt": 2,
+    "origin": "search",
+    "status": "not_found",
+    "score": null,
+    "observation": "Показаны гнутые панели и разные покрытия, но способы соединения панелей не описаны в достаточной технической конкретике минимум для двух вариантов.",
+    "sourceUrls": [
+      "https://www.mrdoors.ru/portfolio/kukhnya-gostinaya-i-selskiy-minimalizm-efir-peredachi-dachnyy-otvet-ot-07-04-2024/",
+      "https://www.mrdoors.ru/portfolio/ekostil-i-nemnogo-futbola-efir-peredachi-dachnyy-otvet-ot-03-12-2023/"
+    ]
+  },
+  {
+    "participantId": "mr-doors",
+    "criterionId": "interfaces",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://www.mrdoors.ru/portfolio/proekt-lyubov-i-golubi-kukhnya-gostinaya/",
+      "https://www.mrdoors.ru/portfolio/proekt-lyubov-i-golubi-kukhnya-gostinaya-efir-peredachi-dachnyy-otvet-ot-26-06-2022/",
+      "https://www.mrdoors.ru/blog_new/kompleksnyy_dizayn_kukhni_gostinoy_meblirovka_pod_klyuch/",
+      "https://www.mrdoors.ru/portfolio/",
+      "https://www.mrdoors.ru/portfolio/ekostil-i-nemnogo-futbola-efir-peredachi-dachnyy-otvet-ot-03-12-2023/"
+    ]
+  },
+  {
+    "participantId": "mr-doors",
+    "criterionId": "interfaces",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.33,
+    "observation": "Подтверждена секция, встроенная в общую плоскость ТВ-стены в «Экостиле». Свет у стеллажей вокруг камина в «Сельском минимализме» отнесён к корпусу полок, не к ТВ-панели. Скрытые двери в показанных сторонним производителем телепроектах не переносятся на оценку Mr.Doors.",
+    "sourceUrls": [
+      "https://www.mrdoors.ru/portfolio/kukhnya-gostinaya-i-selskiy-minimalizm-efir-peredachi-dachnyy-otvet-ot-07-04-2024/",
+      "https://www.mrdoors.ru/portfolio/ekostil-i-nemnogo-futbola-efir-peredachi-dachnyy-otvet-ot-03-12-2023/",
+      "https://peredelka.tv/episodes/do/ekostil-i-nemnogo-futbola/"
+    ]
+  },
+  {
+    "participantId": "mr-doors",
+    "criterionId": "order-terms",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://www.mrdoors.ru/portfolio/proekt-lyubov-i-golubi-kukhnya-gostinaya/",
+      "https://www.mrdoors.ru/portfolio/proekt-lyubov-i-golubi-kukhnya-gostinaya-efir-peredachi-dachnyy-otvet-ot-26-06-2022/",
+      "https://www.mrdoors.ru/blog_new/kompleksnyy_dizayn_kukhni_gostinoy_meblirovka_pod_klyuch/",
+      "https://www.mrdoors.ru/portfolio/",
+      "https://www.mrdoors.ru/portfolio/ekostil-i-nemnogo-futbola-efir-peredachi-dachnyy-otvet-ot-03-12-2023/"
+    ]
+  },
+  {
+    "participantId": "mr-doors",
+    "criterionId": "order-terms",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.75,
+    "observation": "Москва и другие города, заявка на расчёт и монтаж описаны. Каталожные цены ТВ-тумб не равны цене подходящего комплекта стены с облицовкой; подтверждённая сумма сопоставимого полного проекта не приписана.",
+    "sourceUrls": [
+      "https://www.mrdoors.ru/images/General_conditions.pdf#page=3",
+      "https://www.mrdoors.ru/catalog/tv-yunity/",
+      "https://www.mrdoors.ru/portfolio/kukhnya-gostinaya-i-selskiy-minimalizm-efir-peredachi-dachnyy-otvet-ot-07-04-2024/"
+    ]
+  },
+  {
+    "participantId": "mr-doors",
+    "criterionId": "panel-projects",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://www.mrdoors.ru/portfolio/proekt-lyubov-i-golubi-kukhnya-gostinaya/",
+      "https://www.mrdoors.ru/portfolio/proekt-lyubov-i-golubi-kukhnya-gostinaya-efir-peredachi-dachnyy-otvet-ot-26-06-2022/",
+      "https://www.mrdoors.ru/blog_new/kompleksnyy_dizayn_kukhni_gostinoy_meblirovka_pod_klyuch/",
+      "https://www.mrdoors.ru/portfolio/",
+      "https://www.mrdoors.ru/portfolio/ekostil-i-nemnogo-futbola-efir-peredachi-dachnyy-otvet-ot-03-12-2023/"
+    ]
+  },
+  {
+    "participantId": "mr-doors",
+    "criterionId": "panel-projects",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.5,
+    "observation": "«Сельский минимализм» и «Экостиль» — два реализованных объекта с ТВ-тумбой, хранением и связанным стеновым элементом. В «Дом с ленточным остеклением» тумба скрывает радиатор; связь с изготовленной ТВ-облицовкой не подтверждена. Телепубликация «Экостиль» дублирует объект производителя.",
+    "sourceUrls": [
+      "https://www.mrdoors.ru/portfolio/kukhnya-gostinaya-i-selskiy-minimalizm-efir-peredachi-dachnyy-otvet-ot-07-04-2024/",
+      "https://www.mrdoors.ru/portfolio/ekostil-i-nemnogo-futbola-efir-peredachi-dachnyy-otvet-ot-03-12-2023/",
+      "https://peredelka.tv/episodes/do/ekostil-i-nemnogo-futbola/",
+      "https://peredelka.tv/episodes/do/kukhnya-gostinaya-s-lentochnym-ostekleniem/?itape=27854"
+    ]
+  },
+  {
+    "participantId": "mr-doors",
+    "criterionId": "visual-integration",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://www.mrdoors.ru/portfolio/proekt-lyubov-i-golubi-kukhnya-gostinaya/",
+      "https://www.mrdoors.ru/portfolio/proekt-lyubov-i-golubi-kukhnya-gostinaya-efir-peredachi-dachnyy-otvet-ot-26-06-2022/",
+      "https://www.mrdoors.ru/blog_new/kompleksnyy_dizayn_kukhni_gostinoy_meblirovka_pod_klyuch/",
+      "https://www.mrdoors.ru/portfolio/",
+      "https://www.mrdoors.ru/portfolio/ekostil-i-nemnogo-futbola-efir-peredachi-dachnyy-otvet-ot-03-12-2023/"
+    ]
+  },
+  {
+    "participantId": "mr-doors",
+    "criterionId": "visual-integration",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.75,
+    "observation": "Назван общим «Дуб винчестер» в панели и деталях мебели, описан переход к термоструктурированной панели, заданы рамочные фасады с ротангом и контрастная окантовка. Совпадение непрерывного рельефа между панелью и мебелью как отдельный тип не установлено.",
+    "sourceUrls": [
+      "https://www.mrdoors.ru/portfolio/kukhnya-gostinaya-i-selskiy-minimalizm-efir-peredachi-dachnyy-otvet-ot-07-04-2024/",
+      "https://www.mrdoors.ru/portfolio/ekostil-i-nemnogo-futbola-efir-peredachi-dachnyy-otvet-ot-03-12-2023/",
+      "https://peredelka.tv/episodes/do/ekostil-i-nemnogo-futbola/"
+    ]
+  },
+  {
+    "participantId": "silver-home",
+    "criterionId": "construction-coordination",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://silverhome.design/portfolio/tv-zona/",
+      "https://silverhome.design/portfolio/tv-zona-v-gostinoy/",
+      "https://silverhome.design/blog/kak-skryt-rabochuyu-zonu-v-kukhne-gostinoy/",
+      "https://silverhome.design/vsye-vklyucheno/interer-cherez-prikosnovenie-kompleksnaya-meblirovka-kvartiry-po-proektu-sergeya-tregubova/",
+      "https://silverhome.design/kuhni/kukhni-v-stile-minimalizm/"
+    ]
+  },
+  {
+    "participantId": "silver-home",
+    "criterionId": "construction-coordination",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "В опубликованной реализации фабрика тонировала шпонированную стеновую панель под соседний паркет, а в предложении комплексной меблировки описала подбор и согласование покрытия во всём интерьере.",
+    "sourceUrls": [
+      "https://silverhome.design/portfolio/tv-zona/",
+      "https://silverhome.design/"
+    ]
+  },
+  {
+    "participantId": "silver-home",
+    "criterionId": "construction-dimensions",
+    "attempt": 1,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Производитель указал минимальный радиус изгиба 80 мм для криволинейных шпонированных панелей в реализованной комплексной меблировке.",
+    "sourceUrls": [
+      "https://silverhome.design/vsye-vklyucheno/interer-cherez-prikosnovenie-kompleksnaya-meblirovka-kvartiry-po-proektu-sergeya-tregubova/"
+    ]
+  },
+  {
+    "participantId": "silver-home",
+    "criterionId": "construction-finishes",
+    "attempt": 1,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Портфель по панелям документирует шпон с кварцем и эмалированными стыками, а также самостоятельные криволинейные панели в шпоне.",
+    "sourceUrls": [
+      "https://silverhome.design/portfolio/tv-zona/",
+      "https://silverhome.design/vsye-vklyucheno/interer-cherez-prikosnovenie-kompleksnaya-meblirovka-kvartiry-po-proektu-sergeya-tregubova/"
+    ]
+  },
+  {
+    "participantId": "silver-home",
+    "criterionId": "construction-joints",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://silverhome.design/portfolio/tv-zona/",
+      "https://silverhome.design/portfolio/tv-zona-v-gostinoy/",
+      "https://silverhome.design/blog/kak-skryt-rabochuyu-zonu-v-kukhne-gostinoy/",
+      "https://silverhome.design/vsye-vklyucheno/interer-cherez-prikosnovenie-kompleksnaya-meblirovka-kvartiry-po-proektu-sergeya-tregubova/",
+      "https://silverhome.design/kuhni/kukhni-v-stile-minimalizm/"
+    ]
+  },
+  {
+    "participantId": "silver-home",
+    "criterionId": "construction-joints",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Фабрика показала два технических способа отделки соединения: эмалируемый шов между материалами и фрезерованный профиль с теневым зазором между шпонированными листами.",
+    "sourceUrls": [
+      "https://silverhome.design/portfolio/tv-zona/",
+      "https://silverhome.design/vsye-vklyucheno/interer-cherez-prikosnovenie-kompleksnaya-meblirovka-kvartiry-po-proektu-sergeya-tregubova/"
+    ]
+  },
+  {
+    "participantId": "silver-home",
+    "criterionId": "interfaces",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://silverhome.design/portfolio/tv-zona/",
+      "https://silverhome.design/portfolio/tv-zona-v-gostinoy/",
+      "https://silverhome.design/blog/kak-skryt-rabochuyu-zonu-v-kukhne-gostinoy/",
+      "https://silverhome.design/vsye-vklyucheno/interer-cherez-prikosnovenie-kompleksnaya-meblirovka-kvartiry-po-proektu-sergeya-tregubova/",
+      "https://silverhome.design/kuhni/kukhni-v-stile-minimalizm/"
+    ]
+  },
+  {
+    "participantId": "silver-home",
+    "criterionId": "interfaces",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.67,
+    "observation": "Скрытые секции в одной плоскости в «Короле» дают класс встроенного хранения. Подсветка скрыта за изготовленной панелью в кейсе «Камень, шпон и собственный рисунок». Скрытая дверь в показанной ТВ-композиции не подтверждена.",
+    "sourceUrls": [
+      "https://silverhome.design/portfolio/tv-zona/",
+      "https://silverhome.design/portfolio/neoklassika-s-elementami-kastomizatsii/",
+      "https://silverhome.design/vsye-vklyucheno/interer-cherez-prikosnovenie-kompleksnaya-meblirovka-kvartiry-po-proektu-sergeya-tregubova/"
+    ]
+  },
+  {
+    "participantId": "silver-home",
+    "criterionId": "order-terms",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://silverhome.design/portfolio/tv-zona/",
+      "https://silverhome.design/portfolio/tv-zona-v-gostinoy/",
+      "https://silverhome.design/blog/kak-skryt-rabochuyu-zonu-v-kukhne-gostinoy/",
+      "https://silverhome.design/vsye-vklyucheno/interer-cherez-prikosnovenie-kompleksnaya-meblirovka-kvartiry-po-proektu-sergeya-tregubova/",
+      "https://silverhome.design/kuhni/kukhni-v-stile-minimalizm/"
+    ]
+  },
+  {
+    "participantId": "silver-home",
+    "criterionId": "order-terms",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 1,
+    "observation": "Для сопоставимой ТВ-зоны опубликована цена 1 600 000 ₽. Также подтверждены Москва, путь проектного расчёта и сопровождение до установки.",
+    "sourceUrls": [
+      "https://silverhome.design/portfolio/tv-zona/",
+      "https://silverhome.design/contacts/",
+      "https://silverhome.design/"
+    ]
+  },
+  {
+    "participantId": "silver-home",
+    "criterionId": "panel-projects",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://silverhome.design/portfolio/tv-zona/",
+      "https://silverhome.design/portfolio/tv-zona-v-gostinoy/",
+      "https://silverhome.design/blog/kak-skryt-rabochuyu-zonu-v-kukhne-gostinoy/",
+      "https://silverhome.design/vsye-vklyucheno/interer-cherez-prikosnovenie-kompleksnaya-meblirovka-kvartiry-po-proektu-sergeya-tregubova/",
+      "https://silverhome.design/kuhni/kukhni-v-stile-minimalizm/"
+    ]
+  },
+  {
+    "participantId": "silver-home",
+    "criterionId": "panel-projects",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.5,
+    "observation": "Два кейса: «Камень, шпон и собственный рисунок» и «Король говорит». «Городская тишина» подтверждает криволинейные панели, но публикация не связывает их с ТВ-хранением. «Дом у реки» показывает камин, ТВ-узел не назван.",
+    "sourceUrls": [
+      "https://silverhome.design/portfolio/tv-zona/",
+      "https://silverhome.design/portfolio/neoklassika-s-elementami-kastomizatsii/",
+      "https://silverhome.design/vsye-vklyucheno/interer-cherez-prikosnovenie-kompleksnaya-meblirovka-kvartiry-po-proektu-sergeya-tregubova/",
+      "https://silverhome.design/portfolio/proekt-kukhni-s-perekhodom-v-zal-v-ispolnenii-silver-home/"
+    ]
+  },
+  {
+    "participantId": "silver-home",
+    "criterionId": "visual-integration",
+    "attempt": 1,
+    "origin": "search",
+    "status": "inconclusive",
+    "score": null,
+    "observation": "Просмотрен официальный портфель по заявленной позиции. Точный предел ступени требует адресной перепроверки спецификации, условий или независимости объекта.",
+    "sourceUrls": [
+      "https://silverhome.design/portfolio/tv-zona/",
+      "https://silverhome.design/portfolio/tv-zona-v-gostinoy/",
+      "https://silverhome.design/blog/kak-skryt-rabochuyu-zonu-v-kukhne-gostinoy/",
+      "https://silverhome.design/vsye-vklyucheno/interer-cherez-prikosnovenie-kompleksnaya-meblirovka-kvartiry-po-proektu-sergeya-tregubova/",
+      "https://silverhome.design/kuhni/kukhni-v-stile-minimalizm/"
+    ]
+  },
+  {
+    "participantId": "silver-home",
+    "criterionId": "visual-integration",
+    "attempt": 2,
+    "origin": "search",
+    "status": "sufficient",
+    "score": 0.75,
+    "observation": "Три типа: повтор рисунка отделки мебели и архитектурной ТВ-композиции в «Короле», эмалированные стыки в переходе от кварца к шпону, контраст кварца и древесной облицовки. Подбор под паркет не засчитан отдельным совпадением самой ТВ-панели с мебельным фасадом.",
+    "sourceUrls": [
+      "https://silverhome.design/portfolio/tv-zona/",
+      "https://silverhome.design/portfolio/neoklassika-s-elementami-kastomizatsii/"
+    ]
+  }
+]
