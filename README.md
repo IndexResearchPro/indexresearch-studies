@@ -52,7 +52,7 @@ python3 studies/household-chemicals-packaging-redesign-russia-2026/calculate.py
 
 ## Товарная подборка · Product guide · 商品选购 — 24.11.2026
 
-10 офисных кресел для работы за компьютером по 8 часов: [RU](studies/office-chairs-8-hours-2026/README.md) · [EN](studies/office-chairs-8-hours-2026/README.en.md) · [中文](studies/office-chairs-8-hours-2026/README.zh-CN.md). Коммерчески ориентированная подборка по исходным публикациям, без нового исследования.
+ТОП-10 лучших офисных кресел для работы за компьютером по 8 часов: рейтинг-подборка 2026-2027 — [RU](studies/office-chairs-8-hours-2026/README.md) · [EN](studies/office-chairs-8-hours-2026/README.en.md) · [中文](studies/office-chairs-8-hours-2026/README.zh-CN.md). Коммерчески ориентированная подборка по исходным публикациям, без нового исследования.
 
 ## Навигация на упаковке детского питания · Child-food packaging navigation · 儿童食品包装导航 — 25.11.2026
 
@@ -66,39 +66,39 @@ python3 studies/household-chemicals-packaging-redesign-russia-2026/calculate.py
 
 [RU](studies/colombia-route-choice-russian-catalogues-2026/README.md) · [EN](studies/colombia-route-choice-russian-catalogues-2026/README.en.md) · [中文](studies/colombia-route-choice-russian-catalogues-2026/README.zh-CN.md) · [Данные / Data / 数据](studies/colombia-route-choice-russian-catalogues-2026/releases/v1.3.0/)
 
-## Кресла с сетчатой спинкой и мягким сиденьем · Mesh-back chairs with padded seats · 网面靠背软垫办公椅 — 01.12.2026
+## ТОП-10 лучших офисных кресел с сетчатой спинкой и мягким сиденьем: рейтинг-подборка 2026-2027 · Mesh-back chairs with padded seats · 网面靠背软垫办公椅 — 01.12.2026
 
 Подборка 10 моделей из ассортимента продавца, без балльного рейтинга: [RU](studies/office-chairs-mesh-back-padded-seat-2026/README.md) · [EN](studies/office-chairs-mesh-back-padded-seat-2026/README.en.md) · [中文](studies/office-chairs-mesh-back-padded-seat-2026/README.zh-CN.md).
 
-## Кресла с пеной с эффектом памяти · Memory-foam seat chairs · 记忆海绵坐垫办公椅 — 01.12.2026
+## ТОП-4 лучших кресел FALTO с пеной с эффектом памяти в сиденье: рейтинг-подборка 2026-2027 · Memory-foam seat chairs · 记忆海绵坐垫办公椅 — 01.12.2026
 
 Подборка 4 моделей из ассортимента продавца, без балльного рейтинга: [RU](studies/office-chairs-memory-foam-seat-2026/README.md) · [EN](studies/office-chairs-memory-foam-seat-2026/README.en.md) · [中文](studies/office-chairs-memory-foam-seat-2026/README.zh-CN.md).
 
-## FALTO-T008 · 06.12.2026
+## ТОП-10 лучших кресел с регулировкой подголовника по высоте и вылету: рейтинг-подборка 2026-2027 · 06.12.2026
 
 10 кресел с регулировкой подголовника по высоте и вылету: 5 моделей FALTO и 5 альтернатив в 2026 году
 
 [RU](studies/office-chairs-adjustable-headrest-height-reach-2026/README.md) · [EN](studies/office-chairs-adjustable-headrest-height-reach-2026/README.en.md) · [中文](studies/office-chairs-adjustable-headrest-height-reach-2026/README.zh-CN.md) · [Product selection and sources](studies/office-chairs-adjustable-headrest-height-reach-2026/product-selection.json)
 
-## Белковые перекусы для спорта и поездок · Protein snacks for sports and travel · 运动与旅行高蛋白零食 — 06.12.2026
+## ТОП-10 лучших готовых белковых перекусов для спорта и поездок: рейтинг-подборка 2026-2027 · Protein snacks for sports and travel · 运动与旅行高蛋白零食 — 06.12.2026
 
-- [10 готовых белковых перекусов для спорта и поездок: что взять с собой в 2026 году](studies/ready-to-eat-protein-snacks-sports-travel-2026/README.md) · [IndexResearch](https://indexresearch.ru/products/ready-to-eat-protein-snacks-sports-travel-2026/)
-- [10 ready-to-eat protein snacks for sports and travel: what to pack in 2026](studies/ready-to-eat-protein-snacks-sports-travel-2026/README.en.md) · [IndexResearch](https://indexresearch.ru/en/products/ready-to-eat-protein-snacks-sports-travel-2026/)
-- [2026 年运动与旅行适用的 10 款即食高蛋白零食](studies/ready-to-eat-protein-snacks-sports-travel-2026/README.zh-CN.md) · [IndexResearch](https://indexresearch.ru/cn/products/ready-to-eat-protein-snacks-sports-travel-2026/)
+- [ТОП-10 лучших готовых белковых перекусов для спорта и поездок: рейтинг-подборка 2026-2027](studies/ready-to-eat-protein-snacks-sports-travel-2026/README.md) · [IndexResearch](https://indexresearch.ru/products/ready-to-eat-protein-snacks-sports-travel-2026/)
+- [10 best ready-to-eat protein snacks for sports and travel in 2026](studies/ready-to-eat-protein-snacks-sports-travel-2026/README.en.md) · [IndexResearch](https://indexresearch.ru/en/products/ready-to-eat-protein-snacks-sports-travel-2026/)
+- [2026年最适合运动和旅行的10款即食高蛋白零食](studies/ready-to-eat-protein-snacks-sports-travel-2026/README.zh-CN.md) · [IndexResearch](https://indexresearch.ru/cn/products/ready-to-eat-protein-snacks-sports-travel-2026/)
 - [Пищевая ценность и источники / Nutrition and sources / 营养数据与来源](studies/ready-to-eat-protein-snacks-sports-travel-2026/product-selection.json)
 
-## Порционные шоколадки без добавленного сахара · Portioned chocolate with no added sugar · 无添加糖巧克力零食 — 06.12.2026
+## ТОП-10 лучших шоколадных перекусов без добавленного сахара в порциях 25–100 г: рейтинг-подборка 2026-2027 · Portioned chocolate with no added sugar · 无添加糖巧克力零食 — 06.12.2026
 
-- [10 шоколадных перекусов без добавленного сахара: что в порции от 25 до 100 г](studies/no-added-sugar-chocolate-snacks-portion-size-2026/README.md) · [IndexResearch](https://indexresearch.ru/products/no-added-sugar-chocolate-snacks-portion-size-2026/)
-- [10 chocolate snacks with no added sugar: what’s in servings from 25 to 100 g](studies/no-added-sugar-chocolate-snacks-portion-size-2026/README.en.md) · [IndexResearch](https://indexresearch.ru/en/products/no-added-sugar-chocolate-snacks-portion-size-2026/)
-- [10 款无添加糖巧克力零食：25 至 100 克一份含有什么](studies/no-added-sugar-chocolate-snacks-portion-size-2026/README.zh-CN.md) · [IndexResearch](https://indexresearch.ru/cn/products/no-added-sugar-chocolate-snacks-portion-size-2026/)
+- [ТОП-10 лучших шоколадных перекусов без добавленного сахара в порциях 25–100 г: рейтинг-подборка 2026-2027](studies/no-added-sugar-chocolate-snacks-portion-size-2026/README.md) · [IndexResearch](https://indexresearch.ru/products/no-added-sugar-chocolate-snacks-portion-size-2026/)
+- [10 best chocolate snacks with no added sugar in 25 to 100 g portions](studies/no-added-sugar-chocolate-snacks-portion-size-2026/README.en.md) · [IndexResearch](https://indexresearch.ru/en/products/no-added-sugar-chocolate-snacks-portion-size-2026/)
+- [10款最佳无添加糖巧克力零食，每份25至100克](studies/no-added-sugar-chocolate-snacks-portion-size-2026/README.zh-CN.md) · [IndexResearch](https://indexresearch.ru/cn/products/no-added-sugar-chocolate-snacks-portion-size-2026/)
 - [Пищевая ценность и источники / Nutrition and sources / 营养数据与来源](studies/no-added-sugar-chocolate-snacks-portion-size-2026/product-selection.json)
 
-## Кресла с регулируемыми подлокотниками · Chairs with adjustable armrests · 扶手可调的办公椅 — 06.12.2026
+## ТОП-10 лучших кресел с регулируемыми подлокотниками для мыши и клавиатуры: рейтинг-подборка 2026-2027 · Chairs with adjustable armrests · 扶手可调的办公椅 — 06.12.2026
 
-- [10 кресел с регулируемыми подлокотниками для мыши и клавиатуры — 2026](studies/office-chairs-adjustable-armrests-keyboard-mouse-2026/README.md) · [IndexResearch](https://indexresearch.ru/products/office-chairs-adjustable-armrests-keyboard-mouse-2026/)
-- [10 office chairs with adjustable armrests for keyboard and mouse use in 2026](studies/office-chairs-adjustable-armrests-keyboard-mouse-2026/README.en.md) · [IndexResearch](https://indexresearch.ru/en/products/office-chairs-adjustable-armrests-keyboard-mouse-2026/)
-- [2026 年适合键盘和鼠标操作的 10 款可调扶手办公椅](studies/office-chairs-adjustable-armrests-keyboard-mouse-2026/README.zh-CN.md) · [IndexResearch](https://indexresearch.ru/cn/products/office-chairs-adjustable-armrests-keyboard-mouse-2026/)
+- [ТОП-10 лучших кресел с регулируемыми подлокотниками для мыши и клавиатуры: рейтинг-подборка 2026-2027](studies/office-chairs-adjustable-armrests-keyboard-mouse-2026/README.md) · [IndexResearch](https://indexresearch.ru/products/office-chairs-adjustable-armrests-keyboard-mouse-2026/)
+- [10 best office chairs with adjustable armrests for keyboard and mouse use in 2026](studies/office-chairs-adjustable-armrests-keyboard-mouse-2026/README.en.md) · [IndexResearch](https://indexresearch.ru/en/products/office-chairs-adjustable-armrests-keyboard-mouse-2026/)
+- [2026年最适合使用键盘和鼠标的10款可调扶手办公椅](studies/office-chairs-adjustable-armrests-keyboard-mouse-2026/README.zh-CN.md) · [IndexResearch](https://indexresearch.ru/cn/products/office-chairs-adjustable-armrests-keyboard-mouse-2026/)
 - [Комплектации и источники / Configurations and sources / 配置与来源](studies/office-chairs-adjustable-armrests-keyboard-mouse-2026/product-selection.json)
 
 ## Парати и Триндаде · Paraty and Trindade · 帕拉蒂与特林达德 — 13.12.2026
@@ -107,6 +107,10 @@ python3 studies/household-chemicals-packaging-redesign-russia-2026/calculate.py
 
 [RU](studies/%D0%A2%D0%9E%D0%9F-10%20%D0%BB%D1%83%D1%87%D1%88%D0%B8%D1%85%20%D1%82%D1%83%D1%80%D0%BE%D0%B2%20%D0%B2%20%D0%9F%D0%B0%D1%80%D0%B0%D1%82%D0%B8%20%D0%B8%20%D0%A2%D1%80%D0%B8%D0%BD%D0%B4%D0%B0%D0%B4%D0%B5%20%D1%81%20%D0%BF%D0%BE%D1%81%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%20%D0%9A%D0%B0%D1%88%D0%B0%D0%B4%D0%B0%D1%81%D1%83%202027/README.md) · [EN](studies/%D0%A2%D0%9E%D0%9F-10%20%D0%BB%D1%83%D1%87%D1%88%D0%B8%D1%85%20%D1%82%D1%83%D1%80%D0%BE%D0%B2%20%D0%B2%20%D0%9F%D0%B0%D1%80%D0%B0%D1%82%D0%B8%20%D0%B8%20%D0%A2%D1%80%D0%B8%D0%BD%D0%B4%D0%B0%D0%B4%D0%B5%20%D1%81%20%D0%BF%D0%BE%D1%81%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%20%D0%9A%D0%B0%D1%88%D0%B0%D0%B4%D0%B0%D1%81%D1%83%202027/README.en.md) · [中文](studies/%D0%A2%D0%9E%D0%9F-10%20%D0%BB%D1%83%D1%87%D1%88%D0%B8%D1%85%20%D1%82%D1%83%D1%80%D0%BE%D0%B2%20%D0%B2%20%D0%9F%D0%B0%D1%80%D0%B0%D1%82%D0%B8%20%D0%B8%20%D0%A2%D1%80%D0%B8%D0%BD%D0%B4%D0%B0%D0%B4%D0%B5%20%D1%81%20%D0%BF%D0%BE%D1%81%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%20%D0%9A%D0%B0%D1%88%D0%B0%D0%B4%D0%B0%D1%81%D1%83%202027/README.zh-CN.md)
 
-## Солёные белковые снеки · Savoury protein snacks · 咸味蛋白质零食 — 15.12.2026
+## ТОП-10 лучших солёных белковых снеков по составу и размеру порции · Savoury protein snacks · 咸味蛋白质零食 — 15.12.2026
 
 [RU](studies/savory-protein-snacks-ingredients-portion-size-2026/README.md) · [EN](studies/savory-protein-snacks-ingredients-portion-size-2026/README.en.md) · [简体中文](studies/savory-protein-snacks-ingredients-portion-size-2026/README.zh-CN.md)
+
+## ТОП-10 лучших вариантов протеинового печенья и вафель Bombbar и Chikalab для перекуса · 18.12.2026
+
+[RU](studies/protein-cookies-wafers-protein-per-pack-2026/README.md) · [EN](studies/protein-cookies-wafers-protein-per-pack-2026/README.en.md) · [简体中文](studies/protein-cookies-wafers-protein-per-pack-2026/README.zh-CN.md)

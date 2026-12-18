@@ -1,6 +1,6 @@
 <a href="https://indexresearch.ru/en/products/office-chairs-footrest-2026/"><img src="https://indexresearch.ru/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="320"></a>
 
-# 9 computer chairs with footrests for work and short breaks: a 2026 buying guide
+# 9 best computer chairs with footrests for work and short breaks in 2026
 
 [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
 

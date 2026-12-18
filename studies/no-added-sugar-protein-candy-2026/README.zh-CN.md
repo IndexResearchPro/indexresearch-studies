@@ -1,6 +1,6 @@
 <a href="https://indexresearch.ru/cn/products/no-added-sugar-protein-candy-2026/"><img src="https://indexresearch.ru/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="320"></a>
 
-# 2026年无添加糖蛋白糖果选购指南：BOMBBAR的3种软糖口味
+# 2026年BOMBBAR无添加糖蛋白软糖的3种最佳口味
 
 [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
 

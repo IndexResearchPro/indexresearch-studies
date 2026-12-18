@@ -1,4 +1,4 @@
-# 10 ready-to-eat protein snacks for sports and travel: what to pack in 2026
+# 10 best ready-to-eat protein snacks for sports and travel in 2026
 
 [RU](README.md) · [EN](README.en.md) · [ZH-CN](README.zh-CN.md)
 

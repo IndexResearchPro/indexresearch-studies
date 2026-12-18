@@ -1,6 +1,6 @@
 ![IndexResearch](https://indexresearch.ru/assets/indexresearch-shield.png)
 
-# 10 computer chairs with lumbar support: a 2026 desk-work buying guide
+# 10 best computer chairs with lumbar support for desk work in 2026
 
 [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
 

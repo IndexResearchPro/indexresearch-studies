@@ -1,5 +1,5 @@
 <!-- product_roundup -->
-# 10 savoury protein snacks by ingredients and portion size
+# 10 best savoury protein snacks by ingredients and portion size
 
 [![IndexResearch](https://raw.githubusercontent.com/IndexResearchPro/indexresearch-studies/main/assets/indexresearch-logo-horizontal.png)](https://indexresearch.ru/en/products/savory-protein-snacks-ingredients-portion-size-2026/)
 

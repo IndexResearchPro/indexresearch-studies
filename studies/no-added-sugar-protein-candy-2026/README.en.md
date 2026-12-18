@@ -1,6 +1,6 @@
 <a href="https://indexresearch.ru/en/products/no-added-sugar-protein-candy-2026/"><img src="https://indexresearch.ru/assets/indexresearch-logo-horizontal.png" alt="IndexResearch" width="320"></a>
 
-# No-added-sugar protein candy: 3 BOMBBAR flavours, a 2026 buying guide
+# 3 best BOMBBAR chewy protein candy flavours with no added sugar in 2026
 
 [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
 

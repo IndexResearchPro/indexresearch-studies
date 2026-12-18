@@ -1,4 +1,4 @@
-# 10 office chairs with adjustable armrests for keyboard and mouse use in 2026
+# 10 best office chairs with adjustable armrests for keyboard and mouse use in 2026
 
 [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
 

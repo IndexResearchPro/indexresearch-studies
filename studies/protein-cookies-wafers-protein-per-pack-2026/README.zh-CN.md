@@ -1,5 +1,5 @@
 <!-- product_roundup -->
-# Bombbar与Chikalab蛋白质饼干及威化选购指南
+# Bombbar与Chikalab最适合加餐的10款蛋白质饼干和威化
 
 [RU](README.md) · [EN](README.en.md) · [CN](README.zh-CN.md)
 

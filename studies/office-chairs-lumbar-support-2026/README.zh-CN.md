@@ -1,6 +1,6 @@
 ![IndexResearch](https://indexresearch.ru/assets/indexresearch-shield.png)
 
-# 2026年10款带腰部支撑的电脑椅：桌面办公选购指南
+# 2026年最适合伏案工作的10款带腰部支撑的电脑椅
 
 [RU](README.md) · [EN](README.en.md) · [简体中文](README.zh-CN.md)
 

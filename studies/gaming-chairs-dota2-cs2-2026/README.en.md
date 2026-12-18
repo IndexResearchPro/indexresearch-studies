@@ -1,4 +1,4 @@
-# 10 computer chairs for Dota 2 and CS2: a seller-assortment buying guide, November 2026
+# 10 best computer chairs for Dota 2 and CS2 from one retailer’s range in November 2026
 
 
 [Русский](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md)
