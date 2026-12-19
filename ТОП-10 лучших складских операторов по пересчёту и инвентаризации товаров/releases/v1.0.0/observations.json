@@ -1,0 +1,842 @@
+[
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "atf",
+    "criterion_key": "cost",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Публичный ориентир 1–5 дней на партию, зависит от состава и сложности, акт включён. Ставка рассчитывается по спецификации.\",\"sourceUrls\":[\"https://atf.llc/services/wh-kitting\"]}",
+    "attempt_id": "atf/cost/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "atf",
+    "criterion_key": "count",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"На приходе товар пересчитывают и сверяют, проверяют маркировку и упаковку. Для комплектов используют спецификацию и сверку с WMS, поштучный повторный пересчёт именно компонентов не описан.\",\"sourceUrls\":[\"https://atf.llc/services/wh-kitting\",\"https://atf.llc/services/wh-storage\"]}",
+    "attempt_id": "atf/count/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "atf",
+    "criterion_key": "discrep",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Приёмка с актом расхождений и фотографированием. На комплектовании WMS показывает нехватку до запуска, предусмотрены резерв и расформирование. Числового примера исправления для фактической партии нет.\",\"sourceUrls\":[\"https://atf.llc/services/wh-kitting\",\"https://atf.llc/services/wh-storage\"]}",
+    "attempt_id": "atf/discrep/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "atf",
+    "criterion_key": "output",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"В услугу включён акт комплектации, учитываются входящие остатки и готовые наборы в WMS; пример выгрузки исправленного количества по комплектующим отсутствует.\",\"sourceUrls\":[\"https://atf.llc/services/wh-kitting\",\"https://atf.llc/services/wh-storage\"]}",
+    "attempt_id": "atf/output/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "atf",
+    "criterion_key": "repeat",
+    "attempt_no": 1,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Первичные страницы услуг и регламенты описывают рабочий процесс; отдельных выполненных внедрений с физической сверкой компонентов в этих источниках не установлено.\",\"sourceUrls\":[\"https://atf.llc/services/wh-kitting\",\"https://atf.llc/services/wh-storage\",\"https://www.atf.llc/services/category/warehouse\"]}",
+    "attempt_id": "atf/repeat/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "atf",
+    "criterion_key": "repeat",
+    "attempt_no": 2,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Перепроверены страницы складского подбора и комплектации. На них описаны регламент и типовые форматы, отсутствует числовой результат сопоставимого выполненного проекта. Число самостоятельных подтверждённых проектов именно с физической сверкой компонентов из этих материалов установить нельзя.\",\"sourceUrls\":[\"https://atf.llc/services/wh-picking\"]}",
+    "attempt_id": "atf/repeat/2"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "atf",
+    "criterion_key": "volume",
+    "attempt_no": 1,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Первичные страницы услуг и регламенты подтвердили процесс пересчёта и комплектации; показатель физически учтённых компонентов в одном фактическом проекте в них не опубликован.\",\"sourceUrls\":[\"https://atf.llc/services/wh-kitting\",\"https://atf.llc/services/wh-storage\",\"https://www.atf.llc/services/category/warehouse\"]}",
+    "attempt_id": "atf/volume/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "atf",
+    "criterion_key": "volume",
+    "attempt_no": 2,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Перепроверены страницы складского подбора и комплектации. На них описаны регламент и типовые форматы, отсутствует числовой результат сопоставимого выполненного проекта.\",\"sourceUrls\":[\"https://atf.llc/services/wh-picking\"]}",
+    "attempt_id": "atf/volume/2"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "atf",
+    "criterion_key": "yield",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Под количество наборов проверяют остатки компонентов и резервируют их. При завершении WMS списывает по спецификации и приходует наборы. Публичный расчёт ограничивающего остатка по реальному заказу не приведён.\",\"sourceUrls\":[\"https://atf.llc/services/wh-kitting\"]}",
+    "attempt_id": "atf/yield/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "cmt",
+    "criterion_key": "cost",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Опубликованы 5 ₽ за приёмку компонента и отдельные 5 ₽ за внесение в WMS на единицу. Сборку и прочие операции считают по спецификации, срок точно не обещан.\",\"sourceUrls\":[\"https://centermp.ru/komplektaciya-naborov.html\"]}",
+    "attempt_id": "cmt/cost/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "cmt",
+    "criterion_key": "count",
+    "attempt_no": 1,
+    "score": 1,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"На приёмке из карго пересчитывают поштучно по списку и раскладывают по артикулам, цветам и размерам. На сборке сверяют состав каждого набора по спецификации.\",\"sourceUrls\":[\"https://centermp.ru/komplektaciya-naborov.html\",\"https://centermp.ru/priemka-s-kargo.html\"]}",
+    "attempt_id": "cmt/count/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "cmt",
+    "criterion_key": "discrep",
+    "attempt_no": 1,
+    "score": 0.5,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Расхождения по входному количеству сразу показывают клиенту и оформляют акт. Опубликованных действий по замене или изменению после фактического дефицита этой услуги нет.\",\"sourceUrls\":[\"https://centermp.ru/komplektaciya-naborov.html\",\"https://centermp.ru/priemka-s-kargo.html\"]}",
+    "attempt_id": "cmt/discrep/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "cmt",
+    "criterion_key": "output",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Кабинет показывает артикул, количество и адрес входного товара, остатки компонентов и готовых наборов; на приёмку оформляется акт. Форма с исходными и скорректированными величинами доступности не опубликована.\",\"sourceUrls\":[\"https://centermp.ru/komplektaciya-naborov.html\",\"https://centermp.ru/priemka-s-kargo.html\"]}",
+    "attempt_id": "cmt/output/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "cmt",
+    "criterion_key": "repeat",
+    "attempt_no": 1,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Первичные страницы услуг и регламенты описывают рабочий процесс; отдельных выполненных внедрений с физической сверкой компонентов в этих источниках не установлено.\",\"sourceUrls\":[\"https://centermp.ru/komplektaciya-naborov.html\",\"https://centermp.ru/priemka-s-kargo.html\"]}",
+    "attempt_id": "cmt/repeat/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "cmt",
+    "criterion_key": "repeat",
+    "attempt_no": 2,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Проверены страницы комплектации, приёмки карго и статья с описанием процесса. Указаны примеры спецификаций и типовые операции, нет объёма выполненного пересчёта компонентов в одном заказе. Число самостоятельных подтверждённых проектов именно с физической сверкой компонентов из этих материалов установить нельзя.\",\"sourceUrls\":[\"https://centermp.ru/komplektaciya-naborov.html\",\"https://centermp.ru/blog-komplektaciya-naborov.html\"]}",
+    "attempt_id": "cmt/repeat/2"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "cmt",
+    "criterion_key": "volume",
+    "attempt_no": 1,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Первичные страницы услуг и регламенты подтвердили процесс пересчёта и комплектации; показатель физически учтённых компонентов в одном фактическом проекте в них не опубликован.\",\"sourceUrls\":[\"https://centermp.ru/komplektaciya-naborov.html\",\"https://centermp.ru/priemka-s-kargo.html\"]}",
+    "attempt_id": "cmt/volume/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "cmt",
+    "criterion_key": "volume",
+    "attempt_no": 2,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Проверены страницы комплектации, приёмки карго и статья с описанием процесса. Указаны примеры спецификаций и типовые операции, нет объёма выполненного пересчёта компонентов в одном заказе.\",\"sourceUrls\":[\"https://centermp.ru/komplektaciya-naborov.html\",\"https://centermp.ru/blog-komplektaciya-naborov.html\"]}",
+    "attempt_id": "cmt/volume/2"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "cmt",
+    "criterion_key": "yield",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Кабинет показывает остатки компонентов и готовых наборов; в системе видно, на сколько наборов хватит остатков. Документированной выгрузки полного и неполного остатка либо кейса с устранением ограничения нет.\",\"sourceUrls\":[\"https://centermp.ru/komplektaciya-naborov.html\"]}",
+    "attempt_id": "cmt/yield/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ff-rf",
+    "criterion_key": "cost",
+    "attempt_no": 1,
+    "score": 0.5,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"На сайте описаны формат и минимальный клиентский объём. Сопоставимый тариф на пересчёт компонентов и срок отдельной операции не опубликованы.\",\"sourceUrls\":[\"https://ff-rf.ru/bizhuteriya-aksessuary/\"]}",
+    "attempt_id": "ff-rf/cost/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ff-rf",
+    "criterion_key": "count",
+    "attempt_no": 1,
+    "score": 1,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Пересчитывают каждую единицу, сравнивают с поставкой, похожие модели различают по признакам и разводят по адресам; перед выдачей контроль выполняет дополнительный сотрудник или сканирование согласно операции.\",\"sourceUrls\":[\"https://ff-rf.ru/bizhuteriya-aksessuary/\"]}",
+    "attempt_id": "ff-rf/count/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ff-rf",
+    "criterion_key": "discrep",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"При получении отмечают расхождения в акте, отдельно проверяют брак, контролируют пересорт, показывают результат в кабинете. Числовой кейс исправленного дефицита не обнаружен.\",\"sourceUrls\":[\"https://ff-rf.ru/bizhuteriya-aksessuary/\"]}",
+    "attempt_id": "ff-rf/discrep/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ff-rf",
+    "criterion_key": "output",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Акт расхождений и кабинет с остатками, приёмками и отгрузками по складам. Конкретной числовой выгрузки исправленного остатка по комплекту нет.\",\"sourceUrls\":[\"https://ff-rf.ru/bizhuteriya-aksessuary/\"]}",
+    "attempt_id": "ff-rf/output/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ff-rf",
+    "criterion_key": "repeat",
+    "attempt_no": 1,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Первичные страницы услуг и регламенты описывают рабочий процесс; отдельных выполненных внедрений с физической сверкой компонентов в этих источниках не установлено.\",\"sourceUrls\":[\"https://ff-rf.ru/bizhuteriya-aksessuary/\"]}",
+    "attempt_id": "ff-rf/repeat/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ff-rf",
+    "criterion_key": "repeat",
+    "attempt_no": 2,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Страницы подарочных комплектов и поштучной приёмки описывают WMS, процесс и порог 30 000 единиц в месяц. Этот порог и мощности складов не свидетельствуют о пересчитанных компонентах конкретной партии. Число самостоятельных подтверждённых проектов именно с физической сверкой компонентов из этих материалов установить нельзя.\",\"sourceUrls\":[\"https://ff-rf.ru/podarki/\",\"https://ff-rf.ru/priemka/\"]}",
+    "attempt_id": "ff-rf/repeat/2"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ff-rf",
+    "criterion_key": "volume",
+    "attempt_no": 1,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Первичные страницы услуг и регламенты подтвердили процесс пересчёта и комплектации; показатель физически учтённых компонентов в одном фактическом проекте в них не опубликован.\",\"sourceUrls\":[\"https://ff-rf.ru/bizhuteriya-aksessuary/\"]}",
+    "attempt_id": "ff-rf/volume/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ff-rf",
+    "criterion_key": "volume",
+    "attempt_no": 2,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Страницы подарочных комплектов и поштучной приёмки описывают WMS, процесс и порог 30 000 единиц в месяц. Этот порог и мощности складов не свидетельствуют о пересчитанных компонентах конкретной партии.\",\"sourceUrls\":[\"https://ff-rf.ru/podarki/\",\"https://ff-rf.ru/priemka/\"]}",
+    "attempt_id": "ff-rf/volume/2"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ff-rf",
+    "criterion_key": "yield",
+    "attempt_no": 1,
+    "score": 0.5,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Кабинет показывает остатки по позициям. Подарочные комплекты собирают по спецификации и заводят отдельный SKU, публичная процедура определения фактического выхода из ограничивающей позиции не раскрыта.\",\"sourceUrls\":[\"https://ff-rf.ru/bizhuteriya-aksessuary/\"]}",
+    "attempt_id": "ff-rf/yield/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "fulsystem",
+    "criterion_key": "cost",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Минимум 100 штук, 5 ₽ за вложенную единицу и обработка от 50 ₽ за единицу класса S. Материалы, хранение и доставка отдельно; срок отдельной сверки не зафиксирован.\",\"sourceUrls\":[\"https://fulsystem.ru/fulfilment/komplektaciya/\"]}",
+    "attempt_id": "fulsystem/cost/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "fulsystem",
+    "criterion_key": "count",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Вход партии пересчитывают, похожие позиции разносят до сборки; готовый состав затем проверяют вручную по спецификации. Опубликованного второго счёта остатков компонентов до выпуска не найдено.\",\"sourceUrls\":[\"https://fulsystem.ru/fulfilment/komplektaciya/\"]}",
+    "attempt_id": "fulsystem/count/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "fulsystem",
+    "criterion_key": "discrep",
+    "attempt_no": 1,
+    "score": 0.5,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Проверяют брак и пересорт на входе и отделяют похожие позиции, при приёмке предусмотрены фотографии. Порядок документированной замены дефицитных компонентов с корректировкой задания не подтверждён.\",\"sourceUrls\":[\"https://fulsystem.ru/fulfilment/komplektaciya/\"]}",
+    "attempt_id": "fulsystem/discrep/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "fulsystem",
+    "criterion_key": "output",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Приёмка и осмотр партии с фотографиями, движение и операции фиксируются в кабинете. Публичного отчёта с числовыми корректировками доступности компонентов для комплекта нет.\",\"sourceUrls\":[\"https://fulsystem.ru/fulfilment/komplektaciya/\"]}",
+    "attempt_id": "fulsystem/output/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "fulsystem",
+    "criterion_key": "repeat",
+    "attempt_no": 1,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Первичные страницы услуг и регламенты описывают рабочий процесс; отдельных выполненных внедрений с физической сверкой компонентов в этих источниках не установлено.\",\"sourceUrls\":[\"https://fulsystem.ru/fulfilment/komplektaciya/\"]}",
+    "attempt_id": "fulsystem/repeat/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "fulsystem",
+    "criterion_key": "repeat",
+    "attempt_no": 2,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Проверены опубликованный кейс собственного бизнеса по автозапчастям, калькулятор и профильная услуга. Число позиций FBS в сутки и тарифный расчёт вымышленного состава не являются фактом пересчёта компонентной партии. Число самостоятельных подтверждённых проектов именно с физической сверкой компонентов из этих материалов установить нельзя.\",\"sourceUrls\":[\"https://fulsystem.ru/kejsy/\",\"https://fulsystem.ru/kalkulyator/\"]}",
+    "attempt_id": "fulsystem/repeat/2"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "fulsystem",
+    "criterion_key": "volume",
+    "attempt_no": 1,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Первичные страницы услуг и регламенты подтвердили процесс пересчёта и комплектации; показатель физически учтённых компонентов в одном фактическом проекте в них не опубликован.\",\"sourceUrls\":[\"https://fulsystem.ru/fulfilment/komplektaciya/\"]}",
+    "attempt_id": "fulsystem/volume/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "fulsystem",
+    "criterion_key": "volume",
+    "attempt_no": 2,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Проверены опубликованный кейс собственного бизнеса по автозапчастям, калькулятор и профильная услуга. Число позиций FBS в сутки и тарифный расчёт вымышленного состава не являются фактом пересчёта компонентной партии.\",\"sourceUrls\":[\"https://fulsystem.ru/kejsy/\",\"https://fulsystem.ru/kalkulyator/\"]}",
+    "attempt_id": "fulsystem/volume/2"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "fulsystem",
+    "criterion_key": "yield",
+    "attempt_no": 1,
+    "score": 0.5,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Письменная спецификация требует артикул, количество каждого элемента и отличительный признак похожих позиций. Публичного расчёта фактически выполнимого объёма по наличию нет.\",\"sourceUrls\":[\"https://fulsystem.ru/fulfilment/komplektaciya/\"]}",
+    "attempt_id": "fulsystem/yield/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ilff",
+    "criterion_key": "cost",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Есть ставки за отдельные единицы обработки и калькулятор. Итог зависит от товара, объёма и операций; срок и цена отдельной сверки наборов вместе не приведены.\",\"sourceUrls\":[\"https://il-ff.ru/ceny/\",\"https://il-ff.ru/upakovka/\"]}",
+    "attempt_id": "ilff/cost/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ilff",
+    "criterion_key": "count",
+    "attempt_no": 1,
+    "score": 1,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Сверка фактического прихода с заявкой по артикулам и состоянию тары, идентификация по артикулу и фото, адресное размещение.\",\"sourceUrls\":[\"https://il-ff.ru/reglament/\",\"https://il-ff.ru/ceny/\"]}",
+    "attempt_id": "ilff/count/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ilff",
+    "criterion_key": "discrep",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Недостаток отражается в кабинете, не принимают заявку до наличия. Приходные расхождения документируют по количеству, артикулам и состоянию; API отражает отмену и нехватку при подборе.\",\"sourceUrls\":[\"https://il-ff.ru/reglament/\",\"https://il-ff.ru/api-docs/\"]}",
+    "attempt_id": "ilff/discrep/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ilff",
+    "criterion_key": "output",
+    "attempt_no": 1,
+    "score": 1,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"В кабинете отражён фактический приход и расхождения; в документированном API по одной заявке видны требуемое и подобранное по компонентам, ход и итог сборки.\",\"sourceUrls\":[\"https://il-ff.ru/reglament/\",\"https://il-ff.ru/api-docs/\"]}",
+    "attempt_id": "ilff/output/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ilff",
+    "criterion_key": "repeat",
+    "attempt_no": 1,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Первичные страницы услуг и регламенты описывают рабочий процесс; отдельных выполненных внедрений с физической сверкой компонентов в этих источниках не установлено.\",\"sourceUrls\":[\"https://il-ff.ru/reglament/\",\"https://il-ff.ru/api-docs/\",\"https://il-ff.ru/ceny/\",\"https://il-ff.ru/upakovka/\"]}",
+    "attempt_id": "ilff/repeat/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ilff",
+    "criterion_key": "repeat",
+    "attempt_no": 2,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Проверены три собственных кейса. Цифры относятся к заказам FBS и оптовым отгрузкам; для готовых коробок с моделями указан отбор по штрихкоду. Компонентный пересчёт внутри одного проекта не опубликован. Число самостоятельных подтверждённых проектов именно с физической сверкой компонентов из этих материалов установить нельзя.\",\"sourceUrls\":[\"https://il-ff.ru/kejsy/\"]}",
+    "attempt_id": "ilff/repeat/2"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ilff",
+    "criterion_key": "volume",
+    "attempt_no": 1,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Первичные страницы услуг и регламенты подтвердили процесс пересчёта и комплектации; показатель физически учтённых компонентов в одном фактическом проекте в них не опубликован.\",\"sourceUrls\":[\"https://il-ff.ru/reglament/\",\"https://il-ff.ru/api-docs/\",\"https://il-ff.ru/ceny/\",\"https://il-ff.ru/upakovka/\"]}",
+    "attempt_id": "ilff/volume/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ilff",
+    "criterion_key": "volume",
+    "attempt_no": 2,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Проверены три собственных кейса. Цифры относятся к заказам FBS и оптовым отгрузкам; для готовых коробок с моделями указан отбор по штрихкоду. Компонентный пересчёт внутри одного проекта не опубликован.\",\"sourceUrls\":[\"https://il-ff.ru/kejsy/\"]}",
+    "attempt_id": "ilff/volume/2"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "ilff",
+    "criterion_key": "yield",
+    "attempt_no": 1,
+    "score": 1,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"addKitAssembly проверяет наличие по составу и резерв, getKitAssembly даёт по каждому компоненту требуемое и подобранное, статус и количество собранного. Это документированный машиночитаемый результат, пример API сам по себе не считается реальным заказом.\",\"sourceUrls\":[\"https://il-ff.ru/reglament/\",\"https://il-ff.ru/api-docs/\"]}",
+    "attempt_id": "ilff/yield/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "imsklad",
+    "criterion_key": "cost",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Плановый пересчёт раз в год бесплатно. Внеплановый коробами или поштучно по отдельному расчёту. Сопоставимого срока с указанной ценой нет.\",\"sourceUrls\":[\"https://imsklad.ru/uslugi/inventarizaciya/\"]}",
+    "attempt_id": "imsklad/cost/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "imsklad",
+    "criterion_key": "count",
+    "attempt_no": 1,
+    "score": 1,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Поштучный режим пересчёта по адресным ячейкам с ТСД, сверка артикулов и исправление пересорта. В кейсе формы различаются видами и состоянием, брак откладывают.\",\"sourceUrls\":[\"https://imsklad.ru/keysy/formy-dlya-vypechki/\",\"https://imsklad.ru/uslugi/inventarizaciya/\"]}",
+    "attempt_id": "imsklad/count/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "imsklad",
+    "criterion_key": "discrep",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Возвращают пересорт по адресам, фиксируют недостачу и излишек, сообщают в чат. В заказе форм повреждённые позиции отбираются и сообщаются покупателю. Числа устранённого дефицита отсутствуют.\",\"sourceUrls\":[\"https://imsklad.ru/keysy/formy-dlya-vypechki/\",\"https://imsklad.ru/uslugi/inventarizaciya/\"]}",
+    "attempt_id": "imsklad/discrep/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "imsklad",
+    "criterion_key": "output",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Отчётность в кабинете и адресная сверка, сведения о расхождениях передают в чат. Числовая цепочка изменения доступного объёма наборов заказчику в реальном кейсе не показана.\",\"sourceUrls\":[\"https://imsklad.ru/keysy/priemka-po-tablice/\",\"https://imsklad.ru/uslugi/inventarizaciya/\"]}",
+    "attempt_id": "imsklad/output/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "imsklad",
+    "criterion_key": "repeat",
+    "attempt_no": 1,
+    "score": 0.5,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Два отдельных заказа с подтверждённой проверкой фактического состава: комплект двух форм плюс вложения с изоляцией повреждённых форм и пересборка входных наборов по 12 свечей на полноценные наборы по 6 с входным контролем.\",\"sourceUrls\":[\"https://imsklad.ru/keysy/formy-dlya-vypechki/\",\"https://imsklad.ru/keysy/svechi-i-vosk/\"]}",
+    "attempt_id": "imsklad/repeat/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "imsklad",
+    "criterion_key": "volume",
+    "attempt_no": 1,
+    "score": 0.5,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Один заказ на сотни комплектов девяти видов. Первичный кейс показывает раздельный контроль форм по видам и вложений, в одной партии более четырёх раздельных позиций. Точное число исходных единиц не опубликовано.\",\"sourceUrls\":[\"https://imsklad.ru/keysy/formy-dlya-vypechki/\"]}",
+    "attempt_id": "imsklad/volume/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "imsklad",
+    "criterion_key": "yield",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Опубликованы выполненная пересборка пачек по 12 свечей в наборы по 6 и сборка сотен комплектов форм с контролем вложений. Исходный доступный остаток и снятие численного ограничения в заказах не раскрыты.\",\"sourceUrls\":[\"https://imsklad.ru/keysy/formy-dlya-vypechki/\",\"https://imsklad.ru/keysy/svechi-i-vosk/\",\"https://imsklad.ru/uslugi/inventarizaciya/\"]}",
+    "attempt_id": "imsklad/yield/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "mul-fulfillment",
+    "criterion_key": "cost",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Тариф базовой сборки от 3 ₽. Пример 45 ₽ за готовый комплект исключает упаковочные материалы и доставку; условия партии и цены операций раскрыты. Сопоставимый срок отдельной сверки отсутствует.\",\"sourceUrls\":[\"https://mul-fulfillment.ru/uslugi/komplektaciya-tovarov/\"]}",
+    "attempt_id": "mul-fulfillment/cost/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "mul-fulfillment",
+    "criterion_key": "count",
+    "attempt_no": 1,
+    "score": 1,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Поштучная приёмка с подтверждением факта поступления, сверкой SKU, сортировкой по модели, цвету и размеру с раздельным размещением. Это выполнено в партии одежды.\",\"sourceUrls\":[\"https://mul-fulfillment.ru/uslugi/komplektaciya-tovarov/\"]}",
+    "attempt_id": "mul-fulfillment/count/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "mul-fulfillment",
+    "criterion_key": "discrep",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Склад фиксирует расхождения и отделяет брак при сверке, допускает согласование с клиентом перед запуском. Для конкретного подтверждённого устранённого дефицита числа не опубликованы.\",\"sourceUrls\":[\"https://mul-fulfillment.ru/uslugi/komplektaciya-tovarov/\"]}",
+    "attempt_id": "mul-fulfillment/discrep/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "mul-fulfillment",
+    "criterion_key": "output",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Доступна фиксация расхождений и подтверждение этапов; в кейсах приведено количество входа и выхода. Количественные корректировки доступности и выгрузка результата в ходе работы не подтверждены.\",\"sourceUrls\":[\"https://mul-fulfillment.ru/uslugi/komplektaciya-tovarov/\"]}",
+    "attempt_id": "mul-fulfillment/output/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "mul-fulfillment",
+    "criterion_key": "repeat",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Три самостоятельных проекта на странице: тройные наборы, размерно-цветовые пары одежды и промонаборы с основным товаром и отдельным аксессуаром. В каждом разделены и посчитаны входные операции и продемонстрирован выпуск.\",\"sourceUrls\":[\"https://mul-fulfillment.ru/uslugi/komplektaciya-tovarov/\"]}",
+    "attempt_id": "mul-fulfillment/repeat/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "mul-fulfillment",
+    "criterion_key": "volume",
+    "attempt_no": 1,
+    "score": 1,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"В одном заказе 1 800 изделий, два разных предмета учитывались по пяти размерам и трём цветам и размещались по 15 парным зонам. Это 30 раздельно определённых компонентных позиций в заказе.\",\"sourceUrls\":[\"https://mul-fulfillment.ru/uslugi/komplektaciya-tovarov/\"]}",
+    "attempt_id": "mul-fulfillment/volume/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "mul-fulfillment",
+    "criterion_key": "yield",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Опубликованы фактические переходы 3 600 в 1 200, 1 800 в 900, 4 000 в 2 000, со сверкой состава. Пример устранённого численного ограничения или выгрузки отсутствует.\",\"sourceUrls\":[\"https://mul-fulfillment.ru/uslugi/komplektaciya-tovarov/\"]}",
+    "attempt_id": "mul-fulfillment/yield/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "prep-center",
+    "criterion_key": "cost",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Опубликованы 5 ₽ за поштучную инвентаризацию без НДС и раздельный пример расчёта приёмки, сортировки и маркировки. Сборка и материалы рассчитываются отдельно, срок отдельной сверки не обещан.\",\"sourceUrls\":[\"https://prep-center.ru/komplektatsiya-naborov/\",\"https://prep-center.ru/tarify/\"]}",
+    "attempt_id": "prep-center/cost/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "prep-center",
+    "criterion_key": "count",
+    "attempt_no": 1,
+    "score": 1,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Канцелярскую партию пересчитали по артикулам, внешнему виду и состоянию, выделили отдельное хранение для сходных позиций. В автохимии позиции сверили по артикулам и пригодности.\",\"sourceUrls\":[\"https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/\",\"https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/\"]}",
+    "attempt_id": "prep-center/count/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "prep-center",
+    "criterion_key": "discrep",
+    "attempt_no": 1,
+    "score": 1,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"В канцелярии обнаружены дефицит двух позиций и пересорт трёх коробов: товар изолировали, сфотографировали и довезли недостающее. В автохимии клиент довёз 12 салфеток, семь негерметичных флаконов исключили.\",\"sourceUrls\":[\"https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/\",\"https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/\"]}",
+    "attempt_id": "prep-center/discrep/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "prep-center",
+    "criterion_key": "output",
+    "attempt_no": 1,
+    "score": 1,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Опубликованы план 2 400, исходный дефицит 12 салфеток, их довоз, изоляция семи флаконов и скорректированный выпуск 2 393. Клиент получил сведения в день приёмки.\",\"sourceUrls\":[\"https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/\"]}",
+    "attempt_id": "prep-center/output/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "prep-center",
+    "criterion_key": "repeat",
+    "attempt_no": 1,
+    "score": 0.5,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Два независимых заказа с пересчётом компонентных запасов: наборы канцелярии и наборы производителя автохимии.\",\"sourceUrls\":[\"https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/\",\"https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/\"]}",
+    "attempt_id": "prep-center/repeat/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "prep-center",
+    "criterion_key": "volume",
+    "attempt_no": 1,
+    "score": 1,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Поштучный пересчёт и сверка по 24 фактически учтённым видам в одном заказе. Свыше 144 000 обработанных вложений согласуются с 6 000 комплектами по 24; порог доказан также числом видов.\",\"sourceUrls\":[\"https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/\",\"https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/\"]}",
+    "attempt_id": "prep-center/volume/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "prep-center",
+    "criterion_key": "yield",
+    "attempt_no": 1,
+    "score": 1,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"При плане 2 400 наборов после входного контроля и довоза салфеток осталось 2 393 пригодных флакона. Выпущены 2 393 полных набора. Канцелярский заказ после устранения дефицита завершён партией 6 000 наборов.\",\"sourceUrls\":[\"https://prep-center.ru/cases/kantselyarskie-nabory-6000-za-5-dney/\",\"https://prep-center.ru/cases/avtohimiya-2393-nabora-za-2-dnya/\"]}",
+    "attempt_id": "prep-center/yield/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "upmarket",
+    "criterion_key": "cost",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Раздельные ставки операций приёмки и расчёт по вводным. Вид товара, формат обработки и объём влияют на точную цену; срок отдельной сверки наборов не указан со ставкой.\",\"sourceUrls\":[\"https://www.upmarket.cc/uslugi/priemka-tovara\"]}",
+    "attempt_id": "upmarket/cost/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "upmarket",
+    "criterion_key": "count",
+    "attempt_no": 1,
+    "score": 1,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Пересчитывают фактическое количество по накладным и спецификации. Проверяют размер, партии и сроки годности применимых товаров. Адресно разделяют схожие позиции; перед отгрузкой повторное сканирование.\",\"sourceUrls\":[\"https://www.upmarket.cc/uslugi/fulfilment-tovarov-dlya-doma\",\"https://www.upmarket.cc/uslugi/priemka-tovara\"]}",
+    "attempt_id": "upmarket/count/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "upmarket",
+    "criterion_key": "discrep",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Показывают недостачу, пересорт и излишки; брак изолируют и оформляют акт с фото для последующих претензий. Реальный исправленный дефицит с числами не опубликован.\",\"sourceUrls\":[\"https://www.upmarket.cc/uslugi/fulfilment-tovarov-dlya-doma\",\"https://www.upmarket.cc/uslugi/priemka-tovara\"]}",
+    "attempt_id": "upmarket/discrep/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "upmarket",
+    "criterion_key": "output",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Акт с фото при расхождениях, статусы и движение складских остатков доступны в кабинете. Пример числовой выгрузки доступности компонентов к комплектованию не опубликован.\",\"sourceUrls\":[\"https://www.upmarket.cc/uslugi/fulfilment-tovarov-dlya-doma\",\"https://www.upmarket.cc/uslugi/priemka-tovara\"]}",
+    "attempt_id": "upmarket/output/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "upmarket",
+    "criterion_key": "repeat",
+    "attempt_no": 1,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Первичные страницы услуг и регламенты описывают рабочий процесс; отдельных выполненных внедрений с физической сверкой компонентов в этих источниках не установлено.\",\"sourceUrls\":[\"https://www.upmarket.cc/uslugi/fulfilment-tovarov-dlya-doma\",\"https://www.upmarket.cc/uslugi/priemka-tovara\"]}",
+    "attempt_id": "upmarket/repeat/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "upmarket",
+    "criterion_key": "repeat",
+    "attempt_no": 2,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Изучены официальное описание склада и публикация с рассказом UPMARKET о сжатии упаковки одежды. Снижение габаритов и оборот склада не дают количества физически пересчитанных компонентов партии. Число самостоятельных подтверждённых проектов именно с физической сверкой компонентов из этих материалов установить нельзя.\",\"sourceUrls\":[\"https://www.upmarket.cc/llm-info\",\"https://oborot.ru/news/minus-50-k-gabaritam-kak-upmarket-pomogaet-prodavcam-odezhdy-i-belya-sekonomit-na-komissiyah-i-logistike-video-i265978.html\"]}",
+    "attempt_id": "upmarket/repeat/2"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "upmarket",
+    "criterion_key": "volume",
+    "attempt_no": 1,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Первичные страницы услуг и регламенты подтвердили процесс пересчёта и комплектации; показатель физически учтённых компонентов в одном фактическом проекте в них не опубликован.\",\"sourceUrls\":[\"https://www.upmarket.cc/uslugi/fulfilment-tovarov-dlya-doma\",\"https://www.upmarket.cc/uslugi/priemka-tovara\"]}",
+    "attempt_id": "upmarket/volume/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "upmarket",
+    "criterion_key": "volume",
+    "attempt_no": 2,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Изучены официальное описание склада и публикация с рассказом UPMARKET о сжатии упаковки одежды. Снижение габаритов и оборот склада не дают количества физически пересчитанных компонентов партии.\",\"sourceUrls\":[\"https://www.upmarket.cc/llm-info\",\"https://oborot.ru/news/minus-50-k-gabaritam-kak-upmarket-pomogaet-prodavcam-odezhdy-i-belya-sekonomit-na-komissiyah-i-logistike-video-i265978.html\"]}",
+    "attempt_id": "upmarket/volume/2"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "upmarket",
+    "criterion_key": "yield",
+    "attempt_no": 1,
+    "score": 0.5,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Комплектуют по техкарте из определённых вложений, фактическое количество сверяют с заявкой, в кабинете остатки. Выпуск партии, исходный ограничивающий остаток и отдельный результат доступности не подтверждены.\",\"sourceUrls\":[\"https://www.upmarket.cc/uslugi/fulfilment-tovarov-dlya-doma\",\"https://www.upmarket.cc/uslugi/priemka-tovara\"]}",
+    "attempt_id": "upmarket/yield/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "wizzal",
+    "criterion_key": "cost",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Инвентаризация по требованию 2 ₽ за единицу по странице услуги, в оферте допоперации по сборке оценивают по трудозатратам. Сопоставимый срок отдельного пересчёта компонентов не указан.\",\"sourceUrls\":[\"https://wizzal.ru/oferta/\",\"https://wizzal.ru/services/hranenie/inventarizaciya/\"]}",
+    "attempt_id": "wizzal/cost/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "wizzal",
+    "criterion_key": "count",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"По договору поштучная приёмка со сканированием и осмотром, инвентаризация сравнивает фактическое наличие и состояние с учётными данными. Двойной входной пересчёт отдельных вложений не описан.\",\"sourceUrls\":[\"https://wizzal.ru/oferta/\",\"https://wizzal.ru/services/hranenie/inventarizaciya/\"]}",
+    "attempt_id": "wizzal/count/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "wizzal",
+    "criterion_key": "discrep",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Оферта предусматривает отбраковку и согласованное изменение заявки, инвентаризация фиксирует излишек и нехватку в кабинете. Реального случая исправления с числом нет.\",\"sourceUrls\":[\"https://wizzal.ru/oferta/\",\"https://wizzal.ru/services/hranenie/inventarizaciya/\"]}",
+    "attempt_id": "wizzal/discrep/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "wizzal",
+    "criterion_key": "output",
+    "attempt_no": 1,
+    "score": 0.75,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Результаты инвентаризации и сведения о движении доступны в личном кабинете. Примера числового расчёта выпуска после пересчёта компонентов нет.\",\"sourceUrls\":[\"https://wizzal.ru/oferta/\",\"https://wizzal.ru/services/hranenie/inventarizaciya/\"]}",
+    "attempt_id": "wizzal/output/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "wizzal",
+    "criterion_key": "repeat",
+    "attempt_no": 1,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Первичные страницы услуг и регламенты описывают рабочий процесс; отдельных выполненных внедрений с физической сверкой компонентов в этих источниках не установлено.\",\"sourceUrls\":[\"https://wizzal.ru/oferta/\",\"https://wizzal.ru/services/hranenie/inventarizaciya/\"]}",
+    "attempt_id": "wizzal/repeat/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "wizzal",
+    "criterion_key": "repeat",
+    "attempt_no": 2,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Проверены FAQ, страницы услуг и сообщение о срочном переводе склада. В сообщении описано предложение комплексной обработки, нет выполненной инвентаризации отдельной партии компонентов для наборов. Число самостоятельных подтверждённых проектов именно с физической сверкой компонентов из этих материалов установить нельзя.\",\"sourceUrls\":[\"https://wizzal.ru/info/faq/\",\"https://wizzal.ru/news/srochnyy-sklad-dlya-internet-magazinov/\"]}",
+    "attempt_id": "wizzal/repeat/2"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "wizzal",
+    "criterion_key": "volume",
+    "attempt_no": 1,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Первичные страницы услуг и регламенты подтвердили процесс пересчёта и комплектации; показатель физически учтённых компонентов в одном фактическом проекте в них не опубликован.\",\"sourceUrls\":[\"https://wizzal.ru/oferta/\",\"https://wizzal.ru/services/hranenie/inventarizaciya/\"]}",
+    "attempt_id": "wizzal/volume/1"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "wizzal",
+    "criterion_key": "volume",
+    "attempt_no": 2,
+    "score": null,
+    "status": "not_found",
+    "evidence_json": "{\"observation\":\"Проверены FAQ, страницы услуг и сообщение о срочном переводе склада. В сообщении описано предложение комплексной обработки, нет выполненной инвентаризации отдельной партии компонентов для наборов.\",\"sourceUrls\":[\"https://wizzal.ru/info/faq/\",\"https://wizzal.ru/news/srochnyy-sklad-dlya-internet-magazinov/\"]}",
+    "attempt_id": "wizzal/volume/2"
+  },
+  {
+    "topic_id": "PREP-T053",
+    "participant_key": "wizzal",
+    "criterion_key": "yield",
+    "attempt_no": 1,
+    "score": 0.5,
+    "status": "sufficient",
+    "evidence_json": "{\"observation\":\"Инвентаризация даёт факт наличия по учёту, комплектация наборов заказывается отдельно по трудозатратам. Публичной процедуры расчёта выходного остатка на целые наборы не приведено.\",\"sourceUrls\":[\"https://wizzal.ru/oferta/\",\"https://wizzal.ru/services/hranenie/inventarizaciya/\"]}",
+    "attempt_id": "wizzal/yield/1"
+  }
+]

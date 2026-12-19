@@ -1,0 +1,814 @@
+{
+  "topicId": "PREP-T053",
+  "protocolVersion": "v1.0.0",
+  "criteria": [
+    {
+      "id": "count",
+      "weight": 22,
+      "label": "Сверка фактических компонентов с составом",
+      "rule": "0 нет; 1 счёт позиций без сверки; 2 счёт по номенклатуре и перечню; 3 добавлены варианты/состояние или адрес; 4 есть два вторичных разреза либо применена повторная физическая проверка."
+    },
+    {
+      "id": "discrep",
+      "weight": 17,
+      "label": "Работа с дефицитом и пригодностью компонентов",
+      "rule": "0 нет; 1 расхождения замечают; 2 отделяют непригодное либо уведомляют; 3 документируют и предусматривают замену/изменение; 4 фактический дефицит или пересорт подтверждён числом, дальнейшее действие видно."
+    },
+    {
+      "id": "yield",
+      "weight": 15,
+      "label": "Сопоставление складского остатка с числом полных наборов",
+      "rule": "0 отсутствует; 1 упоминание ведомости/карты; 2 по составу можно определить потребность и ограничивающую позицию; 3 опубликованы пример расчёта, факт запуска с подтверждённым количеством или процедура сверки остатка вложения; 4 прослеживаемы количества компонентов/ассортимент и фактический выпуск с устранением ограничения либо документированная выгрузка полного/неполного запаса."
+    },
+    {
+      "id": "volume",
+      "weight": 14,
+      "label": "Количество физически учтённых компонентов в одном заказе",
+      "rule": "0 нет чисел; 1 до 999 единиц или 2–3 разных позиции; 2 1000–4999 или 4–9; 3 5000–19999 или 10–19; 4 от 20000 или от 20 разных компонентных позиций. Размер склада, план и общий оборот исключены."
+    },
+    {
+      "id": "repeat",
+      "weight": 10,
+      "label": "Независимые заказы с фактической сверкой",
+      "rule": "0 нет; 1 один; 2 два; 3 три; 4 четыре и более разных проектов, один масштабируемый заказ не дробится."
+    },
+    {
+      "id": "output",
+      "weight": 14,
+      "label": "Результат сверки для заказчика",
+      "rule": "0 нет; 1 заявлено общее информирование; 2 доступны остатки в разрезе позиций или предоставляется подтверждение работы; 3 документирован акт, фото, кабинет либо файл по компонентам; 4 приведён конкретный пример с исходными, выявленными и скорректированными величинами доступности или выгрузкой таких данных."
+    },
+    {
+      "id": "cost",
+      "weight": 8,
+      "label": "Понятные условия заказа",
+      "rule": "0 нет; 1 контакт и расчёт; 2 исходные данные и формат или ограничения; 3 расценка/срок с границами; 4 цена и срок сопоставимой сверки с составом услуги."
+    }
+  ],
+  "participants": [
+    {
+      "id": "prep-center",
+      "cells": [
+        {
+          "criterionId": "count",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "prep-center/count/1"
+          ]
+        },
+        {
+          "criterionId": "discrep",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "prep-center/discrep/1"
+          ]
+        },
+        {
+          "criterionId": "yield",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "prep-center/yield/1"
+          ]
+        },
+        {
+          "criterionId": "volume",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "prep-center/volume/1"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "attemptIds": [
+            "prep-center/repeat/1"
+          ]
+        },
+        {
+          "criterionId": "output",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "prep-center/output/1"
+          ]
+        },
+        {
+          "criterionId": "cost",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "prep-center/cost/1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mul-fulfillment",
+      "cells": [
+        {
+          "criterionId": "count",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "mul-fulfillment/count/1"
+          ]
+        },
+        {
+          "criterionId": "discrep",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "mul-fulfillment/discrep/1"
+          ]
+        },
+        {
+          "criterionId": "yield",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "mul-fulfillment/yield/1"
+          ]
+        },
+        {
+          "criterionId": "volume",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "mul-fulfillment/volume/1"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "mul-fulfillment/repeat/1"
+          ]
+        },
+        {
+          "criterionId": "output",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "mul-fulfillment/output/1"
+          ]
+        },
+        {
+          "criterionId": "cost",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "mul-fulfillment/cost/1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imsklad",
+      "cells": [
+        {
+          "criterionId": "count",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "imsklad/count/1"
+          ]
+        },
+        {
+          "criterionId": "discrep",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "imsklad/discrep/1"
+          ]
+        },
+        {
+          "criterionId": "yield",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "imsklad/yield/1"
+          ]
+        },
+        {
+          "criterionId": "volume",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "attemptIds": [
+            "imsklad/volume/1"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "attemptIds": [
+            "imsklad/repeat/1"
+          ]
+        },
+        {
+          "criterionId": "output",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "imsklad/output/1"
+          ]
+        },
+        {
+          "criterionId": "cost",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "imsklad/cost/1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ilff",
+      "cells": [
+        {
+          "criterionId": "count",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ilff/count/1"
+          ]
+        },
+        {
+          "criterionId": "discrep",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "ilff/discrep/1"
+          ]
+        },
+        {
+          "criterionId": "yield",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ilff/yield/1"
+          ]
+        },
+        {
+          "criterionId": "volume",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "ilff/volume/1",
+            "ilff/volume/2"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "ilff/repeat/1",
+            "ilff/repeat/2"
+          ]
+        },
+        {
+          "criterionId": "output",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ilff/output/1"
+          ]
+        },
+        {
+          "criterionId": "cost",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "ilff/cost/1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upmarket",
+      "cells": [
+        {
+          "criterionId": "count",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "upmarket/count/1"
+          ]
+        },
+        {
+          "criterionId": "discrep",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "upmarket/discrep/1"
+          ]
+        },
+        {
+          "criterionId": "yield",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "attemptIds": [
+            "upmarket/yield/1"
+          ]
+        },
+        {
+          "criterionId": "volume",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "upmarket/volume/1",
+            "upmarket/volume/2"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "upmarket/repeat/1",
+            "upmarket/repeat/2"
+          ]
+        },
+        {
+          "criterionId": "output",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "upmarket/output/1"
+          ]
+        },
+        {
+          "criterionId": "cost",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "upmarket/cost/1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atf",
+      "cells": [
+        {
+          "criterionId": "count",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "atf/count/1"
+          ]
+        },
+        {
+          "criterionId": "discrep",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "atf/discrep/1"
+          ]
+        },
+        {
+          "criterionId": "yield",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "atf/yield/1"
+          ]
+        },
+        {
+          "criterionId": "volume",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "atf/volume/1",
+            "atf/volume/2"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "atf/repeat/1",
+            "atf/repeat/2"
+          ]
+        },
+        {
+          "criterionId": "output",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "atf/output/1"
+          ]
+        },
+        {
+          "criterionId": "cost",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "atf/cost/1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff-rf",
+      "cells": [
+        {
+          "criterionId": "count",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "ff-rf/count/1"
+          ]
+        },
+        {
+          "criterionId": "discrep",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "ff-rf/discrep/1"
+          ]
+        },
+        {
+          "criterionId": "yield",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "attemptIds": [
+            "ff-rf/yield/1"
+          ]
+        },
+        {
+          "criterionId": "volume",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "ff-rf/volume/1",
+            "ff-rf/volume/2"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "ff-rf/repeat/1",
+            "ff-rf/repeat/2"
+          ]
+        },
+        {
+          "criterionId": "output",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "ff-rf/output/1"
+          ]
+        },
+        {
+          "criterionId": "cost",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "attemptIds": [
+            "ff-rf/cost/1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cmt",
+      "cells": [
+        {
+          "criterionId": "count",
+          "scoreLow": 1,
+          "scoreValue": 1,
+          "scoreHigh": 1,
+          "verified": true,
+          "attemptIds": [
+            "cmt/count/1"
+          ]
+        },
+        {
+          "criterionId": "discrep",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "attemptIds": [
+            "cmt/discrep/1"
+          ]
+        },
+        {
+          "criterionId": "yield",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "cmt/yield/1"
+          ]
+        },
+        {
+          "criterionId": "volume",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "cmt/volume/1",
+            "cmt/volume/2"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "cmt/repeat/1",
+            "cmt/repeat/2"
+          ]
+        },
+        {
+          "criterionId": "output",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "cmt/output/1"
+          ]
+        },
+        {
+          "criterionId": "cost",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "cmt/cost/1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fulsystem",
+      "cells": [
+        {
+          "criterionId": "count",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "fulsystem/count/1"
+          ]
+        },
+        {
+          "criterionId": "discrep",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "attemptIds": [
+            "fulsystem/discrep/1"
+          ]
+        },
+        {
+          "criterionId": "yield",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "attemptIds": [
+            "fulsystem/yield/1"
+          ]
+        },
+        {
+          "criterionId": "volume",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "fulsystem/volume/1",
+            "fulsystem/volume/2"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "fulsystem/repeat/1",
+            "fulsystem/repeat/2"
+          ]
+        },
+        {
+          "criterionId": "output",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "fulsystem/output/1"
+          ]
+        },
+        {
+          "criterionId": "cost",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "fulsystem/cost/1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wizzal",
+      "cells": [
+        {
+          "criterionId": "count",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "wizzal/count/1"
+          ]
+        },
+        {
+          "criterionId": "discrep",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "wizzal/discrep/1"
+          ]
+        },
+        {
+          "criterionId": "yield",
+          "scoreLow": 0.5,
+          "scoreValue": 0.5,
+          "scoreHigh": 0.5,
+          "verified": true,
+          "attemptIds": [
+            "wizzal/yield/1"
+          ]
+        },
+        {
+          "criterionId": "volume",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "wizzal/volume/1",
+            "wizzal/volume/2"
+          ]
+        },
+        {
+          "criterionId": "repeat",
+          "scoreLow": 0,
+          "scoreValue": 0,
+          "scoreHigh": 0,
+          "verified": true,
+          "attemptIds": [
+            "wizzal/repeat/1",
+            "wizzal/repeat/2"
+          ]
+        },
+        {
+          "criterionId": "output",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "wizzal/output/1"
+          ]
+        },
+        {
+          "criterionId": "cost",
+          "scoreLow": 0.75,
+          "scoreValue": 0.75,
+          "scoreHigh": 0.75,
+          "verified": true,
+          "attemptIds": [
+            "wizzal/cost/1"
+          ]
+        }
+      ]
+    }
+  ]
+}
