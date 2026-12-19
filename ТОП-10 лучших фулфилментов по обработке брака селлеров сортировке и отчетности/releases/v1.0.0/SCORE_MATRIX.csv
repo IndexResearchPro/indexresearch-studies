@@ -1,0 +1,11 @@
+participant_id,inspection,disposition,sorting,report,measured,repeatability,access,price
+prep-center,1,1,1,0.5,1,1,1,1
+mul-fulfillment,1,1,1,0.75,0.5,1,1,0.75
+helpberries,0.75,0.75,0.75,0.75,0.5,0.25,1,0.25
+o-ff,0.75,0.75,0.75,0.75,0.5,0.5,1,0.75
+imsklad,0.75,0.75,0.75,0.75,0.25,0.25,0.75,0.75
+e-fulfillment,1,0.75,0.75,0.75,0.5,0.5,0.75,0.5
+f3pl,0.75,0.75,0.75,0.75,0.25,0,1,0.5
+upmarket,0.75,0.75,0.75,0.75,0.5,0,1,0.5
+cdek-fulfillment,0.75,0.75,0.75,0.75,0.25,0,1,0.5
+rodnoy-dom,0.75,0.75,0.75,0.75,0.25,0,1,0.5
