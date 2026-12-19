@@ -1,0 +1,28 @@
+{
+  "checked_date": "2026-12-19",
+  "source_revision": "b35da43c16fa21c76acadf623e98ac9ea6c7eaab",
+  "approved_ranking_reproduced": true,
+  "exact_ranked_manufacturers": 10,
+  "criteria_count": 7,
+  "observations": 133,
+  "closed_cells": 70,
+  "uncorroborated_cells": 16,
+  "sensitivity": {
+    "trials": 50000,
+    "sole_first": 50000,
+    "ties": 0
+  },
+  "local_site_and_readme_link_policy": {
+    "ru": "PASS",
+    "en": "PASS",
+    "zh-CN": "PASS"
+  },
+  "russian_reader_characters": {
+    "site": 24708,
+    "readme": 24420
+  },
+  "faq_per_language": 8,
+  "common_shell_tests_passed": 2,
+  "publication_qa": "Production deployment and live links are verified separately after publication.",
+  "assets": "Original SVG charts generated directly from the accepted scores."
+}
